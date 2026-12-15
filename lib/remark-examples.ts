@@ -1,8 +1,9 @@
 /**
  * Turn fenced examples into code plus a rendered figure.
  *
- * For an `artifact` fence the committed JSON is inlined next to a figure div;
- * `public/example-runtime.js` draws it with the page's single plotly.js. For a
+ * For an `artifact` fence the page holds an empty figure div that names the
+ * figure's URL. `public/example-runtime.js` fetches the figure as the div nears
+ * the screen and draws it with the page's single plotly.js. For a
  * `browser` fence the source itself runs in the page. A `text` fence stays a
  * code block. `hide_code` drops the code block and keeps the figure.
  */
@@ -61,10 +62,14 @@ export default function remarkExamples() {
           figureHtml = `<div class="figure figure--missing">Missing artifact <code>${path.relative(process.cwd(), artifactPath)}</code>. Run <code>npm run examples:accept</code>.</div>`;
         } else {
           const artifact = JSON.parse(readFileSync(artifactPath, "utf8"));
-          const figure = { data: artifact.data, layout: artifact.layout, config: artifact.config, frames: artifact.frames };
           const added = artifact.meta?.example?.added_in;
           const badge = added ? `<span class="badge">Added in plotly.js ${added}</span>` : "";
-          figureHtml = `${badge}<div class="figure" id="${divId}"></div>\n<script type="application/json" data-figure="${divId}">${jsonForHtml(figure)}</script>`;
+          // The runtime resolves the URL against its own location, so the page needs no base path
+          const src = `figures/${pageId}/${slug}.json`;
+          // Reserve the figure's height, so the page does not move when the figure draws
+          const height = artifact.layout?.height;
+          const style = typeof height === "number" ? ` style="min-height: ${height}px"` : "";
+          figureHtml = `${badge}<div class="figure" id="${divId}" data-src="${src}"${style}></div>`;
         }
       }
       // CodePen runs JavaScript, so a Python example has no button
@@ -86,11 +91,6 @@ export default function remarkExamples() {
 function toText(node: RootContent | PhrasingContent): string {
   if ("value" in node) return node.value;
   return ("children" in node ? node.children : []).map(toText).join("");
-}
-
-/** JSON inside a script tag must not close the tag early */
-function jsonForHtml(value: unknown): string {
-  return JSON.stringify(value).replaceAll("</", "<\\/").replaceAll("<!--", "<\\!--");
 }
 
 function codepenForm(name: string, code: string): string {

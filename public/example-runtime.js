@@ -1,5 +1,6 @@
 // Draw every committed figure on the page with the one plotly.js already loaded,
-// and keep every figure's colors in step with the site theme.
+// and keep every figure's colors in step with the site theme. Each figure's JSON
+// downloads as its div nears the screen.
 //
 // Light mode is plotly.js's own default look, as on the current site. Dark mode
 // applies the plotly_dark layout template from /plotly-themes.json. Switching
@@ -46,36 +47,57 @@
     gd.dataset.appliedTheme = want;
   };
 
-  const drawCommittedFigures = () => {
-    document.querySelectorAll('script[type="application/json"][data-figure]').forEach((script) => {
-      const target = document.getElementById(script.dataset.figure);
-      if (!target) return;
-      const figure = JSON.parse(script.textContent);
-      const layout = figure.layout ?? {};
-      // A fixed width wider than the column would be clipped. Let the figure fill the column
-      // instead; the authored width still applies wherever it fits.
-      if (layout.width && target.clientWidth && layout.width > target.clientWidth) {
-        delete layout.width;
-        layout.autosize = true;
-      }
-      if (layout.template) target.dataset.ownTemplate = "true";
-      else target.__authored = authoredLayout(layout);
-      if (isDark() && !layout.template && darkTemplate) layout.template = { layout: darkTemplate };
-      target.dataset.appliedTheme = isDark() && darkTemplate && target.dataset.ownTemplate !== "true" ? "dark" : "light";
-      // One figure failing must not stop the others on the page
-      try {
-        const config = figure.config ?? { responsive: true };
-        // Frames, for animated figures, travel inside a figure object
-        if (figure.frames) Plotly.newPlot(target, { data: figure.data, layout, config, frames: figure.frames });
-        else Plotly.newPlot(target, figure.data, layout, config);
-      } catch (error) {
-        console.error(`figure ${target.id} failed to draw`, error);
-      }
-    });
+  const draw = (target, figure) => {
+    const layout = figure.layout ?? {};
+    // A fixed width wider than the column would be clipped. Let the figure fill the column
+    // instead; the authored width still applies wherever it fits.
+    if (layout.width && target.clientWidth && layout.width > target.clientWidth) {
+      delete layout.width;
+      layout.autosize = true;
+    }
+    if (layout.template) target.dataset.ownTemplate = "true";
+    else target.__authored = authoredLayout(layout);
+    if (isDark() && !layout.template && darkTemplate) layout.template = { layout: darkTemplate };
+    target.dataset.appliedTheme = isDark() && darkTemplate && target.dataset.ownTemplate !== "true" ? "dark" : "light";
+    const config = figure.config ?? { responsive: true };
+    // Frames, for animated figures, travel inside a figure object
+    if (figure.frames) return Plotly.newPlot(target, { data: figure.data, layout, config, frames: figure.frames });
+    return Plotly.newPlot(target, figure.data, layout, config);
   };
 
+  // Figure URLs are relative to this script, so a site served from a subpath still finds them
+  const scriptUrl = document.currentScript.src;
+
+  const load = (target) => {
+    // One figure failing must not stop the others on the page
+    fetch(new URL(target.dataset.src, scriptUrl))
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((figure) => themesReady.then(() => draw(target, figure)))
+      .catch((error) => {
+        console.error(`figure ${target.id} failed to draw`, error);
+        target.classList.add("figure--missing");
+        target.textContent = "This figure did not load. Reload the page to try again.";
+      });
+  };
+
+  // Fetch a figure when it comes within one screen of the viewport, so it is usually drawn before the reader reaches it
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        load(entry.target);
+      }
+    },
+    { rootMargin: "100% 0px" },
+  );
+
+  document.querySelectorAll(".figure[data-src]").forEach((target) => observer.observe(target));
+
   themesReady.then(() => {
-    drawCommittedFigures();
     // Browser-run examples draw themselves; bring them in line once they have
     setTimeout(() => {
       document.querySelectorAll(".figure.js-plotly-plot").forEach((gd) => {
