@@ -9,7 +9,7 @@ A quiver plot displays a 2D vector field as an array of arrows. Since version 7.
 
 A `Quiver` trace takes four arrays of the same length: `x` and `y` give the position of each arrow, and `u` and `v` give the vector components at that position. Arrow direction and length come from `(u, v)`.
 
-#### Basic Quiver Plot
+## Basic Quiver Plot
 
 ```python
 import plotly.graph_objects as go
@@ -25,7 +25,7 @@ fig = go.Figure(go.Quiver(x=x.flatten(), y=y.flatten(),
 fig.show()
 ```
 
-#### Arrow Anchor and Length
+## Arrow Anchor and Length
 
 `anchor` sets which part of the arrow sits at its `(x, y)` position: `"tail"` (the default), `"tip"`, or `"center"`.
 
@@ -47,7 +47,7 @@ fig.update_layout(title_text="Rotational field, arrows centered on each point",
 fig.show()
 ```
 
-#### Setting Arrow Reference
+## Setting Arrow Reference
 
 The `arrowref` property controls how the `u` and `v` vector components are interpreted, and how the vector arrows respond to zooming along a single axis.
 
@@ -82,7 +82,7 @@ fig.show()
 
 With `"data"`, `v=0.1` covers a tenth of the y-axis while `u=1` covers a tenth of the x-axis, so the arrows tilt noticeably. With `"paper"`, the same components are 1 pixel across and 0.1 pixels up, so the arrows stay nearly flat whatever the axis ranges are.
 
-#### Coloring Arrows by a Scalar Field
+## Coloring Arrows by a Scalar Field
 
 Pass `marker.color` an array with one value per arrow, together with the usual colorscale attributes, to color each arrow by that value. If you enable a colorscale without supplying a `marker.color` array, arrows are colored by their vector magnitude. A single (non-array) `marker.color` paints the whole field one color.
 
@@ -105,7 +105,7 @@ fig = go.Figure(go.Quiver(x=x.flatten(), y=y.flatten(),
 fig.show()
 ```
 
-#### Styling Arrows
+## Styling Arrows
 
 `marker.line.width` and `marker.line.dash` style the arrow shafts, and `marker.arrowsize` scales the arrowhead relative to the shaft width — the default of `1` draws a head about three times as wide as the shaft.
 
@@ -136,7 +136,7 @@ fig.update_layout(title_text="Modelled and measured fields", showlegend=True)
 fig.show()
 ```
 
-#### Quiver Plot with Points
+## Quiver Plot with Points
 
 A `Quiver` trace is a cartesian trace, so it can be combined with other cartesian traces in the same figure.
 
@@ -161,7 +161,7 @@ fig.add_trace(go.Scatter(x=[-.7, .75], y=[0, 0],
 fig.show()
 ```
 
-#### Quiver Plots with Figure Factory
+## Quiver Plots with Figure Factory
 
 `create_quiver` builds a quiver plot out of `Scatter` traces rather than using the `Quiver` trace type. It remains available, and offers two options the trace type does not: `angle` sets the arrowhead angle in radians, and `scaleratio` fixes the ratio between the y-axis and x-axis scales.
 
@@ -180,10 +180,10 @@ fig.show()
 
 Because the result is made of `Scatter` traces, the arrows cannot be colored individually by a scalar field, and the trace-level attributes described above (`anchor`, `lengthmode`, `marker.arrowsize`) do not apply.
 
-#### See also
+## See also
 
 [Cone plot](/python/cone-plot) for the 3D equivalent of quiver plots.
 
-#### Reference
+## Reference
 
 See the [Quiver trace reference](https://plotly.com/python/reference/quiver/) for the full list of attributes, or the [`create_quiver` function reference](https://plotly.com/python-api-reference/generated/plotly.figure_factory.create_quiver.html) for the figure factory.

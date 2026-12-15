@@ -7,7 +7,7 @@ thumbnail: thumbnail/trisurf.jpg
 
 Trisurf plots can be made using a [figure factory](/python/figure-factories/) as detailed in this page.
 
-#### Torus
+## Torus
 
 ```python
 import plotly.figure_factory as ff
@@ -35,7 +35,7 @@ fig = ff.create_trisurf(x=x, y=y, z=z,
 fig.show()
 ```
 
-#### Mobius Band
+## Mobius Band
 
 
 ```python
@@ -67,7 +67,7 @@ fig.show()
 ```
 
 
-#### Boy's Surface
+## Boy's Surface
 
 
 ```python
@@ -98,6 +98,6 @@ fig = ff.create_trisurf(x=x, y=y, z=z,
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 For more info on `ff.create_trisurf()`, see the [full function reference](https://plotly.com/python-api-reference/generated/plotly.figure_factory.create_trisurf.html)

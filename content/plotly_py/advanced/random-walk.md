@@ -7,7 +7,7 @@ thumbnail: /images/static-image
 
 A [random walk](https://en.wikipedia.org/wiki/Random_walk) can be thought of as a random process in which a token or a marker is randomly moved around some space, that is, a space with a metric used to compute distance. It is more commonly conceptualized in one dimension ($\mathbb{Z}$), two dimensions ($\mathbb{Z}^2$) or three dimensions ($\mathbb{Z}^3$) in Cartesian space, where $\mathbb{Z}$ represents the set of integers. In the visualizations below, we will be using [scatter plots](https://plotly.com/python/line-and-scatter/) as well as a colorscale to denote the time sequence of the walk.
 
-#### Random Walk in 1D
+## Random Walk in 1D
 
 The jitter in the data points along the x and y axes are meant to illuminate where the points are being drawn and what the tendency of the random walk is.
 
@@ -38,7 +38,7 @@ fig.update_layout(yaxis_range=[-1, 1])
 fig.show()
 ```
 
-#### Random Walk in 2D
+## Random Walk in 2D
 
 ```python
 import plotly.graph_objects as go
@@ -66,7 +66,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Random walk and diffusion
+## Random walk and diffusion
 
 In the two following charts we show the link between random walks and diffusion. We compute a large number `N` of random walks representing for examples molecules in a small drop of chemical. While all trajectories start at 0, after some time the spatial distribution of points is a Gaussian distribution. Also, the average distance to the origin grows as $\sqrt(t)$.
 
@@ -105,7 +105,7 @@ fig.update_layout(showlegend=False)
 fig.show()
 ```
 
-#### Advanced Tip
+## Advanced Tip
 
 We can formally think of a 1D random walk as a point jumping along the integer number line. Let $Z_i$ be a random variable that takes on the values +1 and -1. Let this random variable represent the steps we take in the random walk in 1D (where +1 means right and -1 means left). Also, as with the above visualizations, let us assume that the probability of moving left and right is just $\frac{1}{2}$. Then, consider the sum
 

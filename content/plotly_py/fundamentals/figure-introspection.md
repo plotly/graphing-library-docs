@@ -5,14 +5,14 @@ permalink: python/figure-introspection/
 thumbnail: thumbnail/violin.jpg
 ---
 
-### The Figure Lifecycle
+## The Figure Lifecycle
 
 As explained in the [Figure Data Structure documentation](/python/figure-structure/), when building a figure object with Plotly.py, it is not necessary to populate every possible attribute. At render-time, figure objects (whether generated via [Plotly Express](/python/plotly-express/) or [Graph Objects](/python/graph-objects/)) are passed from Plotly.py to [Plotly.js](/javascript/), which is the Javascript library responsible for turning JSON descriptions of figures into graphical representations.
 
 As part of this rendering process, Plotly.js will determine, based on the attributes that have been set, which other attributes require values in order to draw the figure. Plotly.js will then apply either static or dynamic defaults to all of the remaining required attributes and render the figure. A good example of a static default would be the text font size: if unspecified, the default value is always the same. A good example of a dynamic default would be the range of an axis: if unspecified, the default will be computed based on the range of the data in traces associated with that axis.
 
 
-### Introspecting Plotly Express Figures
+## Introspecting Plotly Express Figures
 
 Figure objects created by [Plotly Express](/python/plotly-express/) have a number of attributes automatically set, and these can be introspected using the Python `print()` function, or in JupyterLab, the special `fig.show("json")` renderer, which gives an interactive drilldown interface with search:
 
@@ -33,7 +33,7 @@ We can learn more about the attributes Plotly Express has set for us with the Py
 help(fig.data[0].__class__.mode)
 ```
 
-### Accessing Javascript-Computed Defaults
+## Accessing Javascript-Computed Defaults
 
 _new in 4.10_
 
@@ -80,7 +80,7 @@ print("full_fig.layout.font.size: ", full_fig.layout.font.size)
 print("full_fig.layout.xaxis.range: ", full_fig.layout.xaxis.range)
 ```
 
-### Learning About Attributes
+## Learning About Attributes
 
 
 What else can we use this `full_fig` for? Let's start by looking at the first entry of the `data`
@@ -108,7 +108,7 @@ We can use this technique (of making a figure, and querying Plotly.js for the "f
 help(go.layout.XAxis.autorange)
 ```
 
-### More about Layout
+## More about Layout
 
 In the figure we introspected above, we had added [a `scatter` trace](/python/line-and-scatter/), and Plotly.js automatically filled in for us the `xaxis` and `yaxis` values of that trace object to be `x` and `y`, and then also filled out the corresponding `layout.xaxis` and `layout.yaxis` objects for us, complete with their [extensive set of defaults for gridlines, tick labels and so on](/python/axes/).
 
@@ -144,7 +144,7 @@ full_fig = fig.full_figure_for_development()
 print(full_fig.layout.geo)
 ```
 
-### Reference
+## Reference
 
 You can learn more about [all the available attributes in the plotly figure schema](/python/reference/) (and read about its [high-level structure](/python/figure-structure/)) or about [all the classes and functions in the `plotly` module](/python-api-reference/).
 

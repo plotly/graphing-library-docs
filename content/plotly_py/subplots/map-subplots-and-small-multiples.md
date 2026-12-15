@@ -5,7 +5,7 @@ permalink: python/map-subplots-and-small-multiples/
 thumbnail: thumbnail/map-subplots.jpg
 ---
 
-### US map small multiples
+## US map small multiples
 
 ```python
 import plotly.graph_objects as go
@@ -133,6 +133,6 @@ fig.update_layout(width=800)
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/scattergeo/ for more information and chart attribute options!
 

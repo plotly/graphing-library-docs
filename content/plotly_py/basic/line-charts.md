@@ -5,7 +5,7 @@ permalink: python/line-charts/
 thumbnail: thumbnail/line-plot.jpg
 ---
 
-### Line Plots with plotly.express
+## Line Plots with plotly.express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/). With `px.line`, each data point is represented as a vertex (which location is given by the `x` and `y` columns) of a **polyline mark** in 2D space.
 
@@ -19,7 +19,7 @@ fig = px.line(df, x="year", y="lifeExp", title='Life expectancy in Canada')
 fig.show()
 ```
 
-### Line Plots with column encoding color
+## Line Plots with column encoding color
 
 ```python
 import plotly.express as px
@@ -29,7 +29,7 @@ fig = px.line(df, x="year", y="lifeExp", color='country')
 fig.show()
 ```
 
-### Line charts in Dash
+## Line charts in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -46,7 +46,7 @@ IFrame(snippet_url + 'line-charts', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Data Order in Line Charts
+## Data Order in Line Charts
 
 Plotly line charts are implemented as [connected scatterplots](https://www.data-to-viz.com/graph/connectedscatter.html) (see below), meaning that the points are plotted and connected with lines **in the order they are provided, with no automatic reordering**.
 
@@ -70,7 +70,7 @@ fig = px.line(df, x="x", y="y", title="Sorted Input")
 fig.show()
 ```
 
-### Connected Scatterplots
+## Connected Scatterplots
 
 In a connected scatterplot, two continuous variables are plotted against each other, with a line connecting them in some meaningful order, usually a time variable. In the plot below, we show the "trajectory" of a pair of countries through a space defined by GDP per Capita and Life Expectancy.
 
@@ -84,7 +84,7 @@ fig.update_traces(textposition="bottom right")
 fig.show()
 ```
 
-### Line charts with markers
+## Line charts with markers
 
 The `markers` argument can be set to `True` to show markers on lines.
 
@@ -104,7 +104,7 @@ fig = px.line(df, x='year', y='lifeExp', color='country', symbol="country")
 fig.show()
 ```
 
-### Line plots on Date axes
+## Line plots on Date axes
 
 Line plots can be made on using any type of cartesian axis, including [linear](https://plotly.com/python/axes/), [logarithmic](https://plotly.com/python/log-plot/), [categorical](https://plotly.com/python/categorical-axes/) or date axes. Line plots on date axes are often called [time-series charts](https://plotly.com/python/time-series/).
 
@@ -118,7 +118,7 @@ fig = px.line(df, x='date', y="GOOG")
 fig.show()
 ```
 
-### Sparklines with Plotly Express
+## Sparklines with Plotly Express
 
 Sparklines are scatter plots inside subplots, with gridlines, axis lines, and ticks removed.
 
@@ -145,11 +145,11 @@ fig.update_layout(
 fig.show(config=dict(displayModeBar=False))
 ```
 
-### Line Plot with go.Scatter
+## Line Plot with go.Scatter
 
 If Plotly Express does not provide a good starting point, it is possible to use [the more generic `go.Scatter` class from `plotly.graph_objects`](/python/graph-objects/). Whereas `plotly.express` has two functions `scatter` and `line`, `go.Scatter` can be used both for plotting points (makers) or lines, depending on the value of `mode`. The different options of `go.Scatter` are documented in its [reference page](https://plotly.com/python/reference/scatter/).
 
-#### Simple Line Plot
+### Simple Line Plot
 
 ```python
 import plotly.graph_objects as go
@@ -161,7 +161,7 @@ fig = go.Figure(data=go.Scatter(x=x, y=x**2))
 fig.show()
 ```
 
-#### Line Plot Modes
+### Line Plot Modes
 
 ```python
 import plotly.graph_objects as go
@@ -190,7 +190,7 @@ fig.add_trace(go.Scatter(x=random_x, y=random_y2,
 fig.show()
 ```
 
-#### Style Line Plots
+### Style Line Plots
 
 This example styles the color and dash of the traces, adds trace names,
 modifies line width, and adds plot and axes titles.
@@ -246,7 +246,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Connect Data Gaps
+### Connect Data Gaps
 
 [connectgaps](https://plotly.com/python/reference/scatter/#scatter-connectgaps) determines if missing values in the provided data are shown as a gap in the graph or not. In [this tutorial](https://plotly.com/python/filled-area-tile-maps/#multiple-filled-areas-with-a-scattermap-trace), we showed how to take benefit of this feature and illustrate multiple areas on a tile map.
 
@@ -272,7 +272,7 @@ fig.add_trace(go.Scatter(
 fig.show()
 ```
 
-#### Interpolation with Line Plots
+### Interpolation with Line Plots
 
 ```python
 import plotly.graph_objects as go
@@ -303,7 +303,7 @@ fig.update_layout(legend=dict(y=0.5, traceorder='reversed', font_size=16))
 fig.show()
 ```
 
-#### Label Lines with Annotations
+### Label Lines with Annotations
 
 ```python
 import plotly.graph_objects as go
@@ -414,7 +414,7 @@ fig.update_layout(annotations=annotations)
 fig.show()
 ```
 
-#### Filled Lines
+### Filled Lines
 
 ```python
 import plotly.graph_objects as go
@@ -493,6 +493,6 @@ fig.update_traces(mode='lines')
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.line()`](https://plotly.com/python-api-reference/generated/plotly.express.line) or https://plotly.com/python/reference/scatter/ for more information and chart attribute options!

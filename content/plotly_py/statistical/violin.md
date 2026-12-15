@@ -67,7 +67,7 @@ fig.show()
 
 If Plotly Express does not provide a good starting point, you can use [the more generic `go.Violin` class from `plotly.graph_objects`](/python/graph-objects/). All the options of `go.Violin` are documented in the reference https://plotly.com/python/reference/violin/
 
-#### Basic Violin Plot
+### Basic Violin Plot
 
 ```python
 import plotly.graph_objects as go
@@ -84,7 +84,7 @@ fig.update_layout(yaxis_zeroline=False)
 fig.show()
 ```
 
-#### Multiple Traces
+### Multiple Traces
 
 ```python
 import plotly.graph_objects as go
@@ -107,7 +107,7 @@ for day in days:
 fig.show()
 ```
 
-#### Grouped Violin Plot
+### Grouped Violin Plot
 
 ```python
 import plotly.graph_objects as go
@@ -134,7 +134,7 @@ fig.update_layout(violinmode='group')
 fig.show()
 ```
 
-#### Split Violin Plot
+### Split Violin Plot
 
 ```python
 import plotly.graph_objects as go
@@ -162,7 +162,7 @@ fig.update_layout(violingap=0, violinmode='overlay')
 fig.show()
 ```
 
-#### Advanced Violin Plot
+### Advanced Violin Plot
 
 ```python
 import plotly.graph_objects as go
@@ -210,7 +210,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Ridgeline plot
+### Ridgeline plot
 
 A ridgeline plot ([previously known as Joy Plot](https://serialmentor.com/blog/2017/9/15/goodbye-joyplots)) shows the distribution of a numerical value for several groups. They can be used for visualizing changes in distributions over time or space.
 
@@ -268,6 +268,6 @@ fig.update_traces(quartilemethod="exclusive") # or "inclusive", or "linear" by d
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.violin()`](https://plotly.com/python-api-reference/generated/plotly.express.violin) or https://plotly.com/python/reference/violin/ for more information and chart attribute options!

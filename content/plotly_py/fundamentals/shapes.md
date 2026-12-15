@@ -5,7 +5,7 @@ permalink: python/shapes/
 thumbnail: thumbnail/shape.jpg
 ---
 
-### Adding Lines and Polygons to Figures
+## Adding Lines and Polygons to Figures
 
 As a general rule, there are two ways to add shapes (lines or polygons) to figures:
 1. Trace types in the `scatter` family (e.g. `scatter`, `scatter3d`, `scattergeo` etc) can be drawn with `mode="lines"` and optionally support a `fill="self"` attribute, and so can be used to draw open or closed shapes on figures.
@@ -21,7 +21,7 @@ The differences between these two approaches are that:
 
 
 
-### Shape-Drawing with Scatter Traces
+## Shape-Drawing with Scatter Traces
 
 There are two ways to draw filled shapes: scatter traces and [layout.shapes](https://plotly.com/python/reference/layout/shapes/#layout-shapes-items-shape-type) which is mostly useful for the 2d subplots, and defines the shape type to be drawn, and can be rectangle, circle, line, or path (a custom SVG path). You also can use [scatterpolar](https://plotly.com/python/polar-chart/#categorical-polar-chart), scattergeo, [scattermap](https://plotly.com/python/filled-area-tile-maps/#filled-scattermap-trace) to draw filled shapes on any kind of subplots. To set an area to be filled with a solid color, you need to define [Scatter.fill="toself"](https://plotly.com/python/reference/scatter/#scatter-fill) that connects the endpoints of the trace into a closed shape. If `mode=line` (default value), then you need to repeat the initial point of a shape at the end of the sequence to have a closed shape.
 
@@ -41,7 +41,7 @@ fig = go.Figure(go.Scatter(x=[0,1,2,0,None,3,3,5,5,3], y=[0,2,0,0,None,0.5,1.5,1
 fig.show()
 ```
 
-#### Shapes in Dash
+### Shapes in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -58,7 +58,7 @@ IFrame(snippet_url + 'shapes', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Vertical and Horizontal Lines Positioned Relative to the Axis Data
+### Vertical and Horizontal Lines Positioned Relative to the Axis Data
 
 ```python
 import plotly.graph_objects as go
@@ -104,7 +104,7 @@ fig.update_shapes(dict(xref='x', yref='y'))
 fig.show()
 ```
 
-#### Lines Positioned Relative to the Plot & to the Axis Data
+### Lines Positioned Relative to the Plot & to the Axis Data
 
 ```python
 import plotly.graph_objects as go
@@ -144,7 +144,7 @@ fig.add_shape(type="line",
 fig.show()
 ```
 
-#### Rectangles Positioned Relative to the Axis Data
+### Rectangles Positioned Relative to the Axis Data
 
 ```python
 import plotly.graph_objects as go
@@ -179,7 +179,7 @@ fig.update_shapes(dict(xref='x', yref='y'))
 fig.show()
 ```
 
-#### Rectangle Positioned Relative to the Plot & to the Axis Data
+### Rectangle Positioned Relative to the Plot & to the Axis Data
 
 ```python
 import plotly.graph_objects as go
@@ -224,7 +224,7 @@ fig.add_shape(type="rect",
 fig.show()
 ```
 
-#### A Rectangle Placed Relative to the Axis Position and Length
+### A Rectangle Placed Relative to the Axis Position and Length
 
 A shape can be placed relative to an axis's position on the plot by adding the
 string `' domain'` to the axis reference in the `xref` or `yref` attributes for
@@ -251,7 +251,7 @@ fig.add_shape(type="rect",
 fig.show()
 ```
 
-#### Highlighting Time Series Regions with Rectangle Shapes
+### Highlighting Time Series Regions with Rectangle Shapes
 
 *Note:* there are [special methods `add_hline`, `add_vline`, `add_hrect` and `add_vrect` for the common cases of wanting to draw horizontal or vertical lines or rectangles](/python/horizontal-vertical-shapes/) that are fixed to data coordinates in one axis and absolutely positioned in another.
 
@@ -291,7 +291,7 @@ fig.add_vrect(
 fig.show()
 ```
 
-#### Circles Positioned Relative to the Axis Data
+### Circles Positioned Relative to the Axis Data
 
 ```python
 import plotly.graph_objects as go
@@ -330,7 +330,7 @@ fig.update_layout(width=800, height=800)
 fig.show()
 ```
 
-#### Highlighting Clusters of Scatter Points with Circle Shapes
+### Highlighting Clusters of Scatter Points with Circle Shapes
 
 ```python
 import plotly.graph_objects as go
@@ -378,7 +378,7 @@ fig.update_layout(showlegend=False)
 fig.show()
 ```
 
-#### Venn Diagram with Circle Shapes
+### Venn Diagram with Circle Shapes
 
 ```python
 import plotly.graph_objects as go
@@ -431,7 +431,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Adding Shapes to Subplots
+### Adding Shapes to Subplots
 Here we use the different axes (`x1`, `x2`) created by `make_subplots` as reference in order to draw shapes in figure subplots.
 
 ```python
@@ -460,7 +460,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Subplot-Spanning Shapes
+### Subplot-Spanning Shapes
 
 *New in 6.6*
 
@@ -519,7 +519,7 @@ fig.show()
 **Note:** When using arrays with `xref` and `yref`, `xsizemode="pixel"` and `ysizemode="pixel"` are not supported.
 
 
-#### Adding the Same Shapes to Multiple Subplots
+### Adding the Same Shapes to Multiple Subplots
 The same shape can be added to multiple facets by using the `'all'`
 keyword in the `row` and `col` arguments. For example
 ```python
@@ -546,7 +546,7 @@ fig.show()
 ```
 
 
-#### SVG Paths
+### SVG Paths
 
 ```python
 import plotly.graph_objects as go
@@ -610,7 +610,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Shifting Shapes on Categorical Axes
+### Shifting Shapes on Categorical Axes
 
 *New in 5.23*
 
@@ -685,7 +685,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Drawing Shapes with a Mouse on Cartesian Plots
+## Drawing Shapes with a Mouse on Cartesian Plots
 
 _introduced in plotly 4.7_
 
@@ -730,7 +730,7 @@ fig.show(config={'modeBarButtonsToAdd':['drawline',
                                        ]})
 ```
 
-### Style of User-Drawn Shapes
+## Style of User-Drawn Shapes
 
 The layout `newshape` attribute controls the visual appearance of new shapes drawn by the user. `newshape` attributes have the same names as layout shapes.
 
@@ -771,7 +771,7 @@ fig.show(config={'modeBarButtonsToAdd':['drawline',
                                        ]})
 ```
 
-### Adding Text Labels to Shapes
+## Adding Text Labels to Shapes
 
 *New in 5.14*
 
@@ -804,7 +804,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Styling Text Labels
+### Styling Text Labels
 
 Use the `font` property to configure the `color`, `size`, and `family` of the label font.
 In this example, we change the label color of the first rectangle to "DarkOrange", set the size of the text above the line to 20, and change the font family and set the font size on the second rectangle.
@@ -847,7 +847,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Setting Label Position
+### Setting Label Position
 
 Set a label's position relative to the shape by setting `textposition`. The default position for lines is `middle`. The default position for other shapes is `middle center`.
 
@@ -904,7 +904,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Setting Label Angle
+### Setting Label Angle
 
 Use `textangle` to rotate a label by setting a value between -180 and 180. The default angle for a label on a line is the angle of the line. The default angle for a label on other shapes is 0. In this example, in the first shape, the label is at 45 degrees, and in the second, the label is at -45 degrees.
 
@@ -936,7 +936,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Setting Label Padding
+### Setting Label Padding
 
 `padding` adds padding between the label and shape. This example shows one line with padding of 30px and another with the default padding, which is 3px.
 
@@ -970,7 +970,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Setting Label Anchors
+### Setting Label Anchors
 
 `xanchor` sets a label's horizontal positional anchor and `yanchor` sets its vertical position anchor.
 Use `xanchor` to bind the `textposition` to the "left", "center" or "right" of the label text and `yanchor` to bind `textposition` to the "top", "middle" or "bottom" of the label text.
@@ -1015,7 +1015,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Variables in Shape Label Text
+### Variables in Shape Label Text
 
 *New in 5.15*
 
@@ -1089,7 +1089,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Variables in Shape Label Text for New Shapes
+### Variables in Shape Label Text for New Shapes
 
 *New in 5.15*
 
@@ -1130,7 +1130,7 @@ fig.show(
 )
 ```
 
-#### Shapes in the Legend
+### Shapes in the Legend
 
 *New in 5.16*
 
@@ -1211,7 +1211,7 @@ fig.show(
 )
 ```
 
-#### Shape Layer
+### Shape Layer
 
 By default, shapes are drawn above traces. You can also configure them to be drawn between traces and gridlines with `layer="between"` (new in 5.21), or below gridlines with `layer="below"`.
 
@@ -1264,5 +1264,5 @@ fig.add_shape(
 fig.show()
 ```
 
-### Reference
+## Reference
 See https://plotly.com/python/reference/layout/shapes/ for more information and chart attribute options!

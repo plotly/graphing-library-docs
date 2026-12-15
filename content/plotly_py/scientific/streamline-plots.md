@@ -13,7 +13,7 @@ For the streamline [figure factory](/python/figure-factories/), one needs to pro
 
 Velocity values are interpolated when determining the streamlines. Streamlines are initialized on the boundary of the `x-y` domain.
 
-#### Basic Streamline Plot
+## Basic Streamline Plot
 
 Streamline plots can be made with a [figure factory](/python/figure-factories/) as detailed in this page.
 
@@ -33,7 +33,7 @@ fig = ff.create_streamline(x, y, u, v, arrow_scale=.1)
 fig.show()
 ```
 
-#### Streamline and Source Point Plot
+## Streamline and Source Point Plot
 
 ```python
 import plotly.figure_factory as ff
@@ -69,13 +69,13 @@ fig.add_trace(go.Scatter(x=[x_source], y=[y_source],
 fig.show()
 ```
 
-#### See also
+## See also
 
 For a 3D version of streamlines, use the trace `go.Streamtube` documented [here](/python/streamtube-plot/).
 
 For representing the 2-D vector field as arrows, see the [quiver plot tutorial](/python/quiver-plots/).
 
 
-#### Reference
+## Reference
 
 For more info on `ff.create_streamline()`, see the [full function reference](https://plotly.com/python-api-reference/generated/plotly.figure_factory.create_streamline.html)

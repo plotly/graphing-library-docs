@@ -5,7 +5,7 @@ permalink: python/3d-axes/
 thumbnail: thumbnail/3d-axes.png
 ---
 
-### Range of axes
+## Range of axes
 
 3D figures have an attribute in `layout` called `scene`, which contains
 attributes such as `xaxis`, `yaxis` and `zaxis` parameters, in order to
@@ -40,7 +40,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Setting only a Lower or Upper Bound for Range
+## Setting only a Lower or Upper Bound for Range
 
 *New in 5.17*
 
@@ -71,7 +71,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Fixed Ratio Axes
+## Fixed Ratio Axes
 
 ```python
 import plotly.graph_objects as go
@@ -108,7 +108,7 @@ fig.update_layout(scene4_aspectmode='auto')
 fig.show()
 ```
 
-### Set Axes Title
+## Set Axes Title
 
 ```python
 import plotly.graph_objects as go
@@ -153,7 +153,7 @@ fig.update_layout(scene = dict(
 fig.show()
 ```
 
-### Ticks Formatting
+## Ticks Formatting
 
 ```python
 import plotly.graph_objects as go
@@ -189,7 +189,7 @@ fig.update_layout(scene = dict(
 fig.show()
 ```
 
-### Background and Grid Color
+## Background and Grid Color
 
 ```python
 import plotly.graph_objects as go
@@ -227,7 +227,7 @@ fig.update_layout(scene = dict(
 fig.show()
 ```
 
-### Disabling tooltip spikes
+## Disabling tooltip spikes
 
 By default, guidelines originating from the tooltip point are drawn. It is possible to disable this behaviour with the `showspikes` parameter. In this example we only keep the `z` spikes (projection of the tooltip on the `x-y` plane). Hover on the data to show this behaviour.
 

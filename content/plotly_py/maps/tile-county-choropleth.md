@@ -10,7 +10,7 @@ A [Choropleth Map](https://en.wikipedia.org/wiki/Choropleth_map) is a map compos
 
 Below we show how to create Choropleth Maps using either Plotly Express' `px.choropleth_map` function or the lower-level `go.Choroplethmap` graph object.
 
-### Introduction: Main Parameters for Choropleth Tile Maps
+## Introduction: Main Parameters for Choropleth Tile Maps
 
 Making choropleth maps requires two main types of input:
 
@@ -21,7 +21,7 @@ The GeoJSON data is passed to the `geojson` argument, and the data is passed int
 
 **Note** the `geojson` attribute can also be the URL to a GeoJSON file, which can speed up map rendering in certain cases.
 
-#### GeoJSON with `feature.id`
+### GeoJSON with `feature.id`
 
 Here we load a GeoJSON file containing the geometry information for US counties, where `feature.id` is a [FIPS code](https://en.wikipedia.org/wiki/FIPS_county_code).
 
@@ -34,7 +34,7 @@ with urlopen('https://raw.githubusercontent.com/plotly/datasets/master/geojson-c
 counties["features"][0]
 ```
 
-#### Data Indexed by `id`
+### Data Indexed by `id`
 
 Here we load unemployment data by county, also indexed by [FIPS code](https://en.wikipedia.org/wiki/FIPS_county_code).
 
@@ -45,7 +45,7 @@ df = pd.read_csv("https://raw.githubusercontent.com/plotly/datasets/master/fips-
 df.head()
 ```
 
-### Choropleth Map Using plotly.express and Carto Base Map
+## Choropleth Map Using plotly.express and Carto Base Map
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -75,7 +75,7 @@ fig.update_layout(margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Choropleth Maps in Dash
+## Choropleth Maps in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -92,7 +92,7 @@ IFrame(snippet_url + 'map-county-choropleth', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Indexing by GeoJSON Properties
+## Indexing by GeoJSON Properties
 
 If the GeoJSON you are using either does not have an `id` field or you wish to use one of the keys in the `properties` field, you may use the `featureidkey` parameter to specify where to match the values of `locations`.
 
@@ -124,7 +124,7 @@ fig.update_layout(margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Discrete Colors
+## Discrete Colors
 
 In addition to [continuous colors](/python/colorscales/), we can [discretely-color](/python/discrete-color/) our choropleth maps by setting `color` to a non-numerical column, like the name of the winner of an election.
 
@@ -142,7 +142,7 @@ fig.update_layout(margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Using GeoPandas Data Frames
+## Using GeoPandas Data Frames
 
 `px.choropleth_map` accepts the `geometry` of a [GeoPandas](https://geopandas.org/) data frame as the input to `geojson` if the `geometry` contains polygons.
 
@@ -165,7 +165,7 @@ fig = px.choropleth_map(geo_df,
 fig.show()
 ```
 
-### Choropleth Map Using plotly.graph_objects and Carto Base Map
+## Choropleth Map Using plotly.graph_objects and Carto Base Map
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Choroplethmap` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -191,6 +191,6 @@ fig.show()
 ```
 
 
-#### Reference
+## Reference
 
 See [function reference for `px.choropleth_map`](https://plotly.com/python-api-reference/generated/plotly.express.choropleth_map) or https://plotly.com/python/reference/choroplethmap/ for more information about the attributes available.

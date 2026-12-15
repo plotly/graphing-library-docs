@@ -14,7 +14,7 @@ thumbnail: thumbnail/pattern.png
 * to make charts that are easier to print in black and white
 
 
-### Patterned Charts with Plotly Express
+## Patterned Charts with Plotly Express
 
 the `px.bar()`, `px.histogram()`, `px.bar_polar()` and `px.area()` functions support the `pattern_shape` argument. In the chart below, we double-encode `nation` using color and pattern:
 
@@ -44,7 +44,7 @@ fig = px.histogram(df, x="sex", y="total_bill", color="sex", pattern_shape="smok
 fig.show()
 ```
 
-### Controlling Pattern Assignment
+## Controlling Pattern Assignment
 
 In the charts above, the first value of the variable assigned `pattern_shape` gets the empty pattern, but this (and indeed every pattern-to-variable assignment) can be controlled using `pattern_shape_sequence` and `pattern_shape_map`, analogously to the way [discrete colors](/python/discrete-color/) can be mapped using Plotly Express.
 
@@ -72,7 +72,7 @@ fig = px.bar(df, x="medal", y="count", color="nation",
 fig.show()
 ```
 
-### Black on White Patterns for Print
+## Black on White Patterns for Print
 
 When creating figures meant to be printed on black and white printers, it is better to *replace* the fill-color with the pattern, rather than to overlay it. This can be controlled with the `<trace>.marker.pattern.fillmode` attribute, which defaults to `"overlay"` but can be set to `"replace"` instead. Changing this attribute, and using a simpler default template and color scheme gives the following output:
 
@@ -105,7 +105,7 @@ fig.update_traces(
 fig.show()
 ```
 
-### Patterns using Graph Objects
+## Patterns using Graph Objects
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Bar` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -121,7 +121,7 @@ fig.add_trace(go.Bar(x=["a","b"], y=[2,3], marker_pattern_shape="+"))
 fig.show()
 ```
 
-### Patterns Using SVG Paths
+## Patterns Using SVG Paths
 
 *New in 6.3*
 
@@ -170,6 +170,6 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/bar/ for more information and chart attribute options!

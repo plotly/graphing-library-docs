@@ -9,7 +9,7 @@ thumbnail: thumbnail/icicle.png
 
 Icicle charts visualize hierarchical data using rectangular sectors that cascade from root to leaves in one of four directions: up, down, left, or right. Similar to [Sunburst charts](https://plotly.com/python/sunburst-charts/) and [Treemaps](https://plotly.com/python/treemaps/) charts, the hierarchy is defined by `labels` (`names` for `px.icicle`) and `parents` attributes. Click on one sector to zoom in/out, which also displays a pathbar on the top of your icicle. To zoom out, you can click the parent sector or click the pathbar as well.
 
-### Basic Icicle Plot with plotly.express
+## Basic Icicle Plot with plotly.express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -33,7 +33,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Icicle of a rectangular DataFrame with plotly.express
+## Icicle of a rectangular DataFrame with plotly.express
 
 Hierarchical data are often stored as a rectangular dataframe, with different columns corresponding to different levels of the hierarchy. `px.icicle` can take a path parameter corresponding to a list of columns. Note that `id` and `parent` should not be provided if path is given.
 
@@ -47,7 +47,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Icicle of a rectangular DataFrame with continuous color argument in px.icicle
+## Icicle of a rectangular DataFrame with continuous color argument in px.icicle
 
 If a color argument is passed, the color of a node is computed as the average of the color values of its children, weighted by their values.
 
@@ -63,7 +63,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Icicle of a rectangular DataFrame with discrete color argument in px.icicle
+## Icicle of a rectangular DataFrame with discrete color argument in px.icicle
 
 When the argument of color corresponds to non-numerical data, discrete colors are used. If a sector has the same value of the color column for all its children, then the corresponding color is used, otherwise the first color of the discrete color sequence is used.
 
@@ -87,7 +87,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Using an explicit mapping for discrete colors
+## Using an explicit mapping for discrete colors
 
 For more information about discrete colors, see the [dedicated page](https://plotly.com/python/discrete-color/).
 
@@ -101,7 +101,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Rectangular data with missing values
+## Rectangular data with missing values
 
 If the dataset is not fully rectangular, missing values should be supplied as **None**. Note that the parents of **None** entries must be a leaf, i.e. it cannot have other children than **None** (otherwise a **ValueError** is raised).
 
@@ -125,7 +125,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Basic Icicle Plot with go.Icicle
+## Basic Icicle Plot with go.Icicle
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Icicle` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -149,7 +149,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Icicle with Repeated Labels
+## Icicle with Repeated Labels
 
 ```python
 import plotly.graph_objects as go
@@ -181,7 +181,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Branchvalues
+## Branchvalues
 
 With branchvalues "total", the value of the parent represents the height/width of its slice. In the example below, "Enoch" is 4 and "Awan" is 6 and so Enoch's height is 4/6ths of Awans. With branchvalues "remainder", the parent's width is determined by its own value plus those of its children. So, Enoch's height is 4/10ths of Awan's (4 / (6 + 4)).
 
@@ -202,7 +202,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Large Number of Slices
+## Large Number of Slices
 
 This example uses a [plotly grid attribute](https://plotly.com/python/reference/layout/#layout-grid) for the subplots. Reference the row and column destination using the [domain](https://plotly.com/python/reference/icicle/#icicle-domain) attribute.
 
@@ -227,7 +227,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Controlling text fontsize with uniformtext
+## Controlling text fontsize with uniformtext
 
 If you want all the text labels to have the same size, you can use the `uniformtext` layout parameter. The `minsize` attribute sets the font size, and the `mode` attribute sets what happens for labels which cannot fit with the desired fontsize: either `hide` them or `show` them with overflow.
 
@@ -252,7 +252,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Icicle chart with a continuous colorscale
+## Icicle chart with a continuous colorscale
 
 The example below visualizes a breakdown of sales (corresponding to sector width) and call success rate (corresponding to sector color) by region, county and salesperson level. For example, when exploring the data you can see that although the East region is behaving poorly, the Tyler county is still above average -- however, its performance is reduced by the poor success rate of salesperson GT.
 
@@ -333,7 +333,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Set Color of Icicle Sectors
+## Set Color of Icicle Sectors
 
 ```python
 import plotly.graph_objects as go
@@ -391,7 +391,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Pattern Fills
+## Pattern Fills
 
 *New in 5.15*
 
@@ -415,7 +415,7 @@ fig.update_layout(margin=dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Set the Direction of Icicle charts
+## Set the Direction of Icicle charts
 
 As mentioned above, Icicle charts can grow in one of four directions. Icicle charts have a `tiling` attribute and this has two attributes: `orientation` and `flip`. `orientation` takes either `h` (horiztonal) or `v` (vertical) and `flip` takes either `x` or `y`. You can use these two attributes in combination to create each of the four cardinal directions: left, right, top, bottom.
 
@@ -513,6 +513,6 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.icicle()`](https://plotly.com/python-api-reference/generated/plotly.express.icicle) or https://plotly.com/python/reference/icicle/ for more information and chart attribute options!

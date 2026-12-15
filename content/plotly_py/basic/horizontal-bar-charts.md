@@ -7,11 +7,11 @@ thumbnail: thumbnail/horizontal-bar.jpg
 
 See more examples of bar charts (including vertical bar charts) and styling options [here](https://plotly.com/python/bar-charts/).
 
-### Horizontal Bar Chart with Plotly Express
+## Horizontal Bar Chart with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/). For a horizontal bar chart, use the `px.bar` function with `orientation='h'`.
 
-#### Basic Horizontal Bar Chart with Plotly Express
+### Basic Horizontal Bar Chart with Plotly Express
 
 ```python
 import plotly.express as px
@@ -20,7 +20,7 @@ fig = px.bar(df, x="total_bill", y="day", orientation='h')
 fig.show()
 ```
 
-#### Configure horizontal bar chart
+### Configure horizontal bar chart
 
 In this example a column is used to color the bars, and we add the information from other columns to the hover data.
 
@@ -34,11 +34,11 @@ fig = px.bar(df, x="total_bill", y="sex", color='day', orientation='h',
 fig.show()
 ```
 
-### Horizontal Bar Chart with go.Bar
+## Horizontal Bar Chart with go.Bar
 
 You can also use [the more generic `go.Bar` class from `plotly.graph_objects`](/python/graph-objects/). All the options of `go.Bar` are documented in the reference https://plotly.com/python/reference/bar/
 
-#### Basic Horizontal Bar Chart
+### Basic Horizontal Bar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -51,7 +51,7 @@ fig = go.Figure(go.Bar(
 fig.show()
 ```
 
-### Colored Horizontal Bar Chart
+## Colored Horizontal Bar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -81,7 +81,7 @@ fig.add_trace(go.Bar(
 fig.update_layout(barmode='stack')
 fig.show()
 ```
-### Small multiple horizontal bar charts show each component's size more clearly than a stacked bar
+## Small multiple horizontal bar charts show each component's size more clearly than a stacked bar
 
 Bar charts with multiple components pose a fundamental trade off between presenting the total clearly and presenting the component values clearly. This small multiples approach shows the component magnitudes clearly at the cost of slightly obscuring the totals. A stacked bar does the opposite. Small multiple bar charts often work better in a horizontal orientation; and are easy to create with the px.bar orientation and facet_col parameters.
 ```python
@@ -125,7 +125,7 @@ fig.update_xaxes(title="Count", row=1, col=1)
 fig.show()
 ```
 
-### Color Palette for Bar Chart
+## Color Palette for Bar Chart
 
 This bar chart uses a sequential palette to show gradations of responses.  Additional color options for sequential palettes are available at [The Urban Institute](https://urbaninstitute.github.io/graphics-styleguide/#color) and [Colorbrewer](https://colorbrewer2.org/#type=sequential)
 
@@ -231,7 +231,7 @@ fig.update_layout(annotations=annotations)
 fig.show()
 ```
 
-### Diverging Bar (or Butterfly) Chart
+## Diverging Bar (or Butterfly) Chart
 
 Diverging bar charts show counts of positive outcomes or sentiments to the right of zero and counts of negative outcomes to the left of zero, allowing the reader to easily spot areas of excellence and concern.  This example allows the reader of the graph to infer the number of people offering a neutral response because the neutral category, which is left implicit, would make the responses add to 100%.
 
@@ -300,7 +300,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Bar Chart with Line Plot
+## Bar Chart with Line Plot
 
 ```python
 import plotly.graph_objects as go
@@ -416,6 +416,6 @@ fig.update_layout(annotations=annotations)
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See more examples of bar charts and styling options [here](https://plotly.com/python/bar-charts/).<br> See https://plotly.com/python/reference/bar/ for more information and chart attribute options!

@@ -5,7 +5,7 @@ permalink: python/carpet-scatter/
 thumbnail: thumbnail/scattercarpet.jpg
 ---
 
-### Basic Carpet Plot
+## Basic Carpet Plot
 
 ```python
 import plotly.graph_objects as go
@@ -31,7 +31,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Add Carpet Scatter Trace
+## Add Carpet Scatter Trace
 
 ```python
 import plotly.graph_objects as go
@@ -69,7 +69,7 @@ fig.add_trace(go.Scattercarpet(
 fig.show()
 ```
 
-### Add Multiple Scatter Traces
+## Add Multiple Scatter Traces
 
 ```python
 import plotly.graph_objects as go
@@ -153,7 +153,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 
 See https://plotly.com/python/reference/scattercarpet/ for more information and chart attribute options!

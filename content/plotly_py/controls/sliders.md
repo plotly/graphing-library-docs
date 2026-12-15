@@ -5,7 +5,7 @@ permalink: python/sliders/
 thumbnail: thumbnail/slider2017.gif
 ---
 
-### Simple Slider Control
+## Simple Slider Control
 Sliders can be used in Plotly to change the data displayed or style of a plot.
 
 ```python
@@ -53,7 +53,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Methods
+### Methods
 The method determines which [plotly.js function](https://plotly.com/javascript/plotlyjs-function-reference/) will be used to update the chart. Plotly can use several [updatemenu](https://plotly.com/python/reference/layout/updatemenus/#layout-updatemenus-items-updatemenu-buttons-items-button-method) methods to add the slider:
 - `"update"`: modify **data and layout** attributes (as above)
 - `"restyle"`: modify **data** attributes
@@ -61,7 +61,7 @@ The method determines which [plotly.js function](https://plotly.com/javascript/p
 - `"animate"`: start or pause an animation
 
 
-### Sliders in Plotly Express
+## Sliders in Plotly Express
 Plotly Express provide sliders, but with implicit animation using the `"animate"` method described above. The animation play button can be omitted by removing `updatemenus` in the `layout`:
 
 ```python
@@ -76,5 +76,5 @@ fig["layout"].pop("updatemenus") # optional, drop animation buttons
 fig.show()
 ```
 
-#### Reference
+## Reference
 Check out https://plotly.com/python/reference/layout/updatemenus/ for more information!

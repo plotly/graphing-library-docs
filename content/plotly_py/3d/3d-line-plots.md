@@ -5,7 +5,7 @@ permalink: python/3d-line-plots/
 thumbnail: thumbnail/3d-line.jpg
 ---
 
-### 3D Line plot with Plotly Express
+## 3D Line plot with Plotly Express
 
 ```python
 import plotly.express as px
@@ -21,7 +21,7 @@ fig = px.line_3d(df, x="gdpPercap", y="pop", z="year", color='country')
 fig.show()
 ```
 
-#### 3D Line Plot of Brownian Motion
+### 3D Line Plot of Brownian Motion
 
 Here we represent a trajectory in 3D.
 
@@ -87,6 +87,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(line_3d)`](https://plotly.com/python-api-reference/generated/plotly.express.line_3d) or https://plotly.com/python/reference/scatter3d/#scatter3d-marker-line for more information and chart attribute options!

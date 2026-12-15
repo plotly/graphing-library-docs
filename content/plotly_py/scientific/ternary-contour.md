@@ -14,7 +14,7 @@ For ternary contour plots, use the [figure factory](/python/figure-factories/) c
 
 Below we represent an example from metallurgy, where the mixing enthalpy is represented as a contour plot for aluminum-copper-yttrium (Al-Cu-Y) alloys.
 
-#### Simple ternary contour plot with plotly
+### Simple ternary contour plot with plotly
 
 ```python
 import plotly.figure_factory as ff
@@ -31,7 +31,7 @@ fig = ff.create_ternary_contour(np.array([Al, Y, Cu]), enthalpy,
 fig.show()
 ```
 
-#### Customized ternary contour plot
+### Customized ternary contour plot
 
 ```python
 import plotly.figure_factory as ff
@@ -54,7 +54,7 @@ fig = ff.create_ternary_contour(np.array([Al, Y, Cu]), enthalpy,
 fig.show()
 ```
 
-#### Ternary contour plot with lines only
+### Ternary contour plot with lines only
 
 ```python
 import plotly.figure_factory as ff
@@ -73,7 +73,7 @@ fig = ff.create_ternary_contour(np.array([Al, Y, Cu]), enthalpy,
 fig.show()
 ```
 
-#### Ternary contour plot with data points
+### Ternary contour plot with data points
 
 With `showmarkers=True`, data points used to compute the contours are also displayed. They are best visualized for contour lines (no solid coloring). At the moment data points lying on the edges of the diagram are not displayed, this will be improved in future versions.
 
@@ -95,7 +95,7 @@ fig = ff.create_ternary_contour(np.array([Al, Y, Cu]), enthalpy,
 fig.show()
 ```
 
-#### Interpolation mode
+### Interpolation mode
 
 Two modes are available in order to interpolate between data points: interpolation in Cartesian space (`interp_mode='cartesian'`) or interpolation using the [isometric log-ratio transformation](https://link.springer.com/article/10.1023/A:1023818214614) (see also [preprint](https://www.researchgate.net/profile/Leon_Parent2/post/What_is_the_best_approach_for_diagnosing_nutrient_disorders_and_formulating_fertilizer_recommendations/attachment/59d62a69c49f478072e9cf3f/AS%3A272541220835360%401441990298625/download/Egozcue+et+al+2003.pdf)),  `interp_mode='ilr'`. The `ilr` transformation preserves metrics in the [simplex](https://en.wikipedia.org/wiki/Simplex) but is not defined on its edges.
 
@@ -120,6 +120,6 @@ fig = ff.create_ternary_contour(coords, value, interp_mode='cartesian',
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 For more info on `ff.create_ternary_contour()`, see the [full function reference](https://plotly.com/python-api-reference/generated/plotly.figure_factory.create_ternary_contour.html)

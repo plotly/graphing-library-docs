@@ -5,7 +5,7 @@ permalink: python/wind-rose-charts/
 thumbnail: thumbnail/wind-rose.jpg
 ---
 
-### Wind Rose Chart with Plotly Express
+## Wind Rose Chart with Plotly Express
 
 A [wind rose chart](https://en.wikipedia.org/wiki/Wind_rose) (also known as a polar bar chart) is a graphical tool used to visualize how wind speed and direction are typically distributed at a given location. You can use the `px.bar_polar` function from Plotly Express as below, otherwise use `go.Barpolar` as explained in the next section.
 
@@ -20,7 +20,7 @@ fig = px.bar_polar(df, r="frequency", theta="direction",
 fig.show()
 ```
 
-#### Basic Wind Rose Chart
+### Basic Wind Rose Chart
 
 ```python
 import plotly.graph_objects as go
@@ -60,6 +60,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(bar_polar)`](https://plotly.com/python-api-reference/generated/plotly.express.bar_polar) or https://plotly.com/python/reference/barpolar/ for more information and chart attribute options!

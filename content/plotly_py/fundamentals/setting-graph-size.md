@@ -5,7 +5,7 @@ permalink: python/setting-graph-size/
 thumbnail: thumbnail/sizing.png
 ---
 
-### Adjusting Height, Width, & Margins with Plotly Express
+## Adjusting Height, Width, & Margins with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -24,7 +24,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Adjusting Graph Size with Dash
+## Adjusting Graph Size with Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -40,7 +40,7 @@ IFrame(snippet_url + 'setting-graph-size', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Adjusting Height, Width, & Margins with Graph Objects
+## Adjusting Height, Width, & Margins with Graph Objects
 
 [Graph objects](/python/graph-objects/) are the low-level building blocks of figures which you can use instead of Plotly Express for greater control.
 
@@ -71,7 +71,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Automatically Adjust Margins
+## Automatically Adjust Margins
 
 Set [automargin](https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-automargin) to `True` and Plotly will automatically increase the margin size to prevent ticklabels from being cut off or overlapping with axis titles.
 
@@ -108,7 +108,7 @@ fig.update_yaxes(automargin=True)
 fig.show()
 ```
 
-### Automatically Adjust Specific Margins
+## Automatically Adjust Specific Margins
 
 *New in 5.10*
 
@@ -147,7 +147,7 @@ fig.update_yaxes(automargin='left+top')
 fig.show()
 ```
 
-### Setting a Minimum Plot Size with Automargins
+## Setting a Minimum Plot Size with Automargins
 
 *New in 5.11*
 
@@ -187,6 +187,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/ for more information and chart attribute options!

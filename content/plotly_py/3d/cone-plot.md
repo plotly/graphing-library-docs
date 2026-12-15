@@ -8,7 +8,7 @@ redirect_from: python/3d-cone/
 
 A cone plot is the 3D equivalent of a 2D [quiver plot](/python/quiver-plots/), i.e., it represents a 3D vector field using cones to represent the direction and norm of the vectors. 3-D coordinates are given by `x`, `y` and `z`, and the coordinates of the vector field by `u`, `v` and `w`.
 
-### Basic 3D Cone
+## Basic 3D Cone
 
 
 ```python
@@ -21,7 +21,7 @@ fig.update_layout(scene_camera_eye=dict(x=-0.76, y=1.8, z=0.92))
 fig.show()
 ```
 
-### Multiple 3D Cones
+## Multiple 3D Cones
 
 ```python
 import plotly.graph_objects as go
@@ -44,7 +44,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### 3D Cone Lighting
+## 3D Cone Lighting
 
 ```python
 import plotly.graph_objects as go
@@ -73,7 +73,7 @@ fig.update_layout(scene=dict(aspectmode="data",
 fig.show()
 ```
 
-### 3D Cone Vortex
+## 3D Cone Vortex
 
 ```python
 import plotly.graph_objects as go
@@ -98,7 +98,7 @@ fig.update_layout(scene=dict(aspectratio=dict(x=1, y=1, z=0.8),
 fig.show()
 ```
 
-### Sizemode
+## Sizemode
 
 Earlier examples use `sizemode="absolute"` when adjusting the cone size scaling with `sizeref`. `sizemode` also supports `raw`(new in 5.21) and `scaled`.
 
@@ -135,5 +135,5 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/ for more information and chart attribute options!

@@ -10,7 +10,7 @@ redirect_from:
 
 Tables can be created using a [`table` trace type](/python/table/), or by using a [figure factory](/python/figure-factories/) as detailed in this page.
 
-#### Simple Table
+## Simple Table
 
 ```python
 import plotly.figure_factory as ff
@@ -27,7 +27,7 @@ fig = ff.create_table(data_matrix)
 fig.show()
 ```
 
-#### Add Links
+## Add Links
 
 ```python
 import plotly.figure_factory as ff
@@ -58,7 +58,7 @@ fig = ff.create_table(data_matrix)
 fig.show()
 ```
 
-### Use LaTeX
+## Use LaTeX
 
 ```python
 import plotly.figure_factory as ff
@@ -73,7 +73,7 @@ fig =  ff.create_table(data_matrix)
 fig.show()
 ```
 
-### Use a Pandas Dataframe
+## Use a Pandas Dataframe
 
 ```python
 import plotly.figure_factory as ff
@@ -87,7 +87,7 @@ fig =  ff.create_table(df_sample)
 fig.show()
 ```
 
-### Modify Row Height
+## Modify Row Height
 
 The default row height is 30 pixels. Set height_constant if you'd like to change the height of each row.
 
@@ -107,7 +107,7 @@ fig =  ff.create_table(data_matrix, height_constant=20)
 fig.show()
 ```
 
-### Custom Table Colors
+## Custom Table Colors
 
 
 ```python
@@ -125,7 +125,7 @@ fig =  ff.create_table(df_sample, colorscale=colorscale)
 fig.show()
 ```
 
-### Custom Font Colors
+## Custom Font Colors
 
 ```python
 import plotly.figure_factory as ff
@@ -140,7 +140,7 @@ fig.layout.width=250
 fig.show()
 ```
 
-### Change Font Size
+## Change Font Size
 
 ```python
 import plotly.figure_factory as ff
@@ -162,7 +162,7 @@ for i in range(len(fig.layout.annotations)):
 fig.show()
 ```
 
-#### Tables with Graphs
+### Tables with Graphs
 
 ```python
 import plotly.graph_objs as go
@@ -249,6 +249,6 @@ fig.show()
 ```
 
 
-#### Reference
+## Reference
 
 For more info on `ff.create_table()`, see the [full function reference](https://plotly.com/python-api-reference/generated/plotly.figure_factory.create_table.html)

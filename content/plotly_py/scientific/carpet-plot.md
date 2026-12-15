@@ -6,7 +6,7 @@ thumbnail: thumbnail/carpet.jpg
 ---
 
 <!-- #region -->
-### Set X and Y Coordinates
+## Set X and Y Coordinates
 
 
 To set the `x` and `y` coordinates use `x` and `y` attributes. If `x` coordinate values are omitted a cheater plot will be created. The plot below has a `y` array specified but requires `a` and `b` parameter values before an axis may be plotted.
@@ -22,7 +22,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Add Parameter Values
+## Add Parameter Values
 
 To save parameter values use the `a` and `b` attributes.
 
@@ -38,7 +38,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Add A and B axis
+## Add A and B axis
 
 Use `aaxis` or `baxis` list to make changes to the axes. For a more detailed list of attributes refer to [R reference](https://plotly.com/r/reference/carpet/#carpet-aaxis).
 
@@ -66,7 +66,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Alternate input format
+## Alternate input format
 
 The data arrays `x`, `y` may either be specified as one-dimensional arrays of data or as arrays of arrays. If one-dimensional, then `x`, `y`, `a`, and `b` should all be the same length. If `x` and `y` are arrays of arrays, then the length of `a` should match the inner dimension and the length of `b` the outer dimension. The plot below represents the same plot as those above.
 
@@ -84,7 +84,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Cheater plot layout
+## Cheater plot layout
 
 
 The layout of cheater plots is not unique and depends upon the `cheaterslope` and axis `cheatertype` parameters. If `x` is not specified, each row of the `x` array is constructed based on the formula `a + cheaterslope * b`, where `a` and `b` are either the value or the integer index of `a` and `b` respectively, depending on the corresponding axis `cheatertype`. Although the layout of the axis below is different than the plots above, it represents the same data as the axes above.
@@ -106,7 +106,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Style A and B axis
+## Style A and B axis
 
 ```python
 import plotly.graph_objects as go
@@ -152,11 +152,11 @@ fig.update_layout(
 fig.show()
 ```
 
-### Add Points and Contours
+## Add Points and Contours
 
 To add points and lines see [Carpet Scatter Plots](https://plotly.com/python/carpet-scatter) or to add contours see [Carpet Contour Plots](https://plotly.com/python/carpet-contour)
 
 
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/carpet/ for more information and chart attribute options!

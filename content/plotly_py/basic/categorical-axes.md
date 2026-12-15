@@ -7,7 +7,7 @@ thumbnail: thumbnail/bar.jpg
 
 This page shows examples of how to configure [2-dimensional Cartesian axes](/python/figure-structure/#2d-cartesian-trace-types-and-subplots) to visualize categorical (i.e. qualitative, nominal or ordinal data as opposed to continuous numerical data). Such axes are a natural fit for bar charts, waterfall charts, funnel charts, heatmaps, violin charts and box plots, but can also be used with scatter plots and line charts. [Configuring gridlines, ticks, tick labels and axis titles](/python/axes/) on logarithmic axes is done the same was as with [linear axes](/python/axes/).
 
-### 2-D Cartesian Axis Type and Auto-Detection
+## 2-D Cartesian Axis Type and Auto-Detection
 
 The different types of Cartesian axes are configured via the `xaxis.type` or `yaxis.type` attribute, which can take on the following values:
 
@@ -24,7 +24,7 @@ The axis type is auto-detected by looking at data from the first [trace](/python
 * `date` and `category`: require **more than twice as many distinct date or category strings as distinct numbers** in order to choose that axis type.
 	* Both of these test an evenly-spaced sample of at most 1000 values
 
-### Forcing an axis to be categorical
+## Forcing an axis to be categorical
 
 It is possible to force the axis type by setting explicitly `xaxis_type`. In the example below the automatic X axis type would be `linear` (because there are not more than twice as many unique strings as unique numbers) but we force it to be `category`.
 
@@ -35,7 +35,7 @@ fig.update_xaxes(type='category')
 fig.show()
 ```
 
-### Categorical Axes and Trace Types
+## Categorical Axes and Trace Types
 
 Every cartesian trace type is compatible with categorical axes, not just `bar`.
 
@@ -68,7 +68,7 @@ fig = px.violin(df, x="sex", y="total_bill", color="smoker")
 fig.show()
 ```
 
-### Controlling the Category Order with Plotly Express
+## Controlling the Category Order with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -84,7 +84,7 @@ fig = px.bar(df, x="day", y="total_bill", color="smoker", barmode="group", facet
 fig.show()
 ```
 
-### Automatically Sorting Categories by Name or Total Value
+## Automatically Sorting Categories by Name or Total Value
 
 Whether using Plotly Express or not, categories can be sorted alphabetically or by value using the `categoryorder` attribute:
 
@@ -134,7 +134,7 @@ fig.update_layout(barmode='stack')
 fig.update_xaxes(categoryorder='array', categoryarray= ['d','a','c','b'])
 fig.show()
 ```
-### Gridlines, Ticks and Tick Labels
+## Gridlines, Ticks and Tick Labels
 
 
 By default, gridlines and ticks are not shown on categorical axes but they can be activated:
@@ -157,7 +157,7 @@ fig.update_xaxes(showgrid=True, ticks="outside", tickson="boundaries")
 fig.show()
 ```
 
-### Multi-categorical Axes
+## Multi-categorical Axes
 
 A two-level categorical axis (also known as grouped or hierarchical categories, or sub-categories) can be created by specifying a trace's `x` or `y` property as a 2-dimensional lists. The first sublist represents the outer categorical value while the second sublist represents the inner categorical value. This is only possible with `plotly.graph_objects` at the moment, and not Plotly Express.
 
@@ -188,6 +188,6 @@ fig.update_layout(title_text="Multi-category axis")
 
 fig.show()
 ```
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/xaxis/ for more information and chart attribute options!

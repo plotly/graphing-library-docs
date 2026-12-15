@@ -5,13 +5,13 @@ permalink: python/ecdf-plots/
 thumbnail: thumbnail/figure-labels.png
 ---
 
-### Overview
+## Overview
 
 [Empirical cumulative distribution function plots](https://en.wikipedia.org/wiki/Empirical_distribution_function) are a way to visualize the distribution of a variable, and Plotly Express has a built-in function, `px.ecdf()` to generate such plots. [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
 Alternatives to ECDF plots for visualizing distributions include [histograms](https://plotly.com/python/histograms/), [violin plots](https://plotly.com/python/violin/), [box plots](https://plotly.com/python/box-plots/) and [strip charts](https://plotly.com/python/strip-charts/).
 
-### Simple ECDF Plots
+## Simple ECDF Plots
 
 Providing a single column to the `x` variable yields a basic ECDF plot.
 
@@ -40,7 +40,7 @@ fig = px.ecdf(df, x="total_bill", color="sex")
 fig.show()
 ```
 
-### Configuring the Y axis
+## Configuring the Y axis
 
 By default, the Y axis shows probability, but it is also possible to show raw counts by setting the `ecdfnorm` argument to `None` or to show percentages by setting it to `percent`.
 
@@ -60,7 +60,7 @@ fig = px.ecdf(df, x="total_bill", y="tip", color="sex", ecdfnorm=None)
 fig.show()
 ```
 
-### Reversed and Complementary CDF plots
+## Reversed and Complementary CDF plots
 
 By default, the Y value represents the fraction of the data that is *at or below* the value on the X axis. Setting `ecdfmode` to `"reversed"` reverses this, with the Y axis representing the fraction of the data *at or above* the X value. Setting `ecdfmode` to `"complementary"` plots `1-ECDF`, meaning that the Y values represent the fraction of the data *above* the X value.
 
@@ -91,7 +91,7 @@ fig = px.ecdf(df, x=[1,2,3,4], markers=True, ecdfmode="complementary",
 fig.show()
 ```
 
-### Orientation
+## Orientation
 
 By default, plots are oriented vertically (i.e. the variable is on the X axis and counted/summed upwards), but this can be overridden with the `orientation` argument.
 
@@ -102,7 +102,7 @@ fig = px.ecdf(df, x="total_bill", y="tip", color="sex", ecdfnorm=None, orientati
 fig.show()
 ```
 
-### Markers and/or Lines
+## Markers and/or Lines
 
 ECDF Plots can be configured to show lines and/or markers.
 
@@ -120,7 +120,7 @@ fig = px.ecdf(df, x="total_bill", color="sex", markers=True, lines=False)
 fig.show()
 ```
 
-### Marginal Plots
+## Marginal Plots
 
 ECDF plots also support [marginal plots](https://plotly.com/python/marginal-plots/)
 
@@ -138,7 +138,7 @@ fig = px.ecdf(df, x="total_bill", color="sex", marginal="rug")
 fig.show()
 ```
 
-### Facets
+## Facets
 
 ECDF Plots also support [faceting](https://plotly.com/python/facet-plots/)
 

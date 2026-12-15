@@ -15,7 +15,7 @@ df = pd.read_csv('https://raw.githubusercontent.com/plotly/datasets/master/2014_
 df.head()
 ```
 
-### Plot from CSV with Plotly Express
+## Plot from CSV with Plotly Express
 
 ```python
 import pandas as pd
@@ -27,7 +27,7 @@ fig = px.line(df, x = 'AAPL_x', y = 'AAPL_y', title='Apple Share Prices over tim
 fig.show()
 ```
 
-### Plot from CSV in Dash
+## Plot from CSV in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -44,7 +44,7 @@ IFrame(snippet_url + 'plot-data-from-csv', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Plot from CSV with `graph_objects`
+## Plot from CSV with `graph_objects`
 
 ```python
 import pandas as pd
@@ -62,6 +62,6 @@ fig.update_layout(title=dict(text='Apple Share Prices over time (2014)'),
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/getting-started for more information about Plotly's Python API!

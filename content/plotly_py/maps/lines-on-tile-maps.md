@@ -6,7 +6,7 @@ thumbnail: thumbnail/line_mapbox.jpg
 redirect_from: python/lines-on-mapbox/
 ---
 
-### Lines on tile maps using Plotly Express
+## Lines on tile maps using Plotly Express
 
 To draw a line on a map, you either can use `px.line_map` in Plotly Express, or `go.Scattermap` in Plotly Graph Objects. Here's an example of drawing a line on a tile-based map using Plotly Express.
 
@@ -26,7 +26,7 @@ fig.update_layout(map_style="open-street-map", map_zoom=4, map_center_lat = 41,
 fig.show()
 ```
 
-### Lines on maps from GeoPandas
+## Lines on maps from GeoPandas
 
 Given a GeoPandas geo-data frame with `linestring` or `multilinestring` features, one can extra point data and use `px.line_map`.
 
@@ -68,7 +68,7 @@ fig = px.line_map(lat=lats, lon=lons, hover_name=names,
 fig.show()
 ```
 
-### Lines on maps using `Scattermap` traces
+## Lines on maps using `Scattermap` traces
 
 This example uses `go.Scattermap` and sets
 the [mode](https://plotly.com/python/reference/scattermap/#scattermap-mode) attribute to a combination of markers and line.
@@ -100,7 +100,7 @@ fig.show()
 ```
 
 
-#### Reference
+## Reference
 
 See [function reference for `px.line_map`](https://plotly.com/python-api-reference/generated/plotly.express.line_map) or
 https://plotly.com/python/reference/scattermap/ for more information about the attributes available.

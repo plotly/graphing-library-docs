@@ -5,7 +5,7 @@ permalink: python/3d-mesh/
 thumbnail: thumbnail/3d-mesh.jpg
 ---
 
-### Simple 3D Mesh Example
+## Simple 3D Mesh Example
 
 `go.Mesh3d` draws a 3D set of triangles with vertices given by `x`, `y` and `z`. If only coordinates are given, an algorithm such as [Delaunay triangulation](https://en.wikipedia.org/wiki/Delaunay_triangulation) is used to draw the triangles. Otherwise the triangles can be given using the `i`, `j` and `k` parameters (see examples below).
 
@@ -21,7 +21,7 @@ fig = go.Figure(data=[go.Mesh3d(x=x, y=y, z=z, color='lightpink', opacity=0.50)]
 fig.show()
 ```
 
-### 3D Mesh Example with Alphahull
+## 3D Mesh Example with Alphahull
 
 
 The `alphahull` parameter sets the shape of the mesh. If the value is -1 (default value) then [Delaunay triangulation](https://en.wikipedia.org/wiki/Delaunay_triangulation) is used. If >0 then the [alpha-shape algorithm](https://en.wikipedia.org/wiki/Alpha_shape) is used. If 0, the [convex hull](https://en.wikipedia.org/wiki/Convex_hull) is represented (resulting in a convex body).
@@ -40,7 +40,7 @@ fig = go.Figure(data=[go.Mesh3d(x=x, y=y, z=z,
 fig.show()
 ```
 
-### 3D Mesh in Dash
+## 3D Mesh in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -57,7 +57,7 @@ IFrame(snippet_url + '3d-mesh', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Mesh Tetrahedron
+## Mesh Tetrahedron
 
 In this example we use the `i`, `j` and `k` parameters to specify manually the geometry of the triangles of the mesh.
 
@@ -88,7 +88,7 @@ fig = go.Figure(data=[
 fig.show()
 ```
 
-### Mesh Cube
+## Mesh Cube
 
 ```python
 import plotly.graph_objects as go
@@ -118,7 +118,7 @@ fig = go.Figure(data=[
 fig.show()
 ```
 
-### Intensity Values Defined on Vertices or Cells
+## Intensity Values Defined on Vertices or Cells
 
 The `intensitymode` attribute of `go.Mesh3d` can be set to `vertex` (default mode, in which case intensity values are interpolated between values defined on vertices), or to `cell` (value of the whole cell, no interpolation). Note that the `intensity` parameter should have the same length as the number of vertices or cells, depending on the `intensitymode`.
 

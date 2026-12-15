@@ -5,7 +5,7 @@ permalink: python/waterfall-charts/
 thumbnail: thumbnail/waterfall-charts.jpg
 ---
 
-### Simple Waterfall Chart
+## Simple Waterfall Chart
 
 ```python
 import plotly.graph_objects as go
@@ -28,7 +28,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Multi Category Waterfall Chart
+## Multi Category Waterfall Chart
 This example uses the [waterfallgroupgap attribute](https://plotly.com/python/reference/layout/#layout-waterfallgroupgap), which sets a gap between bars.
 
 ```python
@@ -59,7 +59,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Setting Marker Size and Color
+## Setting Marker Size and Color
 This example uses [decreasing](https://plotly.com/python/reference/waterfall/#waterfall-decreasing), [increasing](https://plotly.com/python/reference/waterfall/#waterfall-increasing), and [totals](https://plotly.com/python/reference/waterfall/#waterfall-totals) attributes to customize the bars.
 
 ```python
@@ -80,7 +80,7 @@ fig.update_layout(title = "Profit and loss statement", waterfallgap = 0.3)
 fig.show()
 ```
 
-### Horizontal Waterfall Chart
+## Horizontal Waterfall Chart
 
 ```python
 import plotly.graph_objects as go
@@ -100,5 +100,5 @@ fig.update_layout(title = "Profit and loss statement 2018")
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/waterfall/ for more information and chart attribute options!

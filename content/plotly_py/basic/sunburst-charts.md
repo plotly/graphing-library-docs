@@ -7,7 +7,7 @@ thumbnail: thumbnail/sunburst.gif
 
 Sunburst plots visualize hierarchical data spanning outwards radially from root to leaves. Similar to [Icicle charts](https://plotly.com/python/icicle-charts/) and [Treemaps](https://plotly.com/python/treemaps/), the hierarchy is defined by `labels` (`names` for `px.icicle`) and `parents` attributes. The root starts from the center and children are added to the outer rings.
 
-### Basic Sunburst Plot with plotly.express
+## Basic Sunburst Plot with plotly.express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -29,7 +29,7 @@ fig = px.sunburst(
 fig.show()
 ```
 
-### Sunburst of a rectangular DataFrame with plotly.express
+## Sunburst of a rectangular DataFrame with plotly.express
 
 Hierarchical data are often stored as a rectangular dataframe, with different columns corresponding to different levels of the hierarchy. `px.sunburst` can take a `path` parameter corresponding to a list of columns. Note that `id` and `parent` should not be provided if `path` is given.
 
@@ -40,7 +40,7 @@ fig = px.sunburst(df, path=['day', 'time', 'sex'], values='total_bill')
 fig.show()
 ```
 
-### Sunburst of a rectangular DataFrame with continuous color argument in px.sunburst
+## Sunburst of a rectangular DataFrame with continuous color argument in px.sunburst
 
 If a `color` argument is passed, the color of a node is computed as the average of the color values of its children, weighted by their values.
 
@@ -55,7 +55,7 @@ fig = px.sunburst(df, path=['continent', 'country'], values='pop',
 fig.show()
 ```
 
-### Sunburst of a rectangular DataFrame with discrete color argument in px.sunburst
+## Sunburst of a rectangular DataFrame with discrete color argument in px.sunburst
 
 When the argument of `color` corresponds to non-numerical data, discrete colors are used. If a sector has the same value of the `color` column for all its children, then the corresponding color is used, otherwise the first color of the discrete color sequence is used.
 
@@ -75,7 +75,7 @@ fig = px.sunburst(df, path=['sex', 'day', 'time'], values='total_bill', color='t
 fig.show()
 ```
 
-### Using an explicit mapping for discrete colors
+## Using an explicit mapping for discrete colors
 
 For more information about discrete colors, see the [dedicated page](/python/discrete-color).
 
@@ -87,7 +87,7 @@ fig = px.sunburst(df, path=['sex', 'day', 'time'], values='total_bill', color='t
 fig.show()
 ```
 
-### Rectangular data with missing values
+## Rectangular data with missing values
 
 If the dataset is not fully rectangular, missing values should be supplied as `None`. Note that the parents of `None` entries must be a leaf, i.e. it cannot have other children than `None` (otherwise a `ValueError` is raised).
 
@@ -108,7 +108,7 @@ fig = px.sunburst(df, path=['regions', 'sectors', 'vendors'], values='sales')
 fig.show()
 ```
 
-### Basic Sunburst Plot with go.Sunburst
+## Basic Sunburst Plot with go.Sunburst
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Sunburst` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -133,7 +133,7 @@ fig.update_layout(margin = dict(t=0, l=0, r=0, b=0))
 fig.show()
 ```
 
-### Sunburst with Repeated Labels
+## Sunburst with Repeated Labels
 
 ```python
 import plotly.graph_objects as go
@@ -164,7 +164,7 @@ fig.update_layout(margin = dict(t=0, l=0, r=0, b=0))
 fig.show()
 ```
 
-### Branchvalues
+## Branchvalues
 
 With branchvalues "total", the value of the parent represents the width of its wedge. In the example below, "Enoch" is 4 and "Awan" is 6 and so Enoch's width is 4/6ths of Awans. With branchvalues "remainder", the parent's width is determined by its own value plus those of its children. So, Enoch's width is 4/10ths of Awan's (4 / (6 + 4)).
 
@@ -184,7 +184,7 @@ fig.update_layout(margin = dict(t=0, l=0, r=0, b=0))
 fig.show()
 ```
 
-### Large Number of Slices
+## Large Number of Slices
 
 This example uses a [plotly grid attribute](https://plotly.com/python/reference/layout/#layout-grid) for the subplots. Reference the row and column destination using the [domain](https://plotly.com/python/reference/sunburst/#sunburst-domain) attribute.
 
@@ -221,7 +221,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Controlling text orientation inside sunburst sectors
+### Controlling text orientation inside sunburst sectors
 
 The `insidetextorientation` attribute controls the orientation of text inside sectors. With
 "auto" the texts may automatically be rotated to fit with the maximum size inside the slice. Using "horizontal" (resp. "radial", "tangential") forces text to be horizontal (resp. radial or tangential). Note that `plotly` may reduce the font size in order to fit the text with the requested orientation.
@@ -252,7 +252,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Controlling text fontsize with uniformtext
+## Controlling text fontsize with uniformtext
 
 If you want all the text labels to have the same size, you can use the `uniformtext` layout parameter. The `minsize` attribute sets the font size, and the `mode` attribute sets what happens for labels which cannot fit with the desired fontsize: either `hide` them or `show` them with overflow.
 
@@ -272,7 +272,7 @@ fig.update_layout(uniformtext=dict(minsize=10, mode='hide'))
 fig.show()
 ```
 
-### Pattern Fills
+## Pattern Fills
 
 *New in 5.15*
 
@@ -301,7 +301,7 @@ fig.update_layout(margin=dict(t=0, l=0, r=0, b=0))
 fig.show()
 ```
 
-### Sunburst chart with a continuous colorscale
+## Sunburst chart with a continuous colorscale
 
 The example below visualizes a breakdown of sales (corresponding to sector width) and call success rate (corresponding to sector color) by region, county and salesperson level. For example, when exploring the data you can see that although the East region is behaving poorly, the Tyler county is still above average -- however, its performance is reduced by the poor success rate of salesperson GT.
 
@@ -382,6 +382,6 @@ fig.update_layout(margin=dict(t=10, b=10, r=10, l=10))
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.sunburst()`](https://plotly.com/python-api-reference/generated/plotly.express.sunburst) or https://plotly.com/python/reference/sunburst/ for more information and chart attribute options!

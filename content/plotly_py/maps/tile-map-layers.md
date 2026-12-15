@@ -221,6 +221,6 @@ fig.update_layout(map_bounds={"west": -180, "east": -50, "south": 20, "north": 9
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/map/ for more information and options on MapLibre-based tile maps.

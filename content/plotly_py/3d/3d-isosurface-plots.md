@@ -8,7 +8,7 @@ redirect_from: python/isosurfaces-with-marching-cubes/
 
 With ``go.Isosurface``, you can plot [isosurface contours](https://en.wikipedia.org/wiki/Isosurface) of a scalar field ``value``, which is defined on ``x``, ``y`` and ``z`` coordinates.
 
-#### Basic Isosurface
+## Basic Isosurface
 
 In this first example, we plot the isocontours of values ``isomin=2`` and ``isomax=6``. In addition, portions of the sides of the coordinate domains for which the value is between ``isomin`` and ``isomax`` (named the ``caps``) are colored. Please rotate the figure to visualize both the internal surfaces and the caps surfaces on the sides.
 
@@ -27,7 +27,7 @@ fig= go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-### Removing caps when visualizing isosurfaces
+## Removing caps when visualizing isosurfaces
 
 For a clearer visualization of internal surfaces, it is possible to remove the caps (color-coded surfaces on the sides of the visualization domain). Caps are visible by default.
 
@@ -52,7 +52,7 @@ fig = go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-### Modifying the number of isosurfaces
+## Modifying the number of isosurfaces
 
 ```python
 import plotly.graph_objects as go
@@ -77,7 +77,7 @@ fig = go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-### Changing the opacity of isosurfaces
+## Changing the opacity of isosurfaces
 
 ```python
 import plotly.graph_objects as go
@@ -102,7 +102,7 @@ fig = go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-#### Isosurface with Additional Slices
+### Isosurface with Additional Slices
 
 Here we visualize slices parallel to the axes on top of isosurfaces. For a clearer visualization, the `fill` ratio of isosurfaces is decreased below 1 (completely filled).
 
@@ -130,7 +130,7 @@ fig = go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-#### Multiple Isosurfaces with Caps
+### Multiple Isosurfaces with Caps
 
 ```python
 import plotly.graph_objects as go
@@ -153,7 +153,7 @@ fig = go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-### Changing the default colorscale of isosurfaces
+## Changing the default colorscale of isosurfaces
 
 ```python
 import plotly.graph_objects as go
@@ -178,7 +178,7 @@ fig = go.Figure(data=go.Isosurface(
 fig.show()
 ```
 
-### Customizing the layout and appearance of isosurface plots
+## Customizing the layout and appearance of isosurface plots
 
 ```python
 import plotly.graph_objects as go
@@ -206,5 +206,5 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/isosurface/ for more information and chart attribute options!

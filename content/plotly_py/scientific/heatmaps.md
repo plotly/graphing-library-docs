@@ -14,7 +14,7 @@ Plotly supports two different types of colored-tile heatmaps:
 2. **Density Heatmaps** accept data as a list and visualizes aggregated quantities like counts or sums of this data. Please refer to the [2D Histogram documentation](/python/2D-Histogram/) for this kind of figure.
 
 
-### Heatmaps with Plotly Express
+## Heatmaps with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/). With `px.imshow`, each value of the input array or data frame is represented as a heatmap pixel.
 
@@ -44,7 +44,7 @@ fig.show()
 ```
 
 <!-- #region -->
-### Displaying Text on Heatmaps
+## Displaying Text on Heatmaps
 
 *New in v5.5*
 
@@ -65,7 +65,7 @@ fig = px.imshow(z, text_auto=True)
 fig.show()
 ```
 
-#### Heatmaps in Dash
+### Heatmaps in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -82,7 +82,7 @@ IFrame(snippet_url + 'heatmaps', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Controlling Aspect Ratio
+## Controlling Aspect Ratio
 
 By default, `px.imshow()` produces heatmaps with square tiles, but setting the `aspect` argument to `"auto"` will instead fill the plotting area with the heatmap, using non-square tiles.
 
@@ -99,7 +99,7 @@ fig = px.imshow(z, text_auto=True, aspect="auto")
 fig.show()
 ```
 
-### Customizing the axes and labels on a heatmap
+## Customizing the axes and labels on a heatmap
 
 You can use the `x`, `y` and `labels` arguments to customize the display of a heatmap, and use `.update_xaxes()` to move the x axis tick labels to the top:
 
@@ -115,7 +115,7 @@ fig.update_xaxes(side="top")
 fig.show()
 ```
 
-### Display an xarray image with px.imshow
+## Display an xarray image with px.imshow
 
 [xarrays](http://xarray.pydata.org/en/stable/) are labeled arrays (with labeled axes and coordinates). If you pass an xarray image to `px.imshow`, its axes labels and coordinates will be used for axis titles. If you don't want this behavior, you can pass `img.values` which is a NumPy array if `img` is an xarray. Alternatively, you can override axis titles hover labels and colorbar title using the `labels` attribute, as above.
 
@@ -128,7 +128,7 @@ fig = px.imshow(airtemps.T, color_continuous_scale='RdBu_r', origin='lower')
 fig.show()
 ```
 
-### Basic Heatmap with `plotly.graph_objects`
+## Basic Heatmap with `plotly.graph_objects`
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Heatmap` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -142,7 +142,7 @@ fig = go.Figure(data=go.Heatmap(
 fig.show()
 ```
 
-### Heatmap with Categorical Axis Labels
+## Heatmap with Categorical Axis Labels
 
 In this example we also show how to ignore [hovertext](https://plotly.com/python/hover-text-and-formatting/) when we have missing values in the data by setting the [hoverongaps](https://plotly.com/python/reference/heatmap/#heatmap-hoverongaps) to False.
 
@@ -157,7 +157,7 @@ fig = go.Figure(data=go.Heatmap(
 fig.show()
 ```
 
-### Heatmap with Unequal Block Sizes
+## Heatmap with Unequal Block Sizes
 
 
 ```python
@@ -212,7 +212,7 @@ fig.update_layout(margin = dict(t=200,r=200,b=200,l=200),
 fig.show()
 ```
 
-### Heatmap with Datetime Axis
+## Heatmap with Datetime Axis
 
 ```python
 import plotly.graph_objects as go
@@ -239,7 +239,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Text on Heatmap Points
+## Text on Heatmap Points
 
 In this example we add text to heatmap points using `texttemplate`. We use the values from the `text` attribute for the text. We also adjust the font size using `textfont`.
 
@@ -259,10 +259,10 @@ fig = go.Figure(data=go.Heatmap(
 fig.show()
 ```
 
-### Heatmap and datashader
+## Heatmap and datashader
 
 Arrays of rasterized values build by datashader can be visualized using
 plotly's heatmaps, as shown in the [plotly and datashader tutorial](/python/datashader/).
 
-#### Reference
+## Reference
 See [function reference for `px.(imshow)`](https://plotly.com/python-api-reference/generated/plotly.express.imshow) or https://plotly.com/python/reference/heatmap/ for more information and chart attribute options!

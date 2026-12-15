@@ -8,7 +8,7 @@ redirect_from: python/log-plots/
 
 This page shows examples of how to configure [2-dimensional Cartesian axes](/python/figure-structure/#2d-cartesian-trace-types-and-subplots) to follow a logarithmic rather than linear progression. [Configuring gridlines, ticks, tick labels and axis titles](/python/axes/) on logarithmic axes is done the same was as with [linear axes](/python/axes/).
 
-### Logarithmic Axes with Plotly Express
+## Logarithmic Axes with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -33,7 +33,7 @@ fig = px.scatter(df, x="gdpPercap", y="lifeExp", hover_name="country",
 fig.show()
 ```
 
-#### Adding minor ticks
+### Adding minor ticks
 
 _new in 5.8_
 
@@ -53,7 +53,7 @@ fig.update_xaxes(minor=dict(ticks="inside", ticklen=6, showgrid=True))
 fig.show()
 ```
 
-#### Controlling Minor Log Labels
+### Controlling Minor Log Labels
 
 *New in 6.3*
 
@@ -85,7 +85,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Logarithmic Axes with Graph Objects
+## Logarithmic Axes with Graph Objects
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Figure` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -119,6 +119,6 @@ fig.update_yaxes(range=[0,100]) # linear range
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(scatter)`](https://plotly.com/python-api-reference/generated/plotly.express.scatter) or https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-type for more information and chart attribute options!

@@ -5,7 +5,7 @@ permalink: python/figure-factories/
 thumbnail: thumbnail/streamline.jpg
 ---
 
-#### `plotly.figure_factory`
+## `plotly.figure_factory`
 
 The `plotly.figure_factory` module contains dedicated functions for creating very specific types of plots that are difficult to create with [graph objects](/python/graph-objects/) and [Plotly Express](/python/plotly-express/).
 
@@ -34,6 +34,6 @@ The following legacy Figure Factory functions have been replaced by Plotly Expre
   * `create_scatterplotmatrix`: use [`go.Splom`](/python/splom/)
   * `create_violin`: use [`go.Violin`](/python/violin/)
 
-#### Reference
+## Reference
 
 For more information about the contents of `plotly.figure_factory`, please refer to our [API Reference documentation](https://plotly.com/python-api-reference/plotly.figure_factory.html).

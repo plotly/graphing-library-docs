@@ -5,7 +5,7 @@ permalink: python/3d-camera-controls/
 thumbnail: thumbnail/3d-camera-controls.jpg
 ---
 
-### How camera controls work
+## How camera controls work
 
 The camera position and direction is determined by three vectors: *up*, *center*, *eye*. Their coordinates refer to the 3-d domain, i.e., `(0, 0, 0)` is always the center of the domain, no matter data values.
 The `eye` vector determines the position of the camera. The default is $(x=1.25, y=1.25, z=1.25)$.
@@ -15,7 +15,7 @@ The `up` vector determines the `up` direction on the page. The default is $(x=0,
 The projection of the `center` point lies at the center of the view. By default it is $(x=0, y=0, z=0)$.
 
 
-### Default parameters
+## Default parameters
 
 ```python
 import plotly.graph_objects as go
@@ -43,9 +43,9 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-### Changing the camera position by setting the eye parameter
+## Changing the camera position by setting the eye parameter
 
-#### Lower the View Point
+### Lower the View Point
 
 by setting `eye.z` to a smaller value.
 
@@ -72,7 +72,7 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-#### X-Z plane
+### X-Z plane
 
 set `eye.x` and `eye.z` to zero
 
@@ -100,7 +100,7 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-#### Y-Z plane
+### Y-Z plane
 
 ```python
 import plotly.graph_objects as go
@@ -125,7 +125,7 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-#### View from Above (X-Y plane)
+### View from Above (X-Y plane)
 
 ```python
 import plotly.graph_objects as go
@@ -150,7 +150,7 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-#### Zooming In
+### Zooming In
 ... by placing the camera closer to the origin (`eye` with a smaller norm)
 
 ```python
@@ -176,7 +176,7 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-### Tilting the camera vertical by setting the up parameter
+## Tilting the camera vertical by setting the up parameter
 
 Tilt camera by changing the `up` vector: here the vertical of the view points in the `x` direction.
 
@@ -233,7 +233,7 @@ fig.update_layout(scene_camera=camera, scene_dragmode='orbit', title=name)
 fig.show()
 ```
 
-### Changing the focal point by setting center
+## Changing the focal point by setting center
 
 You can change the focal point (a point which projection lies at the center of the view) by setting the `center` parameter of `camera`. Note how a part of the data is cropped below because the camera is looking up.
 
@@ -260,7 +260,7 @@ fig.update_layout(scene_camera=camera, title=name)
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 
 See https://plotly.com/python/reference/layout/scene/#layout-scene-camera for more information and chart attribute options!

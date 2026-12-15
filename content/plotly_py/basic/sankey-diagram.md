@@ -8,7 +8,7 @@ thumbnail: thumbnail/sankey.jpg
 A [Sankey diagram](https://en.wikipedia.org/wiki/Sankey_diagram) is a flow diagram, in which the width of arrows is proportional to the flow quantity.
 
 
-### Basic Sankey Diagram
+## Basic Sankey Diagram
 Sankey diagrams visualize the contributions to a flow by defining [source](https://plotly.com/python/reference/sankey/#sankey-link-source) to represent the source node, [target](https://plotly.com/python/reference/sankey/#sankey-link-target) for the target node, [value](https://plotly.com/python/reference/sankey/#sankey-link-value) to set the flow volume, and [label](https://plotly.com/python/reference/sankey/#sankey-node-label) that shows the node name.
 
 ```python
@@ -32,7 +32,7 @@ fig.update_layout(title_text="Basic Sankey Diagram", font_size=10)
 fig.show()
 ```
 
-### More Complex Sankey Diagram with Colored Links
+## More Complex Sankey Diagram with Colored Links
 
 ```python
 import plotly.graph_objects as go
@@ -74,7 +74,7 @@ fig.update_layout(title_text="Energy forecast for 2050<br>Source: Department of 
 fig.show()
 ```
 
-### Sankey Diagram in Dash
+## Sankey Diagram in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -91,7 +91,7 @@ IFrame(snippet_url + 'sankey-diagram', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Style Sankey Diagram
+## Style Sankey Diagram
 This example also uses [hovermode](https://plotly.com/python/reference/layout/#layout-hovermode) to enable multiple tooltips.
 
 ```python
@@ -130,7 +130,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Link Hover Color
+## Link Hover Color
 
 *New in 5.19*
 
@@ -158,7 +158,7 @@ fig.update_layout(title_text="Basic Sankey Diagram", font_size=10)
 fig.show()
 ```
 
-### Hovertemplate and customdata of Sankey diagrams
+## Hovertemplate and customdata of Sankey diagrams
 
 Links and nodes have their own hovertemplate, in which link- or node-specific attributes can be displayed. To add more data to links and nodes, it is possible to use the `customdata` attribute of `link` and `nodes`, as in the following example. For more information about hovertemplate and customdata, please see the [tutorial on hover text](/python/hover-text-and-formatting/).
 
@@ -190,7 +190,7 @@ fig.update_layout(title_text="Basic Sankey Diagram", font_size=10)
 fig.show()
 ```
 
-### Define Node Position
+## Define Node Position
 
 The following example sets [node.x](https://plotly.com/python/reference/sankey/#sankey-node-x) and `node.y` to place nodes in the specified locations, except in the `snap arrangement` (default behaviour when `node.x` and `node.y` are not defined) to avoid overlapping of the nodes, therefore, an automatic snapping of elements will be set to define the padding between nodes via [nodepad](https://plotly.com/python/reference/sankey/#sankey-node-pad). The other possible arrangements are:<font color='blue'> 1)</font> perpendicular <font color='blue'>2)</font> freeform <font color='blue'>3)</font> fixed
 
@@ -212,7 +212,7 @@ fig = go.Figure(go.Sankey(
 fig.show()
 ```
 
-### Sankey Diagram with Arrow Links
+## Sankey Diagram with Arrow Links
 
 *New in 5.10*
 
@@ -241,7 +241,7 @@ fig = go.Figure(go.Sankey(
 fig.show()
 ```
 
-### Node Alignment
+## Node Alignment
 
 *New in 5.19*
 
@@ -288,7 +288,7 @@ fig = go.Figure(go.Sankey(
 fig.show()
 ```
 
-### Node and Link Order
+## Node and Link Order
 
 *New in 7.0*
 
@@ -313,7 +313,7 @@ fig.update_layout(title_text="Medals by quarter, categories in ranked order")
 fig.show()
 ```
 
-### Flow Direction
+## Flow Direction
 
 *New in 7.0*
 
@@ -331,6 +331,6 @@ fig = go.Figure(go.Sankey(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See [https://plotly.com/python/reference/sankey](https://plotly.com/python/reference/sankey/) for more information and options!

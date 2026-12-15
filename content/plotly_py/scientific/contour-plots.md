@@ -5,7 +5,7 @@ permalink: python/contour-plots/
 thumbnail: thumbnail/contour.jpg
 ---
 
-### Basic Contour Plot
+## Basic Contour Plot
 
 A 2D contour plot shows the [contour lines](https://en.wikipedia.org/wiki/Contour_line) of a 2D numerical array `z`, i.e. interpolated lines of isovalues of `z`.
 
@@ -23,7 +23,7 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-### Setting X and Y Coordinates in a Contour Plot ###
+## Setting X and Y Coordinates in a Contour Plot
 
 ```python
 import plotly.graph_objects as go
@@ -41,7 +41,7 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-### Colorscale for Contour Plot ###
+## Colorscale for Contour Plot
 
 ```python
 import plotly.graph_objects as go
@@ -58,7 +58,7 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-### Customizing Size and Range of a Contour Plot's Contours ###
+## Customizing Size and Range of a Contour Plot's Contours
 
 ```python
 import plotly.graph_objects as go
@@ -81,7 +81,7 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-### Customizing Spacing Between X and Y Axis Ticks ###
+## Customizing Spacing Between X and Y Axis Ticks
 
 ```python
 import plotly.graph_objects as go
@@ -103,7 +103,7 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-### Connect the Gaps Between None Values in the Z Matrix ###
+## Connect the Gaps Between None Values in the Z Matrix
 
 ```python
 import plotly.graph_objs as go
@@ -130,7 +130,7 @@ fig['layout']['yaxis3'].update(title=dict(text='Heatmap'))
 fig.show()
 ```
 
-### Smoothing the Contour lines ###
+## Smoothing the Contour lines
 
 ```python
 import plotly.graph_objects as go
@@ -154,7 +154,7 @@ fig.add_trace(go.Contour(z=z, line_smoothing=0.85), 1, 2)
 fig.show()
 ```
 
-### Smooth Contour Coloring ###
+## Smooth Contour Coloring
 
 ```python
 import plotly.graph_objects as go
@@ -174,7 +174,7 @@ fig = go.Figure(data=
 fig.show()
 ```
 
-### Contour Line Labels ###
+## Contour Line Labels
 
 ```python
 import plotly.graph_objects as go
@@ -198,7 +198,7 @@ fig = go.Figure(data=
 fig.show()
 ```
 
-### Contour Lines ###
+## Contour Lines
 
 ```python
 import plotly.graph_objects as go
@@ -218,7 +218,7 @@ fig = go.Figure(data=
 fig.show()
 ```
 
-### Custom Contour Plot Colorscale ###
+## Custom Contour Plot Colorscale
 
 ```python
 import plotly.graph_objects as go
@@ -239,7 +239,7 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-### Color Bar Title ###
+## Color Bar Title
 
 ```python
 import plotly.graph_objects as go
@@ -265,7 +265,7 @@ fig = go.Figure(data=
 fig.show()
 ```
 
-### Color Bar Size for Contour Plots
+## Color Bar Size for Contour Plots
 
 In the example below, both the thickness (given here in pixels) and the length (given here as a fraction of the plot height) are set.
 
@@ -291,7 +291,7 @@ fig = go.Figure(data=
 fig.show()
 ```
 
-### Styling Color Bar Ticks for Contour Plots
+## Styling Color Bar Ticks for Contour Plots
 
 ```python
 import plotly.graph_objects as go
@@ -312,5 +312,5 @@ fig = go.Figure(data =
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/contour/ for more information and chart attribute options!

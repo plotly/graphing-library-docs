@@ -10,7 +10,7 @@ a grid of rows and columns. Most styling can be specified for header, columns, r
 
 Note that [Dash](https://dash.plotly.com/) provides a different type of [DataTable](https://dash.plotly.com/datatable).
 
-#### Basic Table
+## Basic Table
 
 ```python
 import plotly.graph_objects as go
@@ -21,7 +21,7 @@ fig = go.Figure(data=[go.Table(header=dict(values=['A Scores', 'B Scores']),
 fig.show()
 ```
 
-#### Styled Table
+## Styled Table
 
 ```python
 import plotly.graph_objects as go
@@ -42,7 +42,7 @@ fig.update_layout(width=500, height=300)
 fig.show()
 ```
 
-#### Use a Pandas Dataframe
+## Use a Pandas Dataframe
 
 ```python
 import plotly.graph_objects as go
@@ -62,7 +62,7 @@ fig = go.Figure(data=[go.Table(
 fig.show()
 ```
 
-#### Tables in Dash
+## Tables in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -78,7 +78,7 @@ IFrame(snippet_url + 'table', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Changing Row and Column Size
+## Changing Row and Column Size
 
 ```python
 import plotly.graph_objects as go
@@ -115,7 +115,7 @@ fig = go.Figure(data=[go.Table(
 fig.show()
 ```
 
-#### Alternating Row Colors
+## Alternating Row Colors
 
 ```python
 import plotly.graph_objects as go
@@ -150,7 +150,7 @@ fig = go.Figure(data=[go.Table(
 fig.show()
 ```
 
-#### Row Color Based on Variable
+## Row Color Based on Variable
 
 ```python
 import plotly.graph_objects as go
@@ -178,7 +178,7 @@ fig = go.Figure(data=[go.Table(
 fig.show()
 ```
 
-#### Cell Color Based on Variable
+## Cell Color Based on Variable
 
 ```python
 import plotly.graph_objects as go
@@ -208,5 +208,5 @@ fig = go.Figure(data=[go.Table(
 fig.show()
 ```
 
-#### Reference
+## Reference
 For more information on tables and table attributes see: https://plotly.com/python/reference/table/.

@@ -7,7 +7,7 @@ thumbnail: thumbnail/treemap.png
 
 [Treemap charts](https://en.wikipedia.org/wiki/Treemapping) visualize hierarchical data using nested rectangles. The input data format is the same as for [Sunburst Charts](https://plotly.com/python/sunburst-charts/) and [Icicle Charts](https://plotly.com/python/icicle-charts/): the hierarchy is defined by [labels](https://plotly.com/python/reference/treemap/#treemap-labels) (`names` for `px.treemap`) and [parents](https://plotly.com/python/reference/treemap/#treemap-parents) attributes. Click on one sector to zoom in/out, which also displays a pathbar in the upper-left corner of your treemap. To zoom out you can use the path bar as well.
 
-### Basic Treemap with plotly.express
+## Basic Treemap with plotly.express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -24,7 +24,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Treemap of a rectangular DataFrame with plotly.express
+## Treemap of a rectangular DataFrame with plotly.express
 
 Hierarchical data are often stored as a rectangular dataframe, with different columns corresponding to different levels of the hierarchy. `px.treemap` can take a `path` parameter corresponding to a list of columns. Note that `id` and `parent` should not be provided if `path` is given.
 
@@ -37,7 +37,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Treemap of a rectangular DataFrame with continuous color argument in px.treemap
+## Treemap of a rectangular DataFrame with continuous color argument in px.treemap
 
 If a `color` argument is passed, the color of a node is computed as the average of the color values of its children, weighted by their values.
 
@@ -55,7 +55,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Treemap of a rectangular DataFrame with discrete color argument in px.treemap
+## Treemap of a rectangular DataFrame with discrete color argument in px.treemap
 
 When the argument of `color` corresponds to non-numerical data, discrete colors are used. If a sector has the same value of the `color` column for all its children, then the corresponding color is used, otherwise the first color of the discrete color sequence is used.
 
@@ -79,7 +79,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Using an explicit mapping for discrete colors
+## Using an explicit mapping for discrete colors
 
 For more information about discrete colors, see the [dedicated page](/python/discrete-color).
 
@@ -93,7 +93,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Rectangular data with missing values
+## Rectangular data with missing values
 
 If the dataset is not fully rectangular, missing values should be supplied as `None`.
 
@@ -117,7 +117,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Treemap with Rounded Corners
+## Treemap with Rounded Corners
 
 
 *New in 5.12*
@@ -134,7 +134,7 @@ fig.update_traces(marker=dict(cornerradius=5))
 fig.show()
 ```
 
-### Basic Treemap with go.Treemap
+## Basic Treemap with go.Treemap
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Treemap` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -151,7 +151,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Set Different Attributes in Treemap
+## Set Different Attributes in Treemap
 
 This example uses the following attributes:
 
@@ -196,7 +196,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Set Color of Treemap Sectors
+## Set Color of Treemap Sectors
 
 There are three different ways to change the color of the sectors in Treemap:
 
@@ -263,7 +263,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Treemap chart with a continuous colorscale
+## Treemap chart with a continuous colorscale
 
 The example below visualizes a breakdown of sales (corresponding to sector width) and call success rate (corresponding to sector color) by region, county and salesperson level. For example, when exploring the data you can see that although the East region is behaving poorly, the Tyler county is still above average -- however, its performance is reduced by the poor success rate of salesperson GT.
 
@@ -344,7 +344,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Nested Layers in Treemap
+## Nested Layers in Treemap
 
 The following example uses hierarchical data that includes layers and grouping. Treemap and [Sunburst](https://plotly.com/python/sunburst-charts/) charts reveal insights into the data, and the format of your hierarchical data. [maxdepth](https://plotly.com/python/reference/treemap/#treemap-maxdepth) attribute sets the number of rendered sectors from the given level.
 
@@ -370,7 +370,7 @@ fig.update_layout(margin = dict(t=50, l=25, r=25, b=25))
 fig.show()
 ```
 
-### Controlling text fontsize with uniformtext
+## Controlling text fontsize with uniformtext
 
 If you want all the text labels to have the same size, you can use the `uniformtext` layout parameter. The `minsize` attribute sets the font size, and the `mode` attribute sets what happens for labels which cannot fit with the desired fontsize: either `hide` them or `show` them with overflow.
 
@@ -396,7 +396,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Pattern Fills
+## Pattern Fills
 
 *New in 5.15*
 
@@ -418,6 +418,6 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.treemap()`](https://plotly.com/python-api-reference/generated/plotly.express.treemap) or https://plotly.com/python/reference/treemap/ for more information and chart attribute options!

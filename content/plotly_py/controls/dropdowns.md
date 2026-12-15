@@ -5,7 +5,7 @@ permalink: python/dropdowns/
 thumbnail: thumbnail/dropdown.jpg
 ---
 
-#### Methods
+## Methods
 The [updatemenu method](/python/reference/layout/updatemenus/#layout-updatemenus-items-updatemenu-buttons) determines which [plotly.js function](https://plotly.com/javascript/plotlyjs-function-reference/) will be used to modify the chart. There are 4 possible methods:
 - `"restyle"`: modify data or data attributes
 - `"relayout"`: modify layout attributes
@@ -515,5 +515,5 @@ with open(output_html_path, "w", encoding='utf-8') as output_file:
 
 <!-- #endregion -->
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/layout/updatemenus/ for more information about `updatemenu` dropdowns.

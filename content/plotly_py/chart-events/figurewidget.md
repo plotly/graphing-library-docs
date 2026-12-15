@@ -12,7 +12,7 @@ The Plotly FigureWidget allows you to add Plotly charts as interactive widgets i
 pip install anywidget
 ```
 
-#### Create a Simple FigureWidget
+## Create a Simple FigureWidget
 Create an empty FigureWidget and then view it.
 
 ```python norun
@@ -42,7 +42,7 @@ f.layout.title = 'Hello FigureWidget'
 <img src='https://raw.githubusercontent.com/michaelbabyn/plot_data/master/figurewidget-create.gif'>
 
 
-#### Update the Data and the Layout
+## Update the Data and the Layout
 
 ```python norun
 # update scatter data
@@ -60,7 +60,7 @@ bar.y = [5, 3, 2, 8]
 f.layout.title.text = 'This is a new title'
 ```
 
-#### Construct a FigureWidget from a Figure graph object
+## Construct a FigureWidget from a Figure graph object
 
 
 A standard `Figure` object can be passed to the `FigureWidget` constructor.
@@ -80,7 +80,7 @@ f2 = go.FigureWidget(figure)
 f2
 ```
 
-#### Reference
+## Reference
 
 
 See [these Jupyter notebooks](https://github.com/jonmmease/plotly_ipywidget_notebooks) for even more FigureWidget examples.

@@ -8,7 +8,7 @@ thumbnail: thumbnail/candlestick.jpg
 The [candlestick chart](https://en.wikipedia.org/wiki/Candlestick_chart) is a style of financial chart describing open, high, low and close for a given `x` coordinate (most likely
 time). The boxes represent the spread between the `open` and `close` values and the lines represent the spread between the `low` and `high` values. Sample points where the close value is higher (lower) then the open value are called increasing (decreasing). By default, increasing candles are drawn in green whereas decreasing are drawn in red.
 
-#### Simple Candlestick with Pandas
+## Simple Candlestick with Pandas
 
 ```python
 import plotly.graph_objects as go
@@ -27,7 +27,7 @@ fig = go.Figure(data=[go.Candlestick(x=df['Date'],
 fig.show()
 ```
 
-#### Candlestick without Rangeslider
+## Candlestick without Rangeslider
 
 ```python
 import plotly.graph_objects as go
@@ -44,7 +44,7 @@ fig.update_layout(xaxis_rangeslider_visible=False)
 fig.show()
 ```
 
-#### Candlestick in Dash
+## Candlestick in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -61,7 +61,7 @@ IFrame(snippet_url + 'candlestick-charts', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Adding Customized Text and Annotations
+## Adding Customized Text and Annotations
 
 ```python
 import plotly.graph_objects as go
@@ -93,7 +93,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Custom Candlestick Colors
+## Custom Candlestick Colors
 
 ```python
 import plotly.graph_objects as go
@@ -111,7 +111,7 @@ fig = go.Figure(data=[go.Candlestick(
 fig.show()
 ```
 
-#### Simple Example with `datetime` Objects
+## Simple Example with `datetime` Objects
 
 ```python
 import plotly.graph_objects as go
@@ -134,7 +134,7 @@ fig = go.Figure(data=[go.Candlestick(x=dates,
 fig.show()
 ```
 
-#### Custom Hover Template
+## Custom Hover Template
 
 *New in 6.5*
 
@@ -159,5 +159,5 @@ fig.update_layout(title="Candlestick with a Custom Hover Template", xaxis_ranges
 fig.show()
 ```
 
-#### Reference
+## Reference
 For more information on candlestick attributes, see: https://plotly.com/python/reference/candlestick/

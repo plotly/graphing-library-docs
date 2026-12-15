@@ -5,7 +5,7 @@ permalink: python/text-and-annotations/
 thumbnail: thumbnail/text-and-annotations.png
 ---
 
-### Adding Text to Figures
+## Adding Text to Figures
 
 As a general rule, there are two ways to add text labels to figures:
 1. Certain trace types, notably in the `scatter` family (e.g. `scatter`, `scatter3d`, `scattergeo` etc), support a `text` attribute, and can be displayed with or without markers.
@@ -18,7 +18,7 @@ The differences between these two approaches are that:
 * Traces also be used to [draw shapes](/python/shapes/), although there is a [shape equivalent to text annotations](/python/shapes/).
 
 
-### Text on Scatter Plots with Plotly Express
+## Text on Scatter Plots with Plotly Express
 
 Here is an example that creates a scatter plot with text labels using Plotly Express.
 
@@ -39,7 +39,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Text on Scatter Plots with Graph Objects
+## Text on Scatter Plots with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -76,7 +76,7 @@ fig.add_trace(go.Scatter(
 fig.show()
 ```
 
-### Text Positioning in Dash
+## Text Positioning in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -93,7 +93,7 @@ IFrame(snippet_url + 'text-and-annotations', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Controlling Text Size with `uniformtext`
+## Controlling Text Size with `uniformtext`
 
 For the [pie](/python/pie-charts), [bar](/python/bar-charts)-like, [sunburst](/python/sunburst-charts) and [treemap](/python/treemaps) traces, it is possible to force all the text labels to have the same size thanks to the `uniformtext` layout parameter. The `minsize` attribute sets the font size, and the `mode` attribute sets what happens for labels which cannot fit with the desired fontsize: either `hide` them or `show` them with overflow.
 
@@ -133,7 +133,7 @@ fig.update_layout(uniformtext_minsize=12, uniformtext_mode='hide')
 fig.show()
 ```
 
-### Controlling Maximum Text Size
+## Controlling Maximum Text Size
 
 The `textfont_size` parameter of the [pie](/python/pie-charts), [bar](/python/bar-charts)-like, [sunburst](/python/sunburst-charts) and [treemap](/python/treemaps) traces can be used to set the **maximum font size** used in the chart. Note that the `textfont` parameter sets the `insidetextfont` and `outsidetextfont` parameter, which can also be set independently.
 
@@ -146,7 +146,7 @@ fig.update_traces(textposition='inside', textfont_size=14)
 fig.show()
 ```
 
-### Text Annotations
+## Text Annotations
 
 Annotations can be added to a figure using `fig.add_annotation()`.
 
@@ -180,7 +180,7 @@ fig.update_layout(showlegend=False)
 fig.show()
 ```
 
-#### Text Annotations with Log Axes
+### Text Annotations with Log Axes
 
 If the `x` or `y` positions of an annotation reference a log axis, you need to provide that position as a `log10` value when adding the annotation. In this example, the `yaxis` is a log axis so we pass the `log10` value of `1000` to the annotation's `y` position.
 
@@ -218,7 +218,7 @@ fig.add_annotation(
 fig.show()
 ```
 
-### 3D Annotations
+## 3D Annotations
 
 ```python
 import plotly.graph_objects as go
@@ -280,7 +280,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Font Color, Size, and Familiy
+## Font Color, Size, and Familiy
 
 Use `textfont` to specify a font `family`, `size`, or `color`.
 
@@ -322,7 +322,7 @@ fig.update_layout(showlegend=False)
 fig.show()
 ```
 
-### Font Style, Variant, and Weight
+## Font Style, Variant, and Weight
 
 *New in 5.22*
 
@@ -523,7 +523,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-### Styling and Coloring Annotations
+## Styling and Coloring Annotations
 
 ```python
 import plotly.graph_objects as go
@@ -570,7 +570,7 @@ fig.update_layout(showlegend=False)
 fig.show()
 ```
 
-### Text Font as an Array - Styling Each Text Element
+## Text Font as an Array - Styling Each Text Element
 
 ```python
 import plotly.graph_objects as go
@@ -625,7 +625,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### HTML Tags in Text
+## HTML Tags in Text
 
 The `text` attribute supports the following HTML tags: `<br>`,`<b>`,`<a>`, `<em>`, `<sup>` and `<span>`.
 In version 5.23 and later, `<s>` and `<u>`are also supported.
@@ -672,7 +672,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-### Positioning Text Annotations Absolutely
+## Positioning Text Annotations Absolutely
 
 By default, text annotations have `xref` and `yref` set to `"x"` and `"y"`, respectively, meaning that their x/y coordinates are with respect to the axes of the plot. This means that panning the plot will cause the annotations to move. Setting `xref` and/or `yref` to `"paper"` will cause the `x` and `y` attributes to be interpreted in [paper coordinates](/python/figure-structure/#positioning-with-paper-container-coordinates-or-axis-domain-coordinates).
 
@@ -690,7 +690,7 @@ fig.add_annotation(text="Absolutely-positioned annotation",
 fig.show()
 ```
 
-### Adding Annotations Referenced to an Axis
+## Adding Annotations Referenced to an Axis
 
 To place annotations relative to the length or height of an axis, the string
 `' domain'` can be added after the axis reference in the `xref` or `yref` fields.
@@ -720,7 +720,7 @@ fig.add_annotation(
 fig.show()
 ```
 
-### Specifying the Text's Position Absolutely
+## Specifying the Text's Position Absolutely
 
 The text coordinates / dimensions of the arrow can be specified absolutely, as
 long as they use exactly the same coordinate system as the arrowhead. For
@@ -753,7 +753,7 @@ fig.add_annotation(
 
 fig.show()
 ```
-### Specifying Source Lines or Figure Notes on the Bottom of a Figure
+## Specifying Source Lines or Figure Notes on the Bottom of a Figure
 
 This example shows how to add a note about the data source or interpretation at the bottom of the figure. This example aligns the note in the bottom right corner using the title element and container coordinates and then uses an annotation to add a figure title. A near zero container coordinate is an easy and robust way to put text -- such as a source line or figure note -- at the bottom of a figure. It is easier to specify the bottom of the figure in container coordinates than using paper coordinates, since uncertainty about the size of legends and x-axis labels make the paper coordinate of the bottom of the figure uncertain. Making the y container coordinate very slightly positive avoids cutting off the descending strokes of letters like y, p, and q.  Only the title command supports container coordinates, so this example re-purposes the title element to insert the note and re-purposes an annotation element for the title. The top of the figure is typically less cluttered and more predictable than the bottom of the figure, so an annotation with its bottom at a paper y-coordinate slightly greater than 1 is a reasonable title location on many graphs.
 
@@ -819,7 +819,7 @@ fig.show()
 ```
 
 
-### Customize Displayed Text with a Text Template
+## Customize Displayed Text with a Text Template
 
 To show an arbitrary text in your chart you can use [texttemplate](https://plotly.com/python/reference/pie/#pie-texttemplate), which is a template string used for rendering the information, and will override [textinfo](https://plotly.com/python/reference/treemap/#treemap-textinfo).
 This template string can include `variables` in %{variable} format, `numbers` in [d3-format's syntax](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_forma), and `date` in [d3-time-format's syntax](https://github.com/d3/d3-time-format).
@@ -837,7 +837,7 @@ fig = go.Figure(go.Pie(
 fig.show()
 ```
 
-### Customize Text Template
+## Customize Text Template
 
 The following example uses [textfont](https://plotly.com/python/reference/scatterternary/#scatterternary-textfont) to customize the added text.
 
@@ -858,7 +858,7 @@ fig = go.Figure(go.Scatterternary(
 fig.show()
 ```
 
-### Set Date in Text Template
+## Set Date in Text Template
 
 The following example shows how to show date by setting [axis.type](https://plotly.com/python/reference/layout/yaxis/#layout-yaxis-type) in [funnel charts](https://plotly.com/python/funnel-charts/).
 As you can see [textinfo](https://plotly.com/python/reference/funnel/#funnel-textinfo) and [texttemplate](https://plotly.com/python/reference/funnel/#funnel-texttemplate) have the same functionality when you want to determine 'just' the trace information on the graph.
@@ -889,6 +889,6 @@ fig.update_layout(yaxis = {'type': 'date'})
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/annotations/ for more information and chart attribute options!

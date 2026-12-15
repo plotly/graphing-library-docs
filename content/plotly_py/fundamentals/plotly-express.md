@@ -5,7 +5,7 @@ permalink: python/plotly-express/
 thumbnail: thumbnail/plotly-express.png
 ---
 
-### Overview
+## Overview
 
 The `plotly.express` module (usually imported as `px`) contains functions that can create entire figures at once, and is referred to as Plotly Express or PX. Plotly Express is a built-in part of the `plotly` library, and is the recommended starting point for creating most common figures. Every Plotly Express function uses [graph objects](/python/graph-objects/) internally and returns a `plotly.graph_objects.Figure` instance. Throughout the `plotly` documentation, you will find the Plotly Express way of building figures at the top of any applicable page, followed by a section on how to use graph objects to build similar figures. Any figure created in a single function call with Plotly Express could be created using graph objects alone, but with between 5 and 100 times more code.
 
@@ -36,7 +36,7 @@ Plotly Express currently includes the following functions:
 * **Polar Charts**: [`scatter_polar`](/python/polar-chart/), [`line_polar`](/python/polar-chart/), [`bar_polar`](/python/wind-rose-charts/)
 * **Ternary Charts**: [`scatter_ternary`](/python/ternary-plots/), [`line_ternary`](/python/ternary-plots/)
 
-### High-Level Features
+## High-Level Features
 
 The Plotly Express API in general offers the following features:
 
@@ -56,7 +56,7 @@ The Plotly Express API in general offers the following features:
 * **Automatic WebGL switching**: for sufficiently large scatter plots, PX will automatically [use WebGL for hardware-accelerated rendering](https://plotly.com/python/webgl-vs-svg/).
 
 
-### Plotly Express in Dash
+## Plotly Express in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -69,11 +69,11 @@ snippet_url = 'https://python-docs-dash-snippets.herokuapp.com/python-docs-dash-
 IFrame(snippet_url + 'plotly-express', width='100%', height=1200)
 ```
 
-### Gallery
+## Gallery
 
 The following set of figures is just a sampling of what can be done with Plotly Express.
 
-#### Scatter, Line, Area and Bar Charts
+### Scatter, Line, Area and Bar Charts
 
 **Read more about [scatter plots](/python/line-and-scatter/) and [discrete color](/python/discrete-color/).**
 
@@ -228,7 +228,7 @@ fig = px.funnel(data, x='number', y='stage')
 fig.show()
 ```
 
-### Part to Whole Charts
+## Part to Whole Charts
 
 **Read more about [pie charts](/python/pie-charts/).**
 
@@ -273,7 +273,7 @@ fig = px.icicle(df, path=[px.Constant('world'), 'continent', 'country'], values=
 fig.show()
 ```
 
-#### Distributions
+### Distributions
 
 **Read more about [histograms](/python/histograms/).**
 
@@ -338,7 +338,7 @@ fig = px.density_heatmap(df, x="sepal_width", y="sepal_length", marginal_x="rug"
 fig.show()
 ```
 
-### Images and Heatmaps
+## Images and Heatmaps
 
 **Read more about [heatmaps and images](/python/imshow/).**
 
@@ -362,7 +362,7 @@ fig = px.imshow(img)
 fig.show()
 ```
 
-#### Tile Maps
+### Tile Maps
 
 **Read more about [tile maps](/python/tile-map-layers/) and [point on tile maps](/python/tile-scatter-maps/).**
 
@@ -390,7 +390,7 @@ fig = px.choropleth_map(df, geojson=geojson, color="Bergeron",
 fig.show()
 ```
 
-### Outline Maps
+## Outline Maps
 
 **Read more about [outline symbol maps](/python/scatter-plots-on-maps/).**
 
@@ -413,7 +413,7 @@ fig.show()
 ```
 
 
-#### Polar Coordinates
+### Polar Coordinates
 
 **Read more about [polar plots](/python/polar-chart/).**
 
@@ -445,7 +445,7 @@ fig = px.bar_polar(df, r="frequency", theta="direction", color="strength", templ
 fig.show()
 ```
 
-#### 3D Coordinates
+### 3D Coordinates
 
 **Read more about [3D scatter plots](/python/3d-scatter-plots/).**
 
@@ -457,7 +457,7 @@ fig = px.scatter_3d(df, x="Joly", y="Coderre", z="Bergeron", color="winner", siz
 fig.show()
 ```
 
-#### Ternary Coordinates
+### Ternary Coordinates
 
 **Read more about [ternary charts](/python/ternary-plots/).**
 

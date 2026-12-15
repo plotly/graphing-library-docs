@@ -5,7 +5,7 @@ permalink: python/bar-charts/
 thumbnail: thumbnail/bar.jpg
 ---
 
-### Bar Charts with Plotly Express
+## Bar Charts with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -21,7 +21,7 @@ fig.show()
 ```
 
 
-#### Bar Charts with Long Format Data
+### Bar Charts with Long Format Data
 
 Long-form data has one row per observation, and one column per variable. This is suitable for storing and displaying multivariate data i.e. with dimension greater than 2. This format is sometimes called "tidy".
 
@@ -43,7 +43,7 @@ fig.show()
 long_df
 ```
 
-#### Bar Charts with Wide Format Data
+### Bar Charts with Wide Format Data
 Wide-form data has one row per value of one of the first variable, and one column per value of the second variable. This is suitable for storing and displaying 2-dimensional data.
 
 ```python
@@ -59,7 +59,7 @@ fig.show()
 wide_df
 ```
 
-### Bar Charts in Dash
+## Bar Charts in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -76,7 +76,7 @@ IFrame(snippet_url + 'bar-charts', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Colored Bars
+## Colored Bars
 
 The bar plot can be customized using keyword arguments, for example to use [continuous color](https://plotly.com/python/colorscales/), as below, or [discrete color](/python/discrete-color/), as above.
 
@@ -100,7 +100,7 @@ fig = px.bar(df, x='year', y='pop',
 fig.show()
 ```
 
-### Stacked vs Grouped Bars
+## Stacked vs Grouped Bars
 
 When several rows share the same value of `x` (here Female or Male), the rectangles are stacked on top of one another by default.
 
@@ -122,7 +122,7 @@ fig = px.bar(df, x="sex", y="total_bill",
 fig.show()
 ```
 
-### Aggregating into Single Colored Bars
+## Aggregating into Single Colored Bars
 
 As noted above `px.bar()` will result in **one rectangle drawn per row of input**. This can sometimes result in a striped look as in the examples above. To combine these rectangles into one per color per position, you can use `px.histogram()`, which has [its own detailed documentation page](/python/histogram).
 
@@ -151,7 +151,7 @@ fig = px.histogram(df, x="sex", y="total_bill",
 fig.show()
 ```
 
-### Bar Charts with Text
+## Bar Charts with Text
 
 *New in v5.5*
 
@@ -202,7 +202,7 @@ fig.update_traces(textfont_size=12, textangle=0, textposition="outside", clipona
 fig.show()
 ```
 
-### Pattern Fills
+## Pattern Fills
 
 *New in v5.0*
 
@@ -218,7 +218,7 @@ fig = px.bar(df, x="medal", y="count", color="nation",
 fig.show()
 ```
 
-### Facetted Subplots
+## Facetted Subplots
 
 Use the keyword arguments `facet_row` (resp. `facet_col`) to create facetted subplots, where different rows (resp. columns) correspond to different values of the dataframe column specified in `facet_row`.
 
@@ -232,7 +232,7 @@ fig = px.bar(df, x="sex", y="total_bill", color="smoker", barmode="group",
 fig.show()
 ```
 
-#### Basic Bar Charts with plotly.graph_objects
+### Basic Bar Charts with plotly.graph_objects
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Bar` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -244,7 +244,7 @@ fig = go.Figure([go.Bar(x=animals, y=[20, 14, 23])])
 fig.show()
 ```
 
-#### Grouped Bar Chart
+### Grouped Bar Chart
 
 Customize the figure using `fig.update`.
 
@@ -261,7 +261,7 @@ fig.update_layout(barmode='group')
 fig.show()
 ```
 
-### Stacked Bar Chart
+## Stacked Bar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -276,7 +276,7 @@ fig.update_layout(barmode='stack')
 fig.show()
 ```
 
-### Bar Chart with Relative Barmode
+## Bar Chart with Relative Barmode
 
 With "relative" barmode, the bars are stacked on top of one another, with negative values
 below the axis and positive values above.
@@ -295,7 +295,7 @@ fig.update_layout(barmode='relative', title_text='Relative Barmode')
 fig.show()
 ```
 
-### Grouped Stacked Bar Chart
+## Grouped Stacked Bar Chart
 
 *Supported in Plotly.py 6.0.0 and later*
 
@@ -353,7 +353,7 @@ fig = go.Figure(data=data, layout=layout)
 fig.show()
 ```
 
-### Stacked Bar Chart From Aggregating a DataFrame
+## Stacked Bar Chart From Aggregating a DataFrame
 
 Stacked bar charts are a powerful way to present results summarizing categories generated using the Pandas aggregate commands. `pandas.DataFrame.agg` produces a wide data set format incompatible with `px.bar`. Transposing and updating the indexes to achieve `px.bar` compatibility is a somewhat involved option. Here is one straightforward alternative, which presents the aggregated data as a stacked bar using plotly.graph_objects.
 
@@ -403,7 +403,7 @@ fig.show()
 ```
 
 
-### Bar Chart with Hover Text
+## Bar Chart with Hover Text
 
 ```python
 import plotly.graph_objects as go
@@ -421,7 +421,7 @@ fig.update_layout(title_text='January 2013 Sales Report')
 fig.show()
 ```
 
-### Bar Chart with Direct Labels
+## Bar Chart with Direct Labels
 
 ```python
 import plotly.graph_objects as go
@@ -439,7 +439,7 @@ fig = go.Figure(data=[go.Bar(
 fig.show()
 ```
 
-### Controlling Text Font Size with <code>uniformtext</code>
+## Controlling Text Font Size with <code>uniformtext</code>
 
 If you want all the text labels to have the same size, you can use the `uniformtext` layout parameter. The `minsize` attribute sets the font size, and the `mode` attribute sets what happens for labels which cannot fit with the desired fontsize: either `hide` them or `show` them with overflow. In the example below we also force the text to be outside of bars with `textposition`.
 
@@ -453,7 +453,7 @@ fig.update_layout(uniformtext_minsize=8, uniformtext_mode='hide')
 fig.show()
 ```
 
-### Rotated Bar Chart Labels
+## Rotated Bar Chart Labels
 
 ```python
 import plotly.graph_objects as go
@@ -480,7 +480,7 @@ fig.update_layout(barmode='group', xaxis_tickangle=-45)
 fig.show()
 ```
 
-### Customizing Individual Bar Colors
+## Customizing Individual Bar Colors
 
 ```python
 import plotly.graph_objects as go
@@ -497,7 +497,7 @@ fig = go.Figure(data=[go.Bar(
 fig.update_layout(title_text='Least Used Feature')
 ```
 
-### Customizing Individual Bar Widths
+## Customizing Individual Bar Widths
 
 ```python
 import plotly.graph_objects as go
@@ -561,7 +561,7 @@ fig.update_layout(
 )
 ```
 
-### Using a Scatter Plot to Wrap Long Bars into Multiple Columns
+## Using a Scatter Plot to Wrap Long Bars into Multiple Columns
 
 This bar-style pictogram allows readers to focus on the relative sizes of smaller entities by wrapping the bar for largest entries into multiple columns. You could make it even more of a pictogram by using fontawesome to replace the square markers we use below with icons like mortar boards for students.
 
@@ -663,7 +663,7 @@ pictogram_bar(
 )
 ```
 
-### Customizing Individual Bar Base
+## Customizing Individual Bar Base
 
 ```python
 import plotly.graph_objects as go
@@ -684,7 +684,7 @@ fig.add_trace(go.Bar(x=years, y=[300, 400, 700],
 fig.show()
 ```
 
-### Rounded Bars
+## Rounded Bars
 
 *New in 5.19*
 
@@ -742,7 +742,7 @@ fig.add_trace(
 fig.show()
 ```
 
-### Colored and Styled Bar Chart
+## Colored and Styled Bar Chart
 
 In this example several parameters of the layout are customized, hence it is convenient to use directly the `go.Layout(...)` constructor instead of calling `fig.update`.
 
@@ -790,7 +790,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Bar Chart with Sorted or Ordered Categories
+## Bar Chart with Sorted or Ordered Categories
 
 Set `categoryorder` to `"category ascending"` or `"category descending"` for the alphanumerical order of the category names or `"total ascending"` or `"total descending"` for numerical order of values. [categoryorder](https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-categoryorder) for more information. Note that sorting the bars by a particular trace isn't possible right now - it's only possible to sort by the total values. Of course, you can always sort your data _before_ plotting it if you need more customization.
 
@@ -836,11 +836,11 @@ fig.update_layout(barmode='stack', xaxis={'categoryorder':'total descending'})
 fig.show()
 ```
 
-### Horizontal Bar Charts
+## Horizontal Bar Charts
 
 See examples of horizontal bar charts [here](https://plotly.com/python/horizontal-bar-charts/).
 
-### Bar Charts With Multicategory Axis Type
+## Bar Charts With Multicategory Axis Type
 
 If your traces have arrays for `x` or `y`, then the axis type is automatically inferred to be `multicategory`.
 
@@ -860,6 +860,6 @@ fig.show()
 
 
 
-### Reference
+## Reference
 
 See [function reference for `px.bar()`](https://plotly.com/python-api-reference/generated/plotly.express.bar) or https://plotly.com/python/reference/bar/ for more information and chart attribute options!

@@ -6,14 +6,14 @@ thumbnail: thumbnail/ann_heat.jpg
 redirect_from: python/annotated_heatmap/
 ---
 
-### Annotated Heatmaps with Plotly Express
+## Annotated Heatmaps with Plotly Express
 
 *New in v5.5*
 
 Plotly Express provides the [`px.imshow()`](/python/heatmaps/) function which can be used for creating annotated heatmaps.
 
 
-#### Basic Annotated Heatmap for z-annotations
+### Basic Annotated Heatmap for z-annotations
 
 *New in v5.5*
 
@@ -32,7 +32,7 @@ fig = px.imshow(z, text_auto=True)
 fig.show()
 ```
 
-#### Custom Text and Axis Labels
+### Custom Text and Axis Labels
 
 To annotate cells with text other than the `z` values, set the `text` attribute with `update_traces` and display it with a `texttemplate`. You can also label the axes by passing `x` and `y`.
 
@@ -56,7 +56,7 @@ fig.update_xaxes(side="top")
 fig.show()
 ```
 
-#### Annotated Heatmap with a NumPy Array
+### Annotated Heatmap with a NumPy Array
 
 `px.imshow` works directly with NumPy arrays. Pass a [`d3-format`](https://github.com/d3/d3-format/tree/v1.4.5#d3-format) string to `text_auto` to control how the annotations are formatted.
 
@@ -71,7 +71,7 @@ fig = px.imshow(z, text_auto=".2f", color_continuous_scale='Greys', aspect="auto
 fig.show()
 ```
 
-#### Periodic Table with Custom Text and Hover
+### Periodic Table with Custom Text and Hover
 
 `px.imshow()` can produce more elaborate annotated heatmaps. The example below renders a periodic table: the cell labels come from a custom `text` array, while `customdata` combined with a `hovertemplate` displays the element name and atomic mass on hover.
 
@@ -148,6 +148,6 @@ fig.update_coloraxes(showscale=False)
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 For more info on Plotly heatmaps, see: https://plotly.com/python/reference/heatmap/.<br> For more info on using colorscales with Plotly see: https://plotly.com/python/heatmap-and-contour-colorscales/

@@ -6,7 +6,7 @@ thumbnail: thumbnail/subplots.jpg
 redirect_from: ipython-notebooks/subplots/
 ---
 
-### Subplots and Plotly Express
+## Subplots and Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -15,7 +15,7 @@ Plotly Express does not support arbitrary subplot capabilities, instead it suppo
 This page documents the usage of the lower-level `plotly.subplots` module and the `make_subplots` function it exposes to construct figures with arbitrary subplots. **Plotly Express faceting uses `make_subplots` internally** so adding traces to Plotly Express facets works just as documented here, with `fig.add_trace(..., row=<R>, col=<C>)`.
 
 
-#### Simple Subplot
+### Simple Subplot
 
 Figures with subplots are created using the `make_subplots` function from the `plotly.subplots` module.
 
@@ -41,7 +41,7 @@ fig.update_layout(height=600, width=800, title_text="Side By Side Subplots")
 fig.show()
 ```
 
-#### Stacked Subplots
+### Stacked Subplots
 
 Here is an example of creating a figure with subplots that are stacked on top of each other since there are 3 rows and 1 column in the subplot layout.
 
@@ -71,7 +71,7 @@ fig.update_layout(height=600, width=600, title_text="Stacked Subplots")
 fig.show()
 ```
 
-#### Multiple Subplots
+### Multiple Subplots
 
 Here is an example of creating a 2 x 2 subplot grid and populating each subplot with a single `scatter` trace.
 
@@ -96,7 +96,7 @@ fig.add_trace(go.Scatter(x=[4000, 5000, 6000], y=[7000, 8000, 9000]),
 fig.show()
 ```
 
-#### Multiple Subplots with Titles
+### Multiple Subplots with Titles
 The `subplot_titles` argument to `make_subplots` can be used to position text annotations as titles for each subplot.
 
 Here is an example of adding subplot titles to a 2 x 2 subplot grid of scatter traces.
@@ -127,7 +127,7 @@ fig.update_layout(height=500, width=700,
 fig.show()
 ```
 
-#### Customizing the Subplot Title Font
+### Customizing the Subplot Title Font
 
 *New in 6.8*
 
@@ -149,7 +149,7 @@ fig.add_trace(go.Scatter(x=[20, 30, 40], y=[50, 60, 70]), row=1, col=2)
 fig.show()
 ```
 
-#### Subplots with Annotations
+### Subplots with Annotations
 
 ```python
 from plotly.subplots import make_subplots
@@ -184,7 +184,7 @@ fig.update_layout(height=600, width=800, title_text="Subplots with Annotations")
 fig.show()
 ```
 
-#### Customize Subplot Column Widths and Row Heights
+### Customize Subplot Column Widths and Row Heights
 The `column_widths` argument to `make_subplots` can be used to customize the relative widths of the columns in a subplot grid. It should be set to a list of numbers with a length that matches the `cols` argument.  These number will be normalized, so that they sum to 1, and used to compute the relative widths of the subplot grid columns. The `row_heights` argument serves the same purpose for controlling the relative heights of rows in the subplot grid.
 
 Here is an example of creating a figure with two scatter traces in side-by-side subplots. The left subplot is set to be wider than the right one.
@@ -204,7 +204,7 @@ fig.add_trace(go.Scatter(x=[20, 30, 40], y=[50, 60, 70]),
 fig.show()
 ```
 
-#### Subplots in Dash
+### Subplots in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -221,7 +221,7 @@ IFrame(snippet_url + 'subplots', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Customizing Subplot Axes
+### Customizing Subplot Axes
 After a figure with subplots is created using the `make_subplots` function, its axis properties (title, font, range, grid style, etc.) can be customized using the `update_xaxes` and `update_yaxes` graph object figure methods.  By default, these methods apply to all of the x axes or y axes in the figure. The `row` and `col` arguments can be used to control which axes are targeted by the update.
 
 Here is an example that creates a figure with a 2 x 2 subplot grid, populates each subplot with a scatter trace, and then updates the x and y axis titles for each subplot individually.
@@ -259,7 +259,7 @@ fig.update_layout(title_text="Customizing Subplot Axes", height=700)
 fig.show()
 ```
 
-#### Subplots with Shared X-Axes
+### Subplots with Shared X-Axes
 The `shared_xaxes` argument to `make_subplots` can be used to link the x axes of subplots in the resulting figure. The `vertical_spacing` argument is used to control the vertical spacing between rows in the subplot grid.
 
 Here is an example that creates a figure with 3 vertically stacked subplots with linked x axes. A small vertical spacing value is used to reduce the spacing between subplot rows.
@@ -286,7 +286,7 @@ fig.update_layout(height=600, width=600,
 fig.show()
 ```
 
-#### Subplots with Shared Y-Axes
+### Subplots with Shared Y-Axes
 The `shared_yaxes` argument to `make_subplots` can be used to link the y axes of subplots in the resulting figure.
 
 Here is an example that creates a figure with a 2 x 2 subplot grid, where the y axes of each row are linked.
@@ -315,7 +315,7 @@ fig.update_layout(height=600, width=600,
 fig.show()
 ```
 
-### Subplots with Shared Colorscale
+## Subplots with Shared Colorscale
 
 To share colorscale information in multiple subplots, you can use [coloraxis](https://plotly.com/javascript/reference/scatter/#scatter-marker-line-coloraxis).
 
@@ -337,7 +337,7 @@ fig.update_layout(coloraxis=dict(colorscale='Bluered_r'), showlegend=False)
 fig.show()
 ```
 
-#### Custom Sized Subplot with Subplot Titles
+### Custom Sized Subplot with Subplot Titles
 The `specs` argument to `make_subplots` is used to configure per-subplot options.  `specs` must be a 2-dimension list with dimensions that match those provided as the `rows` and `cols` arguments. The elements of `specs` may either be `None`, indicating no subplot should be initialized starting with this grid cell, or a dictionary containing subplot options.  The `colspan` subplot option specifies the number of grid columns that the subplot starting in the given cell should occupy.  If unspecified, `colspan` defaults to 1.
 
 Here is an example that creates a 2 by 2 subplot grid containing 3 subplots.  The subplot `specs` element for position (2, 1) has a `colspan` value of 2, causing it to span the full figure width. The subplot `specs` element for position (2, 2) is `None` because no subplot begins at this location in the grid.
@@ -364,7 +364,7 @@ fig.update_layout(showlegend=False, title_text="Specs with Subplot Title")
 fig.show()
 ```
 
-#### Multiple Custom Sized Subplots
+### Multiple Custom Sized Subplots
 If the `print_grid` argument to `make_subplots` is set to `True`, then a text representation of the subplot grid will be printed.
 
 Here is an example that uses the `rowspan` and `colspan` subplot options to create a custom subplot layout with subplots of mixed sizes. The `print_grid` argument is set to `True` so that the subplot grid is printed to the screen.
@@ -393,7 +393,7 @@ fig.update_layout(height=600, width=600, title_text="specs examples")
 fig.show()
 ```
 
-#### Subplots Types
+### Subplots Types
 By default, the `make_subplots` function assumes that the traces that will be added to all subplots are 2-dimensional cartesian traces (e.g. `scatter`, `bar`, `histogram`, `violin`, etc.).  Traces with other subplot types (e.g. `scatterpolar`, `scattergeo`, `parcoords`, etc.) are supported by specifying the `type` subplot option in the `specs` argument to `make_subplots`.
 
 Here are the possible values for the `type` option:
@@ -468,7 +468,7 @@ fig.update_layout(height=700, showlegend=False)
 fig.show()
 ```
 
-#### Side by Side Subplot (low-level API)
+### Side by Side Subplot (low-level API)
 
 ```python
 import plotly.graph_objects as go
@@ -499,7 +499,7 @@ fig = go.Figure(data=data, layout=layout)
 fig.show()
 ```
 
-#### Subplots with Shared Axes (low-level API)
+### Subplots with Shared Axes (low-level API)
 
 ```python
 import plotly.graph_objects as go
@@ -553,7 +553,7 @@ fig = go.Figure(data=data, layout=layout)
 fig.show()
 ```
 
-#### Stacked Subplots with a Shared X-Axis (low-level API)
+### Stacked Subplots with a Shared X-Axis (low-level API)
 
 ```python
 import plotly.graph_objects as go
@@ -591,7 +591,7 @@ fig = go.Figure(data=data, layout=layout)
 fig.show()
 ```
 
-#### Setting Subplots on a Figure Directly
+### Setting Subplots on a Figure Directly
 
 _new in 4.13_
 
@@ -611,7 +611,7 @@ from plotly.subplots import make_subplots
 fig = make_subplots(2, 3, horizontal_spacing=0.1)
 ```
 
-#### Reference
+## Reference
 All of the x-axis properties are found here: https://plotly.com/python/reference/layout/xaxis/
 All of the y-axis properties are found here: https://plotly.com/python/reference/layout/yaxis/
 

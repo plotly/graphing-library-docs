@@ -5,13 +5,13 @@ permalink: python/streamtube-plot/
 thumbnail: thumbnail/streamtube.jpg
 ---
 
-### Introduction
+## Introduction
 
 
 In streamtube plots, attributes include `x`, `y`, and `z`, which set the coordinates of the vector field, and `u`, `v`, and `w`, which set the x, y, and z components of the vector field. Additionally, you can use `starts` to determine the streamtube's starting position.
 
 
-### Basic Streamtube Plot
+## Basic Streamtube Plot
 
 ```python
 import plotly.graph_objects as go
@@ -21,7 +21,7 @@ fig = go.Figure(data=go.Streamtube(x=[0, 0, 0], y=[0, 1, 2], z=[0, 0, 0],
 fig.show()
 ```
 
-### Starting Position and Segments
+## Starting Position and Segments
 
 By default, streamlines are initialized in the x-z plane of minimal y value. You can change this behaviour by providing directly the starting points of streamtubes.
 
@@ -69,7 +69,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Tube color and diameter
+## Tube color and diameter
 
 The color of tubes is determined by their local norm, and the diameter of the field by the local [divergence](https://en.wikipedia.org/wiki/Divergence) of the vector field.
 
@@ -101,5 +101,5 @@ fig.update_layout(scene_camera_eye=dict(x=2, y=2, z=2),
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/streamtube/ for more information and chart attribute options!

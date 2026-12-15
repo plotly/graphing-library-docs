@@ -37,7 +37,7 @@ fig = px.histogram(df, x="day")
 fig.show()
 ```
 
-#### Choosing the number of bins
+### Choosing the number of bins
 
 By default, the number of bins is chosen so that this number is comparable to the typical number of samples in a bin. This number can be customized, as well as the range of values.
 
@@ -72,7 +72,7 @@ fig = px.histogram(df, x="day", category_orders=dict(day=["Thur", "Fri", "Sat", 
 fig.show()
 ```
 
-#### Histograms in Dash
+### Histograms in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -89,7 +89,7 @@ IFrame(snippet_url + 'histograms', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Accessing the counts (y-axis) values
+### Accessing the counts (y-axis) values
 
 JavaScript calculates the y-axis (count) values on the fly in the browser, so it's not accessible in the `fig`. You can manually calculate it using `np.histogram`.
 
@@ -106,7 +106,7 @@ fig = px.bar(x=bins, y=counts, labels={'x':'total_bill', 'y':'count'})
 fig.show()
 ```
 
-#### Type of normalization
+### Type of normalization
 
 The default mode is to represent the count of samples in each bin. With the `histnorm` argument, it is also possible to represent the percentage or fraction of samples in each bin (`histnorm='percent'` or `probability`), or a density histogram (the sum of all bar areas equals the total number of sample points, `density`), or a probability density histogram (the sum of all bar areas equals 1, `probability density`).
 
@@ -117,7 +117,7 @@ fig = px.histogram(df, x="total_bill", histnorm='probability density')
 fig.show()
 ```
 
-#### Aspect of the histogram plot
+### Aspect of the histogram plot
 
 ```python
 import plotly.express as px
@@ -132,7 +132,7 @@ fig = px.histogram(df, x="total_bill",
 fig.show()
 ```
 
-#### Several histograms for the different values of one column
+### Several histograms for the different values of one column
 
 ```python
 import plotly.express as px
@@ -141,7 +141,7 @@ fig = px.histogram(df, x="total_bill", color="sex")
 fig.show()
 ```
 
-#### Aggregating with other functions than `count`
+### Aggregating with other functions than `count`
 
 For each bin of `x`, one can compute a function of data using `histfunc`. The argument of `histfunc` is the dataframe column given as the `y` argument. Below the plot shows that the average tip increases with the total bill.
 
@@ -172,7 +172,7 @@ fig = px.histogram(df, x="sex", y="total_bill", color="sex", pattern_shape="smok
 fig.show()
 ```
 
-#### Visualizing the distribution
+### Visualizing the distribution
 
 With the `marginal` keyword, a [marginal](https://plotly.com/python/marginal-plots/) is drawn alongside the histogram, visualizing the distribution. See [the distplot page](https://plotly.com/python/distplot/) for more examples of combined statistical representations.
 
@@ -481,6 +481,6 @@ fig = px.histogram(df, x="day", color="smoker").update_xaxes(categoryorder='tota
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.histogram()`](https://plotly.com/python-api-reference/generated/plotly.express.histogram) or https://plotly.com/python/reference/histogram/ for more information and chart attribute options!

@@ -6,7 +6,7 @@ thumbnail: thumbnail/plotly-express.png
 redirect_from: python/cufflinks/
 ---
 
-### Introduction
+## Introduction
 
 The popular [Pandas](https://pandas.pydata.org/) data analysis and manipulation tool provides [plotting functions on its `DataFrame` and `Series` objects](https://pandas.pydata.org/pandas-docs/stable/user_guide/visualization.html), which have historically produced `matplotlib` plots. Since version 0.25, Pandas has provided a mechanism to use different backends, and as of version 4.8 of `plotly`, you can now use a [Plotly Express-powered](/python/plotly-express/) backend for Pandas plotting. This means you can now produce interactive plots directly from a data frame, without even needing to import Plotly.
 
@@ -34,7 +34,7 @@ fig.update_yaxes(tickprefix="$")
 fig.show()
 ```
 
-### A Note on API Compatibility
+## A Note on API Compatibility
 
 > The Plotly plotting backend for Pandas is *not intended* to be a drop-in replacement for the default; it does not implement all or even most of the same keyword arguments, such as `subplots=True` etc.
 
@@ -70,7 +70,7 @@ fig = df.plot.bar(facet_row="variable")
 fig.show()
 ```
 
-### Supported Methods
+## Supported Methods
 
 The Plotly backend supports the following `kind`s of Pandas plots: `scatter`, `line`, `area`, `bar`, `barh`, `hist` and `box`, via the call pattern `df.plot(kind='scatter')` or `df.plot.scatter()`. These delegate to the corresponding Plotly Express functions. In addition, the following are valid options to the `kind` argument of `df.plot()`: `violin`, `strip`, `funnel`, `density_heatmap`, `density_contour` and `imshow`, even though the call pattern `df.plot.violin()` is not supported for these kinds of charts, per the Pandas API.
 
@@ -152,7 +152,7 @@ fig = df.plot.box()
 fig.show()
 ```
 
-### `Series` and `DataFrame` functions: `hist` and `boxplot`
+## `Series` and `DataFrame` functions: `hist` and `boxplot`
 
 The Pandas plotting API also exposes `.hist()` on `DataFrame`s and `Series` objects, and `.boxplot()` on `DataFrames`, which can also be used with the Plotly backend.
 
@@ -170,6 +170,6 @@ fig = df.boxplot()
 fig.show()
 ```
 
-### What about Cufflinks?
+## What about Cufflinks?
 
 There also exists an independent third-party wrapper library around Plotly called [Cufflinks](https://github.com/santosjorge/cufflinks), which provides similar functionality (with an API closer to that of Pandas' default `matplotlib` backend) by adding a `.iplot()` method to Pandas dataframes, as it was developed before Pandas supported configurable backends. Issues and questions regarding Cufflinks should be [raised in the Cufflinks repository](https://github.com/santosjorge/cufflinks/issues/new).

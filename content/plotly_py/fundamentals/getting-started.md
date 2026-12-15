@@ -8,7 +8,7 @@ redirect_from:
   - python/ipython-notebook-tutorial/
 ---
 
-### Overview
+## Overview
 
 The [`plotly` Python library](/python/) is an interactive, [open-source](/python/is-plotly-free/) plotting library that supports over 40 unique chart types covering a wide range of statistical, financial, geographic, scientific, and 3-dimensional use-cases.
 
@@ -26,7 +26,7 @@ For information on using Python to build web applications containing plotly figu
 
 We also encourage you to join the [Plotly Community Forum](https://community.plotly.com/) if you want help with anything related to `plotly`.
 
-### Installation
+## Installation
 
 `plotly` 7.2 and later need Python 3.10 or later.
 
@@ -50,7 +50,7 @@ pip install plotly[express]
 
 You'll also need to install a [supported dataframe library](/python/px-arguments/#supported-dataframe-types).
 
-### Plotly charts in Dash
+## Plotly charts in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -67,7 +67,7 @@ IFrame(snippet_url + 'getting-started', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### JupyterLab Support
+### JupyterLab Support
 
 To use `plotly` in [JupyterLab](https://jupyterlab.readthedocs.io/en/stable/), install the `jupyterlab` and `anywidget` packages in the same environment as you installed `plotly`, using `pip`:
 
@@ -111,7 +111,7 @@ See [_Displaying Figures in Python_](/python/renderers/) for more information on
 See the [Troubleshooting guide](/python/troubleshooting/) if you run into any problems with JupyterLab, particularly if you are using multiple Python environments inside Jupyter.
 
 
-#### Jupyter Notebook Support
+### Jupyter Notebook Support
 
 For use in the classic [Jupyter Notebook](https://jupyter.org/), install the `notebook` and `ipywidgets`
 packages using `pip`:
@@ -155,7 +155,7 @@ fig_widget
 See [_Displaying Figures in Python_](/python/renderers/) for more information on the renderers framework, and see [_Plotly FigureWidget Overview_](/python/figurewidget/) for more information on using `FigureWidget`.
 
 
-### Static Image Export
+## Static Image Export
 
 plotly.py supports [static image export](https://plotly.com/python/static-image-export/),
 using the [`kaleido`](https://github.com/plotly/Kaleido) package (version 1.0.0 or greater).
@@ -177,7 +177,7 @@ Kaleido requires Chrome or Chromium to generate images. By default, Kaleido will
 
 `plotly_get_chrome`
 
-### Where to next?
+## Where to next?
 
 Once you've installed, you can use our documentation in three main ways:
 

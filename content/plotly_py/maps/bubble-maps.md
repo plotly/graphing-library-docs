@@ -5,11 +5,11 @@ permalink: python/bubble-maps/
 thumbnail: thumbnail/bubble-map.jpg
 ---
 
-#### Base Map Configuration
+## Base Map Configuration
 
 Plotly figures made with [Plotly Express](/python/plotly-express/) `px.scatter_geo`, `px.line_geo` or `px.choropleth` functions or containing `go.Choropleth` or `go.Scattergeo` [graph objects](/python/graph-objects/) have a `go.layout.Geo` object which can be used to [control the appearance of the base map](/python/map-configuration/) onto which data is plotted.
 
-### Bubble map with Plotly Express
+## Bubble map with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/). With `px.scatter_geo`, each line of the dataframe is represented as a marker point. The column set as the `size` argument gives the size of markers.
 
@@ -22,7 +22,7 @@ fig = px.scatter_geo(df, locations="iso_alpha", color="continent",
 fig.show()
 ```
 
-### Bubble Map with animation
+## Bubble Map with animation
 
 ```python
 import plotly.express as px
@@ -34,9 +34,9 @@ fig = px.scatter_geo(df, locations="iso_alpha", color="continent",
 fig.show()
 ```
 
-### Bubble Map with go.Scattergeo
+## Bubble Map with go.Scattergeo
 
-#### United States Bubble Map
+### United States Bubble Map
 
 Note about `sizeref`:
 
@@ -93,7 +93,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Ebola Cases in West Africa
+### Ebola Cases in West Africa
 
 ```python
 import plotly.graph_objects as go
@@ -178,6 +178,6 @@ HDX</a>'),
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.scatter_geo`](https://plotly.com/python-api-reference/generated/plotly.express.scatter_geo) or https://plotly.com/python/reference/scattergeo/ for more information and chart attribute options!

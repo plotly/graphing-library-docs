@@ -5,7 +5,7 @@ permalink: python/custom-buttons/
 thumbnail: thumbnail/custom-buttons.jpg
 ---
 
-#### Methods
+## Methods
 The [updatemenu method](https://plotly.com/python/reference/layout/updatemenus/#layout-updatemenus-items-updatemenu-buttons-items-button-method) determines which [plotly.js function](https://plotly.com/javascript/plotlyjs-function-reference/) will be used to modify the chart. There are 4 possible methods:
 - `"restyle"`: modify **data** or data attributes
 - `"relayout"`: modify **layout** attributes
@@ -13,7 +13,7 @@ The [updatemenu method](https://plotly.com/python/reference/layout/updatemenus/#
 - `"animate"`: start or pause an [animation](/python/animations/))
 
 
-#### Restyle Button
+## Restyle Button
 The `"restyle"` method should be used when modifying the data and data attributes of the graph.<br>
 **Update One Data Attribute**<br>
 This example demonstrates how to update a single data attribute: chart `type` with the `"restyle"` method.
@@ -217,7 +217,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Relayout Button
+## Relayout Button
 The `"relayout"` method should be used when modifying the layout attributes of the graph.<br>
 **Update One Layout Attribute**<br>
 This example demonstrates how to update a layout attribute: chart `type` with the `"relayout"` method.
@@ -318,7 +318,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Update Button
+## Update Button
 The `"update"` method should be used when modifying the data and layout sections of the graph.<br>
 This example demonstrates how to update which traces are displayed while simultaneously updating layout attributes such as the chart title and annotations.
 
@@ -435,9 +435,9 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Animate Button
+## Animate Button
 Refer to our animation docs: /python/animations/ for examples on how to use the `animate` method with Plotly buttons.
 
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/layout/updatemenus/ for more information about `updatemenu` buttons.

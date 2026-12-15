@@ -5,7 +5,7 @@ permalink: python/linear-fits/
 thumbnail: thumbnail/linear_fit.jpg
 ---
 
-### Linear fit trendlines with Plotly Express
+## Linear fit trendlines with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -19,7 +19,7 @@ fig = px.scatter(df, x="total_bill", y="tip", trendline="ols")
 fig.show()
 ```
 
-### Fitting multiple lines and retrieving the model parameters
+## Fitting multiple lines and retrieving the model parameters
 
 Plotly Express will fit a trendline per trace, and allows you to access the underlying model parameters for all the models.
 
@@ -38,7 +38,7 @@ print(results)
 results.query("sex == 'Male' and smoker == 'Yes'").px_fit_results.iloc[0].summary()
 ```
 
-### Displaying a single trendline with multiple traces
+## Displaying a single trendline with multiple traces
 
 _new in v5.2_
 
@@ -61,7 +61,7 @@ fig = px.scatter(df, x="total_bill", y="tip", facet_col="smoker", color="sex",
 fig.show()
 ```
 
-### OLS Parameters
+## OLS Parameters
 
 _new in v5.2_
 
@@ -87,7 +87,7 @@ fig = px.scatter(df, x="gdpPercap", y="lifeExp", log_x=True,
 fig.show()
 ```
 
-### Locally Weighted Scatterplot Smoothing (LOWESS)
+## Locally Weighted Scatterplot Smoothing (LOWESS)
 
 Plotly Express also supports non-linear [LOWESS](https://en.wikipedia.org/wiki/Local_regression) trendlines. In order use this feature, you will need to [install `statsmodels` and its dependencies](https://www.statsmodels.org/stable/install.html).
 
@@ -111,7 +111,7 @@ fig = px.scatter(df, x="date", y="GOOG", trendline="lowess", trendline_options=d
 fig.show()
 ```
 
-### Moving Averages
+## Moving Averages
 
 _new in v5.2_
 
@@ -143,7 +143,7 @@ fig = px.scatter(df, x="date", y="GOOG", trendline="expanding", title="Expanding
 fig.show()
 ```
 
-### Other Functions
+## Other Functions
 
 The `rolling`, `expanding` and `ewm` trendlines support other functions than the default `mean`, enabling, for example, a moving-median trendline, or an expanding-max trendline.
 
@@ -177,7 +177,7 @@ fig = px.scatter(df, x="date", y="GOOG", trendline="rolling",
 fig.show()
 ```
 
-### Displaying only the trendlines
+## Displaying only the trendlines
 
 In some cases, it may be desirable to show only the trendlines, by removing the scatter points.
 

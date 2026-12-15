@@ -6,7 +6,7 @@ thumbnail: thumbnail/scatter-mapbox.jpg
 redirect_from: python/scattermapbox/
 ---
 
-### Basic example with Plotly Express
+## Basic example with Plotly Express
 
 Here we show the [Plotly Express](/python/plotly-express/) function `px.scatter_map` for a scatter plot on a tile map.
 
@@ -20,7 +20,7 @@ fig = px.scatter_map(df, lat="centroid_lat", lon="centroid_lon",     color="peak
 fig.show()
 ```
 
-### Basic Example with GeoPandas
+## Basic Example with GeoPandas
 
 `px.scatter_map` can work well with [GeoPandas](https://geopandas.org/) dataframes whose `geometry` is of type `Point`.
 
@@ -39,7 +39,7 @@ fig = px.scatter_map(geo_df,
 fig.show()
 ```
 
-#### Basic Example
+### Basic Example
 
 ```python
 import plotly.graph_objects as go
@@ -70,7 +70,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Multiple Markers
+### Multiple Markers
 
 ```python
 import plotly.graph_objects as go
@@ -114,7 +114,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Nuclear Waste Sites on Campuses
+### Nuclear Waste Sites on Campuses
 
 ```python
 import plotly.graph_objects as go
@@ -172,7 +172,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Fit the Map View to the Data
+## Fit the Map View to the Data
 
 *New in 7.0*
 
@@ -195,7 +195,7 @@ fig.update_layout(map_style="basic", showlegend=False, margin=dict(t=30, b=0, l=
 fig.show()
 ```
 
-### Set Marker Symbols
+## Set Marker Symbols
 
 You can define the symbol on your map by setting [`symbol`](https://plotly.com/python/reference/scattermap/#scattermap-marker-symbol) attribute.
 
@@ -216,7 +216,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Symbol Colors
+### Symbol Colors
 
 *New in 7.0*
 
@@ -237,7 +237,7 @@ fig.update_layout(map=dict(style="outdoors", zoom=0.7), showlegend=False)
 fig.show()
 ```
 
-#### Supported Symbols
+### Supported Symbols
 
 Plotly uses the icons of [Maki v8.2.0](https://cdn.jsdelivr.net/npm/@mapbox/maki@8.2.0/icons/) for symbols and supports the following values for `symbol`:
 
@@ -282,7 +282,7 @@ Plotly uses the icons of [Maki v8.2.0](https://cdn.jsdelivr.net/npm/@mapbox/maki
 "volcano", "volleyball", "warehouse", "waste-basket", "watch", "water",
 "waterfall", "watermill", "wetland", "wheelchair", "windmill", "zoo"
 
-#### Add Clusters
+### Add Clusters
 
 *New in 5.11*
 
@@ -300,7 +300,7 @@ fig.update_traces(cluster=dict(enabled=True))
 fig.show()
 ```
 
-#### Font Customization
+### Font Customization
 
 You can customize the font on `go.Scattermap` traces with `textfont`. For example, you can set the font `family`.
 
@@ -328,7 +328,7 @@ fig.show()
 'Metropolis Black Italic', 'Metropolis Black', 'Metropolis Bold Italic', 'Metropolis Bold', 'Metropolis Extra Bold Italic', 'Metropolis Extra Bold', 'Metropolis Extra Light Italic', 'Metropolis Extra Light', 'Metropolis Light Italic', 'Metropolis Light', 'Metropolis Medium Italic', 'Metropolis Medium', 'Metropolis Regular Italic', 'Metropolis Regular', 'Metropolis Semi Bold Italic', 'Metropolis Semi Bold', 'Metropolis Thin Italic', 'Metropolis Thin', 'Open Sans Bold Italic', 'Open Sans Bold', 'Open Sans Extrabold Italic', 'Open Sans Extrabold', 'Open Sans Italic', 'Open Sans Light Italic', 'Open Sans Light', 'Open Sans Regular', 'Open Sans Semibold Italic', 'Open Sans Semibold', 'Klokantech Noto Sans Bold', 'Klokantech Noto Sans CJK Bold', 'Klokantech Noto Sans CJK Regular', 'Klokantech Noto Sans Italic', and 'Klokantech Noto Sans Regular'.
 
 
-##### Font Weight
+#### Font Weight
 
 *New in 5.23*
 
@@ -354,6 +354,6 @@ fig.show()
 ```
 
 
-#### Reference
+## Reference
 
 See [function reference for `px.scatter_map`](https://plotly.com/python-api-reference/generated/plotly.express.scatter_map) or https://plotly.com/python/reference/scattermap/ for more information about the attributes available.

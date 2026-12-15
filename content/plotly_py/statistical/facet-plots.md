@@ -8,14 +8,14 @@ redirect_from:
   - python/facet-trellis/
 ---
 
-### Facet and Trellis Plots
+## Facet and Trellis Plots
 
 Facet plots, also known as trellis plots or small multiples, are figures made up of multiple subplots which have the same set of axes, where each subplot shows a subset of the data. While it is straightforward to use `plotly`'s
 [subplot capabilities](/python/subplots/) to make such figures, it's far easier to use the built-in `facet_row` and `facet_col` arguments in the various Plotly Express functions.
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
-### Scatter Plot Column Facets
+## Scatter Plot Column Facets
 
 ```python
 import plotly.express as px
@@ -24,7 +24,7 @@ fig = px.scatter(df, x="total_bill", y="tip", color="smoker", facet_col="sex")
 fig.show()
 ```
 
-### Bar Chart Row Facets
+## Bar Chart Row Facets
 
 There is a more presentation-ready horizontal, faceted bar chart in the [horizontal bar documentation](/python/horizontal-bar-charts/#small-multiple-horizontal-bar-charts-show-each-components-size-more-clearly-than-a-stacked-bar)
 
@@ -35,7 +35,7 @@ fig = px.bar(df, x="size", y="total_bill", color="sex", facet_row="smoker")
 fig.show()
 ```
 
-### Wrapping Column Facets
+## Wrapping Column Facets
 
 When the facet dimension has a large number of unique values, it is possible to wrap columns using the `facet_col_wrap` argument.
 
@@ -47,7 +47,7 @@ fig = px.scatter(df, x='gdpPercap', y='lifeExp', color='continent', size='pop',
 fig.show()
 ```
 
-### Histogram Facet Grids
+## Histogram Facet Grids
 
 ```python
 import plotly.express as px
@@ -57,7 +57,7 @@ fig = px.histogram(df, x="total_bill", y="tip", color="sex", facet_row="time", f
 fig.show()
 ```
 
-### Choropleth Column Facets
+## Choropleth Column Facets
 
 *new in version 4.13*
 
@@ -77,7 +77,7 @@ fig.update_geos(fitbounds="locations", visible=False)
 fig.show()
 ```
 
-### Adding Lines and Rectangles to Facet Plots
+## Adding Lines and Rectangles to Facet Plots
 
 *introduced in plotly 4.12*
 
@@ -98,7 +98,7 @@ fig.add_vrect(x0="2018-09-24", x1="2018-12-18", col=1,
 fig.show()
 ```
 
-### Adding the Same Trace to All Facets
+## Adding the Same Trace to All Facets
 
 *introduced in plotly 4.12*
 
@@ -131,7 +131,7 @@ fig.update_traces(selector=-1, showlegend=True)
 fig.show()
 ```
 
-### Facets With Independent Axes
+## Facets With Independent Axes
 
 By default, facet axes are linked together: zooming inside one of the facets will also zoom in the other facets. You can disable this behaviour when you use `facet_row` only, by disabling `matches` on the Y axes, or when using `facet_col` only, by disabling `matches` on the X axes. It is not recommended to use this approach when using `facet_row` and `facet_col` together, as in this case it becomes very hard to understand the labelling of axes and grid lines.
 
@@ -151,7 +151,7 @@ fig.update_xaxes(matches=None)
 fig.show()
 ```
 
-### Customizing Subplot Figure Titles
+## Customizing Subplot Figure Titles
 
 Since subplot figure titles are [annotations](/python/text-and-annotations/#text-annotations), you can use the `for_each_annotation` function to customize them, for example to remove the equal-sign (`=`).
 
@@ -165,7 +165,7 @@ fig.for_each_annotation(lambda a: a.update(text=a.text.split("=")[-1]))
 fig.show()
 ```
 
-### Controlling Facet Ordering
+## Controlling Facet Ordering
 
 By default, Plotly Express lays out categorical data in the order in which it appears in the underlying data. Every 2-d cartesian Plotly Express function also includes a `category_orders` keyword argument which can be used to control [the order in which categorical axes are drawn](/python/categorical-axes/), but beyond that can also control [the order in which discrete colors appear in the legend](/python/discrete-color/), and the order in which facets are laid out.
 
@@ -179,7 +179,7 @@ fig = px.bar(df, x="day", y="total_bill", color="smoker", barmode="group", facet
 fig.show()
 ```
 
-### Controlling Facet Spacing
+## Controlling Facet Spacing
 
 The `facet_row_spacing` and `facet_col_spacing` arguments can be used to control the spacing between rows and columns. These values are specified in fractions of the plotting area in paper coordinates and not in pixels, so they will grow or shrink with the `width` and `height` of the figure.
 
@@ -200,7 +200,7 @@ fig.update_yaxes(showticklabels=True)
 fig.show()
 ```
 
-### Synchronizing axes in subplots with `matches`
+## Synchronizing axes in subplots with `matches`
 
 Using `facet_col` from `plotly.express` let [zoom](https://help.plotly.com/zoom-pan-hover-controls/#step-3-zoom-in-and-zoom-out-autoscale-the-plot) and [pan](https://help.plotly.com/zoom-pan-hover-controls/#step-6-pan-along-axes) each facet to the same range implicitly. However, if the subplots are created with `make_subplots`, the axis needs to be updated with `matches` parameter to update all the subplots accordingly.
 

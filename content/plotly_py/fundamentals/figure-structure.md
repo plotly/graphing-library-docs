@@ -5,7 +5,7 @@ permalink: python/figure-structure/
 thumbnail: thumbnail/violin.jpg
 ---
 
-### Overview
+## Overview
 
 The `plotly` Python package exists to [create, manipulate](/python/creating-and-updating-figures/) and [render](/python/renderers/) graphical figures (i.e. charts, plots, maps and diagrams) represented by data structures also referred to as figures. The rendering process uses the [Plotly.js JavaScript library](https://plotly.com/javascript/) under the hood although Python developers using this module very rarely need to interact with the Javascript library directly, if ever. Figures can be represented in Python either as dicts or as instances of the `plotly.graph_objects.Figure` class, and are serialized as text in [JavaScript Object Notation (JSON)](https://json.org/) before being passed to Plotly.js.
 
@@ -21,7 +21,7 @@ print(fig)
 fig.show()
 ```
 
-### Accessing figure structures in Dash
+## Accessing figure structures in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -38,7 +38,7 @@ IFrame(snippet_url + 'figure-structure', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Figures as Trees of Attributes
+## Figures as Trees of Attributes
 
 Plotly.js supports inputs adhering to a well-defined schema, whose overall architecture is explained in this page and which is exhaustively documented in the [Figure Reference](/python/reference/index/) (which is itself generated from a [machine-readable JSON representation of the schema](https://raw.githubusercontent.com/plotly/plotly.js/main/test/plot-schema.json)). Figures are represented as trees with named nodes called "attributes". The root node of the tree has three top-level attributes: `data`, `layout` and `frames` (see below).
 
@@ -48,7 +48,7 @@ The [`plotly.graph_objects` module contains an automatically-generated hierarchy
 
 When building a figure, it is *not necessary to populate every attribute* of every object. At render-time, [the JavaScript layer will compute default values](/python/figure-introspection/) for each required unspecified attribute, depending upon the ones that are specified, as documented in the [Figure Reference](/python/reference/index/). An example of this would be `layout.xaxis.range`, which may be specified explicitly, but if not will be computed based on the range of `x` values for every trace linked to that axis. The JavaScript layer will ignore unknown attributes or malformed values, although the `plotly.graph_objects` module provides Python-side validation for attribute values. Note also that if [the `layout.template` key is present (as it is by default)](/python/templates/) then default values will be drawn first from the contents of the template and only if missing from there will the JavaScript layer infer further defaults. The built-in template can be disabled by setting `layout.template="none"`.
 
-### The Top-Level `data` Attribute
+## The Top-Level `data` Attribute
 
 The first of the three top-level attributes of a figure is `data`, whose value must be a list of dicts referred to as "traces".
 
@@ -58,7 +58,7 @@ The first of the three top-level attributes of a figure is `data`, whose value m
 * Certain trace types support [continuous color, with an associated colorbar](/python/colorscales/), which can be controlled by attributes either within the trace, or within the layout when using the [coloraxis attribute](/python/colorscales/).
 
 
-### The Top-Level `layout` Attribute
+## The Top-Level `layout` Attribute
 
 The second of the three top-level attributes of a figure is `layout`, whose value is referred to in text as "the layout" and must be a dict, containing attributes that control positioning and configuration of non-data-related parts of the figure such as:
 
@@ -78,15 +78,15 @@ The second of the three top-level attributes of a figure is `layout`, whose valu
     * `updatemenus`: [single buttons, toggles](/python/custom-buttons/) and [dropdown menus](/python/dropdowns/)
     * `sliders`: [slider controls](/python/sliders/)
 
-### The Top-Level `frames` Attribute
+## The Top-Level `frames` Attribute
 
 The third of the three top-level attributes of a figure is `frames`, whose value must be a list of dicts that define sequential frames in an [animated plot](/python/animations/). Each frame contains its own data attribute as well as other parameters. Animations are usually triggered and controlled via controls defined in layout.sliders and/or layout.updatemenus
 
-### The `config` Object
+## The `config` Object
 
 At [render-time](/python/renderers/), it is also possible to control certain figure behaviors which are not considered part of the figure proper i.e. the behavior of the "modebar" and how the figure relates to mouse actions like scrolling etc. The object that contains these options is called the [`config`, and has its own documentation page](/python/configuration-options/). It is exposed in Python as the `config` keyword argument of the `.show()` method on `plotly.graph_objects.Figure` objects.
 
-### Positioning With Paper, Container Coordinates, or Axis Domain Coordinates
+## Positioning With Paper, Container Coordinates, or Axis Domain Coordinates
 
 Various figure components configured within the layout of the figure support positioning attributes named `x` or `y`, whose values may be specified in "paper coordinates" (sometimes referred to as "plot fractions" or "normalized coordinates"). Examples include `layout.xaxis.domain` or `layout.legend.x` or `layout.annotation[].x`.
 
@@ -109,7 +109,7 @@ halfway along the x-axis, regardless of the domain as specified in the
 For example, setting `yref = 'y2 domain'` for a shape will refer to the length
 and position of the axis named `y2`.
 
-### 2D Cartesian Trace Types and Subplots
+## 2D Cartesian Trace Types and Subplots
 
 The most commonly-used kind of subplot is a [two-dimensional Cartesian subplot](/python/axes/). Traces compatible with these subplots support `xaxis` and `yaxis` attributes whose values must refer to corresponding objects in the layout portion of the figure. For example, if `xaxis="x"`, and `yaxis="y"` (which is the default) then this trace is drawn on the subplot at the intersection of the axes configured under `layout.xaxis` and `layout.yaxis`, but if `xaxis="x2"` and `yaxis="y3"` then the trace is drawn at the intersection of the axes configured under `layout.xaxis2` and `layout.yaxis3`. Note that attributes such as `layout.xaxis` and `layout.xaxis2` etc do not have to be explicitly defined, in which case default values will be inferred. Multiple traces of different types can be drawn on the same subplot.
 
@@ -127,7 +127,7 @@ The following trace types are compatible with 2d-cartesian subplots via the `xax
 * [`carpet`](/python/carpet-plot/): a special trace type for building [carpet plots](/python/carpet-plot/), in that other traces can use as subplots (see below)
 * [`splom`](/python/splom/): multi-dimensional scatter plots which implicitly refer to many 2-d cartesian subplots at once.
 
-### 3D, Polar, Ternary and Smith Trace Types and Subplots
+## 3D, Polar, Ternary and Smith Trace Types and Subplots
 
 Beyond 2D cartesian subplots, figures can include [three-dimensional cartesian subplots](/python/3d-charts/), [polar subplots](/python/polar-chart/), [ternary subplots](/python/ternary-plots/) and [smith subplots](/python/smith-charts/). The following trace types support attributes named `scene`, `polar`, `smith` or `ternary`, whose values must refer to corresponding objects in the layout portion of the figure i.e. `ternary="ternary2"` etc. Note that attributes such as `layout.scene` and `layout.ternary2` etc do not have to be explicitly defined, in which case default values will be inferred. Multiple traces of a compatible type can be placed on the same subplot.
 
@@ -151,7 +151,7 @@ The following trace types are compatible with smith subplots via the `smith` att
 
 * [`scattersmith`](/python/smith-charts/), which can be used to draw individual markers, curves and filled areas
 
-### Map Trace Types and Subplots
+## Map Trace Types and Subplots
 
 Figures can include two different types of map subplots: [geo subplots for outline maps](/python/map-configuration/) and [tile-based maps](/python/tile-map-layers/). The following trace types support attributes named `geo` or `map`, whose values must refer to corresponding objects in the layout i.e. `geo="geo2"` etc.  Note that attributes such as `layout.geo2` and `layout.map` etc do not have to be explicitly defined, in which case default values will be inferred. Multiple traces of a compatible type can be placed on the same subplot.
 
@@ -166,7 +166,7 @@ The following trace types are compatible with tile map subplots via the `map` at
 * [`choroplethmap`](/python/tile-county-choropleth/): colored polygons on tile maps
 * [`densitymap`](/python/density-heatmaps/): density heatmaps on tile maps
 
-### Traces Which Are Their Own Subplots
+## Traces Which Are Their Own Subplots
 
 Certain trace types cannot share subplots, and hence have no attribute to map to a corresponding subplot in the layout. Instead, these traces are their own subplot and support a `domain` attribute for position, which enables the trace to be positioned in paper coordinates (see below). With the exception of `pie` and `funnelarea`, such traces also do not support legends (see below)
 
@@ -179,7 +179,7 @@ The following trace types are their own subplots and support a domain attribute:
 * [`table`](/python/table/): [text-based tables](/python/table/)
 * [`indicator`](/python/indicator/): big numbers, [gauges](/python/gauge-charts/), and [bullet charts](/python/bullet-charts/)
 
-### Carpet Trace Types and Subplots
+## Carpet Trace Types and Subplots
 
 Certain trace types use [traces of type `carpet` as a subplot](/python/carpet-plot/). These support a `carpet` attribute whose value must match the value of the `carpet` attribute of the `carpet` trace they are to be drawn on. Multiple compatible traces can be placed on the same `carpet` trace.
 
@@ -188,7 +188,7 @@ The following trace types are compatible with `carpet` trace subplots via the `c
 * [`scattercarpet`](/python/carpet-scatter/), which can be used to draw individual markers, curves and filled areas
 * [`contourcarpet`](/python/carpet-plot/)
 
-### Trace Types, Legends and Color Bars
+## Trace Types, Legends and Color Bars
 
 Traces of most types can be optionally associated with a single legend item in the [legend](/python/legend/). Whether or not a given trace appears in the legend is controlled via the `showlegend` attribute. Traces which are their own subplots (see above) do not support this, with the exception of traces of type `pie` and `funnelarea` for which every distinct color represented in the trace gets a separate legend item. Users may show or hide traces by clicking or double-clicking on their associated legend item. Traces that support legend items also support the `legendgroup` attribute, and all traces with the same legend group are treated the same way during click/double-click interactions.
 

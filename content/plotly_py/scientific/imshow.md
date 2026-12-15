@@ -9,7 +9,7 @@ This tutorial shows how to display and explore image data. If you would like
 instead a logo or static image, use `go.layout.Image` as explained
 [here](/python/images).
 
-### Displaying RGB image data with px.imshow
+## Displaying RGB image data with px.imshow
 
 `px.imshow` displays multichannel (RGB) or single-channel ("grayscale") image data.
 
@@ -23,7 +23,7 @@ fig = px.imshow(img_rgb)
 fig.show()
 ```
 
-### Read image arrays from image files
+## Read image arrays from image files
 
 In order to create a numerical array to be passed to `px.imshow`, you can use a third-party library like [PIL](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.open), [scikit-image](https://scikit-image.org/docs/dev/user_guide/getting_started.html) or [opencv](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_gui/py_image_display/py_image_display.html). We show below how to open an image from a file with `skimage.io.imread`, and alternatively how to load a demo image from `skimage.data`.
 
@@ -43,7 +43,7 @@ fig = px.imshow(img, binary_format="jpeg", binary_compression_level=0)
 fig.show()
 ```
 
-### Display single-channel 2D data as a heatmap
+## Display single-channel 2D data as a heatmap
 
 For a 2D image, `px.imshow` uses a colorscale to map scalar data to colors. The default colorscale is the one of the active template (see [the tutorial on templates](/python/templates/)).
 
@@ -55,7 +55,7 @@ fig = px.imshow(img)
 fig.show()
 ```
 
-### Choose the colorscale to display a single-channel image
+## Choose the colorscale to display a single-channel image
 
 You can customize the [continuous color scale](/python/colorscales/) just like with any other Plotly Express function. However, `color_continuous_scale` is ignored when using `binary_string=True`, since the image is always represented as grayscale (and no colorbar is displayed).
 
@@ -77,7 +77,7 @@ fig = px.imshow(img, color_continuous_scale='gray')
 fig.show()
 ```
 
-### Hiding the colorbar and axis labels
+## Hiding the colorbar and axis labels
 
 See the [continuous color](/python/colorscales/) and [cartesian axes](/python/axes/) pages for more details.
 
@@ -92,7 +92,7 @@ fig.update_yaxes(showticklabels=False)
 fig.show()
 ```
 
-### Customizing the axes and labels on a single-channel image
+## Customizing the axes and labels on a single-channel image
 
 You can use the `x`, `y` and `labels` arguments to customize the display of a heatmap, and use `.update_xaxes()` to move the x axis tick labels to the top:
 
@@ -108,7 +108,7 @@ fig.update_xaxes(side="top")
 fig.show()
 ```
 
-### Display an xarray image with px.imshow
+## Display an xarray image with px.imshow
 
 [xarrays](http://xarray.pydata.org/en/stable/) are labeled arrays (with labeled axes and coordinates). If you pass an xarray image to `px.imshow`, its axes labels and coordinates will be used for axis titles. If you don't want this behavior, you can pass `img.values` which is a NumPy array if `img` is an xarray. Alternatively, you can override axis titles hover labels and colorbar title using the `labels` attribute, as above.
 
@@ -121,7 +121,7 @@ fig = px.imshow(airtemps.T, color_continuous_scale='RdBu_r', origin='lower')
 fig.show()
 ```
 
-### Display an xarray image with square pixels
+## Display an xarray image with square pixels
 
 For xarrays, by default `px.imshow` does not constrain pixels to be square, since axes often correspond to different physical quantities (e.g. time and space), contrary to a plain camera image where pixels are square (most of the time). If you want to impose square pixels, set the parameter `aspect` to "equal" as below.
 
@@ -134,7 +134,7 @@ fig = px.imshow(airtemps, color_continuous_scale='RdBu_r', aspect='equal')
 fig.show()
 ```
 
-### Display multichannel image data with go.Image
+## Display multichannel image data with go.Image
 
 It is also possible to use the `go.Image` trace from the low-level `graph_objects` API in order to display image data. Note that `go.Image` only accepts multichannel images. For single-channel images, use [`go.Heatmap`](/python/heatmaps).
 
@@ -148,7 +148,7 @@ fig = go.Figure(go.Image(z=img_rgb))
 fig.show()
 ```
 
-### Passing image data as a binary string to `go.Image`
+## Passing image data as a binary string to `go.Image`
 
 The `z` parameter of `go.Image` passes image data in the form of an array or a list of numerical values, but it is also possible to use the `source` parameter, which takes a b64 binary string. Thanks to png or jpg compression, using `source` is a way to reduce the quantity of data passed to the browser, and also to reduce the serialization time of the figure, resulting in increased performance.
 
@@ -171,7 +171,7 @@ fig = go.Figure(go.Image(source=base64_string))
 fig.show()
 ```
 
-### Defining the data range covered by the color range with zmin and zmax
+## Defining the data range covered by the color range with zmin and zmax
 
 The data range and color range are mapped together using the parameters `zmin` and `zmax` of `px.imshow` or `go.Image`, which correspond respectively to the data values mapped to black `[0, 0, 0]` and white `[255, 255, 255]`, or to the extreme colors of the colorscale in the case of single-channel data.
 
@@ -198,7 +198,7 @@ fig = px.imshow(img, zmin=[50, 0, 0], zmax=[200, 255, 255])
 fig.show()
 ```
 
-### Automatic contrast rescaling in `px.imshow`
+## Automatic contrast rescaling in `px.imshow`
 
 When `zmin` and `zmax` are not specified, the `contrast_rescaling` arguments determines how `zmin` and `zmax` are computed. For `contrast_rescaling='minmax'`, the extrema of the data range are used. For `contrast_rescaling='infer'`, a heuristic based on the data type is used:
 - for integer data types, `zmin` and `zmax` correspond to the extreme values of the data type, for example 0 and 255 for `uint8`, 0 and 65535 for `uint16`, etc.
@@ -213,7 +213,7 @@ fig = px.imshow(img, contrast_rescaling='infer')
 fig.show()
 ```
 
-### Ticks and margins around image data
+## Ticks and margins around image data
 
 ```python
 import plotly.express as px
@@ -225,7 +225,7 @@ fig.update_xaxes(showticklabels=False).update_yaxes(showticklabels=False)
 fig.show()
 ```
 
-### Combining image charts and other traces
+## Combining image charts and other traces
 
 ```python
 import plotly.express as px
@@ -240,7 +240,7 @@ fig.add_trace(go.Scatter(x=[230], y=[100], marker=dict(color='red', size=16)))
 fig.show()
 ```
 
-### Displaying an image and the histogram of color values
+## Displaying an image and the histogram of color values
 
 ```python
 import plotly.graph_objects as go
@@ -257,14 +257,14 @@ fig.update_layout(height=400)
 fig.show()
 ```
 
-### imshow and datashader
+## imshow and datashader
 
 Arrays of rasterized values build by datashader can be visualized using
 imshow. See the [plotly and datashader tutorial](/python/datashader/) for
 examples on how to use plotly and datashader.
 
 
-### Annotating image traces with shapes
+## Annotating image traces with shapes
 
 _introduced in plotly 4.7_
 
@@ -311,7 +311,7 @@ fig.show(config={'modeBarButtonsToAdd':['drawline',
                                        ]})
 ```
 
-### Passing image data as a binary string
+## Passing image data as a binary string
 
 _introduced in plotly.py 4.10_
 
@@ -325,7 +325,7 @@ fig = px.imshow(img, binary_string=True)
 fig.show()
 ```
 
-### Contrast rescaling im imshow with binary string
+## Contrast rescaling im imshow with binary string
 
 When the image is passed to the plotly figure as a binary string (which is the default mode for RGB images), and when the image is rescaled to adjust the contrast (for example when setting `zmin` and `zmax`), the original intensity values are not passed to the plotly figure and therefore no intensity value is displayed in the hover.
 
@@ -355,7 +355,7 @@ fig.update_traces(hovertemplate="x: %{x} <br> y: %{y} <br> z: %{z} <br> color: %
 fig.show()
 ```
 
-### Changing the level of compression of the binary string in `px.imshow`
+## Changing the level of compression of the binary string in `px.imshow`
 
 The `binary_compression_level` parameter controls the level of compression to be used by the backend creating the png string. Two different backends can be used, `pypng` (which is a dependency of `plotly` and is therefore always available), and `pil` for Pillow, which is often more performant. The compression level has to be between 0 (no compression) and 9 (highest compression), although increasing the compression above 4 and 5 usually only offers diminishing returns (no significant compression gain, at the cost of a longer execution time).
 
@@ -369,7 +369,7 @@ for compression_level in range(0, 9):
 fig.show()
 ```
 
-### Exploring 3-D and 4-D images with `facet_col` and `facet_row`
+## Exploring 3-D and 4-D images with `facet_col` and `facet_row`
 
 *`facet_col` introduced in plotly 4.14, `facet_row` introduced in plotly 6.7.0*
 
@@ -417,7 +417,7 @@ fig = px.imshow(data, facet_row=0, facet_col=1, binary_string=True,
 fig.show()
 ```
 
-### Exploring 3-D images and timeseries with `animation_frame`
+## Exploring 3-D images and timeseries with `animation_frame`
 
 *Introduced in plotly 4.14*
 
@@ -432,7 +432,7 @@ fig = px.imshow(img, animation_frame=0, binary_string=True, labels=dict(animatio
 fig.show()
 ```
 
-### Animations of xarray datasets
+## Animations of xarray datasets
 
 *Introduced in plotly 4.14*
 
@@ -447,7 +447,7 @@ fig = px.imshow(ds, animation_frame='time', zmin=220, zmax=300, color_continuous
 fig.show()
 ```
 
-### Combining animations and facets
+## Combining animations and facets
 
 It is possible to view 4-dimensional datasets (for example, 3-D images evolving with time) using a combination of `animation_frame` and `facet_col`.
 
@@ -471,6 +471,6 @@ fig = px.imshow(data, animation_frame=0, facet_row=1, facet_col=2, binary_string
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(imshow)`](https://plotly.com/python-api-reference/generated/plotly.express.imshow) or https://plotly.com/python/reference/image/ for more information and chart attribute options!

@@ -6,11 +6,11 @@ thumbnail: thumbnail/funnel.jpg
 redirect_from: python/funnel-chart/
 ---
 
-### Introduction
+## Introduction
 
 Funnel charts are often used to represent data in different stages of a business process. It’s an important mechanism in Business Intelligence to identify potential problem areas of a process. For example, it’s used to observe the revenue or loss in a sales process for each stage, and displays values that are decreasing progressively. Each stage is illustrated as a percentage of the total of all values.
 
-### Basic Funnel Plot with plotly.express
+## Basic Funnel Plot with plotly.express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -25,7 +25,7 @@ fig = px.funnel(data, x='number', y='stage')
 fig.show()
 ```
 
-### Stacked Funnel Plot with plotly.express
+## Stacked Funnel Plot with plotly.express
 
 ```python
 import plotly.express as px
@@ -40,7 +40,7 @@ fig = px.funnel(df, x='number', y='stage', color='office')
 fig.show()
 ```
 
-### Basic Funnel Chart with graph_objects trace go.Funnel
+## Basic Funnel Chart with graph_objects trace go.Funnel
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Funnel` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -54,7 +54,7 @@ fig = go.Figure(go.Funnel(
 fig.show()
 ```
 
-### Setting Marker Size and Color
+## Setting Marker Size and Color
 
 This example uses [textposition](https://plotly.com/python/reference/scatter/#scatter-textposition) and [textinfo](https://plotly.com/python/reference/funnel/#funnel-textinfo) to determine information appears on the graph, and shows how to customize the bars.
 
@@ -74,7 +74,7 @@ fig = go.Figure(go.Funnel(
 fig.show()
 ```
 
-### Stacked Funnel Plot with go.Funnel
+## Stacked Funnel Plot with go.Funnel
 
 ```python
 from plotly import graph_objects as go
@@ -106,7 +106,7 @@ fig.add_trace(go.Funnel(
 fig.show()
 ```
 
-### Basic Area Funnel Plot with plotly.express
+## Basic Area Funnel Plot with plotly.express
 
 With `px.funnel_area`, each row of the DataFrame is represented as a stage of
 the funnel.
@@ -118,7 +118,7 @@ fig = px.funnel_area(names=["The 1st","The 2nd", "The 3rd", "The 4th", "The 5th"
 fig.show()
 ```
 
-### Basic Area Funnel Plot with go.Funnelarea
+## Basic Area Funnel Plot with go.Funnelarea
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Funnelarea` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -132,7 +132,7 @@ fig = go.Figure(go.Funnelarea(
 fig.show()
 ```
 
-#### Set Marker Size and Color in Area Funnel Plots
+### Set Marker Size and Color in Area Funnel Plots
 
 ```python
 from plotly import graph_objects as go
@@ -145,7 +145,7 @@ fig = go.Figure(go.Funnelarea(
 fig.show()
 ```
 
-#### Multiple Area Funnels
+### Multiple Area Funnels
 
 ```python
 from plotly import graph_objects as go
@@ -182,7 +182,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Pattern Fills
+## Pattern Fills
 
 *New in 5.15*
 
@@ -204,6 +204,6 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(funnel)`](https://plotly.com/python-api-reference/generated/plotly.express.funnel) or https://plotly.com/python/reference/funnel/ and https://plotly.com/python/reference/funnelarea/ for more information and chart attribute options!

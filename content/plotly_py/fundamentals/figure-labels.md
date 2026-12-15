@@ -6,7 +6,7 @@ thumbnail: thumbnail/figure-labels.png
 redirect_from: python/font/
 ---
 
-### Automatic Labelling with Plotly Express
+## Automatic Labelling with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -37,7 +37,7 @@ fig = px.scatter(df, x="sepal_length", y="sepal_width", color="species",
 fig.show()
 ```
 
-### Global and Local Font Specification
+## Global and Local Font Specification
 
 You can set the figure-wide font with the `layout.font` attribute, which will apply to all titles and tick labels, but this can be overridden for specific plot items like individual axes and legend titles etc. In the following figure, we set the figure-wide font to Courier New in blue, and then override this for certain parts of the figure.
 
@@ -58,7 +58,7 @@ fig.update_xaxes(title_font_family="Arial")
 fig.show()
 ```
 
-### Set Automargin on the Plot Title
+## Set Automargin on the Plot Title
 
 *New in 5.14*
 
@@ -78,7 +78,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Fonts and Labels in Dash
+## Fonts and Labels in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash dash-daq`, click "Download" to get the code and run `python app.py`.
 
@@ -94,7 +94,7 @@ IFrame(snippet_url + 'figure-labels', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Manual Labelling with Graph Objects
+## Manual Labelling with Graph Objects
 
 When using [graph objects](/python/graph-objects/) rather than [Plotly Express](/python/plotly-express/), you will need to explicitly label traces and axes:
 
@@ -145,7 +145,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Configuring Font Variant, Style, and  Weight
+## Configuring Font Variant, Style, and  Weight
 
 *New in 5.22*
 
@@ -215,7 +215,7 @@ fig.show()
 
 The configuration of the legend is discussed in detail in the [Legends](/python/legend/) page.
 
-### Align Plot Title
+## Align Plot Title
 The following example shows how to align the plot title in [layout.title](https://plotly.com/python/reference/layout/#layout-title). `x` sets the x position with respect to `xref` from "0" (left) to "1" (right), and `y` sets the y position with respect to `yref` from "0" (bottom) to "1" (top). Moreover, you can define `xanchor` to `left`,`right`, or `center` for setting the title's horizontal alignment with respect to its x position, and/or `yanchor` to `top`, `bottom`, or `middle` for setting the title's vertical alignment with respect to its y position.
 
 ```python
@@ -236,7 +236,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Adding a Plot Subtitle
+## Adding a Plot Subtitle
 
 *New in 5.23*
 
@@ -274,5 +274,5 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/layout/ for more information!

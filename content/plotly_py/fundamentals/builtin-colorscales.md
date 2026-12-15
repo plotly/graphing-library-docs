@@ -5,7 +5,7 @@ permalink: python/builtin-colorscales/
 thumbnail: thumbnail/heatmap_colorscale.jpg
 ---
 
-### Using Built-In Continuous Color Scales
+## Using Built-In Continuous Color Scales
 
 Many Plotly Express functions accept a `color_continuous_scale` argument and many trace
 types have a `colorscale` attribute in their schema. Plotly comes with a large number of
@@ -18,11 +18,11 @@ The `plotly.colours` module is also available under `plotly.express.colors` so y
 
 When using continuous color scales, you will often want to [configure various aspects of its range and colorbar](/python/colorscales/).
 
-### Discrete Color Sequences
+## Discrete Color Sequences
 
 Plotly also comes with some built-in [discrete color sequences](/python/discrete-color/) which are _not intended_ to be used with the `color_continuous_scale` argument as they are not designed for interpolation to occur between adjacent colors.
 
-### Named Built-In Continuous Color Scales
+## Named Built-In Continuous Color Scales
 
 You can use any of the following names as string values to set `continuous_color_scale` or `colorscale` arguments.
 These strings are case-insensitive and you can append `_r` to them to reverse the order of the scale.
@@ -43,7 +43,7 @@ import plotly.express as px
 print(px.colors.sequential.Plasma)
 ```
 
-### Continuous Color Scales in Dash
+## Continuous Color Scales in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -60,7 +60,7 @@ IFrame(snippet_url + 'builtin-colorscales', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Built-In Sequential Color scales
+## Built-In Sequential Color scales
 
 A collection of predefined sequential colorscales is provided in the `plotly.colors.sequential` module. Sequential color scales are appropriate for most continuous data, but in some cases it can be helpful to use a diverging or cyclical color scale (see below).
 
@@ -76,7 +76,7 @@ fig.show()
 Note: `RdBu` was included in the `sequential` module by mistake, even though it is a diverging color scale.
 It is intentionally left in for backwards-compatibility reasons.
 
-### Built-In Diverging Color scales
+## Built-In Diverging Color scales
 
 A collection of predefined diverging color scales is provided in the `plotly.colors.diverging` module.
 Diverging color scales are appropriate for continuous data that has a natural midpoint
@@ -92,7 +92,7 @@ fig = px.colors.diverging.swatches_continuous()
 fig.show()
 ```
 
-### Built-In Cyclical Color scales
+## Built-In Cyclical Color scales
 
 A collection of predefined cyclical color scales is provided in the `plotly.colors.cyclical` module.
 Cyclical color scales are appropriate for continuous data that has a natural cyclical

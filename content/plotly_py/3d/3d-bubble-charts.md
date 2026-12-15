@@ -5,7 +5,7 @@ permalink: python/3d-bubble-charts/
 thumbnail: thumbnail/3dbubble.jpg
 ---
 
-### 3d Bubble chart with Plotly Express
+## 3d Bubble chart with Plotly Express
 
 ```python
 import plotly.express as px
@@ -17,7 +17,7 @@ fig.update_layout(scene_zaxis_type="log")
 fig.show()
 ```
 
-#### Simple Bubble Chart
+### Simple Bubble Chart
 
 ```python
 import plotly.graph_objects as go
@@ -53,7 +53,7 @@ fig.update_layout(height=800, width=800,
 fig.show()
 ```
 
-#### Bubble Chart Sized by a Variable
+### Bubble Chart Sized by a Variable
 
 Plot planets' distance from sun, density, and gravity with bubble size based on planet size
 
@@ -120,7 +120,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Edit the Colorbar
+### Edit the Colorbar
 
 Plot planets' distance from sun, density, and gravity with bubble size based on planet size
 
@@ -187,6 +187,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/scatter3d/ and https://plotly.com/python/reference/scatter/#scatter-marker-sizeref <br>for more information and chart attribute options!

@@ -14,7 +14,7 @@ Install the Python library `networkx` with `pip install networkx`.
 
 
 
-### Create Random Graph
+## Create Random Graph
 
 ```python setup
 import plotly.graph_objects as go
@@ -24,7 +24,7 @@ import networkx as nx
 G = nx.random_geometric_graph(200, 0.125)
 ```
 
-#### Create Edges
+### Create Edges
 Add edges as disconnected lines in a single trace and nodes as a scatter trace:
 
 ```python setup
@@ -78,7 +78,7 @@ node_trace = go.Scatter(
         line_width=2))
 ```
 
-#### Color Node Points
+### Color Node Points
 Color node points by the number of connections.
 
 Another option would be to size points by the number of connections
@@ -95,7 +95,7 @@ node_trace.marker.color = node_adjacencies
 node_trace.text = node_text
 ```
 
-#### Create Network Graph
+### Create Network Graph
 
 ```python
 import plotly.graph_objects as go
@@ -123,7 +123,7 @@ fig.show()
 ```
 
 
-### Network Graphs in Dash
+## Network Graphs in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash dash-cytoscape`, click "Download" to get the code and run `python app.py`.
 
@@ -140,5 +140,5 @@ IFrame(snippet_url + 'network-graphs', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/scatter/ for more information and chart attribute options!

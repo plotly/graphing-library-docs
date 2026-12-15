@@ -5,18 +5,18 @@ permalink: python/discrete-color/
 thumbnail: thumbnail/heatmap_colorscale.jpg
 ---
 
-### Discrete vs Continuous Color
+## Discrete vs Continuous Color
 
 In the same way as the X or Y position of a mark in cartesian coordinates can be used to represent continuous values (i.e. amounts or moments in time) or categories (i.e. labels), color can be used to represent continuous or discrete data. This page is about using color to represent **categorical** data using discrete colors, but Plotly can also [represent continuous values with color](/python/colorscales/).
 
-### Discrete Color Concepts
+## Discrete Color Concepts
 
 This document explains the following discrete-color-related concepts:
 
 - **color sequences** are lists of colors to be mapped onto discrete data values. No interpolation occurs when using color sequences, unlike with [continuous color scales](/python/colorscales/), and each color is used as-is. Color sequence defaults depend on the `layout.colorway` attribute of the active [template](/python/templates/), and can be explicitly specified using the `color_discrete_sequence` argument for many [Plotly Express](/python/plotly-express/) functions.
 - **legends** are visible representations of the mapping between colors and data values. Legend markers also change shape when used with various kinds of traces, such as symbols or lines for scatter-like traces. [Legends are configurable](/python/legend/) under the `layout.legend` attribute. Legends are the discrete equivalent of [continuous color bars](/python/colorscales/)
 
-### Discrete Color with Plotly Express
+## Discrete Color with Plotly Express
 
 Most Plotly Express functions accept a `color` argument which automatically assigns data values to discrete colors **if the data is non-numeric**. If the data is numeric, the color will automatically be considered [continuous](/python/colorscales/). This means that numeric strings must be parsed to be used for continuous color, and conversely, numbers used as category codes must be converted to strings.
 
@@ -68,7 +68,7 @@ fig = px.scatter(df, x="total_bill", y="tip", color="size",
 fig.show()
 ```
 
-### Discrete Colors in Dash
+## Discrete Colors in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -84,7 +84,7 @@ IFrame(snippet_url + 'discrete-color', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Color Sequences in Plotly Express
+## Color Sequences in Plotly Express
 
 By default, Plotly Express will use the color sequence from the active [template](/python/templates/)'s `layout.colorway` attribute, and the default active template is `plotly` which uses the `plotly` color sequence. You can choose any of the following built-in qualitative color sequences from the `px.colors.qualitative` module, however, or define your own.
 
@@ -116,7 +116,7 @@ fig = px.line(df, y="lifeExp", x="year", color="continent", line_group="country"
 fig.show()
 ```
 
-### Explicitly Constructing a Color Sequence
+## Explicitly Constructing a Color Sequence
 
 The Plotly Express `color_discrete_sequence` argument accepts explicitly-constructed color sequences as well, as lists of CSS colors:
 
@@ -144,7 +144,7 @@ fig = px.scatter(df, x="total_bill", y="tip", color="day",
 fig.show()
 ```
 
-### Directly Mapping Colors to Data Values
+## Directly Mapping Colors to Data Values
 
 The example above assigned colors to data values on a first-come-first-served basis, but you can directly map colors to data values if this is important to your application with `color_discrete_map`. Note that this does not change the order in which values appear in the figure or legend, as can be controlled below:
 
@@ -172,7 +172,7 @@ fig = px.bar(x=["a","b","c"], y=[1,3,2], color=["red", "goldenrod", "#00D"], col
 fig.show()
 ```
 
-### Controlling Discrete Color Order
+## Controlling Discrete Color Order
 
 Plotly Express lets you specify an ordering over categorical variables with `category_orders`, which will apply to colors and legends as well as symbols, [axes](/python/axes/) and [facets](/python/facet-plots/). This can be used with either `color_discrete_sequence` or `color_discrete_map`.
 
@@ -205,7 +205,7 @@ fig = px.bar(df, y="continent", x="pop", color="continent", orientation="h", hov
 fig.show()
 ```
 
-### Using Sequential Scales as Discrete Sequences
+## Using Sequential Scales as Discrete Sequences
 
 In most cases, discrete/qualitative/categorical data values have no meaningful natural ordering, such as in the continents example used above. In some cases, however, there is a meaningful order, and in this case it can be helpful and appealing to use part of a continuous scale as a discrete sequence, as in the following [wind rose chart](/python/wind-rose-charts/):
 

@@ -5,12 +5,12 @@ permalink: python/graphing-multiple-chart-types/
 thumbnail: thumbnail/multiple-chart-type.jpg
 ---
 
-### Chart Types versus Trace Types
+## Chart Types versus Trace Types
 
 Plotly's [figure data structure](/python/figure-structure/) supports defining [subplots](/python/subplots/) of [various types](/python/mixed-subplots/) (e.g. [cartesian](/python/axes/), [polar](/python/polar-chart/), [3-dimensional](/python/3d-charts/), [maps](/python/maps/) etc) with attached traces of [various compatible types](/python/figure-structure/) (e.g. scatter, bar, choropleth, surface etc). This means that **Plotly figures are not constrained to representing a fixed set of "chart types"** such as scatter plots only or bar charts only or line charts only: any subplot can contain multiple traces of different types.
 
 
-### Multiple Trace Types with Plotly Express
+## Multiple Trace Types with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -28,7 +28,7 @@ fig.add_bar(x=fruits, y=[2,1,3], name="Last year")
 fig.show()
 ```
 
-#### Grouped Bar and Scatter Chart
+### Grouped Bar and Scatter Chart
 
 *New in 5.12*
 
@@ -116,7 +116,7 @@ fig.add_trace(
 fig.show()
 ```
 
-#### Line Chart and a Bar Chart
+### Line Chart and a Bar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -138,7 +138,7 @@ fig.add_trace(
 fig.show()
 ```
 
-#### A Contour and Scatter Plot of the Method of Steepest Descent
+### A Contour and Scatter Plot of the Method of Steepest Descent
 
 ```python
 import plotly.graph_objects as go
@@ -180,7 +180,7 @@ fig.add_trace(
 fig.show()
 ```
 
-#### Trace Zorder
+### Trace Zorder
 
 *New in 5.21*
 
@@ -215,5 +215,5 @@ fig = go.Figure(data=[area_trace, bar_trace])
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/ for more information and attribute options!

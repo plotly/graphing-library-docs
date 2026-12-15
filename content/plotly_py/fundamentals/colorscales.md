@@ -6,11 +6,11 @@ thumbnail: thumbnail/heatmap_colorscale.jpg
 redirect_from: python/logarithmic-color-scale/
 ---
 
-### Continuous vs Discrete Color
+## Continuous vs Discrete Color
 
 In the same way as the X or Y position of a mark in cartesian coordinates can be used to represent continuous values (i.e. amounts or moments in time) or categories (i.e. labels), color can be used to represent continuous or categorical data. This page is about using color to represent **continuous** data, but Plotly can also [represent categorical values with color](/python/discrete-color/).
 
-### Continuous Color Concepts
+## Continuous Color Concepts
 
 This document explains the following four continuous-color-related concepts:
 
@@ -19,7 +19,7 @@ This document explains the following four continuous-color-related concepts:
 - **color bars** are legend-like visible representations of the color range and color scale with optional tick labels and tick marks. Color bars can be configured with attributes inside `layout.coloraxis.colorbar` or in places like `marker.colorbar` in `go.Scatter` traces or `colorbar` in `go.Heatmap` traces.
 - **color axes** connect color scales, color ranges and color bars to a trace's data. By default, any colorable attribute in a trace is attached to its own local color axis, but color axes may also be shared across attributes and traces by setting e.g. `marker.coloraxis` in `go.Scatter` traces or `coloraxis` in `go.Heatmap` traces. Local color axis attributes are configured within traces e.g. `marker.showscale` whereas shared color axis attributes are configured within the Layout e.g. `layout.coloraxis.showscale`.
 
-### Continuous Color with Plotly Express
+## Continuous Color with Plotly Express
 
 Most [Plotly Express](/python/plotly-express/) functions accept a `color` argument which automatically assigns data values to continuous color **if the data is numeric**. If the data contains strings, the color will automatically be considered [discrete (also known as categorical or qualitative)](/python/discrete-color/). This means that numeric strings must be parsed to be used for continuous color, and conversely, numbers used as category codes must be converted to strings.
 
@@ -59,7 +59,7 @@ fig = px.scatter(df, x="total_bill", y="tip", color="size",
 fig.show()
 ```
 
-### Colorscales in Dash
+## Colorscales in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -76,7 +76,7 @@ IFrame(snippet_url + 'colorscales', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Color Scales in Plotly Express
+## Color Scales in Plotly Express
 
 By default, [Plotly Express](/python/plotly-express/) will use the color scale from the active [template](/python/templates/)'s `layout.colorscales.sequential` attribute, and the default active template is `plotly` which uses the `Plasma` color scale. You can choose any of the [built-in color scales](/python/builtin-colorscales/), however, or define your own.
 
@@ -102,7 +102,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length",
 fig.show()
 ```
 
-### Reversing a built-in color scale
+## Reversing a built-in color scale
 
 You can reverse a [built-in color scale](/python/builtin-colorscales/) by appending `_r` to its name, for color scales given either as a string or a `plotly` object.
 
@@ -124,7 +124,7 @@ fig = px.imshow(data, color_continuous_scale=px.colors.sequential.Cividis_r)
 fig.show()
 ```
 
-### Explicitly Constructing a Color scale
+## Explicitly Constructing a Color scale
 
 The Plotly Express `color_continuous_scale` argument accepts explicitly-constructed color scales as well.
 
@@ -150,7 +150,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length", color="sepal_length",
 fig.show()
 ```
 
-### Constructing a Discrete or Discontinuous Color Scale
+## Constructing a Discrete or Discontinuous Color Scale
 
 You can create a discrete color scale, with discontinuous color, by setting the same reference point twice in a row. This is useful for example with chart types that don't support discrete colors, like [Parallel Coordinates plots](/python/parallel-coordinates-plot/). See below for how to customize tick text.
 
@@ -164,7 +164,7 @@ fig = px.parallel_coordinates(df, color="species_id",
 fig.show()
 ```
 
-### Explicitly setting a Color Range
+## Explicitly setting a Color Range
 
 When using the range of the input data as the color range is inappropriate, for example when producing many figures which must have comparable color ranges, or to clip the color range to account for outliers, the Plotly Express `range_color` argument can be used. Here we clip the top of the color range above the lower range of the data and extend it below the lower range of the data:
 
@@ -176,7 +176,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length", color="sepal_length", ra
 fig.show()
 ```
 
-### Setting the Midpoint of a Color Range for a Diverging Color scale
+## Setting the Midpoint of a Color Range for a Diverging Color scale
 
 Diverging color scales have a well-defined midpoint color, and are best-used when that midpoint is mapped to a meaningful data value. The `color_continuous_midpoint` argument to most Plotly Express functions is used for this. It cannot be used with `range_color` because setting it forces the color range to be centered on the midpoint while including the entire dataset. This means that for asymmetric data distributions, not all colors in the color scale will appear in the figure.
 
@@ -195,7 +195,7 @@ fig = px.choropleth(df, locations="iso_alpha", color="lifeExp",
 fig.show()
 ```
 
-### Hiding or Customizing the Plotly Express Color Bar
+## Hiding or Customizing the Plotly Express Color Bar
 
 Plotly Express binds all traces to [`layout.coloraxis`](/python/reference/layout/coloraxis/), rather than using trace-specific color axes. This means that the color bar can configured there, for example it can be hidden:
 
@@ -228,7 +228,7 @@ fig.update_layout(coloraxis_colorbar=dict(
 fig.show()
 ```
 
-### Customizing Tick Text on Discrete Color Bars
+## Customizing Tick Text on Discrete Color Bars
 
 This is the same example as the Parallel Coordinates plot above, with customized tick text for species:
 
@@ -250,7 +250,7 @@ fig.update_layout(coloraxis_colorbar=dict(
 fig.show()
 ```
 
-### Customizing Tick Text on Logarithmic Color Bars
+## Customizing Tick Text on Logarithmic Color Bars
 
 You can customize text on a logarithmic color bar to make it more readable:
 
@@ -269,7 +269,7 @@ fig.update_layout(coloraxis_colorbar=dict(
 fig.show()
 ```
 
-### Using Label Aliases on Colorbars
+## Using Label Aliases on Colorbars
 
 *New in 5.14*
 
@@ -306,7 +306,7 @@ fig.add_trace(go.Heatmap(
 fig.show()
 ```
 
-### Custom Discretized Heatmap Color scale with Graph Objects
+## Custom Discretized Heatmap Color scale with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -360,7 +360,7 @@ fig.add_trace(go.Heatmap(
 fig.show()
 ```
 
-### Color scale for Scatter Plots with Graph Objects
+## Color scale for Scatter Plots with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -388,7 +388,7 @@ fig.add_trace(go.Scatter(
 fig.show()
 ```
 
-### Color scale for Contour Plot with Graph Objects
+## Color scale for Contour Plot with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -407,7 +407,7 @@ fig.add_trace(go.Contour(
 fig.show()
 ```
 
-### Custom Heatmap Color scale with Graph Objects
+## Custom Heatmap Color scale with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -440,7 +440,7 @@ fig.add_trace(go.Heatmap(
 fig.show()
 ```
 
-### Setting the Midpoint of a Diverging Color scale with Graph Objects
+## Setting the Midpoint of a Diverging Color scale with Graph Objects
 
 The following example uses the [marker.cmid](https://plotly.com/python/reference/scatter/#scatter-marker-cmid) attribute to set the mid-point of the color domain by scaling 'cmin' and/or 'cmax' to be equidistant to this point. It only has impact when [marker.color](https://plotly.com/python/reference/scattercarpet/#scattercarpet-marker-line-color) sets to a numerical array, and 'marker.cauto' is `True`.
 
@@ -473,7 +473,7 @@ fig = go.Figure(go.Heatmap(
 fig.show()
 ```
 
-### Custom Contour Plot Color scale with Graph Objects
+## Custom Contour Plot Color scale with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -497,7 +497,7 @@ fig.add_trace(go.Contour(
 fig.show()
 ```
 
-### Custom Color bar Title, Labels, and Ticks with Graph Objects
+## Custom Color bar Title, Labels, and Ticks with Graph Objects
 
 Like axes, you can customize the color bar ticks, labels, and values with `ticks`, `ticktext`, and `tickvals`.
 
@@ -532,7 +532,7 @@ fig.add_trace(go.Heatmap(
 fig.show()
 ```
 
-### Color Bar Displayed Horizontally
+## Color Bar Displayed Horizontally
 
 By default, color bars are displayed vertically. You can change a color bar to be displayed horizontally by setting the `colorbar` `orientation` attribute to `h`.
 
@@ -557,7 +557,7 @@ fig.add_trace(go.Heatmap(
 fig.show()
 ```
 
-### Sharing a Color Axis with Graph Objects
+## Sharing a Color Axis with Graph Objects
 
 To share colorscale information in multiple subplots, you can use [coloraxis](https://plotly.com/javascript/reference/scatter/#scatter-marker-line-coloraxis).
 
@@ -577,7 +577,7 @@ fig.update_layout(coloraxis = {'colorscale':'viridis'})
 fig.show()
 ```
 
-### Logarithmic Color scale with Graph Objects
+## Logarithmic Color scale with Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -607,7 +607,7 @@ fig = go.Figure(go.Heatmap(
 fig.show()
 ```
 
-### Positioning Colorbars
+## Positioning Colorbars
 
 Colorbars can be positioned by specifying x and y coordinates. By default, the x and y values are "paper" coordinates, which refer to the plot area. You can also use coordinates based on the "container" by setting `xref="container"` or `yref="container"`. The following example uses a container reference for the x position.
 
@@ -637,6 +637,6 @@ fig = go.Figure(go.Heatmap(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/ for more information and chart attribute options!

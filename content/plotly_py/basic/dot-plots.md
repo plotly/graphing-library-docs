@@ -5,7 +5,7 @@ permalink: python/dot-plots/
 thumbnail: thumbnail/dot-plot.jpg
 ---
 
-#### Basic Dot Plot
+## Basic Dot Plot
 
 Dot plots (also known as [Cleveland dot plots](<https://en.wikipedia.org/wiki/Dot_plot_(statistics)>)) are [scatter plots](https://plotly.com/python/line-and-scatter/) with one categorical axis and one continuous axis. They can be used to show changes between two (or more) points in time or between two (or more) conditions. Compared to a [bar chart](/python/bar-charts/), dot plots can be less cluttered and allow for an easier comparison between conditions.
 
@@ -89,7 +89,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Styled Categorical Dot Plot
+## Styled Categorical Dot Plot
 
 ```python
 import plotly.graph_objects as go
@@ -149,6 +149,6 @@ fig.update_layout(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/scatter/ for more information and chart attribute options!

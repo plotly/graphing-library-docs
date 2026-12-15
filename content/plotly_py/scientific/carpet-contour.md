@@ -5,7 +5,7 @@ permalink: python/carpet-contour/
 thumbnail: thumbnail/contourcarpet.jpg
 ---
 
-### Basic Carpet Plot
+## Basic Carpet Plot
 
 Set the `x` and `y` coordinates, using `x` and `y` attributes. If `x` coordinate values are omitted a cheater plot will be created. To save parameter values use `a` and `b` attributes. To make changes to the axes, use `aaxis` or `baxis` attributes. For a more detailed list of axes attributes refer to [python reference](https://plotly.com/python/reference/carpet/#carpet-aaxis).
 
@@ -34,7 +34,7 @@ fig = go.Figure(go.Carpet(
 fig.show()
 ```
 
-### Add Contours
+## Add Contours
 
 ```python
 import plotly.graph_objects as go
@@ -83,7 +83,7 @@ fig.add_trace(go.Carpet(
 fig.show()
 ```
 
-### Add Multiple Traces
+## Add Multiple Traces
 
 ```python
 import plotly.graph_objects as go
@@ -255,6 +255,6 @@ fig.update_layout(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/contourcarpet/ for more information and chart attribute options!

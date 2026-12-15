@@ -6,7 +6,7 @@ thumbnail: thumbnail/legends.gif
 redirect_from: python/horizontal-legend/
 ---
 
-### Trace Types, Legends and Color Bars
+## Trace Types, Legends and Color Bars
 
 [Traces](/python/figure-structure) of most types and shapes can be optionally associated with a single legend item in the [legend](/python/legend/). Whether or not a given trace or shape appears in the legend is controlled via the `showlegend` attribute. Traces which are their own subplots (see above) do not support this, with the exception of traces of type `pie` and `funnelarea` for which every distinct color represented in the trace gets a separate legend item. Users may show or hide traces by clicking or double-clicking on their associated legend item. Traces that support legend items and shapes also support the `legendgroup` attribute, and all traces and shapes with the same legend group are treated the same way during click/double-click interactions.
 
@@ -15,7 +15,7 @@ The fact that legend items are linked to traces means that when using [discrete 
 Traces which support [continuous color](/python/colorscales/) can also be associated with color axes in the layout via the `coloraxis` attribute. Multiple traces can be linked to the same color axis. Color axes have a legend-like component called color bars. Alternatively, color axes can be configured within the trace itself.
 
 
-### Legends with Plotly Express
+## Legends with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -30,7 +30,7 @@ fig = px.scatter(df, x="total_bill", y="tip", color="sex", symbol="smoker", face
 fig.show()
 ```
 
-### Legend Order
+## Legend Order
 
 By default, Plotly Express lays out legend items in the order in which values appear in the underlying data. Every Plotly Express function also includes a `category_orders` keyword argument which can be used to control [the order in which categorical axes are drawn](/python/categorical-axes/), but beyond that can also control the order in which legend items appear, and [the order in which facets are laid out](/python/facet-plots/).
 
@@ -126,7 +126,7 @@ fig.add_shape(
 fig.show()
 ```
 
-##### Per-Slice `legendrank` for Pie Traces
+### Per-Slice `legendrank` for Pie Traces
 
 *New in 6.8*
 
@@ -145,7 +145,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Showing and Hiding the Legend
+### Showing and Hiding the Legend
 
 By default the legend is displayed on Plotly charts with multiple traces, and this can be explicitly set with the `layout.showlegend` attribute.
 
@@ -160,7 +160,7 @@ fig.show()
 ```
 
 
-### Legend Positioning
+## Legend Positioning
 
 Legends have an anchor point, which can be set to a point within the legend using `layout.legend.xanchor` and `layout.legend.yanchor`. The coordinate of the anchor can be positioned with `layout.legend.x` and `layout.legend.y` in [paper coordinates](/python/figure-structure/). Note that the plot margins will grow so as to accommodate the legend. The legend may also be placed within the plotting area.
 
@@ -181,7 +181,7 @@ fig.update_layout(legend=dict(
 fig.show()
 ```
 
-#### Legends in Dash
+### Legends in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -198,7 +198,7 @@ IFrame(snippet_url + 'legend', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Horizontal Legends
+### Horizontal Legends
 
 The `layout.legend.orientation` attribute can be set to `"h"` for a horizontal legend. Here we also position it above the plotting area.
 
@@ -220,7 +220,7 @@ fig.update_layout(legend=dict(
 fig.show()
 ```
 
-#### Horizontal Legend Entry Width
+### Horizontal Legend Entry Width
 
 *New in 5.11*
 
@@ -245,7 +245,7 @@ fig.update_layout(legend=dict(
 fig.show()
 ```
 
-#### Legend Max Height
+### Legend Max Height
 
 *New in 6.3*
 
@@ -285,7 +285,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Styling Legends
+### Styling Legends
 
 Legends support many styling options.
 
@@ -317,12 +317,12 @@ fig.update_layout(
 fig.show()
 ```
 
-### Legends with Graph Objects
+## Legends with Graph Objects
 
 When creating figures using [graph objects](/python/graph-objects/) without using [Plotly Express](/python/plotly-express/), legends must be manually configured using some of the options below.
 
 
-#### Legend Item Names
+### Legend Item Names
 
 For traces, legend items appear per trace, and the legend item name is taken from the trace's `name` attribute.
 
@@ -378,7 +378,7 @@ fig.add_shape(
 fig.show()
 ```
 
-#### Legend titles
+### Legend titles
 
 ```python
 import plotly.graph_objects as go
@@ -401,7 +401,7 @@ fig.update_layout(legend_title_text='Trend')
 fig.show()
 ```
 
-### Hiding Legend Items
+## Hiding Legend Items
 
 ```python
 import plotly.graph_objects as go
@@ -425,7 +425,7 @@ fig.update_layout(showlegend=True)
 fig.show()
 ```
 
-#### Hiding the Trace Initially
+### Hiding the Trace Initially
 
 Traces and shapes have a `visible` attribute. If set to `legendonly`, the trace or shape is hidden from the graph implicitly. Click on the name in the legend to display the hidden trace or shape.
 
@@ -448,7 +448,7 @@ fig.add_trace(go.Scatter(
 fig.show()
 ```
 
-#### Size of Legend Items
+### Size of Legend Items
 
 In this example [itemsizing](https://plotly.com/python/reference/layout/#layout-legend-itemsizing) attribute determines the legend items symbols remain constant, regardless of how tiny/huge the bubbles would be in the graph.
 
@@ -476,7 +476,7 @@ fig.update_layout(legend= {'itemsizing': 'constant'})
 fig.show()
 ```
 
-#### Grouped Legend Items
+### Grouped Legend Items
 
 Grouping legend items together by setting the `legendgroup` attribute of traces causes their legend entries to be next to each other, and clicking on any legend entry in the group will show or hide the whole group. The `legendgrouptitle` attribute can be used to give titles to groups.
 
@@ -577,7 +577,7 @@ fig.update_layout(title=dict(text="Try Clicking on the Legend Items!"))
 fig.show()
 ```
 
-#### Indent Legend Entries
+### Indent Legend Entries
 
 *New in 5.20*
 
@@ -613,7 +613,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Group click toggle behavior
+### Group click toggle behavior
 
 *New in v5.3*
 
@@ -668,7 +668,7 @@ fig.update_layout(legend=dict(groupclick="toggleitem"))
 fig.show()
 ```
 
-#### Group double-click toggle behavior
+### Group double-click toggle behavior
 
 *New in 7.1*
 
@@ -703,7 +703,7 @@ fig.show()
 
 `groupdoubleclick` takes the value of `groupclick` when you do not set it. To make a double-click toggle a group rather than isolate it, set `itemdoubleclick` to `"toggle"` as well.
 
-### Legend items for continuous fields (2D and 3D)
+## Legend items for continuous fields (2D and 3D)
 
 Traces corresponding to 2D fields (e.g. `go.Heatmap`, `go.Histogram2d`) or 3D fields (e.g. `go.Isosurface`, `go.Volume`, `go.Cone`) can also appear in the legend. They come with legend icons corresponding to each trace type, which are colored using the same colorscale as the trace.
 
@@ -747,7 +747,7 @@ fig.update_layout(width=600, title_text='Exploration of a vector field using sev
 fig.show()
 ```
 
-### Adding Multiple Legends
+## Adding Multiple Legends
 
 *New in 5.15*
 
@@ -821,7 +821,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-### Positioning Legends
+## Positioning Legends
 
 In the previous example, we position the second legend by specifying x and y values. By default, these values are based on the width and height of the plot area. It is also possible to specify values that reference the container width and height by setting "xref=container" and "yref="container" (the default values are "xref=paper" and "yref="paper"). When set to "container", the margin grows so the legend and plot don't overlap.
 
@@ -856,7 +856,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-### Legend Title Click Behavior
+## Legend Title Click Behavior
 
 *New in 6.6*
 
@@ -913,6 +913,6 @@ fig.update_layout(
 > **Note:** Legend title click interactions are not supported for legends containing pie or pie-like traces.
 <!-- #endregion -->
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/#layout-legend for more information!

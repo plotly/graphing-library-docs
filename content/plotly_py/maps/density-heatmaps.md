@@ -6,7 +6,7 @@ thumbnail: thumbnail/mapbox-density.png
 redirect_from: python/mapbox-density-heatmaps/
 ---
 
-### Density map with `plotly.express`
+## Density map with `plotly.express`
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -23,7 +23,7 @@ fig = px.density_map(df, lat='Latitude', lon='Longitude', z='Magnitude', radius=
 fig.show()
 ```
 
-### Density map with `plotly.graph_objects`
+## Density map with `plotly.graph_objects`
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Densitymap` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -40,7 +40,7 @@ fig.show()
 ```
 
 
-#### Reference
+## Reference
 
 See [function reference for `px.(density_map)`](https://plotly.com/python-api-reference/generated/plotly.express.density_map) or https://plotly.com/python/reference/densitymap/ for available attribute options.
 

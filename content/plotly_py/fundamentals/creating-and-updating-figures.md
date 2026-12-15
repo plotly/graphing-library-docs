@@ -12,7 +12,7 @@ The `plotly` Python package exists to create, manipulate and [render](/python/re
 
 > Note: the recommended entry-point into the plotly package is the [high-level plotly.express module, also known as Plotly Express](/python/plotly-express/), which consists of Python functions which return fully-populated `plotly.graph_objects.Figure` objects. This page exists to document the structure of the data structure that these objects represent for users who wish to understand more about how to customize them, or assemble them from other `plotly.graph_objects` components.
 
-### Figures As Dictionaries
+## Figures As Dictionaries
 
 At a low level, figures can be represented as dictionaries and displayed using functions from the `plotly.io` module. The `fig` dictionary in the example below describes a figure. It contains a single `bar` trace and a title.
 
@@ -30,7 +30,7 @@ import plotly.io as pio
 pio.show(fig)
 ```
 
-### Figures as Graph Objects
+## Figures as Graph Objects
 
 The [`plotly.graph_objects` module provides an automatically-generated hierarchy of classes](https://plotly.com/python-api-reference/plotly.graph_objects.html) called ["graph objects"](/python/graph-objects/) that may be used to represent figures, with a top-level class `plotly.graph_objects.Figure`.
 
@@ -78,7 +78,7 @@ fig = go.Figure(dict_of_fig)
 fig.show()
 ```
 
-##### Converting Graph Objects To Dictionaries and JSON
+### Converting Graph Objects To Dictionaries and JSON
 
 Graph objects can be turned into their Python dictionary representation using the `fig.to_dict()` method. You can also retrieve the JSON string representation of a graph object using the `fig.to_json()` method.
 
@@ -98,7 +98,7 @@ print("JSON Representation of A Graph Object:\n\n" + str(fig.to_json()))
 print("\n\n")
 ```
 
-### Representing Figures in Dash
+## Representing Figures in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -115,14 +115,14 @@ IFrame(snippet_url + 'figure-structure', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Creating Figures
+## Creating Figures
 
 This section summarizes several ways to create new graph object figures with the `plotly.py` graphing library.
 
 > The *recommended way* to create figures and populate them is to use [Plotly Express](/python/plotly-express/) but this page documents various other options for completeness
 
 
-#### Plotly Express
+### Plotly Express
 
 [Plotly Express](https://plot.ly/python/plotly-express/) (included as the `plotly.express` module) is a high-level data visualization API that produces fully-populated graph object figures in single function-calls.
 
@@ -138,7 +138,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length", color="species", title="
 fig.show()
 ```
 
-#### Graph Objects `Figure` Constructor
+### Graph Objects `Figure` Constructor
 
 As demonstrated above, you can build a complete figure by passing trace and layout specifications to the `plotly.graph_objects.Figure` constructor. These trace and layout specifications can be either dictionaries or graph objects.
 
@@ -155,7 +155,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Figure Factories
+### Figure Factories
 
 [Figure factories](/python/figure-factories) (included in `plotly.py` in the `plotly.figure_factory` module) are functions that produce graph object figures, often to satisfy the needs of specialized domains. Here's an example of using the `create_quiver()` figure factory to construct a graph object figure that displays a 2D quiver plot.
 
@@ -172,7 +172,7 @@ fig = ff.create_quiver(x1, y1, u1, v1)
 fig.show()
 ```
 
-#### Make Subplots
+### Make Subplots
 
 The `plotly.subplots.make_subplots()` function produces a graph object figure that is preconfigured with a grid of subplots that traces can be added to. The `add_trace()` function will be discussed more below.
 
@@ -188,11 +188,11 @@ fig.add_trace(go.Bar(y=[2, 1, 3]), row=1, col=2)
 fig.show()
 ```
 
-### Updating Figures
+## Updating Figures
 
 Regardless of how a graph object figure was constructed, it can be updated by adding additional traces to it and modifying its properties.
 
-#### Adding Traces
+### Adding Traces
 
 New traces can be added to a graph object figure using the `add_trace()` method. This method accepts a graph object trace (an instance of `go.Scatter`, `go.Bar`, etc.) and adds it to the figure. This allows you to start with an empty figure, and add traces to it sequentially. The `append_trace()` method does the same thing, although it does not return the figure.
 
@@ -227,7 +227,7 @@ fig.add_trace(
 fig.show()
 ```
 
-#### Adding Traces To Subplots
+### Adding Traces To Subplots
 
 If a figure was created using `plotly.subplots.make_subplots()`, then supplying the `row` and `col` arguments to `add_trace()` can be used to add a trace to a particular subplot.
 
@@ -267,7 +267,7 @@ fig.add_trace(reference_line, row=1, col=3)
 fig.show()
 ```
 
-#### Add Trace Convenience Methods
+### Add Trace Convenience Methods
 
 As an alternative to the `add_trace()` method, graph object figures have a family of methods of the form `add_{trace}` (where `{trace}` is the name of a trace type) for constructing and adding traces of each trace type.
 
@@ -284,7 +284,7 @@ fig.add_bar(y=[2, 1, 3], row=1, col=2)
 fig.show()
 ```
 
-#### Magic Underscore Notation
+### Magic Underscore Notation
 
 To make it easier to work with nested properties, graph object constructors and many graph object methods support magic underscore notation.
 
@@ -322,7 +322,7 @@ Magic underscore notation is supported throughout the graph objects API, and it 
 
 > Note: When you see keyword arguments with underscores passed to a graph object constructor or method, it is almost always safe to assume that it is an application of magic underscore notation. We have to say "almost always" rather than "always" because there are a few property names in the plotly schema that contain underscores: error_x, error_y, error_z, copy_xstyle, copy_ystyle, copy_zstyle, paper_bgcolor, and plot_bgcolor. These were added back in the early days of the library (2012-2013) before we standardized on banning underscores from property names.
 
-#### Updating Figure Layouts
+### Updating Figure Layouts
 
 Graph object figures support an `update_layout()` method that may be used to update multiple nested properties of a figure's layout.
 
@@ -359,7 +359,7 @@ fig.update_layout(title=go.layout.Title(text="update_layout() Syntax Example",
                                         font=go.layout.title.Font(size=30)))
 ```
 
-#### Updating Traces
+### Updating Traces
 
 Graph object figures support an `update_traces()` method that may be used to update multiple nested properties of one or more of a figure's traces.
 
@@ -522,7 +522,7 @@ fig.update_traces(
 fig.show()
 ```
 
-### Overwrite Existing Properties When Using Update Methods
+## Overwrite Existing Properties When Using Update Methods
 
 `update_layout()` and `update_traces()` have an `overwrite` keyword argument, defaulting to False, in which case updates are applied recursively to the _existing_ nested property structure. When set to True, the prior value of existing properties is overwritten with the provided value.
 
@@ -539,7 +539,7 @@ fig.update_traces(overwrite=True, marker={"opacity": 0.4})
 fig.show()
 ```
 
-#### Conditionally Updating Traces
+### Conditionally Updating Traces
 
 Suppose the updates that you want to make to a collection of traces depend on the current values of certain trace properties. The `update_traces()` method cannot handle this situation, but the `for_each_trace()` method can!
 
@@ -565,7 +565,7 @@ fig.for_each_trace(
 fig.show()
 ```
 
-#### Updating Figure Axes
+### Updating Figure Axes
 
 Graph object figures support `update_xaxes()` and `update_yaxes()` methods that may be used to update multiple nested properties of one or more of a figure's axes. Here is an example of using `update_xaxes()` to disable the vertical grid lines across all subplots in a figure produced by Plotly Express.
 
@@ -585,7 +585,7 @@ fig.show()
 
 There are also `for_each_xaxis()` and `for_each_yaxis()` methods that are analogous to the `for_each_trace()` method described above. For non-cartesian subplot types (e.g. polar), there are additional `update_{type}` and `for_each_{type}` methods (e.g. `update_polar()`, `for_each_polar()`).
 
-### Other Update Methods
+## Other Update Methods
 
 Figures created with the plotly.py graphing library also support:
 
@@ -593,7 +593,7 @@ Figures created with the plotly.py graphing library also support:
   - `update_annotations()` in order to [update annotations](/python/text-and-annotations/#text-annotations),
   - and `update_shapes()` in order to [update shapes](/python/shapes/).
 
-#### Chaining Figure Operations
+### Chaining Figure Operations
 
 All of the figure update operations described above are methods that return a reference to the figure being modified. This makes it possible to chain multiple figure modification operations together into a single expression.
 
@@ -621,7 +621,7 @@ df = px.data.iris()
 ).show()
 ```
 
-#### Property Assignment
+### Property Assignment
 
 Trace and layout properties can be updated using property assignment syntax. Here is an example of setting the figure title using property assignment.
 

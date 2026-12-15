@@ -9,11 +9,11 @@ A [Choropleth Map](https://en.wikipedia.org/wiki/Choropleth_map) is a map compos
 
 Below we show how to create Choropleth Maps using either Plotly Express' `px.choropleth` function or the lower-level `go.Choropleth` graph object.
 
-#### Base Map Configuration
+## Base Map Configuration
 
 Plotly figures made with [Plotly Express](/python/plotly-express/) `px.scatter_geo`, `px.line_geo` or `px.choropleth` functions or containing `go.Choropleth` or `go.Scattergeo` [graph objects](/python/graph-objects/) have a `go.layout.Geo` object which can be used to [control the appearance of the base map](/python/map-configuration/) onto which data is plotted.
 
-### Introduction: main parameters for choropleth outline maps
+## Introduction: main parameters for choropleth outline maps
 
 Making choropleth maps requires two main types of input:
 
@@ -26,11 +26,11 @@ The GeoJSON data is passed to the `geojson` argument, and the data is passed int
 
 **Note** the `geojson` attribute can also be the URL to a GeoJSON file, which can speed up map rendering in certain cases.
 
-### Choropleth Map with plotly.express
+## Choropleth Map with plotly.express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
-#### GeoJSON with `feature.id`
+### GeoJSON with `feature.id`
 
 Here we load a GeoJSON file containing the geometry information for US counties, where `feature.id` is a [FIPS code](https://en.wikipedia.org/wiki/FIPS_county_code).
 
@@ -43,7 +43,7 @@ with urlopen('https://raw.githubusercontent.com/plotly/datasets/master/geojson-c
 counties["features"][0]
 ```
 
-#### Data indexed by `id`
+### Data indexed by `id`
 
 Here we load unemployment data by county, also indexed by [FIPS code](https://en.wikipedia.org/wiki/FIPS_county_code).
 
@@ -54,7 +54,7 @@ df = pd.read_csv("https://raw.githubusercontent.com/plotly/datasets/master/fips-
 df.head()
 ```
 
-### Choropleth map using GeoJSON
+## Choropleth map using GeoJSON
 
 **Note** In this example we set `layout.geo.scope` to `usa` to automatically configure the map to display USA-centric data in an appropriate projection. See the [Geo map configuration documentation](/python/map-configuration/) for more information on scopes.
 
@@ -80,7 +80,7 @@ fig.update_layout(margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Indexing by GeoJSON Properties
+## Indexing by GeoJSON Properties
 
 If the GeoJSON you are using either does not have an `id` field or you wish to use one of the keys in the `properties` field, you may use the `featureidkey` parameter to specify where to match the values of `locations`.
 
@@ -115,7 +115,7 @@ fig.update_layout(margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Choropleth maps in Dash
+## Choropleth maps in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -131,7 +131,7 @@ IFrame(snippet_url + 'choropleth-maps', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Discrete Colors
+## Discrete Colors
 
 In addition to [continuous colors](/python/colorscales/), we can [discretely-color](/python/discrete-color/) our choropleth maps by setting `color` to a non-numerical column, like the name of the winner of an election.
 
@@ -152,7 +152,7 @@ fig.update_layout(margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Using GeoPandas Data Frames
+## Using GeoPandas Data Frames
 
 `px.choropleth` accepts the `geometry` of a [GeoPandas](https://geopandas.org/) data frame as the input to `geojson` if the `geometry` contains polygons.
 
@@ -175,7 +175,7 @@ fig.show()
 ```
 
 
-### Using Built-in Country and State Geometries
+## Using Built-in Country and State Geometries
 
 Plotly comes with two built-in geometries which do not require an external GeoJSON file:
 
@@ -210,9 +210,9 @@ fig = px.choropleth(locations=["CA", "TX", "NY"], locationmode="USA-states", col
 fig.show()
 ```
 
-### Choropleth Maps with go.Choropleth
+## Choropleth Maps with go.Choropleth
 
-#### United States Choropleth Map
+### United States Choropleth Map
 
 ```python
 import plotly.graph_objects as go
@@ -236,7 +236,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Customize choropleth chart
+### Customize choropleth chart
 
 ```python
 import plotly.graph_objects as go
@@ -279,7 +279,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### World Choropleth Map
+### World Choropleth Map
 
 ```python
 import plotly.graph_objects as go
@@ -321,6 +321,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(choropleth)`](https://plotly.com/python-api-reference/generated/plotly.express.choropleth) or https://plotly.com/python/reference/choropleth/ for more information and chart attribute options!

@@ -59,7 +59,7 @@ fig.show()
 
 If Plotly Express does not provide a good starting point, you can use [the more generic `go.Scatterpolar` class from `plotly.graph_objects`](/python/graph-objects/). All the options are documented in the [reference page](https://plotly.com/python/reference/scatterpolar/).
 
-#### Basic Polar Chart
+### Basic Polar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -75,7 +75,7 @@ fig.update_layout(showlegend=False)
 fig.show()
 ```
 
-#### Line Polar Chart
+### Line Polar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -116,7 +116,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Polar Bar Chart
+### Polar Bar Chart
 
 a.k.a matplotlib logo in a few lines of code
 
@@ -144,7 +144,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Categorical Polar Chart
+### Categorical Polar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -204,7 +204,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Polar Chart Sector
+### Polar Chart Sector
 
 ```python
 import plotly.graph_objects as go
@@ -237,7 +237,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Polar Chart Directions
+### Polar Chart Directions
 
 ```python
 import plotly.graph_objects as go
@@ -277,7 +277,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Webgl Polar Chart
+### Webgl Polar Chart
 
 The `go.Scatterpolargl` trace uses the [WebGL](https://en.wikipedia.org/wiki/WebGL) plotting engine for GPU-accelerated rendering.
 
@@ -354,7 +354,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Polar Chart Subplots
+### Polar Chart Subplots
 
 ```python
 import plotly.graph_objects as go
@@ -408,6 +408,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(scatter_polar)`](https://plotly.com/python-api-reference/generated/plotly.express.scatter_polar) or [function reference for `px.(line_polar)`](https://plotly.com/python-api-reference/generated/plotly.express.line_polar) or https://plotly.com/python/reference/scatterpolar/ for more information and chart attribute options!

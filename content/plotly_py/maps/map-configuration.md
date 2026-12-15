@@ -5,7 +5,7 @@ permalink: python/map-configuration/
 thumbnail: thumbnail/county-level-choropleth.jpg
 ---
 
-### Tile Maps vs Outline Maps
+## Tile Maps vs Outline Maps
 
 Plotly supports two different kinds of maps:
 
@@ -21,7 +21,7 @@ Geo maps are outline-based maps. If your figure is created with a `px.scatter_ge
 
 **Note:** Plotly Express cannot create empty figures, so the examples below mostly create an "empty" map using `fig = go.Figure(go.Scattergeo())`. That said, every configuration option here is equally applicable to non-empty maps created with the Plotly Express `px.scatter_geo`, `px.line_geo` or `px.choropleth` functions.
 
-### Physical Base Maps
+## Physical Base Maps
 
 Plotly Geo maps have a built-in base map layer composed of *physical* and *cultural* (i.e. administrative border) data.
 
@@ -59,7 +59,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Disabling Base Maps
+## Disabling Base Maps
 
 In certain cases, such as large scale [choropleth maps](/python/choropleth-maps/), the default physical map can be distracting. In this case the `layout.geo.visible` attribute can be set to `False` to hide all base map attributes except those which are explicitly set to true. For example in the following map we hide all physical features except rivers and lakes, neither of which are shown by default:
 
@@ -78,7 +78,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Cultural Base Maps
+## Cultural Base Maps
 
 In addition to physical base map features, a "cultural" base map is included which is composed of country borders and selected sub-country borders such as states.
 
@@ -102,7 +102,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Map Projections
+## Map Projections
 
 Geo maps are drawn according to a given map [projection](https://en.wikipedia.org/wiki/Map_projection) that flattens the Earth's roughly-spherical surface into a 2-dimensional space. In the following examples, we show the `'orthographic'` and `'natural earth'` projections, two of the many projection types available. For a full list of available projection types, see the [layout.geo reference documentation](https://plotly.com/python/reference/layout/geo/#layout-geo-projection-type).
 
@@ -141,7 +141,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Automatic Zooming or Bounds Fitting
+## Automatic Zooming or Bounds Fitting
 
 The `layout.geo.fitbounds` attribute set to `locations` automatically sets the center and the latitude and longitude range according to the data being plotted. See the [choropleth maps](/python/choropleth-maps/) documentation for more information.
 
@@ -156,7 +156,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Limiting the Zoom Range
+## Limiting the Zoom Range
 
 *New in 7.0*
 
@@ -171,7 +171,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Named Map Scopes and Country Sub-Units
+## Named Map Scopes and Country Sub-Units
 
 In addition, the named "scope" of a map defines a sub-set of the earth's surface to draw. Each scope has a _default projection type, center and roll, as well as bounds_, and certain scopes contain country sub-unit cultural layers certain resolutions, such as `scope="north america"` at `resolution=50` which contains US state and Canadian province boundaries.
 
@@ -205,7 +205,7 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Graticules (Latitude and Longitude Grid Lines)
+## Graticules (Latitude and Longitude Grid Lines)
 
 A graticule can be drawn using `layout.geo.lataxis.showgrid` and `layout.geo.lonaxis.showgrid` with options similar to [2d cartesian ticks](/python/axes/).
 
@@ -218,6 +218,6 @@ fig.update_layout(height=300, margin={"r":0,"t":0,"l":0,"b":0})
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/geo/ for more information and chart attribute options!

@@ -27,7 +27,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length")
 fig.show()
 ```
 
-#### Setting size and color with column names
+### Setting size and color with column names
 
 Scatter plots with variable-sized circular markers are often known as [bubble charts](https://plotly.com/python/bubble-charts/). Note that `color` and `size` data are added to hover information. You can add other columns to hover data with the `hover_data` argument of `px.scatter`.
 
@@ -57,7 +57,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length", color="species", symbol=
 fig.show()
 ```
 
-## Scatter plots in Dash
+### Scatter plots in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -400,7 +400,7 @@ fig.show()
 
 If Plotly Express does not provide a good starting point, it is possible to use [the more generic `go.Scatter` class from `plotly.graph_objects`](/python/graph-objects/). Whereas `plotly.express` has two functions `scatter` and `line`, `go.Scatter` can be used both for plotting points (makers) or lines, depending on the value of `mode`. The different options of `go.Scatter` are documented in its [reference page](https://plotly.com/python/reference/scatter/).
 
-#### Simple Scatter Plot
+### Simple Scatter Plot
 
 ```python
 import plotly.graph_objects as go
@@ -415,7 +415,7 @@ fig = go.Figure(data=go.Scatter(x=t, y=y, mode='markers'))
 fig.show()
 ```
 
-#### Line and Scatter Plots
+### Line and Scatter Plots
 
 Use `mode` argument to choose between markers, lines, or a combination of both. For more options about line plots, see also the [line charts notebook](https://plotly.com/python/line-charts/) and the [filled area plots notebook](https://plotly.com/python/filled-area-plots/).
 
@@ -448,7 +448,7 @@ fig.add_trace(go.Scatter(x=random_x, y=random_y2,
 fig.show()
 ```
 
-#### Bubble Scatter Plots
+### Bubble Scatter Plots
 
 In [bubble charts](https://en.wikipedia.org/wiki/Bubble_chart), a third dimension of the data is shown through the size of markers. For more examples, see the [bubble chart notebook](https://plotly.com/python/bubble-charts/)
 
@@ -466,7 +466,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Style Scatter Plots
+### Style Scatter Plots
 
 ```python
 import plotly.graph_objects as go
@@ -499,7 +499,7 @@ fig.update_layout(title=dict(text='Styled Scatter'),
 fig.show()
 ```
 
-#### Data Labels on Hover
+### Data Labels on Hover
 
 ```python
 import plotly.graph_objects as go
@@ -517,7 +517,7 @@ fig.update_layout(title=dict(text='Population of USA States'))
 fig.show()
 ```
 
-#### Scatter with a Color Dimension
+### Scatter with a Color Dimension
 
 ```python
 import plotly.graph_objects as go
@@ -537,7 +537,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Trace Zorder
+### Trace Zorder
 
 *New in 5.21*
 
@@ -579,7 +579,7 @@ fig = go.Figure(data=[trace1, trace2, trace3], layout=layout)
 fig.show()
 ```
 
-#### Large Data Sets
+### Large Data Sets
 
 Now in Plotly you can implement WebGL with `Scattergl()` in place of `Scatter()` <br>
 for increased speed, improved interactivity, and the ability to plot even more data!
@@ -625,6 +625,6 @@ fig = go.Figure(data=go.Scattergl(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See [function reference for `px.scatter()`](https://plotly.com/python-api-reference/generated/plotly.express.scatter) or https://plotly.com/python/reference/scatter/ or https://plotly.com/python/reference/scattergl/ for more information and chart attribute options!

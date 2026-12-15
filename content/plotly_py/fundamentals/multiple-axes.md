@@ -5,14 +5,14 @@ permalink: python/multiple-axes/
 thumbnail: thumbnail/multiple-axes.jpg
 ---
 
-### Multiple Y Axes and Plotly Express
+## Multiple Y Axes and Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
 > *Note*: At this time, Plotly Express does not support multiple Y axes on a single figure. To make such a figure, use the [`make_subplots()`](/python/subplots/) function in conjunction with [graph objects](/python/graph-objects/) as documented below.
 
 
-#### Two Y Axes
+### Two Y Axes
 
 ```python
 import plotly.graph_objects as go
@@ -47,7 +47,7 @@ fig.update_yaxes(title_text="<b>secondary</b> yaxis title", secondary_y=True)
 fig.show()
 ```
 
-### Multiple Axes in Dash
+## Multiple Axes in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -64,7 +64,7 @@ IFrame(snippet_url + 'multiple-axes', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Multiple Y-Axes Subplots
+### Multiple Y-Axes Subplots
 
 ```python
 import plotly.graph_objects as go
@@ -120,7 +120,7 @@ fig.add_trace(
 fig.show()
 ```
 
-#### Multiple Axes
+### Multiple Axes
 
 Low-level API for creating a figure with multiple axes
 
@@ -217,7 +217,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Automatically Shifting Axes
+### Automatically Shifting Axes
 
 *New in 5.12*
 
@@ -282,7 +282,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Shift Axes by a Specific Number of Pixels
+## Shift Axes by a Specific Number of Pixels
 
 *New in 5.12*
 
@@ -348,7 +348,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Sync Axes Ticks
+## Sync Axes Ticks
 
 
 *New in 5.13*
@@ -411,5 +411,5 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 All of the y-axis properties are found here: https://plotly.com/python/reference/layout/yaxis/.  For more information on creating subplots see the [Subplots in Python](/python/subplots/) section.

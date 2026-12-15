@@ -5,12 +5,12 @@ permalink: python/interactive-html-export/
 thumbnail: thumbnail/static-image-export.png
 ---
 
-### Interactive vs Static Export
+## Interactive vs Static Export
 
 Plotly figures are interactive when viewed in a web browser: you can hover over data points, pan and zoom axes, and show and hide traces by clicking or double-clicking on the legend. You can export figures either to [static image file formats like PNG, JPEG, SVG or PDF](/python/static-image-export/) or you can export them to HTML files which can be opened in a browser. This page explains how to do the latter.
 
 <!-- #region -->
-### Saving to an HTML file
+## Saving to an HTML file
 
 Any figure can be saved as an HTML file using the `write_html` method. These HTML files can be opened in any web browser to access the fully interactive figure.
 
@@ -22,11 +22,11 @@ fig.write_html("path/to/file.html")
 ```
 <!-- #endregion -->
 
-### Controlling the size of the HTML file
+## Controlling the size of the HTML file
 
 By default, the resulting HTML file is a fully self-contained HTML file which can be uploaded to a web server or shared via email or other file-sharing mechanisms. The downside to this approach is that the file is very large (5Mb+) because it contains an inlined copy of the Plotly.js library required to make the figure interactive. This can be controlled via the `include_plotlyjs` argument (see below).
 
-### Inserting Plotly Output into HTML using a Jinja2 Template
+## Inserting Plotly Output into HTML using a Jinja2 Template
 
 You can insert Plotly output and text related to your data into HTML templates using Jinja2. Use `.to_html` to send the HTML to a Python string variable rather than using `write_html` to send the HTML to a disk file.  Use the `full_html=False` option to output just the code necessary to add a figure to a template. We do not want to output a full HTML page, as the template will define the rest of the page's structure — for example, the page's `HTML` and `BODY` tags.  First create a template file containing HTML and a Jinja variable, `{{ fig }}`.  We use Python to replace the Jinja variable with our graphic `fig`.
 
@@ -99,7 +99,7 @@ with open(output_html_path, "w", encoding="utf-8") as output_file:
 ```
 <!-- #endregion -->
 
-### HTML export in Dash
+## HTML export in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -116,7 +116,7 @@ IFrame(snippet_url + 'interactive-html-export', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Reference
+## Reference
 
 See the following links for parameter information and HTML figure export options:
 

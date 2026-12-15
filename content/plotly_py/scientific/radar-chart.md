@@ -9,7 +9,7 @@ A [Radar Chart](https://en.wikipedia.org/wiki/Radar_chart) (also known as a spid
 
 For a Radar Chart, use a [polar chart](/python/polar-chart/) with categorical angular variables, with `px.line_polar`, or with `go.Scatterpolar`. See [more examples of polar charts](/python/polar-chart/).
 
-#### Radar Chart with Plotly Express
+## Radar Chart with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -40,7 +40,7 @@ fig.update_traces(fill='toself')
 fig.show()
 ```
 
-### Basic Radar Chart with go.Scatterpolar
+## Basic Radar Chart with go.Scatterpolar
 
 ```python
 import plotly.graph_objects as go
@@ -64,7 +64,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Multiple Trace Radar Chart
+### Multiple Trace Radar Chart
 
 ```python
 import plotly.graph_objects as go
@@ -99,6 +99,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.(line_polar)`](https://plotly.com/python-api-reference/generated/plotly.express.line_polar) or https://plotly.com/python/reference/scatterpolar/ for more information and chart attribute options!

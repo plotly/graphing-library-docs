@@ -5,13 +5,13 @@ permalink: python/hover-text-and-formatting/
 thumbnail: thumbnail/hover-text.png
 ---
 
-### Hover Labels
+## Hover Labels
 
 One of the most deceptively-powerful features of interactive visualization using Plotly is the ability for the user to reveal more information about a data point by moving their mouse cursor over the point and having a hover label appear.
 
 There are three hover modes available in Plotly. The default setting is `layout.hovermode='closest'`, wherein a single hover label appears for the point directly underneath the cursor.
 
-#### Hover mode `closest` (default mode)
+### Hover mode `closest` (default mode)
 
 ```python
 import plotly.express as px
@@ -24,7 +24,7 @@ fig.update_traces(mode="markers+lines")
 fig.show()
 ```
 
-#### Hover mode `x` or `y`
+### Hover mode `x` or `y`
 
 If `layout.hovermode='x'` (or `'y'`), a single hover label appears per trace, for points at the same `x` (or `y`) value as the cursor. If multiple points in a given trace exist at the same coordinate, only one will get a hover label. In the line plot below we have forced markers to appear, to make it clearer what can be hovered over, and we have disabled the built-in Plotly Express `hovertemplate` by setting it to `None`, resulting in a more compact hover label per point:
 
@@ -40,7 +40,7 @@ fig.update_layout(hovermode="x")
 fig.show()
 ```
 
-#### Unified hover mode
+### Unified hover mode
 
 If `layout.hovermode='x unified'` (or `'y unified'`), a single hover label appear, describing one point per trace, for points at the same `x` (or `y`) value as the cursor.  If multiple points in a given trace exist at the same coordinate, only one will get an entry in the hover label. In the line plot below we have forced markers to appear, to make it clearer what can be hovered over, and we have disabled the built-in Plotly Express `hovertemplate` by setting it to `None`, resulting in a more compact entry per point in the hover label:
 
@@ -56,7 +56,7 @@ fig.update_layout(hovermode="x unified")
 fig.show()
 ```
 
-#### Sorting Unified Hover Labels by Value
+### Sorting Unified Hover Labels by Value
 
 *New in 6.8*
 
@@ -74,7 +74,7 @@ fig.update_layout(hovermode="x unified", hoversort="value descending")
 fig.show()
 ```
 
-#### Customize Title in Unified Hover Mode
+### Customize Title in Unified Hover Mode
 
 *New in 6.3*
 
@@ -124,7 +124,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Control Hover Mode with Dash
+### Control Hover Mode with Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -142,7 +142,7 @@ IFrame(snippet_url + 'hover-text-and-formatting', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-#### Selecting a hover mode in a figure created with `plotly.graph_objects`
+### Selecting a hover mode in a figure created with `plotly.graph_objects`
 
 The hover mode is a property of the figure layout, so you can select a hover mode no matter how you created the figure, either with `plotly.express` or with `plotly.graph_objects`. Below is an example with a figure created with `plotly.graph_objects`. If you're not familiar with the structure of plotly figures, you can read [the tutorial on creating and updating plotly figures](/python/creating-and-updating-figures/).
 
@@ -157,7 +157,7 @@ fig.update_layout(hovermode='x unified')
 fig.show()
 ```
 
-#### Hover on Subplots
+### Hover on Subplots
 
 *New in 5.21*
 
@@ -188,7 +188,7 @@ fig = go.Figure(data=data, layout=layout)
 fig.show()
 ```
 
-### Customizing Hover Label Appearance
+## Customizing Hover Label Appearance
 
 Hover label text and colors default to trace colors in hover modes other than `unified`, and can be globally set via the `layout.hoverlabel` attributes. Hover label appearance can also be controlled per trace in `<trace>.hoverlabel`.
 
@@ -211,13 +211,13 @@ fig.update_layout(
 fig.show()
 ```
 
-### Emitting Hover and Click Events Anywhere in the Plot Area
+## Emitting Hover and Click Events Anywhere in the Plot Area
 
 *New in 6.7*
 
 By default, hover and click events are only emitted when the cursor is over a trace. Set `hoveranywhere` or `clickanywhere` to `True` to emit these events anywhere inside the plot area, including over empty space: `fig.update_layout(hoveranywhere=True, clickanywhere=True)`. The events carry the cursor's data coordinates, which is useful when building interactive callbacks (for example, in [Dash](https://dash.plotly.com/)) that need to respond to clicks on locations that don't correspond to a specific data point.
 
-### Customizing Hover Text with Plotly Express
+## Customizing Hover Text with Plotly Express
 
 Plotly Express functions automatically add all the data being plotted (x, y, color etc) to the hover label. Many Plotly Express functions also support configurable hover text. The `hover_data` argument accepts a list of column names to be added to the hover tooltip, or a dictionary for advanced formatting (see the next section). The `hover_name` property controls which column is displayed in bold as the tooltip title.
 
@@ -234,7 +234,7 @@ fig = px.scatter(df_2007, x="gdpPercap", y="lifeExp", log_x=True,
 fig.show()
 ```
 
-### Disabling or customizing hover of columns in plotly express
+## Disabling or customizing hover of columns in plotly express
 
 `hover_data` can also be a dictionary. Its keys are existing columns of the `dataframe` argument, or new labels. For an existing column, the values can be
 * `False` to remove the column from the hover data (for example, if one wishes to remove the column of the `x` argument)
@@ -263,7 +263,7 @@ fig.update_layout(height=300)
 fig.show()
 ```
 
-### Customizing hover text with a hover template
+## Customizing hover text with a hover template
 
 To customize the tooltip on your graph you can use the [hovertemplate](https://plotly.com/python/reference/pie/#pie-hovertemplate) attribute of `graph_objects` traces, which is a template string used for rendering the information that appear on hoverbox.
 This template string can include `variables` in %{variable} format, `numbers` in [d3-format's syntax](https://github.com/d3/d3-3.x-api-reference/blob/master/Formatting.md#d3_format), and `date` in [d3-time-format's syntax](https://github.com/d3/d3-time-format). In the example below, the empty `<extra></extra>` tag removes the part of the hover where the trace name is usually displayed in a contrasting color. The `<extra>` tag can be used to display other parts of the hover template, it is not reserved for the trace name.
@@ -312,7 +312,7 @@ fig = go.Figure(go.Pie(
 fig.show()
 ```
 
-### Modifying the hover template of a plotly express figure
+## Modifying the hover template of a plotly express figure
 
 `plotly.express` automatically sets the hover template but you can modify it using the `update_traces` method of the generated figure. It helps to print the hover template generated by `plotly.express` in order to be able to modify it. One can also revert to the default hover information of traces by setting the hover template to `None`.
 
@@ -330,7 +330,7 @@ print("user defined hover template:", fig.data[0].hovertemplate)
 fig.show()
 ```
 
-### Specifying the formatting and labeling of custom fields in a Plotly Express figure using a hover template
+## Specifying the formatting and labeling of custom fields in a Plotly Express figure using a hover template
 
 This example adds custom fields to a Plotly Express figure using the `custom_data` parameter and then adds a hover template that applies d3 formats to each element of the `customdata[n]` array and uses HTML to customize the fonts and spacing.
 
@@ -382,7 +382,7 @@ fig.show()
 ```
 
 
-### Hover Templates with Mixtures of Period data
+## Hover Templates with Mixtures of Period data
 
 *New in v5.0*
 
@@ -416,7 +416,7 @@ fig.update_layout(hovermode="x unified")
 fig.show()
 ```
 
-### Advanced Hover Template
+## Advanced Hover Template
 
 This produces the same graphic as in "Specifying the formatting and labeling of custom fields in a Plotly Express figure using a hover template" above, but does so with the `customdata` and `text` parameters of `graph_objects`.  It shows how to specify columns from a dataframe to include in the `customdata` array using the `df[["col_i", "col_j"]]` subsetting notation.  It then references those variables using e.g. `%{customdata[0]}` in the hover template.  It includes comments about major differences between the parameters used by `graph_objects` and `plotly.express`.
 
@@ -482,7 +482,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Adding other data to the hover with customdata and a hover template
+## Adding other data to the hover with customdata and a hover template
 
 `go` traces have a `customdata` argument in which you can add an array, which outer dimensions should have the same dimensions as the plotted data. You can then use `customdata` inside a `hovertemplate` to display the value of customdata.
 
@@ -510,7 +510,7 @@ fig.update_layout(title_text='Hover to see the value of z1, z2 and z3 together')
 fig.show()
 ```
 
-### Setting the Hover Template in Tile Maps
+## Setting the Hover Template in Tile Maps
 
 ```python
 import plotly.graph_objects as go
@@ -534,7 +534,7 @@ fig.update_layout(
 fig.show()
 ```
 
-### Controlling Hover Text with `graph_objects` and `hoverinfo`
+## Controlling Hover Text with `graph_objects` and `hoverinfo`
 
 Prior to the addition of `hovertemplate`, hover text was controlled via the now-deprecated `hoverinfo` attribute.
 
@@ -557,7 +557,7 @@ fig.add_trace(go.Scatter(
 fig.show()
 ```
 
-### Spike lines
+## Spike lines
 
 Plotly supports "spike lines" which link a point to the axis on hover, and can be configured per axis.
 
@@ -592,6 +592,6 @@ fig.update_layout(spikedistance=1000, hoverdistance=100)
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/ for more information and chart attribute options!

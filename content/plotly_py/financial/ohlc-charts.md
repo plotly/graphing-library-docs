@@ -9,7 +9,7 @@ The [OHLC](https://en.wikipedia.org/wiki/Open-high-low-close_chart) chart (for o
 
 See also [Candlestick Charts](https://plotly.com/python/candlestick-charts/) and [other financial charts](/python/financial-charts/).
 
-#### Simple OHLC Chart with Pandas
+## Simple OHLC Chart with Pandas
 
 ```python
 import plotly.graph_objects as go
@@ -25,7 +25,7 @@ fig = go.Figure(data=go.Ohlc(x=df['Date'],
 fig.show()
 ```
 
-#### OHLC Chart without Rangeslider
+## OHLC Chart without Rangeslider
 
 ```python
 import plotly.graph_objects as go
@@ -44,7 +44,7 @@ fig.update(layout_xaxis_rangeslider_visible=False)
 fig.show()
 ```
 
-#### Adding Customized Text and Annotations
+## Adding Customized Text and Annotations
 
 ```python
 import plotly.graph_objects as go
@@ -72,7 +72,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Custom OHLC Colors
+## Custom OHLC Colors
 
 ```python
 import plotly.graph_objects as go
@@ -89,7 +89,7 @@ fig = go.Figure(data=[go.Ohlc(
 fig.show()
 ```
 
-#### Simple OHLC with `datetime` Objects
+## Simple OHLC with `datetime` Objects
 
 ```python
 import plotly.graph_objects as go
@@ -112,7 +112,7 @@ fig = go.Figure(data=[go.Ohlc(x=dates,
 fig.show()
 ```
 
-### Custom Hovertext
+## Custom Hovertext
 
 ```python
 import plotly.graph_objects as go
@@ -138,7 +138,7 @@ fig = go.Figure(data=go.Ohlc(x=df['Date'],
 fig.show()
 ```
 
-#### Custom Hover Template
+### Custom Hover Template
 
 *New in 6.5*
 
@@ -163,5 +163,5 @@ fig.update_layout(title="OHLC with a Custom Hover Template", xaxis_rangeslider_v
 fig.show()
 ```
 
-#### Reference
+## Reference
 For more information on candlestick attributes, see: https://plotly.com/python/reference/ohlc/

@@ -5,7 +5,7 @@ permalink: python/range-slider/
 thumbnail: thumbnail/sliders.jpg
 ---
 
-#### Basic Range Slider and Range Selectors
+## Basic Range Slider and Range Selectors
 
 ```python
 import plotly.graph_objects as go
@@ -62,7 +62,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Range Slider with Vertically Stacked Subplots
+## Range Slider with Vertically Stacked Subplots
 
 ```python
 import plotly.graph_objects as go
@@ -332,5 +332,5 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-rangeselector <br>and https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-rangeslider <br>for more information and attribute options!

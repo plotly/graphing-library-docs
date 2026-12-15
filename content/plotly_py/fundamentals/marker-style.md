@@ -5,7 +5,7 @@ permalink: python/marker-style/
 thumbnail: thumbnail/marker-style.gif
 ---
 
-### Add Marker Border
+## Add Marker Border
 
 In order to make markers look more distinct, you can add a border to the markers. This can be achieved by adding the line property to the marker object.
 
@@ -80,7 +80,7 @@ fig.show()
 
 Fully opaque, the default setting, is useful for non-overlapping markers. When many points overlap it can be hard to observe density.
 
-### Dashed Marker Borders
+## Dashed Marker Borders
 
 *New in 6.6*
 
@@ -124,7 +124,7 @@ fig.show()
 
 The `marker.line.dash` attribute is available on `go.Scatter`, `go.Scatterpolar`, `go.Scattergeo`, `go.Scatterternary`, `go.Scattercarpet`, and `go.Scattersmith` traces.
 
-### Control Marker Border with Dash
+## Control Marker Border with Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -140,7 +140,7 @@ IFrame(snippet_url + 'marker-style', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Opacity
+## Opacity
 
 Setting opacity outside the marker will set the opacity of the trace. Thus, it will allow greater visibility of additional traces but like fully opaque it is hard to distinguish density.
 
@@ -218,7 +218,7 @@ fig.add_trace(
 fig.show()
 ```
 
-### Marker Opacity
+## Marker Opacity
 
 To maximise visibility of density, it is recommended to set the opacity inside the marker `marker:{opacity:0.5}`. If multiple traces exist with high density, consider using marker opacity in conjunction with trace opacity.
 
@@ -276,7 +276,7 @@ fig.add_trace(
 fig.show()
 ```
 
-### Color Opacity
+## Color Opacity
 
 To maximise visibility of each point, set the color as an `rgba` string that includes an alpha value of 0.5.
 
@@ -335,7 +335,7 @@ fig.add_trace(
 fig.show()
 ```
 
-### Custom Marker Symbols
+## Custom Marker Symbols
 
 The `marker_symbol` attribute allows you to choose from a wide array of symbols to represent markers in your figures.
 
@@ -373,7 +373,7 @@ fig.show()
 ```
 
 
-### Using a Custom Marker
+## Using a Custom Marker
 
 To use a custom marker, set the `symbol` on the `marker`. Here we set it to `diamond`.
 
@@ -391,7 +391,7 @@ fig.update_traces(
 fig.show()
 ```
 
-#### Open Marker Colors
+### Open Marker Colors
 
 In the previous example, each marker has two colors, a marker color (set in Plotly Express with `color="species"`)  and a line color (set on the line with `color="DarkSlateGrey"`. All open markers, like "diamond-open" in the following example, have a transparent fill, which means you can specify only one color.  Specify this color using the marker color parameter. This controls the outline color and any dot or cross. For open markers, the line color does nothing.
 
@@ -416,7 +416,7 @@ fig.update_traces(
 fig.show()
 ```
 
-### Setting Marker Angles
+## Setting Marker Angles
 
 
 *New in 5.11*
@@ -438,7 +438,7 @@ fig.update_traces(
 fig.show()
 ```
 
-### Setting Angle Reference
+## Setting Angle Reference
 
 *New in 5.11*
 
@@ -472,7 +472,7 @@ for x in df.loc[df.continent.isin(["Europe"])].country.unique()[:5]:
 fig.show()
 ```
 
-### Using Standoff to Position a Marker
+## Using Standoff to Position a Marker
 
 *New in 5.11*
 
@@ -546,6 +546,6 @@ fig.update_layout(
 fig.show()
 ```
 
-### Reference
+## Reference
 
 See https://plotly.com/python/reference/ for more information and chart attribute options!

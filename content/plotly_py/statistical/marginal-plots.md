@@ -5,11 +5,11 @@ permalink: python/marginal-plots/
 thumbnail: thumbnail/figure-labels.png
 ---
 
-### Overview
+## Overview
 
 Marginal distribution plots are small subplots above or to the right of a main plot, which show the distribution of data along only one dimension. Marginal distribution plot capabilities are built into various Plotly Express functions such as `scatter` and `histogram`. [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
-### Scatter Plot Marginals
+## Scatter Plot Marginals
 
 The `marginal_x` and `marginal_y` arguments accept one of `"histogram"`, `"rug"`, `"box"`, or `"violin"` (see also how to create [histograms](/python/histograms/), [box plots](/python/box-plots/) and [violin plots](/python/violin-plots/) as the main figure), plus `"heatmap"` for `density_heatmap` (see below).
 
@@ -31,7 +31,7 @@ fig = px.density_heatmap(df, x="sepal_length", y="sepal_width", marginal_x="box"
 fig.show()
 ```
 
-### Marginal Heatmaps on Density Heatmaps
+## Marginal Heatmaps on Density Heatmaps
 
 *New in 7.1*
 
@@ -54,7 +54,7 @@ fig = px.density_heatmap(df, x="total_bill", y="tip", z="size", histfunc="avg",
 fig.show()
 ```
 
-### Marginal Plots and Color
+## Marginal Plots and Color
 
 Marginal plots respect the `color` argument as well, and are linked to the respective legend elements. Try clicking on the legend items.
 
@@ -67,7 +67,7 @@ fig = px.scatter(df, x="sepal_length", y="sepal_width", color="species",
 fig.show()
 ```
 
-### Marginal Plots on Histograms
+## Marginal Plots on Histograms
 
 [Histograms](/python/histograms/) are often used to show the distribution of a variable, and they also support marginal plots in Plotly Express, with the `marginal` argument:
 
@@ -88,7 +88,7 @@ fig = px.histogram(df, x="lifeExp", color="continent", marginal="rug", hover_nam
 fig.show()
 ```
 
-### Marginal Plots and Facets
+## Marginal Plots and Facets
 
 Marginal plots can be used in conjunction with [Plotly Express facets](/python/facet-plots/) so long as they go along different directions: 
 

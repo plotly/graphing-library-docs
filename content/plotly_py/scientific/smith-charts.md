@@ -10,7 +10,7 @@ thumbnail: thumbnail/contourcarpet.jpg
 A [Smith Chart](https://en.wikipedia.org/wiki/Smith_chart) is a specialized chart for visualizing [complex numbers](https://en.wikipedia.org/wiki/Complex_number): numbers with both a real and imaginary part.
 
 
-### Smith Charts with Plotly Graph Objects
+## Smith Charts with Plotly Graph Objects
 
 ```python
 import plotly.graph_objects as go
@@ -19,7 +19,7 @@ fig = go.Figure(go.Scattersmith(imag=[0.5, 1, 2, 3], real=[0.5, 1, 2, 3]))
 fig.show()
 ```
 
-### Smith Chart Subplots and Styling
+## Smith Chart Subplots and Styling
 
 ```python
 import plotly.graph_objects as go
@@ -62,7 +62,7 @@ fig.update_smiths(bgcolor="lightgrey")
 fig.show()
 ```
 
-#### Reference
+## Reference
 See https://plotly.com/python/reference/scattersmith/ and https://plotly.com/python/reference/layout/smith/ for more information and chart attribute options!
 
 

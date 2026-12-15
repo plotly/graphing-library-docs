@@ -5,7 +5,7 @@ permalink: python/styling-plotly-express/
 thumbnail: thumbnail/plotly-express.png
 ---
 
-### Styling Figures made with Plotly Express
+## Styling Figures made with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/). Every Plotly Express function returns [a `plotly.graph_objects.Figure` object](/python/graph-objects/) whose `data` and `layout` has been pre-populated according to the provided arguments.
 
@@ -18,7 +18,7 @@ More specifically, here are the 4 ways you can style and customize figures made 
 3. Using Plotly's [theming/templating mechanism](/python/templates/) via the `template` argument to every Plotly Express function
 4. Setting default values for common parameters using `px.defaults`
 
-### Built-in Plotly Express Styling Arguments
+## Built-in Plotly Express Styling Arguments
 
 Many common styling options can be set directly in the `px` function call. Every Plotly Express function accepts the following arguments:
 
@@ -61,7 +61,7 @@ fig = px.histogram(df, x="day", y="total_bill", color="sex",
 fig.show()
 ```
 
-### Updating or Modifying Figures made with Plotly Express
+## Updating or Modifying Figures made with Plotly Express
 
 If none of the built-in Plotly Express arguments allow you to customize the figure the way you need to, you can use [the `update_*` and `add_*` methods](/python/creating-and-updating-figures/) on [the `plotly.graph_objects.Figure` object](/python/graph-objects/) returned by the PX function to make any further modifications to the figure. This approach is the one used throughout the Plotly.py documentation to [customize axes](/python/axes/), control [legends](/python/legend/) and [colorbars](/python/colorscales/), add [shapes](/python/shapes/) and [annotations](/python/text-and-annotations/) etc.
 
@@ -102,7 +102,7 @@ fig.add_annotation( # add a text callout with arrow
 fig.show()
 ```
 
-### How Plotly Express Works with Templates
+## How Plotly Express Works with Templates
 
 Plotly has a [theming system based on templates](/python/templates/) and figures created with Plotly Express interact smoothly with this system:
 
@@ -120,7 +120,7 @@ fig = px.density_heatmap(df, x="sepal_width", y="sepal_length", template="seabor
 fig.show()
 ```
 
-### Setting Plotly Express Styling Defaults
+## Setting Plotly Express Styling Defaults
 
 Plotly Express supports a simple default-configuration system via the `plotly.express.defaults` singleton object. The values of the properties set on this object are used for the rest of the active session in place of `None` as the default values for any argument to a PX function with a matching name:
 

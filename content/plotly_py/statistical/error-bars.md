@@ -5,7 +5,7 @@ permalink: python/error-bars/
 thumbnail: thumbnail/error-bar.jpg
 ---
 
-### Error Bars with Plotly Express
+## Error Bars with Plotly Express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/). For functions representing 2D data points such as [`px.scatter`](https://plotly.com/python/line-and-scatter/), [`px.line`](https://plotly.com/python/line-charts/), [`px.bar`](https://plotly.com/python/bar-charts/) etc., error bars are given as a column name which is the value of the `error_x` (for the error on x position) and `error_y` (for the error on y position).
 
@@ -18,7 +18,7 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length", color="species",
 fig.show()
 ```
 
-#### Asymmetric Error Bars with Plotly Express
+### Asymmetric Error Bars with Plotly Express
 
 ```python
 import plotly.express as px
@@ -30,9 +30,9 @@ fig = px.scatter(df, x="sepal_width", y="sepal_length", color="species",
 fig.show()
 ```
 
-### Error Bars with graph_objects
+## Error Bars with graph_objects
 
-#### Basic Symmetric Error Bars
+### Basic Symmetric Error Bars
 
 ```python
 import plotly.graph_objects as go
@@ -48,7 +48,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Asymmetric Error Bars
+### Asymmetric Error Bars
 
 ```python
 import plotly.graph_objects as go
@@ -65,7 +65,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Error Bars as a Percentage of the y Value
+### Error Bars as a Percentage of the y Value
 
 ```python
 import plotly.graph_objects as go
@@ -81,7 +81,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Asymmetric Error Bars with a Constant Offset
+### Asymmetric Error Bars with a Constant Offset
 
 ```python
 import plotly.graph_objects as go
@@ -98,7 +98,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Horizontal Error Bars
+### Horizontal Error Bars
 
 ```python
 import plotly.graph_objects as go
@@ -113,7 +113,7 @@ fig = go.Figure(data=go.Scatter(
 fig.show()
 ```
 
-#### Bar Chart with Error Bars
+### Bar Chart with Error Bars
 
 ```python
 import plotly.graph_objects as go
@@ -133,7 +133,7 @@ fig.update_layout(barmode='group')
 fig.show()
 ```
 
-#### Colored and Styled Error Bars
+### Colored and Styled Error Bars
 
 ```python
 import plotly.graph_objects as go
@@ -172,6 +172,6 @@ fig.add_trace(go.Scatter(
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/scatter/ for more information and chart attribute options!

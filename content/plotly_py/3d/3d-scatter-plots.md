@@ -29,7 +29,7 @@ fig = px.scatter_3d(df, x='sepal_length', y='sepal_width', z='petal_width',
 fig.show()
 ```
 
-#### Style 3D Scatter Plot
+### Style 3D Scatter Plot
 
 It is possible to customize the style of the figure through the parameters of `px.scatter_3d` for some options, or by updating the traces or the layout of the figure through `fig.update`.
 
@@ -45,7 +45,7 @@ fig.update_layout(margin=dict(l=0, r=0, b=0, t=0))
 fig.show()
 ```
 
-#### 3D Scatter Plots in Dash
+### 3D Scatter Plots in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -62,9 +62,9 @@ IFrame(snippet_url + '3d-scatter-plots', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### 3D Scatter Plot with go.Scatter3d
+## 3D Scatter Plot with go.Scatter3d
 
-#### Basic 3D Scatter Plot
+### Basic 3D Scatter Plot
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Scatter3D` class from `plotly.graph_objects`](/python/graph-objects/).
 Like the [2D scatter plot](https://plotly.com/python/line-and-scatter/) `go.Scatter`, `go.Scatter3d` plots individual data in three-dimensional space.
@@ -82,7 +82,7 @@ fig = go.Figure(data=[go.Scatter3d(x=x, y=y, z=z,
 fig.show()
 ```
 
-#### 3D Scatter Plot with Colorscaling and Marker Styling
+### 3D Scatter Plot with Colorscaling and Marker Styling
 
 ```python
 import plotly.graph_objects as go
@@ -110,6 +110,6 @@ fig.update_layout(margin=dict(l=0, r=0, b=0, t=0))
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.scatter_3d()`](https://plotly.com/python-api-reference/generated/plotly.express.scatter_3d) or https://plotly.com/python/reference/scatter3d/ for more information and chart attribute options!

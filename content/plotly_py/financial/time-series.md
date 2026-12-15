@@ -5,7 +5,7 @@ permalink: python/time-series/
 thumbnail: thumbnail/time-series.jpg
 ---
 
-### Time Series Using Axes of Type `date`
+## Time Series Using Axes of Type `date`
 
 Time series can be represented using either `plotly.express` functions (`px.line`, `px.scatter`, `px.bar` etc) or `plotly.graph_objects` charts objects (`go.Scatter`, `go.Bar` etc). For more examples of such charts, see the documentation of [line and scatter plots](https://plotly.com/python/line-and-scatter/) or [bar charts](/python/bar-charts/).
 
@@ -33,7 +33,7 @@ fig = go.Figure([go.Scatter(x=df['Date'], y=df['AAPL.High'])])
 fig.show()
 ```
 
-### Time Series in Dash
+## Time Series in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -50,7 +50,7 @@ IFrame(snippet_url + 'time-series', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Different Chart Types on Date Axes
+## Different Chart Types on Date Axes
 
 Any kind of cartesian chart can be placed on `date` axes, for example this bar chart of relative stock ticker values.
 
@@ -72,7 +72,7 @@ fig = px.area(df, facet_col="company", facet_col_wrap=2)
 fig.show()
 ```
 
-### Configuring Tick Labels
+## Configuring Tick Labels
 
 By default, the tick labels (and optional ticks) are associated with a specific grid-line, and represent an *instant* in time, for example, "00:00 on February 1, 2018". Tick labels can be formatted using the `tickformat` attribute (which accepts the [d3 time-format formatting strings](https://github.com/d3/d3-time-format)) to display only the month and year, but they still represent an instant by default, so in the figure below, the text of the label "Feb 2018" spans part of the month of January and part of the month of February. The `dtick` attribute controls the spacing between gridlines, and the `"M1"` setting means "1 month". This attribute also accepts a number of milliseconds, which can be scaled up to days by multiplying by `24*60*60*1000`.
 
@@ -92,7 +92,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Moving Tick Labels to the Middle of the Period
+## Moving Tick Labels to the Middle of the Period
 
 _new in 4.10_
 
@@ -111,7 +111,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Adding Minor Ticks
+## Adding Minor Ticks
 
 _new in 5.8_
 
@@ -131,7 +131,7 @@ fig.update_xaxes(minor=dict(ticks="inside", showgrid=True))
 fig.show()
 ```
 
-#### Monthly Period Labels with Weekly Minor Ticks
+### Monthly Period Labels with Weekly Minor Ticks
 
 _new in 5.8_
 
@@ -160,7 +160,7 @@ fig.update_xaxes(ticks= "outside",
 fig.show()
 ```
 
-### Summarizing Time Series Data with Histograms
+## Summarizing Time Series Data with Histograms
 
 Plotly [histograms](/python/histograms/) are powerful data-aggregation tools which even work on date axes. In the figure below, we pass in daily data and display it as monthly averages by setting `histfunc="avg` and `xbins_size="M1"`.
 
@@ -179,7 +179,7 @@ fig.add_trace(go.Scatter(mode="markers", x=df["Date"], y=df["AAPL.Close"], name=
 fig.show()
 ```
 
-### Displaying Period Data
+## Displaying Period Data
 
 _new in 4.11_
 
@@ -228,7 +228,7 @@ fig.update_xaxes(showgrid=True, ticklabelmode="period")
 fig.show()
 ```
 
-### Hover Templates with Mixtures of Period Data
+## Hover Templates with Mixtures of Period Data
 
 *New in v5.0*
 
@@ -263,7 +263,7 @@ fig.show()
 ```
 
 <!-- #region tags=[] -->
-### Time Series Plot with Custom Date Range
+## Time Series Plot with Custom Date Range
 
 The data range can be set manually using either `datetime.datetime` objects, or date strings.
 <!-- #endregion -->
@@ -309,7 +309,7 @@ fig.update_layout(xaxis_range=['2016-07-01','2016-12-31'],
 fig.show()
 ```
 
-### Time Series With Range Slider
+## Time Series With Range Slider
 
 A range slider is a small subplot-like area below a plot which allows users to pan and zoom the X-axis while maintaining an overview of the chart. Check out the reference for more options: https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-rangeslider
 
@@ -325,7 +325,7 @@ fig.update_xaxes(rangeslider_visible=True)
 fig.show()
 ```
 
-### Time Series with Range Selector Buttons
+## Time Series with Range Selector Buttons
 
 Range selector buttons are special controls that work well with time series and range sliders, and allow users to easily set the range of the x-axis. Check out the reference for more options: https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-rangeselector
 
@@ -352,7 +352,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Customizing Tick Label Formatting by Zoom Level
+## Customizing Tick Label Formatting by Zoom Level
 
 The `tickformatstops` attribute can be used to customize the formatting of tick labels depending on the zoom level. Try zooming in to the chart below and see how the tick label formatting changes. Check out the reference for more options: https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-tickformatstops
 
@@ -384,7 +384,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Hiding Weekends and Holidays
+## Hiding Weekends and Holidays
 
 The `rangebreaks` attribute available on x- and y-axes of type `date` can be used to hide certain time-periods. In the example below, we show two plots: one in default mode to show gaps in the data, and one where we hide weekends and holidays to show an uninterrupted trading history. Note the smaller gaps between the grid lines for December 21 and January 4, where holidays were removed. Check out the reference for more options: https://plotly.com/python/reference/layout/xaxis/#layout-xaxis-rangebreaks
 
@@ -418,7 +418,7 @@ fig.update_xaxes(
 fig.show()
 ```
 
-### Hiding Non-Business Hours
+## Hiding Non-Business Hours
 
 The `rangebreaks` feature described above works for hiding hourly periods as well.
 

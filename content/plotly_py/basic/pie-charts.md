@@ -10,7 +10,7 @@ A pie chart is a circular statistical chart, which is divided into sectors to il
 If you're looking instead for a multilevel hierarchical pie-like chart, go to the
 [Sunburst tutorial](/python/sunburst-charts/).
 
-### Pie chart with plotly express
+## Pie chart with plotly express
 
 [Plotly Express](/python/plotly-express/) is the easy-to-use, high-level interface to Plotly, which [operates on a variety of types of data](/python/px-arguments/) and produces [easy-to-style figures](/python/styling-plotly-express/).
 
@@ -24,7 +24,7 @@ fig = px.pie(df, values='pop', names='country', title='Population of European co
 fig.show()
 ```
 
-### Pie chart with repeated labels
+## Pie chart with repeated labels
 
 Lines of the dataframe with the same value for `names` are grouped together in the same sector.
 
@@ -36,7 +36,7 @@ fig = px.pie(df, values='tip', names='day')
 fig.show()
 ```
 
-### Pie chart in Dash
+## Pie chart in Dash
 
 [Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
 
@@ -52,7 +52,7 @@ IFrame(snippet_url + 'pie-charts', width='100%', height=1200)
 <u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
 
 
-### Setting the color of pie sectors with px.pie
+## Setting the color of pie sectors with px.pie
 
 ```python
 import plotly.express as px
@@ -61,7 +61,7 @@ fig = px.pie(df, values='tip', names='day', color_discrete_sequence=px.colors.se
 fig.show()
 ```
 
-### Using an explicit mapping for discrete colors
+## Using an explicit mapping for discrete colors
 
 For more information about discrete colors, see the [dedicated page](/python/discrete-color).
 
@@ -76,7 +76,7 @@ fig = px.pie(df, values='tip', names='day', color='day',
 fig.show()
 ```
 
-### Customizing a pie chart created with px.pie
+## Customizing a pie chart created with px.pie
 
 In the example below, we first create a pie chart with `px,pie`, using some of its options such as `hover_data` (which columns should appear in the hover) or `labels` (renaming column names). For further tuning, we call `fig.update_traces` to set other parameters of the chart (you can also use `fig.update_layout` for changing the layout).
 
@@ -90,7 +90,7 @@ fig.update_traces(textposition='inside', textinfo='percent+label')
 fig.show()
 ```
 
-### Basic Pie Chart with go.Pie
+## Basic Pie Chart with go.Pie
 
 If Plotly Express does not provide a good starting point, it is also possible to use [the more generic `go.Pie` class from `plotly.graph_objects`](/python/graph-objects/).
 
@@ -109,7 +109,7 @@ fig = go.Figure(data=[go.Pie(labels=labels, values=values)])
 fig.show()
 ```
 
-### Styled Pie Chart
+## Styled Pie Chart
 
 Colors can be given as RGB triplets or hexadecimal strings, or with [CSS color names](https://www.w3schools.com/cssref/css_colors.asp) as below.
 
@@ -124,7 +124,7 @@ fig.update_traces(hoverinfo='label+percent', textinfo='value', textfont_size=20,
 fig.show()
 ```
 
-### Controlling text fontsize with uniformtext
+## Controlling text fontsize with uniformtext
 
 If you want all the text labels to have the same size, you can use the `uniformtext` layout parameter. The `minsize` attribute sets the font size, and the `mode` attribute sets what happens for labels which cannot fit with the desired fontsize: either `hide` them or `show` them with overflow. In the example below we also force the text to be inside with `textposition`, otherwise text labels which do not fit are displayed outside of pie sectors.
 
@@ -138,7 +138,7 @@ fig.update_layout(uniformtext_minsize=12, uniformtext_mode='hide')
 fig.show()
 ```
 
-#### Controlling text orientation inside pie sectors
+### Controlling text orientation inside pie sectors
 
 The `insidetextorientation` attribute controls the orientation of text inside sectors. With
 "auto" the texts may automatically be rotated to fit with the maximum size inside the slice. Using "horizontal" (resp. "radial", "tangential") forces text to be horizontal (resp. radial or tangential)
@@ -157,7 +157,7 @@ fig = go.Figure(data=[go.Pie(labels=labels, values=values, textinfo='label+perce
 fig.show()
 ```
 
-### Donut Chart
+## Donut Chart
 
 ```python
 import plotly.graph_objects as go
@@ -170,7 +170,7 @@ fig = go.Figure(data=[go.Pie(labels=labels, values=values, hole=.3)])
 fig.show()
 ```
 
-### Pulling sectors out from the center
+## Pulling sectors out from the center
 
 For a "pulled-out" or "exploded" layout of the pie chart, use the `pull` argument. It can be a scalar for pulling all sectors or an array to pull only some of the sectors.
 
@@ -185,7 +185,7 @@ fig = go.Figure(data=[go.Pie(labels=labels, values=values, pull=[0, 0, 0.2, 0])]
 fig.show()
 ```
 
-### Pie Charts in subplots
+## Pie Charts in subplots
 
 ```python
 import plotly.graph_objects as go
@@ -253,7 +253,7 @@ fig = go.Figure(fig)
 fig.show()
 ```
 
-#### Plot chart with area proportional to total count
+### Plot chart with area proportional to total count
 
 Plots in the same `scalegroup` are represented with an area proportional to their total size.
 
@@ -274,7 +274,7 @@ fig.update_layout(title_text='World GDP')
 fig.show()
 ```
 
-### Pattern Fills
+## Pattern Fills
 
 *New in 5.15*
 
@@ -301,7 +301,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-### See Also: Sunburst charts
+## See Also: Sunburst charts
 
 For multilevel pie charts representing hierarchical data, you can use the `Sunburst` chart. A simple example is given below, for more information see the [tutorial on Sunburst charts](/python/sunburst-charts/).
 
@@ -318,6 +318,6 @@ fig.update_layout(margin = dict(t=0, l=0, r=0, b=0))
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See [function reference for `px.pie()`](https://plotly.com/python-api-reference/generated/plotly.express.pie) or https://plotly.com/python/reference/pie/ for more information and chart attribute options!

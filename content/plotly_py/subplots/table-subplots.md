@@ -5,7 +5,7 @@ permalink: python/table-subplots/
 thumbnail: thumbnail/table_subplots.jpg
 ---
 
-#### Import CSV Data
+## Import CSV Data
 
 ```python
 import plotly.graph_objects as go
@@ -74,6 +74,6 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Reference
+## Reference
 See  https://plotly.com/python/reference/table/ for more information regarding chart attributes! <br>
 For examples of Plotly Tables, see: https://plotly.com/python/table/

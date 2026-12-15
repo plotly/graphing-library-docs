@@ -5,15 +5,15 @@ permalink: python/templates/
 thumbnail: thumbnail/theming-and-templates.png
 ---
 
-### Theming and templates
+## Theming and templates
 
 The Plotly Python library comes pre-loaded with several themes that you can get started using right away, and it also provides support for creating and registering your own themes.
 
 > Note on terminology: Theming generally refers to the process of defining default styles for visual elements. Themes in plotly are implemented using objects called templates. Templates are slightly more general than traditional themes because in addition to defining default styles, templates can pre-populate a figure with visual elements like annotations, shapes, images, and more. In the documentation we will refer to the overall process of defining default styles as theming, and when it comes to the plotly API we will talk about how themes are implemented using templates.
 
-### Using built-in themes
+## Using built-in themes
 
-#### View available themes
+### View available themes
 
 To see information about the available themes and the current default theme, display the `plotly.io.templates` configuration object like this.
 
@@ -24,7 +24,7 @@ pio.templates
 
 From this, we can see that the default theme is `"plotly"`, and we can see the names of several additional themes that we can choose from.
 
-#### Specifying themes in Plotly Express
+### Specifying themes in Plotly Express
 
 All Plotly Express functions accept a `template` argument that can be set to the name of a registered theme (or to a `Template` object as discussed later in this section). Here is an example of using Plotly Express to build and display the same scatter plot with six different themes.
 
@@ -42,7 +42,7 @@ for template in ["plotly", "plotly_white", "plotly_dark", "ggplot2", "seaborn", 
     fig.show()
 ```
 
-#### Specifying themes in graph object figures
+### Specifying themes in graph object figures
 
 The theme for a particular graph object figure can be specified by setting the `template` property of the figure's `layout` to the name of a registered theme (or to a `Template` object as discussed later in this section). Here is an example of constructing a surface plot and then displaying it with each of six themes.
 
@@ -65,7 +65,7 @@ for template in ["plotly", "plotly_white", "plotly_dark", "ggplot2", "seaborn", 
     fig.show()
 ```
 
-#### Specifying a default theme
+### Specifying a default theme
 
 If a theme is not provided to a Plotly Express function or to a graph object figure, then the default theme is used. The default theme starts out as `"plotly"`, but it can be changed by setting the `plotly.io.templates.default` property to the name of a registered theme.
 
@@ -89,7 +89,7 @@ fig = px.scatter(df_2007,
 fig.show()
 ```
 
-#### Disable default theming
+### Disable default theming
 
 If you do not wish to use any of the new themes by default, or you want your figures to look exactly the way they did prior to plotly.py version 4, you can disable default theming by setting the default theme to `"none"`.
 
@@ -98,13 +98,13 @@ import plotly.io as pio
 pio.templates.default = "none"
 ```
 
-### Creating themes
+## Creating themes
 
-#### Representing themes with Template objects
+### Representing themes with Template objects
 
 Themes in plotly.py are represented by instances of the `Template` class from the `plotly.graph_objects.layout` module. A `Template` is a graph object that contains two top-level properties: `layout` and `data`. These template properties are described in their own sections below.
 
-#### The template layout property
+### The template layout property
 
 The `layout` property of a template is a graph object with the exact same structure as the `layout` property of a figure. When you provide values for properties of the template's `layout`, these values will be used as the defaults in any figure that this template is applied to.
 
@@ -125,7 +125,7 @@ fig.show()
 
 > Note: this example uses magic underscore notation to write `go.Layout(title=dict(font=dict(...)))` as `go.Layout(title_font=dict(...))`
 
-#### The template data property
+### The template data property
 
 The `data` property of a template is used to customize the default values of the properties of traces that are added to a figure that the template is applied to. This `data` property holds a graph object, with type `go.layout.template.Data`, that has a property named after each supported trace type. These trace type properties are then assigned lists or tuples of graph object traces of the corresponding type.
 
@@ -166,7 +166,7 @@ fig.show()
 
 Note that because we built the template with a list of 3 scatter trace [graph objects](/python/graph-objects/) (one each for the diamond, square, and circle symbols), the forth scatter trace in the figure cycles around and takes on the defaults specified in the first template trace (The diamond symbol).
 
-#### Theming object tuple properties
+### Theming object tuple properties
 
 Some properties in the figure hierarchy are specified as tuples of objects. For example, the text annotations for a graph object figure can be stored as a tuple of `go.layout.Annotation` objects in the `annotations` property of the figure's layout.
 
@@ -191,7 +191,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Including tuple elements in a theme
+### Including tuple elements in a theme
 
 The previous section described how to use a template to customize the default properties of tuple elements that are added to a figure that the template is applied to. This is useful for styling, for example, any annotations, shapes, or images that will eventually be added to the figure.
 
@@ -223,7 +223,7 @@ fig.update_layout(template=draft_template)
 fig.show()
 ```
 
-#### Customizing theme tuple elements in a figure
+### Customizing theme tuple elements in a figure
 
 The previous section described how a template can be used to add default tuple element graph objects (e.g. annotations, shapes, or images) to a figure. The properties of these default tuple elements can be customized from within the figure by adding an tuple element with a `templateitemname` property that matches the `name` property of the template object.
 
@@ -261,7 +261,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Registering themes as named templates
+### Registering themes as named templates
 
 The examples above construct and configure a `Template` object and then pass that object as the template specification to graph object figures (as the `layout.template` property) or Plotly Express functions (as the `template` keyword argument). It is also possible to register custom templates by name so that the name itself can be used to refer to the template. To register a template, use dictionary-style assignment to associate the template object with a name in the `plotly.io.templates` configuration object.
 
@@ -323,7 +323,7 @@ fig = go.Figure()
 fig.show()
 ```
 
-#### Combining themes
+### Combining themes
 
 You may have noticed that figures displayed with the custom templates defined above do not have the gray background and white gridlines that are part of the default styling of figures created with plotly.py. The reason for this is that the default styling is specified in a template named `"plotly"`, and specifying a custom template overrides the default `"plotly"` template.
 
@@ -394,7 +394,7 @@ fig.show()
 
 <!-- #region -->
 
-#### Saving and distributing custom themes
+### Saving and distributing custom themes
 
 The easiest way to save and distribute a custom template is to make a `*.py` file that creates and registers the template when it is imported. Here is an example of the contents of a file called `my_themes.py` that creates and registers the `"draft"` template when it is imported
 
@@ -439,7 +439,7 @@ pio.templates.default = "draft"
 
 <!-- #endregion -->
 
-#### Examining built-in themes
+### Examining built-in themes
 
 It may be useful to examine the contents and structure of the built-in templates when creating your own custom templates. The `Template` graph object for a registered template can be loaded using dictionary-style key access on the `plotly.io.templates` configuration object. Here is an example of loading the `Template` graph object for the `"plotly"` template, and then displaying the value of the template's `layout` property.
 

@@ -18,7 +18,7 @@ Other kinds of subplots and axes are described in other tutorials:
 
 **See also** the tutorials on [facet plots](/python/facet-plots/), [subplots](/python/subplots) and [multiple axes](/python/multiple-axes/).
 
-### 2-D Cartesian Axis Types and Auto-Detection
+## 2-D Cartesian Axis Types and Auto-Detection
 
 The different types of Cartesian axes are configured via the `xaxis.type` or `yaxis.type` attribute, which can take on the following values:
 
@@ -36,7 +36,7 @@ The axis type is auto-detected by looking at data from the first [trace](/python
 	* Both of these test an evenly-spaced sample of at most 1000 values
 
 
-### Forcing an Axis to be Categorical
+## Forcing an Axis to be Categorical
 
 It is possible to force the axis type by setting explicitly `xaxis_type`. In the example below the automatic X axis type would be `linear` (because there are not more than twice as many unique strings as unique numbers) but we force it to be `category`.
 
@@ -48,7 +48,7 @@ fig.show()
 ```
 
 
-#### General Axis properties
+## General Axis properties
 
 The different groups of Cartesian axes properties are
 
@@ -61,9 +61,9 @@ The different groups of Cartesian axes properties are
 The examples on this page apply to axes of any type, but extra attributes are available for [axes of type `category`](/python/categorical-axes/) and [axes of type `date`](/python/time-series/).
 
 
-#### Set and Style Axes Title Labels
+## Set and Style Axes Title Labels
 
-##### Set Axis Title Text with Plotly Express
+### Set Axis Title Text with Plotly Express
 
 Axis titles are automatically set to the column names when [using Plotly Express with a data frame as input](/python/px-arguments/).
 
@@ -96,56 +96,7 @@ fig = px.bar(x=["Apples", "Oranges"], y=[10,20], color=["Here", "There"],
 fig.show()
 ```
 
-##### Rotating Tick Labels in Dash
-
-[Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
-
-Get started  with [the official Dash docs](https://dash.plotly.com/installation) and **learn how to effortlessly [style](https://plotly.com/dash/design-kit/) & publish apps like this with <a class="plotly-red" href="https://plotly.com/dash-enterprise/">Dash Enterprise</a> or <a class="plotly-red" href="https://plotly.com/cloud/">Plotly Cloud</a>.**
-
-
-```python hide_code setup
-from IPython.display import IFrame
-snippet_url = 'https://python-docs-dash-snippets.herokuapp.com/python-docs-dash-snippets/'
-IFrame(snippet_url + 'axes', width='100%', height=1200)
-```
-
-<div style="font-size: 0.9em;"><div style="width: calc(100% - 30px); box-shadow: none; border: thin solid rgb(229, 229, 229);"><div style="padding: 5px;"><div><p><strong>Sign up for Dash Club</strong> → Free cheat sheets plus updates from Chris Parmer and Adam Schroeder delivered to your inbox every two months. Includes tips and tricks, community apps, and deep dives into the Dash architecture.
-<u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
-
-
-#### Moving Tick Labels Inside the Plot
-
-The `ticklabelposition` attribute moves tick labels inside the plotting area, and modifies the auto-range behaviour to accommodate the labels.
-
-```python
-import plotly.express as px
-
-df = px.data.stocks(indexed=True)-1
-fig = px.bar(df, x=df.index, y="GOOG")
-fig.update_yaxes(ticklabelposition="inside top", title=None)
-fig.show()
-```
-
-#### Specifying Label Aliases
-
-*New in 5.14*
-
-With `labelalias`, you can specify replacement text for specific tick and hover labels. In this example, the dataset has the values of "Sat" and "Sun" in the day column. By setting `labelalias=dict(Sat="Saturday", Sun="Sunday")`, we swap these out for "Saturday" and "Sunday".
-
-```python
-import plotly.express as px
-import pandas as pd
-
-df = px.data.tips()
-df = df[df.day.isin(['Sat', 'Sun'])].groupby(by='day', as_index=False).sum(numeric_only=True)
-
-fig = px.bar(df, x="day", y="total_bill")
-fig.update_xaxes(labelalias=dict(Sat="Saturday", Sun="Sunday"))
-
-fig.show()
-```
-
-##### Set Axis Title Text with Graph Objects
+### Set Axis Title Text with Graph Objects
 
 Axis titles are set using the nested `title.text` property of the x or y axis. Here is an example of creating a new figure and using `update_xaxes` and `update_yaxes`, with magic underscore notation, to set the axis titles.
 
@@ -185,7 +136,7 @@ fig.update_yaxes(
 fig.show()
 ```
 
-##### Set Axis Title Font
+### Set Axis Title Font
 
 Here is an example that configures the font family, size, and color for the axis titles in a figure created using Plotly Express.
 
@@ -200,9 +151,58 @@ fig.update_yaxes(title_font=dict(size=18, family='Courier', color='crimson'))
 fig.show()
 ```
 
-#### Tick Placement, Color, and Style
+## Tick Placement, Color, and Style
 
-##### Toggling Axis Tick Marks
+### Rotating Tick Labels in Dash
+
+[Dash](https://plotly.com/dash/) is the best way to build analytical apps in Python using Plotly figures. To run the app below, run `pip install dash`, click "Download" to get the code and run `python app.py`.
+
+Get started  with [the official Dash docs](https://dash.plotly.com/installation) and **learn how to effortlessly [style](https://plotly.com/dash/design-kit/) & publish apps like this with <a class="plotly-red" href="https://plotly.com/dash-enterprise/">Dash Enterprise</a> or <a class="plotly-red" href="https://plotly.com/cloud/">Plotly Cloud</a>.**
+
+
+```python hide_code setup
+from IPython.display import IFrame
+snippet_url = 'https://python-docs-dash-snippets.herokuapp.com/python-docs-dash-snippets/'
+IFrame(snippet_url + 'axes', width='100%', height=1200)
+```
+
+<div style="font-size: 0.9em;"><div style="width: calc(100% - 30px); box-shadow: none; border: thin solid rgb(229, 229, 229);"><div style="padding: 5px;"><div><p><strong>Sign up for Dash Club</strong> → Free cheat sheets plus updates from Chris Parmer and Adam Schroeder delivered to your inbox every two months. Includes tips and tricks, community apps, and deep dives into the Dash architecture.
+<u><a href="https://go.plotly.com/dash-club?utm_source=Dash+Club+2022&utm_medium=graphing_libraries&utm_content=inline">Join now</a></u>.</p></div></div></div></div>
+
+
+### Moving Tick Labels Inside the Plot
+
+The `ticklabelposition` attribute moves tick labels inside the plotting area, and modifies the auto-range behaviour to accommodate the labels.
+
+```python
+import plotly.express as px
+
+df = px.data.stocks(indexed=True)-1
+fig = px.bar(df, x=df.index, y="GOOG")
+fig.update_yaxes(ticklabelposition="inside top", title=None)
+fig.show()
+```
+
+### Specifying Label Aliases
+
+*New in 5.14*
+
+With `labelalias`, you can specify replacement text for specific tick and hover labels. In this example, the dataset has the values of "Sat" and "Sun" in the day column. By setting `labelalias=dict(Sat="Saturday", Sun="Sunday")`, we swap these out for "Saturday" and "Sunday".
+
+```python
+import plotly.express as px
+import pandas as pd
+
+df = px.data.tips()
+df = df[df.day.isin(['Sat', 'Sun'])].groupby(by='day', as_index=False).sum(numeric_only=True)
+
+fig = px.bar(df, x="day", y="total_bill")
+fig.update_xaxes(labelalias=dict(Sat="Saturday", Sun="Sunday"))
+
+fig.show()
+```
+
+### Toggling Axis Tick Marks
 
 Axis tick marks are disabled by default for the default `plotly` theme, but they can easily be turned on by setting the `ticks` axis property to `"inside"` (to place ticks inside plotting area) or `"outside"` (to place ticks outside the plotting area).
 
@@ -219,7 +219,7 @@ fig.update_yaxes(ticks="inside", col=1)
 fig.show()
 ```
 
-##### Set Number of Tick Marks (and Grid Lines)
+### Set Number of Tick Marks (and Grid Lines)
 
 The approximate number of ticks displayed for an axis can be specified using the `nticks` axis property.
 
@@ -235,7 +235,7 @@ fig.update_yaxes(nticks=20)
 fig.show()
 ```
 
-##### Set Start Position and Distance Between Ticks
+### Set Start Position and Distance Between Ticks
 
 The `tick0` and `dtick` axis properties can be used to control to placement of axis ticks as follows: If specified, a tick will fall exactly on the location of `tick0` and additional ticks will be added in both directions at intervals of `dtick`.
 
@@ -251,7 +251,7 @@ fig.update_yaxes(tick0=0.25, dtick=0.5)
 fig.show()
 ```
 
-##### Set Exact Location of Axis Ticks
+### Set Exact Location of Axis Ticks
 
 It is possible to configure an axis to display ticks at a set of predefined locations by setting the `tickvals` property to an array of positions.
 
@@ -267,7 +267,7 @@ fig.update_yaxes(tickvals=[5.1, 5.9, 6.3, 7.5])
 fig.show()
 ```
 
-##### Style Tick Marks
+### Style Tick Marks
 
 As discussed above, tick marks are disabled by default in the default `plotly` theme, but they can be enabled by setting the `ticks` axis property to `"inside"` (to place ticks inside plotting area) or `"outside"` (to place ticks outside the plotting area).
 
@@ -286,7 +286,7 @@ fig.update_yaxes(ticks="outside", tickwidth=2, tickcolor='crimson', ticklen=10, 
 fig.show()
 ```
 
-##### Step for Tick Labels
+### Step for Tick Labels
 
 *New in v5.6*
 
@@ -302,7 +302,7 @@ fig.update_yaxes(ticklabelstep=2)
 fig.show()
 ```
 
-##### Toggling Axis Labels
+### Toggling Axis Labels
 
 The axis tick mark labels can be disabled by setting the `showticklabels` axis property to `False`.
 
@@ -319,7 +319,7 @@ fig.update_yaxes(showticklabels=False)
 fig.show()
 ```
 
-##### Set Axis Label Rotation and Font
+### Set Axis Label Rotation and Font
 
 The orientation of the axis tick mark labels is configured using the `tickangle` axis property. The value of `tickangle` is the angle of rotation, in the clockwise direction, of the labels from vertical in units of degrees. The font family, size, and color for the tick labels are stored under the `tickfont` axis property.
 
@@ -335,7 +335,7 @@ fig.update_xaxes(tickangle=45, tickfont=dict(family='Rockwell', color='crimson',
 fig.show()
 ```
 
-##### Auto Tick Angle Options
+### Auto Tick Angle Options
 
 *New in 5.19*
 
@@ -352,7 +352,7 @@ fig.update_xaxes(autotickangles=[45, 60, 90])
 fig.show()
 ```
 
-#### Enumerated Ticks with Tickvals and Ticktext
+### Enumerated Ticks with Tickvals and Ticktext
 
 The `tickvals` and `ticktext` axis properties can be used together to display custom tick label text at custom locations along an axis. They should be set to lists of the same length where the `tickvals` list contains positions along the axis, and `ticktext` contains the strings that should be displayed at the corresponding positions.
 
@@ -398,7 +398,7 @@ fig.update_layout(title_text="Apple Stock Price")
 fig.show()
 ```
 
-#### Adding Minor Ticks
+### Adding Minor Ticks
 
 _new in 5.8_
 
@@ -420,7 +420,7 @@ fig.update_yaxes(minor_ticks="inside")
 fig.show()
 ```
 
-#### Adjust Tick Label Positions
+### Adjust Tick Label Positions
 
 *New in 5.23*
 
@@ -450,7 +450,7 @@ fig.update_layout(
 fig.show()
 ```
 
-#### Use Minor Tick for Label
+### Use Minor Tick for Label
 
 *New in 5.23*
 
@@ -478,9 +478,9 @@ fig.update_layout(
 fig.show()
 ```
 
-### Axis Lines: Grid and Zero Lines
+## Axis Lines: Grid and Zero Lines
 
-##### Toggling Axis Grid Lines
+### Toggling Axis Grid Lines
 
 Axis grid lines can be disabled by setting the `showgrid` property to `False` for the x and/or y axis.
 
@@ -495,7 +495,7 @@ fig.update_yaxes(showgrid=False)
 fig.show()
 ```
 
-##### Toggling Axis Zero Lines
+### Toggling Axis Zero Lines
 
 The lines passing through zero can be disabled as well by setting the `zeroline` axis property to `False`
 
@@ -509,9 +509,9 @@ fig.update_yaxes(showgrid=False, zeroline=False)
 fig.show()
 ```
 
-#### Styling and Coloring Axes and the Zero Line
+### Styling and Coloring Axes and the Zero Line
 
-##### Styling Axis Lines
+#### Styling Axis Lines
 
 The `showline` axis property controls the visibility of the axis line, and the `linecolor` and `linewidth` axis properties control the color and width of the axis line.
 
@@ -528,7 +528,7 @@ fig.update_yaxes(showline=True, linewidth=2, linecolor='black')
 fig.show()
 ```
 
-##### Mirroring Axis Lines
+#### Mirroring Axis Lines
 
 Axis lines can be mirrored to the opposite side of the plotting area by setting the `mirror` axis property to `True`.
 
@@ -545,7 +545,7 @@ fig.update_yaxes(showline=True, linewidth=2, linecolor='black', mirror=True)
 fig.show()
 ```
 
-##### Styling Grid Lines
+#### Styling Grid Lines
 
 The width and color of axis grid lines are controlled by the `gridwidth` and `gridcolor` axis properties.
 
@@ -576,7 +576,7 @@ fig.update_xaxes(gridcolor='black', griddash='dash', minor_griddash="dot")
 fig.show()
 ```
 
-##### Styling Zero Lines
+#### Styling Zero Lines
 
 The width and color of axis zero lines are controlled by the `zerolinewidth` and `zerolinecolor` axis properties.
 
@@ -593,7 +593,7 @@ fig.update_yaxes(zeroline=True, zerolinewidth=2, zerolinecolor='LightPink')
 fig.show()
 ```
 
-##### Controlling Zero Line Layer
+#### Controlling Zero Line Layer
 
 *New in 6.3*
 
@@ -625,7 +625,7 @@ fig = go.Figure(
 fig.show()
 ```
 
-#### Setting the Range of Axes Manually
+## Setting the Range of Axes Manually
 
 The visible x and y axis range can be configured manually by setting the `range` axis property to a list of two values, the lower and upper bound.
 
@@ -642,7 +642,7 @@ fig.update_yaxes(range=[3, 9])
 fig.show()
 ```
 
-#### Exclude Inside Tick Labels from Range
+### Exclude Inside Tick Labels from Range
 
 *New in 5.18*
 
@@ -661,7 +661,7 @@ fig.update_xaxes(insiderange=['2018-10-01', '2019-01-01'], title=dict(text="Date
 fig.show()
 ```
 
-#### Setting Only a Lower or Upper Bound for Range
+### Setting Only a Lower or Upper Bound for Range
 
 *New in 5.17*
 
@@ -678,7 +678,7 @@ fig.update_yaxes(range=[3, None])
 fig.show()
 ```
 
-#### Setting a Maximum and Minimum Allowed Axis Value
+### Setting a Maximum and Minimum Allowed Axis Value
 
 *New in 5.17*
 
@@ -696,7 +696,7 @@ fig.update_yaxes(range=[3, 9], maxallowed=10)
 fig.show()
 ```
 
-#### Disabling Pan/Zoom on Axes (Fixed Range)
+### Disabling Pan/Zoom on Axes (Fixed Range)
 
 Pan/Zoom can be disabled for a given axis by setting `fixedrange` to `True`.
 
@@ -710,7 +710,7 @@ fig.update_xaxes(fixedrange=True)
 fig.show()
 ```
 
-### Fixed Ratio Axes
+## Fixed Ratio Axes
 
 The `scaleanchor` and `scaleratio` axis properties can be used to force a fixed ratio of pixels per unit between two axes.
 
@@ -739,7 +739,7 @@ fig.update_yaxes(
 fig.show()
 ```
 
-### Fixed Ratio Axes with Compressed Domain
+## Fixed Ratio Axes with Compressed Domain
 
 If an axis needs to be compressed (either due to its own `scaleanchor` and `scaleratio` or those of the other axis), `constrain` determines how that happens: by increasing the "range" (default), or by decreasing the "domain".
 
@@ -766,7 +766,7 @@ fig.update_yaxes(
 fig.show()
 ```
 
-##### Decreasing the Domain Spanned by an Axis
+### Decreasing the Domain Spanned by an Axis
 
 In the example below, the x and y axis are anchored together, and the range of the `xaxis` is set manually. By default, plotly extends the range of the axis (overriding the `range` parameter) to fit in the figure `domain`. You can restrict the `domain` to force the axis to span only the set range, by setting `constrain='domain'` as below.
 
@@ -798,7 +798,7 @@ fig.update_yaxes(
 fig.show()
 ```
 
-#### Reversed Axes
+## Reversed Axes
 
 You can tell plotly's automatic axis range calculation logic to reverse the direction of an axis by setting the `autorange` axis property to `"reversed"`.
 
@@ -814,7 +814,7 @@ fig.update_yaxes(autorange="reversed")
 fig.show()
 ```
 
-#### Reversed Axes with Range (Min/Max) Specified
+### Reversed Axes with Range (Min/Max) Specified
 
 The direction of an axis can be reversed when manually setting the range extents by specifying a list containing the upper bound followed by the lower bound (rather that the lower followed by the upper) as the `range` axis property.
 
@@ -860,7 +860,7 @@ fig.update_yaxes(range=[None, 3], autorange="max reversed")
 fig.show()
 ```
 
-### Axis Range for Log Axis Type
+## Axis Range for Log Axis Type
 
 If you are using a `log` type of axis and you want to set the range of the axis, you have to give the `log10` value of the bounds when using `fig.update_xaxes` or `fig.update_layout`. However, with `plotly.express` functions you pass directly the values of the range bounds (`plotly.express` then computes the appropriate values to pass to the figure layout).
 
@@ -884,7 +884,7 @@ fig.update_yaxes(type="log")
 fig.show()
 ```
 
-#### Setting the domain of the axis
+## Setting the domain of the axis
 
 ```python
 import plotly.graph_objects as go
@@ -900,7 +900,7 @@ fig.update_yaxes(domain=(0.25, 0.75))
 fig.show()
 ```
 
-#### Synchronizing Axes in Subplots with `matches`
+## Synchronizing Axes in Subplots with `matches`
 
 Using `facet_col` from `plotly.express` let [zoom](https://help.plotly.com/zoom-pan-hover-controls/#step-3-zoom-in-and-zoom-out-autoscale-the-plot) and [pan](https://help.plotly.com/zoom-pan-hover-controls/#step-6-pan-along-axes) each facet to the same range implicitly. However, if the subplots are created with `make_subplots`, the axis needs to be updated with `matches` parameter to update all the subplots accordingly.
 
@@ -921,7 +921,7 @@ fig.update_xaxes(matches='x')
 fig.show()
 ```
 
-#### <code>nonnegative</code>, <code>tozero</code>, and <code>normal</code> Rangemode
+## <code>nonnegative</code>, <code>tozero</code>, and <code>normal</code> Rangemode
 
 When you don't specify a range, autorange is used. It's also used for bounds set to `None` when providing a `range`.
 
@@ -942,13 +942,13 @@ fig.update_yaxes(rangemode="tozero")
 fig.show()
 ```
 
-#### Autorange Options
+## Autorange Options
 
 *New in 5.17*
 
 You can further configure how autorange is applied using `autorangeoptions` to specify maximum or minimum values or values to include.
 
-##### Specifying Minimum and Maximum Allowed Values
+### Specifying Minimum and Maximum Allowed Values
 
 Using `autorangeoptions.maxallowed`, you can specify an exact value to use as the autorange maximum. With `autorangeoptions.minallowed`, you can specify an exact value to use as the autorange minimum.
 
@@ -964,7 +964,7 @@ fig.update_xaxes(autorangeoptions=dict(maxallowed=5))
 fig.show()
 ```
 
-##### Clip Minimum and Maximum
+### Clip Minimum and Maximum
 
 You can also clip an axis range at a specific maximum or minimum value with `autorangeoptions.clipmax` and `autorangeoptions.clipmin`.
 
@@ -980,7 +980,7 @@ fig.update_xaxes(autorangeoptions=dict(clipmax=4))
 fig.show()
 ```
 
-##### Specify Values to Be Included
+### Specify Values to Be Included
 
 Use `autorangeoptions.include` to specify a value that should always be included within the calculated autorange. In this example, we specify that for the autorange calculated on the x-axis, 5 should be included.
 
@@ -995,6 +995,6 @@ fig.update_xaxes(autorangeoptions=dict(include=5))
 fig.show()
 ```
 
-#### Reference
+## Reference
 
 See https://plotly.com/python/reference/layout/xaxis/ and https://plotly.com/python/reference/layout/yaxis/ for more information and chart attribute options!

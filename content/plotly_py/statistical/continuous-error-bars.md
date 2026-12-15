@@ -7,7 +7,7 @@ thumbnail: thumbnail/error-cont.jpg
 
 Continuous error bands are a graphical representation of error or uncertainty as a shaded region around a main trace, rather than as discrete whisker-like error bars. They can be implemented in a manner similar to [filled area plots](/python/filled-area-plots/) using `scatter` traces with the `fill` attribute.
 
-#### Filling within a single trace
+## Filling within a single trace
 
 In this example we show how to construct a trace that goes from low to high X values along the upper Y edge of a region, and then from high to low X values along the lower Y edge of the region. This trace is then 'self-filled' using `fill='toself'`.
 
@@ -40,7 +40,7 @@ fig = go.Figure([
 fig.show()
 ```
 
-#### Filling between two traces
+## Filling between two traces
 
 In this example we show how to construct the bounds of the band using two traces, with the lower trace using `fill='tonexty'` to fill an area up to the upper trace.
 

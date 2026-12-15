@@ -5,13 +5,13 @@ permalink: python/wide-form/
 thumbnail: thumbnail/plotly-express.png
 ---
 
-### Plotly Express works with Column-oriented, Matrix or Geographic Data
+## Plotly Express works with Column-oriented, Matrix or Geographic Data
 
 Plotly Express provides functions to visualize a variety of types of data. Most functions such as `px.bar` or `px.scatter` expect to operate on column-oriented data of the type you might store in a `DataFrame` (in either "long" or "wide" format, see below). These functions use Pandas internally to process the data, but also accept other types of DataFrames as arguments. See the [Plotly Express arguments page](/python/px-arguments/) for more details.
 
 [`px.imshow` operates on matrix-like data](/python/imshow/) you might store in a `numpy` or `xarray` array and functions like [`px.choropleth` can operate on geographic data](/python/maps/) of the kind you might store in a GeoPandas `GeoDataFrame`. This page details how to provide a specific form of column-oriented data to 2D-Cartesian Plotly Express functions, but you can also check out our [detailed column-input-format documentation](/python/px-arguments/).
 
-### Plotly Express works with Long-, Wide-, and Mixed-Form Data
+## Plotly Express works with Long-, Wide-, and Mixed-Form Data
 
 *Until version 4.8, Plotly Express only operated on long-form (previously called "tidy") data, but now accepts wide-form and mixed-form data as well.*
 
@@ -57,7 +57,7 @@ fig = px.bar(wide_df, x="nation", y=["gold", "silver", "bronze"], title="Wide-Fo
 fig.show()
 ```
 
-### Labeling axes, legends and hover text
+## Labeling axes, legends and hover text
 
 You might notice that y-axis and legend labels are slightly different for the second plot: they are "value" and "variable", respectively, and this is also reflected in the hoverlabel text. This is because Plotly Express performed an [internal Pandas `melt()` operation](https://pandas.pydata.org/docs/reference/api/pandas.melt.html) to convert the wide-form data into long-form for plotting, and used the Pandas convention for assign column names to the intermediate long-form data. Note that the labels "medal" and "count" do not appear in the wide-form data frame, so in this case, you must supply these yourself, (or see below regarding using a data frame with named row- and column-indexes). You can [rename these labels with the `labels` argument](/python/styling-plotly-express/):
 
@@ -86,7 +86,7 @@ fig.update_layout(font_family="Rockwell", showlegend=False)
 fig.show()
 ```
 
-### Data Frames with Named Indexes
+## Data Frames with Named Indexes
 
 Pandas `DataFrames` support not only column names and "row names" via the value of `index`, but the indexes themselves can be named. Here is how to assign one column of the wide sample data frame above as the index, and to name the column index. The result "indexed" sample data frame can also be obtained by calling `px.data.medals_wide(indexed=True)`
 
@@ -118,7 +118,7 @@ fig = px.bar(wide_df, x=wide_df.columns, y=wide_df.index)
 fig.show()
 ```
 
-### Assigning Inferred Columns to Non-Default Arguments
+## Assigning Inferred Columns to Non-Default Arguments
 
 
 In the examples above, the columns of the wide data frame are assigned by default as an "inferred" column named `variable` to the `color` argument (see section below for documentation of the default behaviours), but this is not a hard constraint. The `variable` column can be assigned to any Plotly Express argument, for example to accomplish faceting, and `color` can be reassigned to any other value. More generally, when plotting with a data frame without named indexes, you can reassign the inferred column named `variable` and `value` to any argument:
@@ -151,7 +151,7 @@ fig = px.bar(wide_df, facet_col="medal", color=wide_df.index)
 fig.show()
 ```
 
-### Mixed-Form Data
+## Mixed-Form Data
 
 In some cases, a data frame is neither clearly long-form nor wide-form, and we can call this "mixed-form". For example, in the data frame below, if it contained only the `experiment` columns, the data could be described as wide-form, and if it contained only `gender` and `group` it could be described as long-form, but it contains both, so it is best described as mixed-form data:
 
@@ -217,7 +217,7 @@ fig = px.scatter_matrix(mixed_df, dimensions=["experiment_1", "experiment_2", "e
 fig.show()
 ```
 
-### Wide-Form Defaults
+## Wide-Form Defaults
 
 For bar, scatter, line and area charts, the pattern of assigning `x=df.index`, `y=df.columns`, `color="variable"` is so common that if you provide neither `x` nor `y` this is the default behaviour. An exception is made for bar charts when the values are not continuous variables, in which case the default is similar to histograms, with `x=df.columns`, `color="variable"` and `y=<constant 1, labeled "count">`.
 
@@ -268,7 +268,7 @@ fig = px.box(wide_df)
 fig.show()
 ```
 
-### Orientation Control When Using Defaults
+## Orientation Control When Using Defaults
 
 If you specify neither `x` nor `y`, you can swap the default behaviour of `x` and `y` by setting `orientation="h"`.
 
