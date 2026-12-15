@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:827380b7a0eefc1ea1914be10191e2b28b08688b5ce3ef9e1aee9753a2644941",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "rounded-corners-on-bars",
+      "index": 12,
+      "name": "Rounded Corners on Bars",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["South Korea", "China", "Canada"],
+      "y": [24, 10, 9],
+      "name": "Gold",
+      "type": "bar"
+    },
+    {
+      "x": ["South Korea", "China", "Canada"],
+      "y": [13, 15, 12],
+      "name": "Silver",
+      "type": "bar"
+    },
+    {
+      "x": ["South Korea", "China", "Canada"],
+      "y": [11, 8, 12],
+      "name": "Bronze",
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "scattermode": "group",
+    "title": {
+      "text": "Grouped by Country"
+    },
+    "xaxis": {
+      "title": {
+        "text": "Country"
+      }
+    },
+    "yaxis": {
+      "title": {
+        "text": "Medals"
+      }
+    },
+    "barcornerradius": 15
+  }
+}

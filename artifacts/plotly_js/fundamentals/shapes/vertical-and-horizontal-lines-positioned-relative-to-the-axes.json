@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1619fc3d8ea097f8e15d5c44421e88e43e3421ea02e3bf0ccb09ffa8f4e875e6",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/shapes",
+      "permalink": "javascript/shapes/",
+      "name": "Shapes"
+    },
+    "example": {
+      "slug": "vertical-and-horizontal-lines-positioned-relative-to-the-axes",
+      "index": 3,
+      "name": "Vertical and Horizontal Lines Positioned Relative to the Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [2, 3.5, 6],
+      "y": [1, 1.5, 1],
+      "text": ["Vertical Line", "Horizontal Dashed Line", "Diagonal dotted Line"],
+      "mode": "text"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Vertical and Horizontal Lines Positioned Relative to the Axes"
+    },
+    "xaxis": {
+      "range": [0, 7]
+    },
+    "yaxis": {
+      "range": [0, 2.5]
+    },
+    "width": 500,
+    "height": 500,
+    "shapes": [
+      {
+        "type": "line",
+        "x0": 1,
+        "y0": 0,
+        "x1": 1,
+        "y1": 2,
+        "line": {
+          "color": "rgb(55, 128, 191)",
+          "width": 3
+        }
+      },
+      {
+        "type": "line",
+        "x0": 2,
+        "y0": 2,
+        "x1": 5,
+        "y1": 2,
+        "line": {
+          "color": "rgb(50, 171, 96)",
+          "width": 4,
+          "dash": "dashdot"
+        }
+      },
+      {
+        "type": "line",
+        "x0": 4,
+        "y0": 0,
+        "x1": 6,
+        "y1": 2,
+        "line": {
+          "color": "rgb(128, 0, 128)",
+          "width": 4,
+          "dash": "dot"
+        }
+      }
+    ]
+  }
+}

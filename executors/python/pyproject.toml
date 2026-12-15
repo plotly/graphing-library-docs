@@ -1,0 +1,29 @@
+[project]
+name = "plotly-py-examples"
+version = "0.0.0"
+description = "Environment that runs the plotly.py tutorial examples"
+# A Python release that has wheels for the scientific packages below
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  # The plotly.py release in registry.json
+  "plotly==7.2.0",
+  "pandas",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "statsmodels",
+  "networkx",
+  "ipython>=9.17.1",
+  "scikit-image>=0.26.0",
+  "xarray>=2026.9.0",
+  "geopandas>=1.2.0",
+  "shapely>=2.2.0",
+  "igraph>=1.0.0",
+  "pillow>=13.0.0",
+  "pooch>=1.9.0",
+  "geodatasets>=2026.11.0",
+  "polars>=2.1.0",
+]
+
+[tool.uv]
+package = false

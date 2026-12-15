@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8cec5af364e8a54067205207c2510ea42c9a10f6d61e004ddf557d2c977d52d0",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/polar-chart",
+      "permalink": "javascript/polar-chart/",
+      "name": "Polar Charts"
+    },
+    "example": {
+      "slug": "polar-chart-subplots",
+      "index": 6,
+      "name": "Polar Chart Subplots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterpolargl",
+      "r": [1, 2, 3],
+      "theta": [50, 100, 200],
+      "marker": {
+        "symbol": "square"
+      }
+    },
+    {
+      "type": "scatterpolargl",
+      "r": [1, 2, 3],
+      "theta": [1, 2, 3],
+      "thetaunit": "radians"
+    },
+    {
+      "type": "scatterpolargl",
+      "r": ["a", "b", "c", "b"],
+      "theta": ["D", "C", "B", "A"],
+      "subplot": "polar2"
+    },
+    {
+      "type": "scatterpolargl",
+      "r": [50, 300, 900],
+      "theta": [0, 90, 180],
+      "subplot": "polar3"
+    },
+    {
+      "type": "scatterpolargl",
+      "mode": "lines",
+      "r": [3, 3, 4, 3],
+      "theta": [0, 45, 90, 270],
+      "fill": "toself",
+      "subplot": "polar4"
+    }
+  ],
+  "layout": {
+    "polar": {
+      "domain": {
+        "x": [0, 0.46],
+        "y": [0.56, 1]
+      },
+      "radialaxis": {
+        "range": [1, 4]
+      },
+      "angularaxis": {
+        "thetaunit": "radians"
+      }
+    },
+    "polar2": {
+      "domain": {
+        "x": [0, 0.46],
+        "y": [0, 0.42]
+      }
+    },
+    "polar3": {
+      "domain": {
+        "x": [0.54, 1],
+        "y": [0.56, 1]
+      },
+      "radialaxis": {
+        "type": "log",
+        "tickangle": 45
+      },
+      "sector": [0, 180]
+    },
+    "polar4": {
+      "domain": {
+        "x": [0.54, 1],
+        "y": [0, 0.44]
+      },
+      "radialaxis": {
+        "visible": false,
+        "range": [0, 6]
+      }
+    },
+    "showlegend": false
+  }
+}

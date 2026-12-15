@@ -1,0 +1,58 @@
+<h3 id="mapbox-access-token">Mapbox Access Token</h3>
+<p>To plot on Mapbox maps with Plotly you <em>may</em> need a Mapbox account and a public <a href="https://www.mapbox.com/studio">Mapbox Access Token</a>. See our <a href="/r/mapbox-layers/">Mapbox Map Layers</a> documentation for more information. If you're using a Chart Studio Enterprise server, please see additional instructions <a href="https://help.plot.ly/mapbox-atlas">here</a>.</p>
+<h3 id="lines-on-mapbox-maps-using-scattermapbox-traces">Lines on Mapbox maps using "Scattermapbox" traces</h3>
+<p>To draw a line on your map, you either can use <a href="https://plotly.com/r/reference/#scattermapbox">Scattermapbox</a> or <a href="https://plotly.com/r/reference/#scattergeo">scattergeo</a> trace type in plotly. This example uses scattermapbox and defines the drawing <a href="https://plotly.com/python/reference/#scattermapbox-mode">mode</a> to the combination of markers and line.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = 'scattermapbox',
+  mode = "markers+lines",
+  lon = c(10, 20, 30),
+  lat = c(10, 20,30),
+  marker = list(size = 10)) 
+fig &#x3C;- fig %>%
+  add_trace(
+    type = 'scattermapbox',
+    mode = "markers+lines",
+    lon = c(-50, -60,40),
+    lat = c(30, 10, -20),
+    marker = list(size = 10)) 
+fig &#x3C;- fig %>%
+  layout(
+    mapbox = list(
+      style = "stamen-terrain",
+      center = list(lon = 10, lat= 10),
+      zoom = 1),
+    margin =list(l=0,t=0,b=0,r=0))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-484d2471ec2d403ca729" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-484d2471ec2d403ca729">{"x":{"visdat":{"2c4022410d67":["function () ","plotlyVisDat"]},"cur_data":"2c4022410d67","attrs":{"2c4022410d67":{"mode":"markers+lines","lon":[10,20,30],"lat":[10,20,30],"marker":{"size":10},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattermapbox"},"2c4022410d67.1":{"mode":"markers+lines","lon":[-50,-60,40],"lat":[30,10,-20],"marker":{"size":10},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattermapbox","inherit":true}},"layout":{"margin":{"b":0,"l":0,"t":0,"r":0},"mapbox":{"style":"stamen-terrain","center":{"lon":10,"lat":10},"zoom":1},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers+lines","lon":[10,20,30],"lat":[10,20,30],"marker":{"color":"rgba(31,119,180,1)","size":10,"line":{"color":"rgba(31,119,180,1)"}},"type":"scattermapbox","line":{"color":"rgba(31,119,180,1)"},"frame":null},{"mode":"markers+lines","lon":[-50,-60,40],"lat":[30,10,-20],"marker":{"color":"rgba(255,127,14,1)","size":10,"line":{"color":"rgba(255,127,14,1)"}},"type":"scattermapbox","line":{"color":"rgba(255,127,14,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+#Reference
+<p>See <a href="https://plotly.com/r/reference/#scattermapbox">https://plotly.com/r/reference/#scattermapbox</a> for more information and options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

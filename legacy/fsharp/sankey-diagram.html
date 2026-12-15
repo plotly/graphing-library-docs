@@ -1,0 +1,488 @@
+
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.2/require.js"></script>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[1]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Plotly.NET,2.0.0-preview.8&quot;</span>
+<span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Plotly.NET.Interactive,2.0.0-preview.8&quot;</span>
+<span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: FSharp.Data&quot;</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_html rendered_html output_subarea ">
+
+<div>
+    <div id='dotnet-interactive-this-cell-10383.Microsoft.DotNet.Interactive.Http.HttpPort' style='display: none'>
+        The below script needs to be able to find the current output cell; this is an easy method to get it.
+    </div>
+    <script type='text/javascript'>
+async function probeAddresses(probingAddresses) {
+    function timeout(ms, promise) {
+        return new Promise(function (resolve, reject) {
+            setTimeout(function () {
+                reject(new Error('timeout'))
+            }, ms)
+            promise.then(resolve, reject)
+        })
+    }
+
+    if (Array.isArray(probingAddresses)) {
+        for (let i = 0; i < probingAddresses.length; i++) {
+
+            let rootUrl = probingAddresses[i];
+
+            if (!rootUrl.endsWith('/')) {
+                rootUrl = `${rootUrl}/`;
+            }
+
+            try {
+                let response = await timeout(1000, fetch(`${rootUrl}discovery`, {
+                    method: 'POST',
+                    cache: 'no-cache',
+                    mode: 'cors',
+                    timeout: 1000,
+                    headers: {
+                        'Content-Type': 'text/plain'
+                    },
+                    body: probingAddresses[i]
+                }));
+
+                if (response.status == 200) {
+                    return rootUrl;
+                }
+            }
+            catch (e) { }
+        }
+    }
+}
+
+function loadDotnetInteractiveApi() {
+    probeAddresses(["http://192.168.0.3:1000/", "http://127.0.0.1:1000/"])
+        .then((root) => {
+        // use probing to find host url and api resources
+        // load interactive helpers and language services
+        let dotnetInteractiveRequire = require.config({
+        context: '10383.Microsoft.DotNet.Interactive.Http.HttpPort',
+                paths:
+            {
+                'dotnet-interactive': `${root}resources`
+                }
+        }) || require;
+
+            window.dotnetInteractiveRequire = dotnetInteractiveRequire;
+
+            window.configureRequireFromExtension = function(extensionName, extensionCacheBuster) {
+                let paths = {};
+                paths[extensionName] = `${root}extensions/${extensionName}/resources/`;
+                
+                let internalRequire = require.config({
+                    context: extensionCacheBuster,
+                    paths: paths,
+                    urlArgs: `cacheBuster=${extensionCacheBuster}`
+                    }) || require;
+
+                return internalRequire
+            };
+        
+            dotnetInteractiveRequire([
+                    'dotnet-interactive/dotnet-interactive'
+                ],
+                function (dotnet) {
+                    dotnet.init(window);
+                },
+                function (error) {
+                    console.log(error);
+                }
+            );
+        })
+        .catch(error => {console.log(error);});
+    }
+
+// ensure `require` is available globally
+if ((typeof(require) !==  typeof(Function)) || (typeof(require.config) !== typeof(Function))) {
+    let require_script = document.createElement('script');
+    require_script.setAttribute('src', 'https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js');
+    require_script.setAttribute('type', 'text/javascript');
+    
+    
+    require_script.onload = function() {
+        loadDotnetInteractiveApi();
+    };
+
+    document.getElementsByTagName('head')[0].appendChild(require_script);
+}
+else {
+    loadDotnetInteractiveApi();
+}
+
+    </script>
+</div>
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_html rendered_html output_subarea ">
+<div><div></div><div></div><div><strong>Installed Packages</strong><ul><li><span>FSharp.Data, 4.2.4</span></li><li><span>Plotly.NET, 2.0.0-preview.8</span></li><li><span>Plotly.NET.Interactive, 2.0.0-preview.8</span></li></ul></div></div>
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_markdown rendered_html output_subarea ">
+<p>Loading extensions from <code>Plotly.NET.Interactive.dll</code></p>
+
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_markdown rendered_html output_subarea ">
+<p>Added Kernel Extension including formatters for Plotly.NET charts.</p>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<p>A Sankey diagram is a flow diagram, in which the width of arrows is proportional to the flow quantity.</p>
+
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Basic-Sankey-Diagram">Basic Sankey Diagram<a class="anchor-link" href="#Basic-Sankey-Diagram">&#182;</a></h1><p>Sankey diagrams visualize the contributions to a flow by defining source to represent the source node, target for the target node, value to set the flow volume, and label that shows the node name.</p>
+
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[2]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+
+<span class="k">let</span> <span class="nv">nodes</span> <span class="o">=</span>
+    <span class="o">[|</span> <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="s">&quot;A1&quot;</span><span class="o">)</span>
+       <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="s">&quot;A2&quot;</span><span class="o">)</span>
+       <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="s">&quot;B1&quot;</span><span class="o">)</span>
+       <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="s">&quot;B2&quot;</span><span class="o">)</span>
+       <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="s">&quot;C1&quot;</span><span class="o">)</span>
+       <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="s">&quot;C2&quot;</span><span class="o">)</span> <span class="o">|]</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Sankey</span><span class="o">(</span>
+    <span class="n">nodePadding</span> <span class="o">=</span> <span class="mi">15</span><span class="o">.,</span>
+    <span class="n">nodeColor</span> <span class="o">=</span> <span class="s">&quot;blue&quot;</span><span class="o">,</span>
+    <span class="n">nodeThickness</span> <span class="o">=</span> <span class="mi">20</span><span class="o">.</span><span class="mi">0</span><span class="o">,</span>
+    <span class="n">nodeLineWidth</span> <span class="o">=</span> <span class="mi">0</span><span class="o">.</span><span class="mi">5</span><span class="o">,</span>
+    <span class="n">nodes</span> <span class="o">=</span> <span class="o">(</span><span class="n">nodes</span> <span class="o">|&gt;</span> <span class="nn">Seq</span><span class="p">.</span><span class="n">ofArray</span><span class="o">),</span>
+    <span class="n">links</span> <span class="o">=</span>
+        <span class="o">[</span> <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">0</span><span class="o">],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">2</span><span class="o">],</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">8</span><span class="o">.)</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">1</span><span class="o">],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">3</span><span class="o">],</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">4</span><span class="o">.)</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">0</span><span class="o">],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">3</span><span class="o">],</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">3</span><span class="o">.)</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">2</span><span class="o">],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">4</span><span class="o">],</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">8</span><span class="o">.)</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">3</span><span class="o">],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">4</span><span class="o">],</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">4</span><span class="o">.)</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">3</span><span class="o">],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="mi">5</span><span class="o">],</span> <span class="n">value</span> <span class="o">=</span> <span class="mi">2</span><span class="o">.)</span> <span class="o">]</span>
+<span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withLayout</span> <span class="o">(</span><span class="nn">Layout</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Title</span> <span class="o">=</span> <span class="nn">Title</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="s">&quot;Basic Sankey Diagram&quot;</span><span class="o">),</span> <span class="n">Font</span> <span class="o">=</span> <span class="nn">Font</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Size</span> <span class="o">=</span> <span class="mi">10</span><span class="o">.)))</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[2]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="45da5b70-8c61-458d-8394-e20a6d98dc69" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_45da5b708c61458d8394e20a6d98dc69 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-latest.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"sankey","node":{"label":["A1","A2","B1","B2","C1","C2"],"pad":15.0,"thickness":20.0,"color":["blue","blue","blue","blue","blue","blue"]},"link":{"source":[0,1,0,2,3,3],"target":[2,3,3,4,4,5],"value":[8.0,4.0,3.0,8.0,4.0,2.0]}}];
+            var layout = {"title":{"text":"Basic Sankey Diagram"},"font":{"size":10.0}};
+            var config = {};
+            Plotly.newPlot('45da5b70-8c61-458d-8394-e20a6d98dc69', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_45da5b708c61458d8394e20a6d98dc69();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_45da5b708c61458d8394e20a6d98dc69();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="More-complex-Sankey-diagram-with-colored-links">More complex Sankey diagram with colored links<a class="anchor-link" href="#More-complex-Sankey-diagram-with-colored-links">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[3]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">FSharp.Data</span>
+
+<span class="k">type</span> <span class="nc">remoteData</span> <span class="o">=</span>
+    <span class="n">JsonProvider</span><span class="o">&lt;</span><span class="s">&quot;https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/mocks/sankey_energy.json&quot;</span><span class="o">&gt;</span>
+
+<span class="k">let</span> <span class="nv">data</span> <span class="o">=</span>
+    <span class="n">remoteData</span><span class="o">.</span><span class="n">Load</span><span class="o">(</span><span class="s">&quot;https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/mocks/sankey_energy.json&quot;</span><span class="o">)</span>
+
+<span class="k">let</span> <span class="nv">node</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Node</span>
+<span class="k">let</span> <span class="nv">node_labels</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Node</span><span class="o">.</span><span class="n">Label</span>
+<span class="k">let</span> <span class="nv">node_color</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Node</span><span class="o">.</span><span class="n">Color</span>
+<span class="k">let</span> <span class="nv">source</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Link</span><span class="o">.</span><span class="n">Source</span>
+<span class="k">let</span> <span class="nv">target</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Link</span><span class="o">.</span><span class="n">Target</span>
+<span class="k">let</span> <span class="nv">values</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Link</span><span class="o">.</span><span class="n">Value</span>
+
+<span class="k">let</span> <span class="nv">nodes</span> <span class="o">=</span>
+    <span class="o">[</span> <span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="mi">0</span> <span class="o">..</span> <span class="n">node_labels</span><span class="o">.</span><span class="n">Length</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-&gt;</span> <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">label</span> <span class="o">=</span> <span class="n">node_labels</span><span class="o">.[</span><span class="n">i</span><span class="o">],</span> <span class="n">color</span> <span class="o">=</span> <span class="n">node_color</span><span class="o">.[</span><span class="n">i</span><span class="o">])</span> <span class="o">]</span>
+
+<span class="k">let</span> <span class="nv">links</span> <span class="o">=</span>
+    <span class="o">[</span> <span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="mi">0</span> <span class="o">..</span> <span class="n">source</span><span class="o">.</span><span class="n">Length</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-&gt;</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="n">source</span><span class="o">.[</span><span class="n">i</span><span class="o">]],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="n">target</span><span class="o">.[</span><span class="n">i</span><span class="o">]],</span> <span class="n">value</span> <span class="o">=</span> <span class="kt">float</span> <span class="n">values</span><span class="o">.[</span><span class="n">i</span><span class="o">])</span> <span class="o">]</span>
+
+<span class="k">let</span> <span class="nv">title</span> <span class="o">=</span>
+    <span class="s">&quot;Energy forecast for 2050&lt;br&gt;Source: Department of Energy &amp; Climate Change, Tom Counsell via &lt;a href=&#39;https://bost.ocks.org/mike/sankey/&#39;&gt;Mike Bostock&lt;/a&gt;&quot;</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Sankey</span><span class="o">(</span><span class="n">nodes</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">,</span> <span class="n">links</span> <span class="o">=</span> <span class="n">links</span><span class="o">,</span> <span class="n">nodePadding</span> <span class="o">=</span> <span class="kt">float</span> <span class="n">node</span><span class="o">.</span><span class="n">Pad</span><span class="o">,</span> <span class="n">nodeThickness</span> <span class="o">=</span> <span class="kt">float</span> <span class="n">node</span><span class="o">.</span><span class="n">Thickness</span><span class="o">)</span>
+
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withLayout</span> <span class="o">(</span><span class="nn">Layout</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Width</span> <span class="o">=</span> <span class="mi">1000</span><span class="o">,</span> <span class="n">Font</span> <span class="o">=</span> <span class="nn">Font</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Size</span> <span class="o">=</span> <span class="mi">10</span><span class="o">.),</span> <span class="n">Title</span> <span class="o">=</span> <span class="nn">Title</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">title</span><span class="o">)))</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[3]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="8a1a3068-04db-457a-a5e4-0778fe32645d" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_8a1a306804db457aa5e40778fe32645d = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-latest.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"sankey","node":{"label":["Agricultural 'waste'","Bio-conversion","Liquid","Losses","Solid","Gas","Biofuel imports","Biomass imports","Coal imports","Coal","Coal reserves","District heating","Industry","Heating and cooling - commercial","Heating and cooling - homes","Electricity grid","Over generation / exports","H2 conversion","Road transport","Agriculture","Rail transport","Lighting & appliances - commercial","Lighting & appliances - homes","Gas imports","Ngas","Gas reserves","Thermal generation","Geothermal","H2","Hydro","International shipping","Domestic aviation","International aviation","National navigation","Marine algae","Nuclear","Oil imports","Oil","Oil reserves","Other waste","Pumped heat","Solar PV","Solar Thermal","Solar","Tidal","UK land based bioenergy","Wave","Wind"],"pad":15.0,"thickness":15.0,"color":["rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","magenta","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)"]},"link":{"source":[0,1,1,1,1,6,7,8,10,9,11,11,11,15,15,15,15,15,15,15,15,15,15,15,23,25,5,5,5,5,5,27,17,17,28,29,2,2,2,2,2,2,2,2,34,24,35,35,36,38,37,39,39,40,40,41,42,43,43,4,4,4,26,26,26,44,45,46,47,35,35],"target":[1,2,3,4,5,2,4,9,9,4,12,13,14,16,14,17,12,18,19,13,3,20,21,22,24,24,13,3,26,19,12,15,28,3,18,15,12,30,18,31,32,19,33,20,1,5,26,26,37,37,2,4,1,14,13,15,14,42,41,19,26,12,15,3,11,15,1,15,15,26,26],"value":[124.729,0.597,26.862,280.322,81.144,35.0,35.0,11.606,63.965,75.571,10.639,22.505,46.184,104.453,113.726,27.14,342.165,37.797,4.412,40.858,56.691,7.863,90.008,93.494,40.719,82.233,0.129,1.401,151.891,2.096,48.58,7.013,20.897,6.242,20.897,6.995,121.066,128.69,135.835,14.458,206.267,3.64,33.218,4.413,14.375,122.952,500.0,139.978,504.287,107.703,611.99,56.587,77.81,193.026,70.672,59.901,19.263,19.263,59.901,0.882,400.12,46.477,525.531,787.129,79.329,9.452,182.01,19.013,289.366,100.0,100.0]}}];
+            var layout = {"title":{"text":"Energy forecast for 2050<br>Source: Department of Energy & Climate Change, Tom Counsell via <a href='https://bost.ocks.org/mike/sankey/'>Mike Bostock</a>"},"width":1000,"font":{"size":10.0}};
+            var config = {};
+            Plotly.newPlot('8a1a3068-04db-457a-a5e4-0778fe32645d', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_8a1a306804db457aa5e40778fe32645d();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_8a1a306804db457aa5e40778fe32645d();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Style-Sankey-Diagram">Style Sankey Diagram<a class="anchor-link" href="#Style-Sankey-Diagram">&#182;</a></h1><p>This example also uses hovermode to enable multiple tooltips.</p>
+
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[4]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">FSharp.Data</span>
+
+<span class="k">type</span> <span class="nc">remoteData</span> <span class="o">=</span>
+    <span class="n">JsonProvider</span><span class="o">&lt;</span><span class="s">&quot;https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/mocks/sankey_energy.json&quot;</span><span class="o">&gt;</span>
+
+<span class="k">let</span> <span class="nv">data</span> <span class="o">=</span>
+    <span class="n">remoteData</span><span class="o">.</span><span class="n">Load</span><span class="o">(</span><span class="s">&quot;https://raw.githubusercontent.com/plotly/plotly.js/master/test/image/mocks/sankey_energy.json&quot;</span><span class="o">)</span>
+
+<span class="k">let</span> <span class="nv">node</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Node</span>
+<span class="k">let</span> <span class="nv">node_labels</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Node</span><span class="o">.</span><span class="n">Label</span>
+<span class="k">let</span> <span class="nv">node_color</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Node</span><span class="o">.</span><span class="n">Color</span>
+<span class="k">let</span> <span class="nv">source</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Link</span><span class="o">.</span><span class="n">Source</span>
+<span class="k">let</span> <span class="nv">target</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Link</span><span class="o">.</span><span class="n">Target</span>
+<span class="k">let</span> <span class="nv">values</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Data</span><span class="o">.[</span><span class="mi">0</span><span class="o">].</span><span class="n">Link</span><span class="o">.</span><span class="n">Value</span>
+
+<span class="k">let</span> <span class="nv">nodes</span> <span class="o">=</span>
+    <span class="o">[</span> <span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="mi">0</span> <span class="o">..</span> <span class="n">node_labels</span><span class="o">.</span><span class="n">Length</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-&gt;</span> <span class="nn">Node</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">label</span> <span class="o">=</span> <span class="n">node_labels</span><span class="o">.[</span><span class="n">i</span><span class="o">],</span> <span class="n">color</span> <span class="o">=</span> <span class="n">node_color</span><span class="o">.[</span><span class="n">i</span><span class="o">])</span> <span class="o">]</span>
+
+<span class="k">let</span> <span class="nv">links</span> <span class="o">=</span>
+    <span class="o">[</span> <span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="mi">0</span> <span class="o">..</span> <span class="n">source</span><span class="o">.</span><span class="n">Length</span> <span class="o">-</span> <span class="mi">1</span> <span class="o">-&gt;</span>
+          <span class="nn">Link</span><span class="p">.</span><span class="n">Create</span><span class="o">(</span><span class="n">src</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="n">source</span><span class="o">.[</span><span class="n">i</span><span class="o">]],</span> <span class="n">tgt</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">.[</span><span class="n">target</span><span class="o">.[</span><span class="n">i</span><span class="o">]],</span> <span class="n">value</span> <span class="o">=</span> <span class="kt">float</span> <span class="n">values</span><span class="o">.[</span><span class="n">i</span><span class="o">])</span> <span class="o">]</span>
+
+<span class="k">let</span> <span class="nv">title</span> <span class="o">=</span>
+    <span class="s">&quot;Energy forecast for 2050&lt;br&gt;Source: Department of Energy &amp; Climate Change, Tom Counsell via &lt;a href=&#39;https://bost.ocks.org/mike/sankey/&#39;&gt;Mike Bostock&lt;/a&gt;&quot;</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Sankey</span><span class="o">(</span><span class="n">nodes</span> <span class="o">=</span> <span class="n">nodes</span><span class="o">,</span> <span class="n">links</span> <span class="o">=</span> <span class="n">links</span><span class="o">,</span> <span class="n">nodePadding</span> <span class="o">=</span> <span class="kt">float</span> <span class="n">node</span><span class="o">.</span><span class="n">Pad</span><span class="o">,</span> <span class="n">nodeThickness</span> <span class="o">=</span> <span class="kt">float</span> <span class="n">node</span><span class="o">.</span><span class="n">Thickness</span><span class="o">)</span>
+
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withLayout</span> <span class="o">(</span>
+    <span class="nn">Layout</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span>
+        <span class="n">Width</span> <span class="o">=</span> <span class="mi">1000</span><span class="o">,</span>
+        <span class="n">Font</span> <span class="o">=</span> <span class="nn">Font</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Size</span> <span class="o">=</span> <span class="mi">10</span><span class="o">.,</span> <span class="n">Color</span> <span class="o">=</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;white&quot;</span><span class="o">),</span>
+        <span class="n">Title</span> <span class="o">=</span> <span class="nn">Title</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">title</span><span class="o">),</span>
+        <span class="n">PlotBGColor</span> <span class="o">=</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;gray&quot;</span><span class="o">,</span>
+        <span class="n">PaperBGColor</span> <span class="o">=</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;gray&quot;</span><span class="o">,</span>
+        <span class="n">HoverMode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">HoverMode</span><span class="p">.</span><span class="n">X</span>
+    <span class="o">)</span>
+<span class="o">)</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[4]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="484225f6-e050-411f-86cd-0a01eecb5400" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_484225f6e050411f86cd0a01eecb5400 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-latest.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"sankey","node":{"label":["Agricultural 'waste'","Bio-conversion","Liquid","Losses","Solid","Gas","Biofuel imports","Biomass imports","Coal imports","Coal","Coal reserves","District heating","Industry","Heating and cooling - commercial","Heating and cooling - homes","Electricity grid","Over generation / exports","H2 conversion","Road transport","Agriculture","Rail transport","Lighting & appliances - commercial","Lighting & appliances - homes","Gas imports","Ngas","Gas reserves","Thermal generation","Geothermal","H2","Hydro","International shipping","Domestic aviation","International aviation","National navigation","Marine algae","Nuclear","Oil imports","Oil","Oil reserves","Other waste","Pumped heat","Solar PV","Solar Thermal","Solar","Tidal","UK land based bioenergy","Wave","Wind"],"pad":15.0,"thickness":15.0,"color":["rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","magenta","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)","rgba(188, 189, 34, 0.8)","rgba(23, 190, 207, 0.8)","rgba(31, 119, 180, 0.8)","rgba(255, 127, 14, 0.8)","rgba(44, 160, 44, 0.8)","rgba(214, 39, 40, 0.8)","rgba(148, 103, 189, 0.8)","rgba(140, 86, 75, 0.8)","rgba(227, 119, 194, 0.8)","rgba(127, 127, 127, 0.8)"]},"link":{"source":[0,1,1,1,1,6,7,8,10,9,11,11,11,15,15,15,15,15,15,15,15,15,15,15,23,25,5,5,5,5,5,27,17,17,28,29,2,2,2,2,2,2,2,2,34,24,35,35,36,38,37,39,39,40,40,41,42,43,43,4,4,4,26,26,26,44,45,46,47,35,35],"target":[1,2,3,4,5,2,4,9,9,4,12,13,14,16,14,17,12,18,19,13,3,20,21,22,24,24,13,3,26,19,12,15,28,3,18,15,12,30,18,31,32,19,33,20,1,5,26,26,37,37,2,4,1,14,13,15,14,42,41,19,26,12,15,3,11,15,1,15,15,26,26],"value":[124.729,0.597,26.862,280.322,81.144,35.0,35.0,11.606,63.965,75.571,10.639,22.505,46.184,104.453,113.726,27.14,342.165,37.797,4.412,40.858,56.691,7.863,90.008,93.494,40.719,82.233,0.129,1.401,151.891,2.096,48.58,7.013,20.897,6.242,20.897,6.995,121.066,128.69,135.835,14.458,206.267,3.64,33.218,4.413,14.375,122.952,500.0,139.978,504.287,107.703,611.99,56.587,77.81,193.026,70.672,59.901,19.263,19.263,59.901,0.882,400.12,46.477,525.531,787.129,79.329,9.452,182.01,19.013,289.366,100.0,100.0]}}];
+            var layout = {"title":{"text":"Energy forecast for 2050<br>Source: Department of Energy & Climate Change, Tom Counsell via <a href='https://bost.ocks.org/mike/sankey/'>Mike Bostock</a>"},"width":1000,"font":{"size":10.0,"color":"white"},"paper_bgcolor":"gray","plot_bgcolor":"gray","hovermode":"x"};
+            var config = {};
+            Plotly.newPlot('484225f6-e050-411f-86cd-0a01eecb5400', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_484225f6e050411f86cd0a01eecb5400();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_484225f6e050411f86cd0a01eecb5400();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Hovertemplate-and-customdata-of-Sankey-diagrams-(Missing-Abstractions-Not-finished)">Hovertemplate and customdata of Sankey diagrams (Missing Abstractions-Not finished)<a class="anchor-link" href="#Hovertemplate-and-customdata-of-Sankey-diagrams-(Missing-Abstractions-Not-finished)">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Define-Node-Position-(Missing-Abstractions-Not-finished)">Define Node Position (Missing Abstractions-Not finished)<a class="anchor-link" href="#Define-Node-Position-(Missing-Abstractions-Not-finished)">&#182;</a></h1>
+</div>
+</div>
+</div>
+
+ 
+
+

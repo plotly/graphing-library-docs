@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e806e7a072f163c4df87b959149dee17215549ff0cf7975a250d68cda99a6ffc",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/shapes",
+      "permalink": "javascript/shapes/",
+      "name": "Shapes"
+    },
+    "example": {
+      "slug": "circle",
+      "index": 4,
+      "name": "Circle",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1.5, 3.5],
+      "y": [0.75, 2.5],
+      "text": ["Unfilled Circle", "Filled Circle"],
+      "mode": "text"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Circles"
+    },
+    "xaxis": {
+      "range": [0, 4.5],
+      "zeroline": false
+    },
+    "yaxis": {
+      "range": [0, 4.5]
+    },
+    "width": 500,
+    "height": 500,
+    "shapes": [
+      {
+        "type": "circle",
+        "xref": "x",
+        "yref": "y",
+        "x0": 1,
+        "y0": 1,
+        "x1": 3,
+        "y1": 3,
+        "line": {
+          "color": "rgba(50, 171, 96, 1)"
+        }
+      },
+      {
+        "type": "circle",
+        "xref": "x",
+        "yref": "y",
+        "fillcolor": "rgba(50, 171, 96, 0.7)",
+        "x0": 3,
+        "y0": 3,
+        "x1": 4,
+        "y1": 4,
+        "line": {
+          "color": "rgba(50, 171, 96, 1)"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:9476a38cc8083efab235f94b218ad5a9cd9fa593dbcefc8c018d8dc44032f0cf",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/box-plots",
+      "permalink": "javascript/box-plots/",
+      "name": "Box Plots"
+    },
+    "example": {
+      "slug": "box-plot-that-displays-the-underlying-data",
+      "index": 2,
+      "name": "Box Plot That Displays the Underlying Data",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "y": [0, 1, 1, 2, 3, 5, 8, 13, 21],
+      "boxpoints": "all",
+      "jitter": 0.3,
+      "pointpos": -1.8,
+      "type": "box"
+    }
+  ],
+  "layout": {}
+}

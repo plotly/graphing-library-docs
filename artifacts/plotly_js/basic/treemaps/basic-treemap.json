@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:01d1f072b2537724e45017cf9ab2de6a4542e22bfef6928d5ef500333bc8fa27",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/treemaps",
+      "permalink": "javascript/treemaps/",
+      "name": "Treemaps"
+    },
+    "example": {
+      "slug": "basic-treemap",
+      "index": 1,
+      "name": "Basic Treemap",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "treemap",
+      "labels": ["Eve", "Cain", "Seth", "Enos", "Noam", "Abel", "Awan", "Enoch", "Azura"],
+      "parents": ["", "Eve", "Eve", "Seth", "Seth", "Eve", "Eve", "Awan", "Eve"]
+    }
+  ],
+  "layout": {}
+}

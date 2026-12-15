@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:be8667ba049841db77e2146a54660863cbb0dbe9b59ae4b8eac45bcb95a00e93",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/subplots",
+      "permalink": "javascript/subplots/",
+      "name": "Subplots"
+    },
+    "example": {
+      "slug": "subplots-with-shared-axes",
+      "index": 4,
+      "name": "Subplots with Shared Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [2, 3, 4],
+      "type": "scatter"
+    },
+    {
+      "x": [20, 30, 40],
+      "y": [5, 5, 5],
+      "xaxis": "x2",
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "x": [2, 3, 4],
+      "y": [600, 700, 800],
+      "xaxis": "x",
+      "yaxis": "y3",
+      "type": "scatter"
+    },
+    {
+      "x": [4000, 5000, 6000],
+      "y": [7000, 8000, 9000],
+      "xaxis": "x4",
+      "yaxis": "y4",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "grid": {
+      "rows": 2,
+      "columns": 2,
+      "subplots": [
+        ["xy", "x2y"],
+        ["xy3", "x4y4"]
+      ],
+      "roworder": "bottom to top"
+    }
+  }
+}

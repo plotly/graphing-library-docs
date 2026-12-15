@@ -1,0 +1,246 @@
+<h3 id="overview">Overview</h3>
+<p>Plotly's R graphing library makes interactive, publication-quality graphs. Examples of how to make line plots, scatter plots, area charts, bar charts, error bars, box plots, histograms, heatmaps, subplots, multiple-axes, and 3D (WebGL based) charts. Plotly.R is free and open source and you can view the source, report issues or contribute on GitHub. The rendering process uses the <a href="https://plotly.com/javascript/">Plotly.js JavaScript library</a> under the hood. Figures can be represented in R either as lists or as instances of the <code>plotly</code> , and are serialized as text in <a href="https://json.org/">JavaScript Object Notation (JSON)</a> before being passed to Plotly.js.</p>
+<p>Viewing the underlying data structure for any <code>plotly</code> object, can be done via <code>dput(fig)</code>.</p>
+<pre><code class="language-r">library(plotly) 
+ 
+fig &#x3C;- plot_ly() %>% 
+  add_lines(x = c("a","b","c"), y = c(1,3,2))%>% 
+  layout(title="sample figure", xaxis = list(title = 'x'), yaxis = list(title = 'y'), plot_bgcolor = "#c7daec") 
+ 
+str(fig$x) 
+</code></pre>
+<pre><code>## List of 7
+##  $ visdat     :List of 1
+##   ..$ 30d6bf3e7cd:function ()  
+##  $ cur_data   : chr "30d6bf3e7cd"
+##  $ attrs      :List of 2
+##   ..$ 30d6bf3e7cd:List of 3
+##   .. ..$ alpha_stroke: num 1
+##   .. ..$ sizes       : num [1:2] 10 100
+##   .. ..$ spans       : num [1:2] 1 20
+##   ..$ 30d6bf3e7cd:List of 8
+##   .. ..$ alpha_stroke: num 1
+##   .. ..$ sizes       : num [1:2] 10 100
+##   .. ..$ spans       : num [1:2] 1 20
+##   .. ..$ x           : chr [1:3] "a" "b" "c"
+##   .. ..$ y           : num [1:3] 1 3 2
+##   .. ..$ type        : chr "scatter"
+##   .. ..$ mode        : chr "lines"
+##   .. ..$ inherit     : logi TRUE
+##   .. ..- attr(*, "class")= chr [1:2] "plotly_line" "list"
+##  $ layout     :List of 3
+##   ..$ width : NULL
+##   ..$ height: NULL
+##   ..$ margin:List of 4
+##   .. ..$ b: num 40
+##   .. ..$ l: num 60
+##   .. ..$ t: num 25
+##   .. ..$ r: num 10
+##  $ source     : chr "A"
+##  $ config     :List of 2
+##   ..$ modeBarButtonsToAdd: chr [1:2] "hoverclosest" "hovercompare"
+##   ..$ showSendToCloud    : logi FALSE
+##  $ layoutAttrs:List of 1
+##   ..$ 30d6bf3e7cd:List of 4
+##   .. ..$ title       : chr "sample figure"
+##   .. ..$ xaxis       :List of 1
+##   .. .. ..$ title: chr "x"
+##   .. ..$ yaxis       :List of 1
+##   .. .. ..$ title: chr "y"
+##   .. ..$ plot_bgcolor: chr "#c7daec"
+##  - attr(*, "TOJSON_FUNC")=function (x, ...)
+</code></pre>
+<pre><code class="language-r">fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-0b7ab9cd35387f7356eb" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-0b7ab9cd35387f7356eb">{"x":{"visdat":{"30d6bf3e7cd":["function () ","plotlyVisDat"]},"cur_data":"30d6bf3e7cd","attrs":{"30d6bf3e7cd":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["a","b","c"],"y":[1,3,2],"type":"scatter","mode":"lines","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"sample figure","xaxis":{"domain":[0,1],"automargin":true,"title":"x","type":"category","categoryorder":"array","categoryarray":["a","b","c"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"y"},"plot_bgcolor":"#c7daec","hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["a","b","c"],"y":[1,3,2],"type":"scatter","mode":"lines","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="accessing-figure-structures-in-dash">Accessing figure structures in Dash</h3>
+<p><a href="https://dashr.plotly.com">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see fig, you can display the same figure in a Dash for R application by passing it to the figure argument.</p>
+<pre><code class="language-r">library(dash) 
+library(dashCoreComponents) 
+library(dashHtmlComponents) 
+library(plotly) 
+ 
+fig &#x3C;- plot_ly() %>% 
+  add_lines(x = c("a","b","c"), y = c(1,3,2))%>% 
+  layout(title="sample figure") 
+ 
+app &#x3C;- Dash$new() 
+ 
+app$layout( 
+  htmlDiv( 
+    list( 
+      dccGraph(id = 'graph', figure=fig), 
+      htmlPre( 
+        id='structure', 
+        style = list(border = 'thin lightgrey solid', 
+                     overflowY = 'scroll', 
+                     height = '275px') 
+      ) 
+    ) 
+  ) 
+) 
+app$callback( 
+  output(id = 'structure', property='children'), 
+  params=list(input(id='graph', property='figure')), 
+  function(fig_json) { 
+    plotly_json &#x3C;- function(p, ...) { 
+      plotly:::to_JSON(plotly_build(p), ...) 
+    } 
+    jfig &#x3C;- plotly_json(fig, pretty = TRUE) 
+    return(jfig) 
+  }) 
+</code></pre>
+<p>After executing this code, give app$run_server() in the console to start the dash.</p>
+<h3 id="figures-as-trees-of-attributes">Figures as Trees of Attributes</h3>
+<p>Plotly.js supports inputs adhering to a well-defined schema, whose overall architecture is explained in this page and which is exhaustively documented in the <a href="https://plotly.com/r/reference/">Figure Reference</a> (which is itself generated from a <a href="https://raw.githubusercontent.com/plotly/plotly.js/master/dist/plot-schema.json">machine-readable JSON representation of the schema</a>). Figures are represented as trees with named nodes called "attributes".</p>
+<p>Attributes are referred to in text and in the <a href="https://plotly.com/r/reference/">Figure Reference</a> by their names. For example <code>"layout = list(width = NULL)"</code> refers to the attribute whose key is <code>"width"</code> inside a list which is the value associated with a key <code>"layout"</code> at the root of the figure.</p>
+<p>When manipulating a <code>plotly</code> object, attributes can be set  directly using R object attributes e.g. <code>fig.layout.title.font.family="Open Sans"</code> or using fig %>% layout(title = list(font = 'Open Sans')).</p>
+<p>When building a figure, it is <em>not necessary to populate every attribute</em> of every object. At render-time, the JavaScript layer will compute default values for each required unspecified attribute, depending upon the ones that are specified, as documented in the <a href="https://plotly.com/r/reference/">Figure Reference</a>. An example of this would be <code>layout.xaxis.range</code>, which may be specified explicitly, but if not will be computed based on the range of <code>x</code> values for every trace linked to that axis. The JavaScript layer will ignore unknown attributes or malformed values, although the <code>plotly</code> module provides R-side validation for attribute values.</p>
+<h3 id="the-top-level-data-attribute">The Top-Level <code>data</code> Attribute</h3>
+<p>The first of the three top-level attributes of a figure is <code>data</code>, whose value must be a list  referred to as "traces".</p>
+<ul>
+<li>Each trace has one of more than 40 possible types (see below for a list organized by subplot type, including e.g. <a href="https://plotly.com/r/line-and-scatter/"><code>scatter</code></a>, <a href="https://plotly.com/r/bar-charts/"><code>bar</code></a>, <a href="https://plotly.com/r/pie-charts/"><code>pie</code></a>, <a href="https://plotly.com/r/3d-surface-plots/"><code>surface</code></a>, <a href="https://plotly.com/r/choropleth-maps/"><code>choropleth</code></a> etc), and represents a set of related graphical marks in a figure. Each trace must have a <code>type</code> attribute which defines the other allowable attributes.</li>
+<li>Each trace is drawn on a single <a href="https://plotly.com/r/subplots/">subplot</a> whose type must be compatible with the trace's type, or is its own subplot (see below).</li>
+<li>Traces may have a single <a href="https://plotly.com/r/legend/">legend</a> entry, with the exception of pie and funnelarea traces (see below).</li>
+<li>Certain trace types support <a href="https://plotly.com/r/colorscales/">continuous color, with an associated colorbar</a>, which can be controlled by attributes either within the trace, or within the layout when using the <a href="https://plotly.com/r/reference/layout/coloraxis/">coloraxis attribute</a>.</li>
+</ul>
+<h3 id="the-top-level-layout-attribute">The Top-Level <code>layout</code> Attribute</h3>
+<p>The second of the three top-level attributes of a figure is <code>layout</code>, whose value is referred to in text as "the layout" and must be a list, containing attributes that control positioning and configuration of non-data-related parts of the figure such as:</p>
+<ul>
+<li>Dimensions and margins, which define the bounds of "paper coordinates" (see below)</li>
+<li>Title and <a href="https://plotly.com/r/legend/">legend</a> (positionable in container and/or paper coordinates)</li>
+<li><a href="https://plotly.com/r/colorscales/">Color axes and associated color bars</a> (positionable in paper coordinates)</li>
+<li>Subplots of various types on which can be drawn multiple traces and which are positioned in paper coordinates:
+<ul>
+<li><code>xaxis</code>, <code>yaxis</code>, <code>xaxis2</code>, <code>yaxis3</code> etc: X and Y cartesian axes, the intersections of which are cartesian subplots</li>
+<li><code>scene</code>, <code>scene2</code>, <code>scene3</code> etc: 3d scene subplots</li>
+<li><code>ternary</code>, <code>ternary2</code>, <code>ternary3</code>, <code>polar</code>, <code>polar2</code>, <code>polar3</code>, <code>geo</code>, <code>geo2</code>, <code>geo3</code>, <code>mapbox</code>, <code>mapbox2</code>, <code>mabox3</code> etc: ternary, polar, geo or mapbox subplots</li>
+</ul>
+</li>
+<li>Non-data marks which can be positioned in paper coordinates, or in data coordinates linked to 2d cartesian subplots:
+<ul>
+<li><code>annotations</code>: <a href="https://plotly.com/r/text-and-annotations/">textual annotations with or without arrows</a></li>
+<li><code>shapes</code>: <a href="https://plotly.com/r/shapes/">lines, rectangles, ellipses or open or closed paths</a></li>
+</ul>
+</li>
+<li>Controls which can be positioned in paper coordinates and which can trigger Plotly.js functions when interacted with by a user:
+<ul>
+<li><code>updatemenus</code>: <a href="https://plotly.com/r/custom-buttons/">single buttons, toggles</a> and <a href="https://plotly.com/r/dropdowns/">dropdown menus</a></li>
+<li><code>sliders</code>: <a href="https://plotly.com/r/sliders/">slider controls</a></li>
+</ul>
+</li>
+</ul>
+<h3 id="the-top-level-frames-attribute">The Top-Level <code>frames</code> Attribute</h3>
+<p>The third of the three top-level attributes of a figure is <code>frames</code>, whose value must be a list that define sequential frames in an <a href="https://plotly.com/r/animations/">animated plot</a>. Each frame contains its own data attribute as well as other parameters. Animations are usually triggered and controlled via controls defined in layout.sliders and/or layout.updatemenus</p>
+<h3 id="positioning-with-paper-container-coordinates-or-axis-domain-coordinates">Positioning With Paper, Container Coordinates, or Axis Domain Coordinates</h3>
+<p>Various figure components configured within the layout of the figure support positioning attributes named <code>x</code> or <code>y</code>, whose values may be specified in "paper coordinates" (sometimes referred to as "plot fractions" or "normalized coordinates"). Examples include <code>layout.xaxis.domain</code> or <code>layout.legend.x</code> or <code>layout.annotation.x</code>.</p>
+<p>Positioning in paper coordinates is <em>not</em> done in absolute pixel terms, but rather in terms relative to a coordinate system defined with an origin <code>(0,0)</code> at <code>(layout.margin.l, layout.margin.b)</code> and a point <code>(1,1)</code> at <code>(layout.width-layout.margin.r, layout.height-layout.margin.t)</code> (note: <code>layout.margin</code> values are pixel values, as are <code>layout.width</code> and <code>layout.height</code>). Paper coordinate values less than 0 or greater than 1 are permitted, and refer to areas within the plot margins.</p>
+<p>To position an object in "paper" coordinates, the corresponding axis reference
+is set to <code>"paper"</code>. For instance a shape's <code>xref</code> attribute would be set to
+<code>"paper"</code> so that the <code>x</code> value of the shape refers to its position in paper
+coordinates.</p>
+<p>Note that the contents of the <code>layout.margin</code> attribute are by default computed based on the position and dimensions of certain items like the title or legend, and may be made dependent on the position and dimensions of tick labels as well when setting the <code>layout.xaxis.automargin</code> attribute to <code>True</code>. This has the effect of automatically increasing the margin values and therefore shrinking the physical area defined between the <code>(0,0)</code> and <code>(1,1)</code> points. Positioning certain items at paper coordinates less than 0 or greater than 1 will also trigger this behavior. The <code>layout.width</code> and <code>layout.height</code>, however, are taken as givens, so a figure will never grow or shrink based on its contents.</p>
+<p>The figure title may be positioned using "container coordinates" which have <code>(0,0)</code> and <code>(1,1)</code> anchored at the bottom-left and top-right of the figure, respectively, and therefore are independent of the values of layout.margin.</p>
+<p>Furthermore, shapes, annotations, and images can be placed relative to an axis's
+domain so that, for instance, an <code>x</code> value of <code>0.5</code> would place the object
+halfway along the x-axis, regardless of the domain as specified in the
+<code>layout.xaxis.domain</code> attribute. This behavior can be specified by adding
+<code>' domain'</code> to the axis reference in the axis referencing attribute of the object.
+For example, setting <code>yref = 'y2 domain'</code> for a shape will refer to the length
+and position of the axis named <code>y2</code>.</p>
+<h3 id="2d-cartesian-trace-types-and-subplots">2D Cartesian Trace Types and Subplots</h3>
+<p>The most commonly-used kind of subplot is a <a href="https://plotly.com/r/axes/">two-dimensional Cartesian subplot</a>. Traces compatible with these subplots support <code>xaxis</code> and <code>yaxis</code> attributes whose values must refer to corresponding objects in the layout portion of the figure. For example, if <code>xaxis="x"</code>, and <code>yaxis="y"</code> (which is the default) then this trace is drawn on the subplot at the intersection of the axes configured under <code>layout.xaxis</code> and <code>layout.yaxis</code>, but if <code>xaxis="x2"</code> and <code>yaxis="y3"</code> then the trace is drawn at the intersection of the axes configured under <code>layout.xaxis2</code> and <code>layout.yaxis3</code>. Note that attributes such as <code>layout.xaxis</code> and <code>layout.xaxis2</code> etc do not have to be explicitly defined, in which case default values will be inferred. Multiple traces of different types can be drawn on the same subplot.</p>
+<p>X- and Y-axes support the <code>type</code> attribute, which enables them to represent <a href="https://plotly.com/r/axes/">continuous values (<code>type="linear"</code>, <code>type="log"</code>)</a>, temporal values (<code>type="date"</code>) or <a href="https://plotly.com/r/bar-charts/#">categorical values (<code>type="category"</code>, <code>type="multicategory</code>)</a>. Axes can also be overlaid on top of one another to create <a href="https://plotly.com/r/multiple-axes/">dual-axis or multiple-axis charts</a>. 2-d cartesian subplots lend themselves very well to creating "small multiples" figures, also known as facet or trellis plots.</p>
+<p>The following trace types are compatible with 2d-cartesian subplots via the <code>xaxis</code> and <code>yaxis</code> attributes:</p>
+<ul>
+<li>scatter-like trace types: <a href="https://plotly.com/r/line-and-scatter/"><code>scatter</code></a> and <a href="https://plotly.com/r/webgl-vs-svg/"><code>scattergl</code></a>, which can be used to draw <a href="https://plotly.com/r/line-and-scatter/">scatter plots</a>, <a href="https://plotly.com/r/line-charts/">line plots and curves</a>, <a href="https://plotly.com/r/bubble-charts/">bubble charts</a>, <a href="https://plotly.com/r/dot-plots/">dot plots</a> and <a href="https://plotly.com/r/filled-area-plots/">filled areas</a> and also support <a href="https://plotly.com/r/error-bars/">error bars</a></li>
+<li><a href="https://plotly.com/r/bar-charts/"><code>bar</code></a>, <a href="https://plotly.com/r/funnel-charts/"><code>funnel</code></a>, <a href="https://plotly.com/r/waterfall-charts/"><code>waterfall</code></a>: bar-like trace types which can also be used to draw <a href="https://plotly.com/r/gantt/">timelines and Gantt charts</a></li>
+<li><a href="https://plotly.com/r/histograms/"><code>histogram</code></a>: an <em>aggregating</em> bar-like trace type</li>
+<li><a href="https://plotly.com/r/box-plots/#"><code>box</code></a> and <a href="https://plotly.com/r/violin/"><code>violin</code></a>: 1-dimensional distribution-like trace types</li>
+<li><a href="https://plotly.com/r/heatmaps/"><code>heatmap</code></a> and <a href="https://plotly.com/r/contour-plots/"><code>contour</code></a>: matrix trace types</li>
+<li><a href="https://plotly.com/r/2D-Histogram/"><code>histogram2d</code></a> and <a href="https://plotly.com/r/2d-histogram-contour/"><code>histogram2dcontour</code></a>: 2-dimensional distribution-like density trace types</li>
+<li><a href="https://plotly.com/r/ohlc-charts/"><code>ohlc</code></a> and <a href="https://plotly.com/r/candlestick-charts/"><code>candlestick</code></a>: stock-like trace types</li>
+<li><a href="https://plotly.com/r/carpet-plot/"><code>carpet</code></a>: a special trace type for building <a href="https://plotly.com/r/carpet-plot/">carpet plots</a>, in that other traces can use as subplots (see below)</li>
+<li><a href="https://plotly.com/r/splom/#"><code>splom</code></a>: multi-dimensional scatter plots which implicitly refer to many 2-d cartesian subplots at once.</li>
+</ul>
+<h3 id="3d-polar-and-ternary-trace-types-and-subplots">3D, Polar and Ternary Trace Types and Subplots</h3>
+<p>Beyond 2D cartesian subplots, figures can include <a href="https://plotly.com/r/3d-charts/">three-dimensional cartesian subplots</a>, <a href="https://plotly.com/r/polar-chart/">polar subplots</a> and <a href="https://plotly.com/r/ternary-plots/">ternary subplots</a>. The following trace types support attributes named <code>scene</code>, <code>polar</code> or <code>ternary</code>, whose values must refer to corresponding objects in the layout portion of the figure i.e. <code>ternary="ternary2"</code> etc. Note that attributes such as <code>layout.scene</code> and <code>layout.ternary2</code> etc do not have to be explicitly defined, in which case default values will be inferred. Multiple traces of a compatible type can be placed on the same subplot.</p>
+<p>The following trace types are compatible with 3D subplots via the <code>scene</code> attribute, which contains special <a href="https://plotly.com/r/reference/layout/scene/#layout-scene-camera">camera controls</a>:</p>
+<ul>
+<li><a href="https://plotly.com/r/3d-scatter-plots/"><code>scatter3d</code></a>, which can be used to draw <a href="https://plotly.com/r/3d-scatter-plots/">individual markers</a>, <a href="https://plotly.com/r/3d-line-plots/">lines and curves</a></li>
+<li><a href="https://plotly.com/r/3d-surface-plots/"><code>surface</code></a> and <a href="https://plotly.com/r/3d-mesh/"><code>mesh</code></a>: 3d surface trace types</li>
+<li><a href="https://plotly.com/r/cone-plot/"><code>cone</code></a> and <a href="https://plotly.com/r/streamtube-plot/"><code>streamtube</code></a>: 3d vector field trace types</li>
+<li><a href="https://plotly.com/r/reference/volume/"><code>volume</code></a> and <a href="https://plotly.com/r/3d-isosurface-plots/"><code>isosurface</code></a>: 3d volume trace types</li>
+</ul>
+<p>The following trace types are compatible with polar subplots via the <code>polar</code> attribute:</p>
+<ul>
+<li>scatter-like trace types: <a href="https://plotly.com/r/polar-chart/"><code>scatterpolar</code> and <code>scatterpolargl</code></a>, which can be used to draw individual markers, <a href="https://plotly.com/r/radar-chart/">curves and filled areas (i.e. radar or spider charts)</a></li>
+<li><a href="https://plotly.com/r/polar-chart/"><code>barpolar</code></a></li>
+</ul>
+<p>The following trace types are compatible with ternary subplots via the <code>ternary</code> attribute:</p>
+<ul>
+<li><a href="https://plotly.com/r/ternary-plots/"><code>scatterternary</code></a>, which can be used to draw individual markers, <a href="https://plotly.com/r/ternary-contour/">curves and filled areas</a></li>
+</ul>
+<h3 id="map-trace-types-and-subplots">Map Trace Types and Subplots</h3>
+<p>Figures can include two different types of map subplots: <a href="https://plotly.com/r/choropleth-maps/#base-map-configuration">geo subplots for outline maps</a> and <a href="https://plotly.com/r/mapbox-layers/">mapbox subplots for tile maps</a>. The following trace types support attributes named <code>geo</code> or <code>mapbox</code>, whose values must refer to corresponding objects in the layout i.e. <code>geo="geo2"</code> etc.  Note that attributes such as <code>layout.geo2</code> and <code>layout.mapbox</code> etc do not have to be explicitly defined, in which case default values will be inferred. Multiple traces of a compatible type can be placed on the same subplot.</p>
+<p>The following trace types are compatible with geo subplots via the <code>geo</code> attribute:</p>
+<ul>
+<li><a href="https://plotly.com/r/scatter-plots-on-maps/"><code>scattergeo</code></a>, which can be used to draw <a href="https://plotly.com/r/scatter-plots-on-maps/">individual markers</a>, <a href="https://plotly.com/r/lines-on-maps/">line and curves</a> and filled areas on outline maps</li>
+<li><a href="https://plotly.com/r/choropleth-maps/"><code>choropleth</code></a>: <a href="https://plotly.com/r/choropleth-maps/">colored polygons</a> on outline maps</li>
+</ul>
+<p>The following trace types are compatible with mapbox subplots via the <code>mapbox</code> attribute:</p>
+<ul>
+<li><a href="https://plotly.com/r/scatter-plots-on-maps/"><code>scattermapbox</code></a>, which can be used to draw <a href="https://plotly.com/r/scatter-plots-on-maps/">individual markers</a>, <a href="https://plotly.com/r/lines-on-maps/">lines and curves</a> and <a href="https://plotly.com/r/filled-area-on-mapbox/">filled areas</a> on tile maps</li>
+<li><a href="https://plotly.com/r/choropleth-maps/"><code>choroplethmapbox</code></a>: colored polygons on tile maps</li>
+<li><a href="https://plotly.com/r/mapbox-density-heatmaps/"><code>densitymapbox</code></a>: density heatmaps on tile maps</li>
+</ul>
+<h3 id="traces-which-are-their-own-subplots">Traces Which Are Their Own Subplots</h3>
+<p>Certain trace types cannot share subplots, and hence have no attribute to map to a corresponding subplot in the layout. Instead, these traces are their own subplot and support a <code>domain</code> attribute for position, which enables the trace to be positioned in paper coordinates (see below). With the exception of <code>pie</code> and <code>funnelarea</code>, such traces also do not support legends (see below)</p>
+<p>The following trace types are their own subplots and support a domain attribute:</p>
+<ul>
+<li><a href="https://plotly.com/r/pie-charts/"><code>pie</code></a> and <a href="https://plotly.com/r/waterfall-charts/"><code>funnelarea</code></a>: one-level part-to-whole relationships with legend items</li>
+<li><a href="https://plotly.com/r/sunburst-charts/"><code>sunburst</code></a> and <a href="https://plotly.com/r/treemaps/"><code>treemap</code></a>: hierarchical multi-level part-to-whole relationships</li>
+<li><a href="https://plotly.com/r/parallel-coordinates-plot/"><code>parcoords</code></a> and <a href="https://plotly.com/r/reference/parcats/"><code>parcats</code></a>: continuous and categorical multidimensional figures with <a href="https://plotly.com/r/parallel-coordinates-plot/">parallel coordinates</a> and <a href="https://plotly.com/r/reference/parcats/">parallel sets</a></li>
+<li><a href="https://plotly.com/r/sankey-diagram/"><code>sankey</code></a>: <a href="https://plotly.com/r/sankey-diagram/">flow diagrams</a></li>
+<li><a href="https://plotly.com/r/table/"><code>table</code></a>: <a href="https://plotly.com/r/table/">text-based tables</a></li>
+<li><a href="https://plotly.com/r/reference/indicator/"><code>indicator</code></a>: big numbers, <a href="https://plotly.com/r/gauge-charts/">gauges</a>, and <a href="https://plotly.com/r/bullet-charts/">bullet charts</a></li>
+</ul>
+<h3 id="carpet-trace-types-and-subplots">Carpet Trace Types and Subplots</h3>
+<p>Certain trace types use <a href="https://plotly.com/r/carpet-plot/">traces of type <code>carpet</code> as a subplot</a>. These support a <code>carpet</code> attribute whose value must match the value of the <code>carpet</code> attribute of the <code>carpet</code> trace they are to be drawn on. Multiple compatible traces can be placed on the same <code>carpet</code> trace.</p>
+<p>The following trace types are compatible with <code>carpet</code> trace subplots via the <code>carpet</code> attribute:</p>
+<ul>
+<li><a href="https://plotly.com/r/carpet-scatter/"><code>scattercarpet</code></a>, which can be used to draw individual markers, curves and filled areas</li>
+<li><a href="https://plotly.com/r/carpet-plot/"><code>contourcarpet</code></a></li>
+</ul>
+<h3 id="trace-types-legends-and-color-bars">Trace Types, Legends and Color Bars</h3>
+<p>Traces of most types can be optionally associated with a single legend item in the <a href="https://plotly.com/r/legend/">legend</a>. Whether or not a given trace appears in the legend is controlled via the <code>showlegend</code> attribute. Traces which are their own subplots (see above) do not support this, with the exception of traces of type <code>pie</code> and <code>funnelarea</code> for which every distinct color represented in the trace gets a separate legend item. Users may show or hide traces by clicking or double-clicking on their associated legend item. Traces that support legend items also support the <code>legendgroup</code> attribute, and all traces with the same legend group are treated the same way during click/double-click interactions.</p>
+<p>The fact that legend items are linked to traces means that when using <a href="https://plotly.com/r/colorscales/">discrete color</a>, a figure must have one trace per color in order to get a meaningful legend.</p>
+<p>Traces which support <a href="https://plotly.com/r/colorscales/">continuous color</a> can also be associated with color axes in the layout via the <code>coloraxis</code> attribute. Multiple traces can be linked to the same color axis. Color axes have a legend-like component called color bars. Alternatively, color axes can be configured within the trace itself.</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8256e9a5d5ac633d66c3145814b8ab355a4d14c3997ea14fef3509bdb61be525",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/responsive-fluid-layout",
+      "permalink": "javascript/responsive-fluid-layout/",
+      "name": "Responsive / Fluid Layouts"
+    },
+    "example": {
+      "slug": "responsive-plots",
+      "index": 1,
+      "name": "Responsive Plots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "x": [1, 2, 3, 4],
+      "y": [5, 10, 2, 8],
+      "marker": {
+        "color": "#C8A2C8",
+        "line": {
+          "width": 2.5
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Responsive to window's size!"
+    },
+    "font": {
+      "size": 18
+    }
+  },
+  "config": {
+    "responsive": true
+  }
+}

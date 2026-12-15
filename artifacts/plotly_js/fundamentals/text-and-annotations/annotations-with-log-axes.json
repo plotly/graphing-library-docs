@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:137e0c56f16f42c390ef72116813a3b763f373cd47c307fc75e071f7ec930635",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/text-and-annotations",
+      "permalink": "javascript/text-and-annotations/",
+      "name": "Text and Annotations"
+    },
+    "example": {
+      "slug": "annotations-with-log-axes",
+      "index": 4,
+      "name": "Annotations with Log Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["2024-01-01", "2024-01-02", "2024-01-03", "2024-01-04", "2024-01-05", "2024-01-06"],
+      "y": [1, 30, 70, 100, 1000, 10000000],
+      "mode": "lines+markers",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "yaxis": {
+      "type": "log"
+    },
+    "annotations": [
+      {
+        "x": "2024-01-05",
+        "y": 3,
+        "text": "Log axis annotation",
+        "showarrow": true,
+        "xanchor": "right"
+      }
+    ]
+  }
+}

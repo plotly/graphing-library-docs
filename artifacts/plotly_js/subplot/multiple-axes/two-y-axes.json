@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:5aa4224d8a978a1f632b3cc2b71387b77c27057107e5202cf0ec2cd4c0e5fc5e",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/multiple-axes",
+      "permalink": "javascript/multiple-axes/",
+      "name": "Multiple Axes"
+    },
+    "example": {
+      "slug": "two-y-axes",
+      "index": 1,
+      "name": "Two Y-Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [40, 50, 60],
+      "name": "yaxis data",
+      "type": "scatter"
+    },
+    {
+      "x": [2, 3, 4],
+      "y": [4, 5, 6],
+      "name": "yaxis2 data",
+      "yaxis": "y2",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Double Y Axis Example"
+    },
+    "yaxis": {
+      "title": {
+        "text": "yaxis title"
+      }
+    },
+    "yaxis2": {
+      "title": {
+        "text": "yaxis2 title",
+        "font": {
+          "color": "rgb(148, 103, 189)"
+        }
+      },
+      "tickfont": {
+        "color": "rgb(148, 103, 189)"
+      },
+      "overlaying": "y",
+      "side": "right"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e79c01c988c9b2050f0a8c91c7111de8f758c96be5c02d8ffb728de7f4305879",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "bar-chart-with-relative-barmode",
+      "index": 14,
+      "name": "Bar Chart with Relative Barmode",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4],
+      "y": [1, 4, 9, 16],
+      "name": "Trace1",
+      "type": "bar"
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [6, -8, -4.5, 8],
+      "name": "Trace2",
+      "type": "bar"
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [-15, -3, 4.5, -8],
+      "name": "Trace3",
+      "type": "bar"
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [-1, 3, -3, -4],
+      "name": "Trace4",
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "title": {
+        "text": "X axis"
+      }
+    },
+    "yaxis": {
+      "title": {
+        "text": "Y axis"
+      }
+    },
+    "barmode": "relative",
+    "title": {
+      "text": "Relative Barmode"
+    }
+  }
+}

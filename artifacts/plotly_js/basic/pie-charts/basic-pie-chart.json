@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:f1b0b5f7b52f4afa9f61c8c4f9c488543019646647d0883490e476a44bf42c8a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/pie-charts",
+      "permalink": "javascript/pie-charts/",
+      "name": "Pie Charts"
+    },
+    "example": {
+      "slug": "basic-pie-chart",
+      "index": 1,
+      "name": "Basic Pie Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "values": [19, 26, 55],
+      "labels": ["Residential", "Non-Residential", "Utility"],
+      "type": "pie"
+    }
+  ],
+  "layout": {
+    "height": 400,
+    "width": 500
+  }
+}

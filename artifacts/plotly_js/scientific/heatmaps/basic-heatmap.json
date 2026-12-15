@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:15823b6951f16963aa65b1494d1aa52c93043ecca1236c15b793be48fbbd4244",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/heatmaps",
+      "permalink": "javascript/heatmaps/",
+      "name": "Heatmaps"
+    },
+    "example": {
+      "slug": "basic-heatmap",
+      "index": 1,
+      "name": "Basic Heatmap",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [1, 20, 30],
+        [20, 1, 60],
+        [30, 60, 1]
+      ],
+      "type": "heatmap"
+    }
+  ],
+  "layout": {}
+}

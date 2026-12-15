@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:76191231c704894be04eb4d105867ce60f65fe7dbe6e2528e2785490ae986350",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/radar-chart",
+      "permalink": "javascript/radar-chart/",
+      "name": "Radar Charts"
+    },
+    "example": {
+      "slug": "basic-radar-chart",
+      "index": 1,
+      "name": "Basic Radar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterpolar",
+      "r": [39, 28, 8, 7, 28, 39],
+      "theta": ["A", "B", "C", "D", "E", "A"],
+      "fill": "toself"
+    }
+  ],
+  "layout": {
+    "polar": {
+      "radialaxis": {
+        "visible": true,
+        "range": [0, 50]
+      }
+    },
+    "showlegend": false
+  }
+}

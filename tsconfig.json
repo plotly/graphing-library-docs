@@ -1,0 +1,12 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "astro.config.ts", "bin", "lib", "executors", "src"],
+  "exclude": ["dist", "node_modules", "artifacts", "public"],
+  "compilerOptions": {
+    // Node runs the .ts scripts directly, so imports keep their .ts extension and syntax must be erasable
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "noEmit": true,
+    "types": ["node"]
+  }
+}

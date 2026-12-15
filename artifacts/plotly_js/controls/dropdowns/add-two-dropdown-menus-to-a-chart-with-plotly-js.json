@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:7b8f44533f137969312a4e1650a1e0916308bee82f6e6298ba9a96ce43919ef2",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/controls/dropdowns",
+      "permalink": "javascript/dropdowns/",
+      "name": "Dropdown Events"
+    },
+    "example": {
+      "slug": "add-two-dropdown-menus-to-a-chart-with-plotly-js",
+      "index": 1,
+      "name": "Add Two Dropdown Menus to a Chart with Plotly.js",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "y": [
+        0.7937730797566473, 0.5948093519546092, 0.03027918143197894, 0.7200643671676517, 0.666791922878474,
+        0.4294115195516497, 0.017546077026054263, 0.9228672811295837, 0.6080312312114984,
+        0.31651792069897056
+      ],
+      "line": {
+        "shape": "spline",
+        "color": "red"
+      },
+      "visible": true,
+      "name": "Data set 0"
+    },
+    {
+      "y": [
+        0.5622683067340404, 0.754484464880079, 0.7424006827641279, 0.5497801552992314, 0.3216667277738452,
+        0.47589389397762716, 0.06612545740790665, 0.9608621168881655, 0.16861759056337178,
+        0.23119842144660652
+      ],
+      "line": {
+        "shape": "spline",
+        "color": "red"
+      },
+      "visible": false,
+      "name": "Data set 1"
+    },
+    {
+      "y": [
+        0.15984112117439508, 0.014357325853779912, 0.5861782177817076, 0.5697852286975831,
+        0.6773342150263488, 0.35274012107402086, 0.7599539973307401, 0.8023414143826813, 0.2683214112184942,
+        0.4125864221714437
+      ],
+      "line": {
+        "shape": "spline",
+        "color": "red"
+      },
+      "visible": false,
+      "name": "Data set 2"
+    },
+    {
+      "y": [
+        0.0259308775421232, 0.05782489641569555, 0.6267789052799344, 0.3598426796961576, 0.2609343007206917,
+        0.6535343981813639, 0.3594797505065799, 0.26837817300111055, 0.2595414777752012, 0.1172034777700901
+      ],
+      "line": {
+        "shape": "spline",
+        "color": "red"
+      },
+      "visible": false,
+      "name": "Data set 3"
+    }
+  ],
+  "layout": {
+    "updatemenus": [
+      {
+        "y": 0.8,
+        "yanchor": "top",
+        "buttons": [
+          {
+            "method": "restyle",
+            "args": ["line.color", "red"],
+            "label": "red"
+          },
+          {
+            "method": "restyle",
+            "args": ["line.color", "blue"],
+            "label": "blue"
+          },
+          {
+            "method": "restyle",
+            "args": ["line.color", "green"],
+            "label": "green"
+          }
+        ]
+      },
+      {
+        "y": 1,
+        "yanchor": "top",
+        "buttons": [
+          {
+            "method": "restyle",
+            "args": [
+              "visible",
+              [true, false, false, false]
+            ],
+            "label": "Data set 0"
+          },
+          {
+            "method": "restyle",
+            "args": [
+              "visible",
+              [false, true, false, false]
+            ],
+            "label": "Data set 1"
+          },
+          {
+            "method": "restyle",
+            "args": [
+              "visible",
+              [false, false, true, false]
+            ],
+            "label": "Data set 2"
+          },
+          {
+            "method": "restyle",
+            "args": [
+              "visible",
+              [false, false, false, true]
+            ],
+            "label": "Data set 3"
+          }
+        ]
+      }
+    ]
+  }
+}

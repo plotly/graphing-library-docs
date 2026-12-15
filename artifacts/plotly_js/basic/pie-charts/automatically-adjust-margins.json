@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8a7b61aa1945fd3c567328aab224471f8240da3f8e3fc8f62e938102bef370c1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/pie-charts",
+      "permalink": "javascript/pie-charts/",
+      "name": "Pie Charts"
+    },
+    "example": {
+      "slug": "automatically-adjust-margins",
+      "index": 4,
+      "name": "Automatically Adjust Margins",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "pie",
+      "values": [2, 3, 4, 4],
+      "labels": ["Wages", "Operating expenses", "Cost of sales", "Insurance"],
+      "textinfo": "label+percent",
+      "textposition": "outside",
+      "automargin": true
+    }
+  ],
+  "layout": {
+    "height": 400,
+    "width": 400,
+    "margin": {
+      "t": 0,
+      "b": 0,
+      "l": 0,
+      "r": 0
+    },
+    "showlegend": false
+  }
+}

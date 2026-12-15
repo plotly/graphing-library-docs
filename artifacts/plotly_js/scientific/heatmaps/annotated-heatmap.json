@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e60b526a07994c1c5295ad32e135dda9874aac9f488ffc90d4434752d5bf1d4d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/heatmaps",
+      "permalink": "javascript/heatmaps/",
+      "name": "Heatmaps"
+    },
+    "example": {
+      "slug": "annotated-heatmap",
+      "index": 3,
+      "name": "Annotated Heatmap",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["A", "B", "C", "D", "E"],
+      "y": ["W", "X", "Y", "Z"],
+      "z": [
+        [0, 0, 0.75, 0.75, 0],
+        [0, 0, 0.75, 0.75, 0],
+        [0.75, 0.75, 0.75, 0.75, 0.75],
+        [0, 0, 0, 0.75, 0]
+      ],
+      "type": "heatmap",
+      "colorscale": [
+        [0, "#3D9970"],
+        [1, "#001f3f"]
+      ],
+      "showscale": false
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Annotated Heatmap"
+    },
+    "annotations": [
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "A",
+        "y": "W",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "B",
+        "y": "W",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "C",
+        "y": "W",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "D",
+        "y": "W",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "E",
+        "y": "W",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "A",
+        "y": "X",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "B",
+        "y": "X",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "C",
+        "y": "X",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "D",
+        "y": "X",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "E",
+        "y": "X",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "A",
+        "y": "Y",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "B",
+        "y": "Y",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "C",
+        "y": "Y",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "D",
+        "y": "Y",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "E",
+        "y": "Y",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "A",
+        "y": "Z",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "B",
+        "y": "Z",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "C",
+        "y": "Z",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "D",
+        "y": "Z",
+        "text": 0.75,
+        "font": {
+          "color": "white"
+        },
+        "showarrow": false
+      },
+      {
+        "xref": "x1",
+        "yref": "y1",
+        "x": "E",
+        "y": "Z",
+        "text": 0,
+        "font": {
+          "color": "black"
+        },
+        "showarrow": false
+      }
+    ],
+    "xaxis": {
+      "ticks": "",
+      "side": "top"
+    },
+    "yaxis": {
+      "ticks": "",
+      "ticksuffix": " ",
+      "width": 700,
+      "height": 700,
+      "autosize": false
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:c1ab7eb5a27bd9995e6d2705cdeadb5a5ea8a281a52c8df1384ca29d888cb023",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "never-display-the-modebar",
+      "index": 6,
+      "name": "Never Display The Modebar",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["Zebras", "Lions", "Pelicans"],
+      "y": [90, 40, 60],
+      "type": "bar",
+      "name": "New York Zoo"
+    },
+    {
+      "x": ["Zebras", "Lions", "Pelicans"],
+      "y": [10, 80, 45],
+      "type": "bar",
+      "name": "San Francisco Zoo"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Hide the Modebar"
+    },
+    "showlegend": true
+  },
+  "config": {
+    "displayModeBar": false
+  }
+}

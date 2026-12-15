@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:df11a18f306cfb21934af27e2fee3e7ab61a0db7fa36d18e6761d79f994dbfa3",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sunburst-charts",
+      "permalink": "javascript/sunburst-charts/",
+      "name": "Sunburst Charts"
+    },
+    "example": {
+      "slug": "branchvalues",
+      "index": 2,
+      "name": "Branchvalues",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sunburst",
+      "labels": ["Eve", "Cain", "Seth", "Enos", "Noam", "Abel", "Awan", "Enoch", "Azura"],
+      "parents": ["", "Eve", "Eve", "Seth", "Seth", "Eve", "Eve", "Awan", "Eve"],
+      "values": [65, 14, 12, 10, 2, 6, 6, 4, 4],
+      "leaf": {
+        "opacity": 0.4
+      },
+      "marker": {
+        "line": {
+          "width": 2
+        }
+      },
+      "branchvalues": "total"
+    }
+  ],
+  "layout": {
+    "margin": {
+      "l": 0,
+      "r": 0,
+      "b": 0,
+      "t": 0
+    }
+  }
+}

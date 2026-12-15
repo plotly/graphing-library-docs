@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:c025dc29b6dacd3a3535c2c3be1a6df9cc2fd128ccef93b3e6c2a1db053b29eb",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/bullet-charts",
+      "permalink": "javascript/bullet-charts/",
+      "name": "Bullet Charts"
+    },
+    "example": {
+      "slug": "add-steps-and-threshold",
+      "index": 2,
+      "name": "Add Steps, and Threshold",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "indicator",
+      "mode": "number+gauge+delta",
+      "value": 220,
+      "domain": {
+        "x": [0, 1],
+        "y": [0, 1]
+      },
+      "title": {
+        "text": "<b>Profit</b>"
+      },
+      "delta": {
+        "reference": 200
+      },
+      "gauge": {
+        "shape": "bullet",
+        "axis": {
+          "range": [null, 300]
+        },
+        "threshold": {
+          "line": {
+            "color": "red",
+            "width": 2
+          },
+          "thickness": 0.75,
+          "value": 280
+        },
+        "steps": [
+          {
+            "range": [0, 150],
+            "color": "lightgray"
+          },
+          {
+            "range": [150, 250],
+            "color": "gray"
+          }
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "width": 600,
+    "height": 250
+  },
+  "config": {
+    "responsive": true
+  }
+}

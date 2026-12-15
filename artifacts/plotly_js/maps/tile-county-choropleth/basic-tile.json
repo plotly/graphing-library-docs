@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:86e3f5b18ab8996ee8249171f91995c0b770aa9f12136183d1cddcd13b7b0c62",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/tile-county-choropleth",
+      "permalink": "javascript/tile-county-choropleth/",
+      "name": "Choropleth Tile Map"
+    },
+    "example": {
+      "slug": "basic-tile",
+      "index": 1,
+      "name": "Basic Tile",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "choroplethmap",
+      "locations": ["NY", "MA", "VT"],
+      "z": [-50, -10, -20],
+      "geojson": "https://raw.githubusercontent.com/python-visualization/folium/master/examples/data/us-states.json"
+    }
+  ],
+  "layout": {
+    "map": {
+      "center": {
+        "lon": -74,
+        "lat": 43
+      },
+      "zoom": 3.5
+    },
+    "width": 600,
+    "height": 400
+  }
+}

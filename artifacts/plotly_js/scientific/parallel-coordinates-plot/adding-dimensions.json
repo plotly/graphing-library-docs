@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4f6196cae21c5eee3c193fd5ec2d541109d3fefef74218df591150e189b1bd4e",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/parallel-coordinates-plot",
+      "permalink": "javascript/parallel-coordinates-plot/",
+      "name": "Parallel Coordinates Plot"
+    },
+    "example": {
+      "slug": "adding-dimensions",
+      "index": 1,
+      "name": "Adding Dimensions",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "parcoords",
+      "line": {
+        "color": "blue"
+      },
+      "dimensions": [
+        {
+          "range": [1, 5],
+          "constraintrange": [1, 2],
+          "label": "A",
+          "values": [1, 4]
+        },
+        {
+          "range": [1, 5],
+          "label": "B",
+          "values": [3, 1.5],
+          "tickvals": [1.5, 3, 4.5]
+        },
+        {
+          "range": [1, 5],
+          "label": "C",
+          "values": [2, 4],
+          "tickvals": [1, 2, 4, 5],
+          "ticktext": ["text 1", "text 2", "text 4", "text 5"]
+        },
+        {
+          "range": [1, 5],
+          "label": "D",
+          "values": [4, 2]
+        }
+      ]
+    }
+  ],
+  "layout": {}
+}

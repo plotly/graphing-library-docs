@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d79d75cce4eceaf76b8f46a1c546d034a01db9160c105c27c5253b5a1c4a56a8",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "add-the-json-download-button",
+      "index": 9,
+      "name": "Add the JSON Download Button",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["trees", "flowers", "hedges"],
+      "y": [90, 130, 40],
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Download This Figure as JSON"
+    }
+  },
+  "config": {
+    "modeBarButtonsToAdd": ["downloadJson"]
+  }
+}

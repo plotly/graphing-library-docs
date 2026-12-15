@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:a29738409c6b704aa1bfc42ce21435066cbd7dd2449b6cd89feaaa75c4a7ee7d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/box-plots",
+      "permalink": "javascript/box-plots/",
+      "name": "Box Plots"
+    },
+    "example": {
+      "slug": "horizontal-box-plot",
+      "index": 3,
+      "name": "Horizontal Box Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 4, 4, 8, 9, 10],
+      "type": "box",
+      "name": "Set 1"
+    },
+    {
+      "x": [2, 3, 3, 3, 3, 5, 6, 6, 7],
+      "type": "box",
+      "name": "Set 2"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Horizontal Box Plot"
+    }
+  }
+}

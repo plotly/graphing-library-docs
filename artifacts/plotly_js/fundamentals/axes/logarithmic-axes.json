@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3347cec3ec1b78952391b2308e69eb217a03886612a4c9dcdf7e0068f6de1fb7",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "logarithmic-axes",
+      "index": 8,
+      "name": "Logarithmic Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [8, 7, 6, 5, 4, 3, 2, 1, 0],
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "type": "log",
+      "autorange": true
+    },
+    "yaxis": {
+      "type": "log",
+      "autorange": true
+    }
+  }
+}

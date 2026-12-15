@@ -1,0 +1,4720 @@
+[
+  {
+    "slug": "2D-Histogram",
+    "name": "2D Histograms",
+    "description": "How to make a 2D histogram in R. A 2D histogram is a visualization of a bivariate distribution.",
+    "permalink": "/r/2D-Histogram/",
+    "section": "statistical",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-scatter-plots",
+    "name": "3D Scatter Plots",
+    "description": "How to make interactive 3D scatter plots in R.",
+    "permalink": "/r/3d-scatter-plots/",
+    "section": "3d_charts",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "custom-buttons",
+    "name": "Buttons",
+    "description": "How to add buttons in R with Plotly.",
+    "permalink": "/r/custom-buttons/",
+    "section": "controls",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "methods",
+        "text": "Methods"
+      },
+      {
+        "depth": 3,
+        "slug": "restyle-buttons",
+        "text": "Restyle Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "relayout-button",
+        "text": "Relayout Button"
+      },
+      {
+        "depth": 3,
+        "slug": "update-button",
+        "text": "Update Button"
+      },
+      {
+        "depth": 3,
+        "slug": "animate-button",
+        "text": "Animate Button"
+      },
+      {
+        "depth": 3,
+        "slug": "style-buttons",
+        "text": "Style Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "choropleth-maps",
+    "name": "Choropleth Maps",
+    "description": "How to make a choropleth map in R. A choropleth map shades geographic regions by value.",
+    "permalink": "/r/choropleth-maps/",
+    "section": "maps",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "base-map-configuration",
+        "text": "Base Map Configuration"
+      },
+      {
+        "depth": 3,
+        "slug": "introduction-main-parameters-for-choropleth-outline-maps",
+        "text": "Introduction: main parameters for choropleth outline maps"
+      },
+      {
+        "depth": 3,
+        "slug": "geojson-with-featureid",
+        "text": "GeoJSON with feature.id"
+      },
+      {
+        "depth": 3,
+        "slug": "choropleth-map-using-geojson",
+        "text": "Choropleth Map Using GeoJSON"
+      },
+      {
+        "depth": 3,
+        "slug": "indexing-by-geojson-properties",
+        "text": "Indexing by GeoJSON Properties"
+      },
+      {
+        "depth": 3,
+        "slug": "customize-choropleth-chart",
+        "text": "Customize choropleth chart"
+      },
+      {
+        "depth": 3,
+        "slug": "world-choropleth-map",
+        "text": "World Choropleth Map"
+      },
+      {
+        "depth": 3,
+        "slug": "choropleth-inset-map",
+        "text": "Choropleth Inset Map"
+      }
+    ]
+  },
+  {
+    "slug": "filter",
+    "name": "Filter",
+    "description": "How to use filter in R with Plotly.",
+    "permalink": "/r/filter/",
+    "section": "transforms",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "animations",
+    "name": "Intro to Animations",
+    "description": "How to create animations in R with Plotly.",
+    "permalink": "/r/animations/",
+    "section": "animations",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "frames",
+        "text": "Frames"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-example",
+        "text": "Basic Example"
+      },
+      {
+        "depth": 3,
+        "slug": "mulitple-trace-animations",
+        "text": "Mulitple Trace Animations"
+      },
+      {
+        "depth": 3,
+        "slug": "add-animation-options",
+        "text": "Add Animation Options"
+      },
+      {
+        "depth": 3,
+        "slug": "add-button-options",
+        "text": "Add Button Options"
+      },
+      {
+        "depth": 3,
+        "slug": "add-slider-options",
+        "text": "Add Slider Options"
+      },
+      {
+        "depth": 3,
+        "slug": "advanced-example",
+        "text": "Advanced Example"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "log-plot",
+    "name": "Log Plots",
+    "description": "How to make a plot with logarithmic axes in R.",
+    "permalink": "/r/log-plot/",
+    "section": "scientific",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "map-subplots-and-small-multiples",
+    "name": "Map Subplots And Small Multiples",
+    "description": "How to create map subplots and small multiples in R.",
+    "permalink": "/r/map-subplots-and-small-multiples/",
+    "section": "multiple_axes",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-subplots-with-maps",
+        "text": "Basic Subplots with Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "ml-regression",
+    "name": "ML Regression",
+    "description": "Visualize regression in Tidymodels with Plotly",
+    "permalink": "/r/ml-regression/",
+    "section": "ai_ml",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-linear-regression-plots",
+        "text": "Basic linear regression plots"
+      },
+      {
+        "depth": 3,
+        "slug": "linear-regression-with-r",
+        "text": "Linear Regression with R"
+      },
+      {
+        "depth": 2,
+        "slug": "comparing-different-knn-models-parameters",
+        "text": "Comparing different kNN models parameters"
+      },
+      {
+        "depth": 2,
+        "slug": "3d-regression-surface-with-mesh3d-and-add_surface",
+        "text": "3D regression surface with mesh3d and add_surface"
+      },
+      {
+        "depth": 3,
+        "slug": "simple-actual-vs-predicted-plot",
+        "text": "Simple actual vs predicted plot"
+      },
+      {
+        "depth": 3,
+        "slug": "enhanced-prediction-error-analysis-using-ggplotly",
+        "text": "Enhanced prediction error analysis using ggplotly"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "plot-data-from-csv",
+    "name": "Plot CSV Data",
+    "description": "How to create charts from csv files with Plotly and R",
+    "permalink": "/r/plot-data-from-csv/",
+    "section": "advanced_opt",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "plot-from-csv-with-plotly",
+        "text": "Plot from CSV with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "legacy-polar-chart",
+    "name": "Polar Charts [legacy]",
+    "description": "How to create a polar chart in R. Three examples of polar line, polar scatter, and polar area chart.",
+    "permalink": "/r/legacy-polar-chart/",
+    "section": "legacy_charts",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "legacy-plots",
+        "text": "Legacy Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "polar-scatter-chart",
+        "text": "Polar Scatter Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "polar-area-chart",
+        "text": "Polar Area Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "line-and-scatter",
+    "name": "Scatter and Line Plots",
+    "description": "How to create line and scatter plots in R. Examples of basic and advanced scatter plots, time series line plots, colored charts, and density plots.",
+    "permalink": "/r/line-and-scatter/",
+    "section": "basic",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-scatter-plot",
+        "text": "Basic Scatter Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "styled-scatter-plot",
+        "text": "Styled Scatter Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "plotting-markers-and-lines",
+        "text": "Plotting Markers and Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "qualitative-colorscales",
+        "text": "Qualitative Colorscales"
+      },
+      {
+        "depth": 3,
+        "slug": "colorbrewer-palette-names",
+        "text": "ColorBrewer Palette Names"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-color-scales",
+        "text": "Custom Color Scales"
+      },
+      {
+        "depth": 3,
+        "slug": "mapping-data-to-symbols",
+        "text": "Mapping Data to Symbols"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-color-and-size-mapping",
+        "text": "Adding Color and Size Mapping"
+      },
+      {
+        "depth": 3,
+        "slug": "data-labels-on-hover",
+        "text": "Data Labels on Hover"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "figure-structure",
+    "name": "The Figure Data Structure",
+    "description": "The structure of a figure - data, traces and layout explained in R",
+    "permalink": "/r/figure-structure/",
+    "section": "file_settings",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "overview",
+        "text": "Overview"
+      },
+      {
+        "depth": 3,
+        "slug": "accessing-figure-structures-in-dash",
+        "text": "Accessing figure structures in Dash"
+      },
+      {
+        "depth": 3,
+        "slug": "figures-as-trees-of-attributes",
+        "text": "Figures as Trees of Attributes"
+      },
+      {
+        "depth": 3,
+        "slug": "the-top-level-data-attribute",
+        "text": "The Top-Level data Attribute"
+      },
+      {
+        "depth": 3,
+        "slug": "the-top-level-layout-attribute",
+        "text": "The Top-Level layout Attribute"
+      },
+      {
+        "depth": 3,
+        "slug": "the-top-level-frames-attribute",
+        "text": "The Top-Level frames Attribute"
+      },
+      {
+        "depth": 3,
+        "slug": "positioning-with-paper-container-coordinates-or-axis-domain-coordinates",
+        "text": "Positioning With Paper, Container Coordinates, or Axis Domain Coordinates"
+      },
+      {
+        "depth": 3,
+        "slug": "2d-cartesian-trace-types-and-subplots",
+        "text": "2D Cartesian Trace Types and Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-polar-and-ternary-trace-types-and-subplots",
+        "text": "3D, Polar and Ternary Trace Types and Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "map-trace-types-and-subplots",
+        "text": "Map Trace Types and Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "traces-which-are-their-own-subplots",
+        "text": "Traces Which Are Their Own Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "carpet-trace-types-and-subplots",
+        "text": "Carpet Trace Types and Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "trace-types-legends-and-color-bars",
+        "text": "Trace Types, Legends and Color Bars"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "time-series",
+    "name": "Time Series and Date Axes",
+    "description": "How to plot date and time in R.",
+    "permalink": "/r/time-series/",
+    "section": "financial",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "time-series-using-axes-of-type-date",
+        "text": "Time Series using Axes of type date"
+      },
+      {
+        "depth": 3,
+        "slug": "different-chart-types-on-date-axes",
+        "text": "Different Chart Types on Date Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "configuring-tick-labels",
+        "text": "Configuring Tick Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "moving-tick-labels-to-the-middle-of-the-period",
+        "text": "Moving Tick Labels to the Middle of the Period"
+      },
+      {
+        "depth": 3,
+        "slug": "summarizing-time-series-data-with-histograms",
+        "text": "Summarizing Time-series Data with Histograms"
+      },
+      {
+        "depth": 3,
+        "slug": "displaying-period-data",
+        "text": "Displaying Period Data"
+      },
+      {
+        "depth": 3,
+        "slug": "hover-templates-with-mixtures-of-period-data",
+        "text": "Hover Templates with Mixtures of Period data"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-plot-with-custom-date-range",
+        "text": "Time Series Plot with Custom Date Range"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-with-range-slider",
+        "text": "Time Series With Range Slider"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-with-range-selector-buttons",
+        "text": "Time Series with Range Selector Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-tick-label-formatting-by-zoom-level",
+        "text": "Customizing Tick Label Formatting by Zoom Level"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-weekends-and-holidays",
+        "text": "Hiding Weekends and Holidays"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-non-business-hours",
+        "text": "Hiding Non-Business Hours"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "3d-line-plots",
+    "name": "3D Line Plots",
+    "description": "How to make interactive 3D line plots in R.",
+    "permalink": "/r/3d-line-plots/",
+    "section": "3d_charts",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-3d-line-plot",
+        "text": "Basic 3D Line Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-line-and-markers-plot",
+        "text": "3D Line and Markers Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-color-scale",
+        "text": "Custom Color Scale"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-random-walk-plot",
+        "text": "3D Random Walk Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-density-plot",
+        "text": "3D Density Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "box-plots",
+    "name": "Box Plots",
+    "description": "How to make an interactive box plot in R. Examples of box plots in R that are grouped, colored, and display the underlying data distribution.",
+    "permalink": "/r/box-plots/",
+    "section": "statistical",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-boxplot",
+        "text": "Basic Boxplot"
+      },
+      {
+        "depth": 3,
+        "slug": "choosing-the-algorithm-for-computing-quartiles",
+        "text": "Choosing The Algorithm For Computing Quartiles"
+      },
+      {
+        "depth": 3,
+        "slug": "modifying-the-algorithm-for-computing-quartiles",
+        "text": "Modifying The Algorithm For Computing Quartiles"
+      },
+      {
+        "depth": 3,
+        "slug": "box-plot-with-precomputed-quartiles",
+        "text": "Box Plot With Precomputed Quartiles"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-boxplot",
+        "text": "Horizontal Boxplot"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-jittered-points",
+        "text": "Adding Jittered Points"
+      },
+      {
+        "depth": 3,
+        "slug": "several-box-plots",
+        "text": "Several Box Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "grouped-box-plots",
+        "text": "Grouped Box Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-outliers",
+        "text": "Styling Outliers"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "candlestick-charts",
+    "name": "Candlestick Charts",
+    "description": "How to create candlestick charts in R.",
+    "permalink": "/r/candlestick-charts/",
+    "section": "financial",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-candlestick",
+        "text": "Basic Candlestick"
+      },
+      {
+        "depth": 3,
+        "slug": "candlestick-without-rangeslider",
+        "text": "Candlestick without Rangeslider"
+      },
+      {
+        "depth": 3,
+        "slug": "customise-the-fig-ure-with-shapes-and-annotations",
+        "text": "Customise the fig ure with Shapes and Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-candlestick-colors",
+        "text": "Custom Candlestick Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "add-a-trace-to-candlestick-chart",
+        "text": "Add a Trace to Candlestick Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "candlestick-using-segments",
+        "text": "Candlestick Using Segments"
+      },
+      {
+        "depth": 3,
+        "slug": "add-bollinger-bands-and-buttons",
+        "text": "Add Bollinger Bands and Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "contour-plots",
+    "name": "Contour Plots",
+    "description": "How to make a contour plot in R. Two examples of contour plots of matrices and 2D distributions.",
+    "permalink": "/r/contour-plots/",
+    "section": "scientific",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-contour",
+        "text": "Basic Contour"
+      },
+      {
+        "depth": 3,
+        "slug": "set-x-and-y-coordinates",
+        "text": "Set X and Y Coordinates"
+      },
+      {
+        "depth": 3,
+        "slug": "set-size-and-range-of-a-contours",
+        "text": "Set Size and Range of a Contours"
+      },
+      {
+        "depth": 3,
+        "slug": "smoothing-contour-lines",
+        "text": "Smoothing Contour Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "smoothing-contour-coloring",
+        "text": "Smoothing Contour Coloring"
+      },
+      {
+        "depth": 3,
+        "slug": "add-contour-labels",
+        "text": "Add Contour Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "create-matrix-and-plot-contour",
+        "text": "Create Matrix and Plot Contour"
+      },
+      {
+        "depth": 3,
+        "slug": "2d-density-contour-plot",
+        "text": "2D Density Contour Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "contour-colorscales",
+        "text": "Contour Colorscales"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "creating-and-updating-figures",
+    "name": "Creating and Updating Figures",
+    "description": "Creating and Updating Figures with Plotly's R graphing library",
+    "permalink": "/r/creating-and-updating-figures/",
+    "section": "file_settings",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "figures-as-lists",
+        "text": "Figures As Lists"
+      },
+      {
+        "depth": 3,
+        "slug": "plotly-figures",
+        "text": "Plotly Figures"
+      },
+      {
+        "depth": 3,
+        "slug": "converting-plot_ly-figures-to-lists-and-json",
+        "text": "Converting plot_ly figures To Lists and JSON"
+      },
+      {
+        "depth": 3,
+        "slug": "representing-figures-in-dash",
+        "text": "Representing Figures in Dash"
+      },
+      {
+        "depth": 3,
+        "slug": "creating-figures",
+        "text": "Creating Figures"
+      },
+      {
+        "depth": 3,
+        "slug": "updating-figures",
+        "text": "Updating Figures"
+      },
+      {
+        "depth": 3,
+        "slug": "overwrite-existing-properties-when-using-update-methods",
+        "text": "Overwrite Existing Properties When Using Update Methods"
+      },
+      {
+        "depth": 3,
+        "slug": "other-update-methods",
+        "text": "Other Update Methods"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "cumulative-animations",
+    "name": "Cumulative Animations",
+    "description": "How to create cumulative animations in R with Plotly.",
+    "permalink": "/r/cumulative-animations/",
+    "section": "animations",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "frames",
+        "text": "Frames"
+      },
+      {
+        "depth": 3,
+        "slug": "cumulative-lines-animation",
+        "text": "Cumulative Lines Animation"
+      },
+      {
+        "depth": 3,
+        "slug": "filled-area-animation",
+        "text": "Filled-Area Animation"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "dropdowns",
+    "name": "Dropdown Events",
+    "description": "How to add dropdowns to R plots",
+    "permalink": "/r/dropdowns/",
+    "section": "controls",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "simple-dropdown-menu-example",
+        "text": "Simple Dropdown Menu Example"
+      },
+      {
+        "depth": 3,
+        "slug": "add-two-dropdown-menus-to-restyle-graph",
+        "text": "Add Two Dropdown Menus to Restyle Graph"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "group-by",
+    "name": "Group By",
+    "description": "How to use groupby transforms in R with Plotly.",
+    "permalink": "/r/group-by/",
+    "section": "transforms",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "insets",
+    "name": "Inset Plots",
+    "description": "How to make an inset plot in R with Plotly",
+    "permalink": "/r/insets/",
+    "section": "multiple_axes",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "knn-classification",
+    "name": "kNN Classification",
+    "description": "Visualize a k-Nearest-Neighbors (kNN) classification in R with Tidymodels.",
+    "permalink": "/r/knn-classification/",
+    "section": "ai_ml",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "knn-classification-in-r",
+        "text": "kNN Classification in R"
+      },
+      {
+        "depth": 2,
+        "slug": "basic-binary-classification-with-knn",
+        "text": "Basic binary classification with kNN"
+      },
+      {
+        "depth": 3,
+        "slug": "display-training-and-test-splits",
+        "text": "Display training and test splits"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-predictions-on-test-split",
+        "text": "Visualize predictions on test split"
+      },
+      {
+        "depth": 2,
+        "slug": "probability-estimates-with-contour",
+        "text": "Probability Estimates with Contour"
+      },
+      {
+        "depth": 2,
+        "slug": "multi-class-prediction-confidence-with-heatmap",
+        "text": "Multi-class prediction confidence with Heatmap"
+      },
+      {
+        "depth": 2,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "line-charts",
+    "name": "Line Plots",
+    "description": "How to create line aplots in R. Examples of basic and advanced line plots, time series line plots, colored charts, and density plots.",
+    "permalink": "/r/line-charts/",
+    "section": "basic",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-line-plot",
+        "text": "Basic Line Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "line-plots-mode",
+        "text": "Line Plots Mode"
+      },
+      {
+        "depth": 3,
+        "slug": "style-line-plots",
+        "text": "Style Line Plots"
+      },
+      {
+        "depth": 2,
+        "slug": "mapping-data-to-linetype",
+        "text": "Mapping data to linetype"
+      },
+      {
+        "depth": 3,
+        "slug": "connect-data-gaps",
+        "text": "Connect Data Gaps"
+      },
+      {
+        "depth": 3,
+        "slug": "line-interpolation-options",
+        "text": "Line Interpolation Options"
+      },
+      {
+        "depth": 3,
+        "slug": "label-lines-with-annotations",
+        "text": "Label Lines with Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "filled-lines",
+        "text": "Filled Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "density-plot",
+        "text": "Density Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "range-slider",
+    "name": "Range Sliders and Selectors",
+    "description": "How to use range-sliders and range-selectors in R",
+    "permalink": "/r/range-slider/",
+    "section": "controls",
+    "order": 2,
+    "redirect_from": [
+      "/r/range-sliders-selectors/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-range-slider-and-selector-buttons",
+        "text": "Basic Range Slider and Selector Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "scatter-plots-on-maps",
+    "name": "Scatter Plots on Maps",
+    "description": "How to make scatter plots on maps in R. Scatter plots on maps highlight geographic areas and can be colored by value.",
+    "permalink": "/r/scatter-plots-on-maps/",
+    "section": "maps",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-scatter-on-map",
+        "text": "Basic Scatter on Map"
+      },
+      {
+        "depth": 3,
+        "slug": "style-scatter-map-layout",
+        "text": "Style Scatter Map Layout"
+      }
+    ]
+  },
+  {
+    "slug": "3d-subplots",
+    "name": "3D Subplots",
+    "description": "How to create 3D subplots in R with Plotly.",
+    "permalink": "/r/3d-subplots/",
+    "section": "multiple_axes",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "3d-subplot",
+        "text": "3D Subplot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "3d-surface-plots",
+    "name": "3D Surface Plots",
+    "description": "How to make interactive 3D surface plots in R.",
+    "permalink": "/r/3d-surface-plots/",
+    "section": "3d_charts",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-3d-surface-plot",
+        "text": "Basic 3D Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "surface-plot-with-contours",
+        "text": "Surface Plot With Contours"
+      }
+    ]
+  },
+  {
+    "slug": "aggregations",
+    "name": "Aggregations",
+    "description": "How to use aggregates in R with Plotly.",
+    "permalink": "/r/aggregations/",
+    "section": "transforms",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bar-charts",
+    "name": "Bar Charts",
+    "description": "How to make a bar chart in R. Examples of grouped, stacked, overlaid, and colored bar charts.",
+    "permalink": "/r/bar-charts/",
+    "section": "basic",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-bar-chart",
+        "text": "Basic Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "grouped-bar-chart",
+        "text": "Grouped Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-bar-chart",
+        "text": "Stacked Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-hover-text",
+        "text": "Bar Chart with Hover Text"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-direct-labels",
+        "text": "Bar Chart with Direct Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "grouped-bar-chart-with-direct-labels",
+        "text": "Grouped Bar Chart with Direct Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "rotated-bar-chart-labels",
+        "text": "Rotated Bar Chart Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-bar-color",
+        "text": "Customizing Bar Color"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-individual-bar-colors",
+        "text": "Customizing Individual Bar Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-individual-bar-widths",
+        "text": "Customizing Individual Bar Widths"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-individual-bar-base",
+        "text": "Customizing Individual Bar Base"
+      },
+      {
+        "depth": 3,
+        "slug": "mapping-a-color-variable",
+        "text": "Mapping a Color Variable"
+      },
+      {
+        "depth": 3,
+        "slug": "colored-and-styled-bar-chart",
+        "text": "Colored and Styled Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "waterfall-bar-chart",
+        "text": "Waterfall Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-bar-chart",
+        "text": "Horizontal Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "renderers",
+    "name": "Displaying Figures",
+    "description": "Displaying Figures using Plotly's R graphing library",
+    "permalink": "/r/renderers/",
+    "section": "file_settings",
+    "order": 3,
+    "redirect_from": [
+      "/r/offline/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "displaying-figures-using-the-renderers-framework",
+        "text": "Displaying Figures Using The renderers Framework"
+      },
+      {
+        "depth": 3,
+        "slug": "displaying-figures-in-dash",
+        "text": "Displaying figures in Dash"
+      },
+      {
+        "depth": 2,
+        "slug": "performance",
+        "text": "Performance"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "heatmaps",
+    "name": "Heatmaps",
+    "description": "How to make a heatmap in R with a matrix. Seven examples of colored and labeled heatmaps with custom colorscales.",
+    "permalink": "/r/heatmaps/",
+    "section": "scientific",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "histograms",
+    "name": "Histograms",
+    "description": "How to make a histogram in R.",
+    "permalink": "/r/histograms/",
+    "section": "statistical",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "mapbox-density-heatmaps",
+    "name": "Mapbox Density",
+    "description": "How to make a Mapbox Density Heatmap in R",
+    "permalink": "/r/mapbox-density-heatmaps/",
+    "section": "maps",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "mapbox-access-token",
+        "text": "Mapbox Access Token"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "ohlc-charts",
+    "name": "OHLC Charts",
+    "description": "How to create OHLC charts in R.",
+    "permalink": "/r/ohlc-charts/",
+    "section": "financial",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-ohlc-chart",
+        "text": "Basic OHLC Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "ohlc-chart-without-rangeslider",
+        "text": "OHLC Chart without Rangeslider"
+      },
+      {
+        "depth": 3,
+        "slug": "customise-the-figure-with-shapes-and-annotations",
+        "text": "Customise the Figure with Shapes and Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-ohlc-chart-colors",
+        "text": "Custom OHLC Chart Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "roc-and-pr-curves",
+    "name": "ROC and PR Curves",
+    "description": "Interpret the results of your classification using Receiver Operating Characteristics (ROC) and Precision-Recall (PR) Curves in R with Plotly.",
+    "permalink": "/r/roc-and-pr-curves/",
+    "section": "ai_ml",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "roc-and-pr-curves-in-r",
+        "text": "ROC and PR Curves in R"
+      },
+      {
+        "depth": 2,
+        "slug": "preliminary-plots",
+        "text": "Preliminary plots"
+      },
+      {
+        "depth": 2,
+        "slug": "multiclass-roc-curve",
+        "text": "Multiclass ROC Curve"
+      },
+      {
+        "depth": 2,
+        "slug": "references",
+        "text": "References"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "sliders",
+    "name": "Sliders",
+    "description": "How to add slider controls to your plots in R with Plotly.",
+    "permalink": "/r/sliders/",
+    "section": "controls",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-slider-control",
+        "text": "Basic Slider Control"
+      },
+      {
+        "depth": 3,
+        "slug": "sine-wave-slider",
+        "text": "Sine Wave Slider"
+      },
+      {
+        "depth": 3,
+        "slug": "mulitple-slider-controls",
+        "text": "Mulitple Slider Controls"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "3d-mesh",
+    "name": "3D Mesh Plots",
+    "description": "How to make interactive 3D mesh plots in R.",
+    "permalink": "/r/3d-mesh/",
+    "section": "3d_charts",
+    "order": 4,
+    "redirect_from": [
+      "/r/3d-mesh-plots/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-3d-mesh-plot",
+        "text": "Basic 3D Mesh Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "tetrahedron-mesh-plot",
+        "text": "Tetrahedron Mesh Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "cube-mesh-plot",
+        "text": "Cube Mesh Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "error-bars",
+    "name": "Error Bars",
+    "description": "How to add error bars to plots in R.",
+    "permalink": "/r/error-bars/",
+    "section": "statistical",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-error-bars",
+        "text": "Bar Chart with Error Bars"
+      },
+      {
+        "depth": 3,
+        "slug": "scatterplot-with-error-bars",
+        "text": "Scatterplot with Error Bars"
+      },
+      {
+        "depth": 3,
+        "slug": "line-graph-with-error-bars",
+        "text": "Line Graph with Error Bars"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "static-image-export",
+    "name": "Exporting Graphs as Static Images",
+    "description": "How to export R graphs as static images.",
+    "permalink": "/r/static-image-export/",
+    "section": "file_settings",
+    "order": 4,
+    "redirect_from": [
+      "/ggplot2/embedding-plotly-graphs-in-HTML/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "supported-file-formats",
+        "text": "Supported File Formats"
+      },
+      {
+        "depth": 3,
+        "slug": "install-orca",
+        "text": "Install Orca"
+      },
+      {
+        "depth": 3,
+        "slug": "export-r-graphs-as-static-images-using-orca",
+        "text": "Export R Graphs As Static Images Using orca()"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "lines-on-maps",
+    "name": "Lines on Maps",
+    "description": "How to draw lines, great circles, and contours on maps in R. Lines on maps can show distance between geographic points or be contour lines (isolines, isopleths, or isarithms).",
+    "permalink": "/r/lines-on-maps/",
+    "section": "maps",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "london-to-nyc-great-circle",
+        "text": "London to NYC Great Circle"
+      },
+      {
+        "depth": 3,
+        "slug": "contour-lines-on-globe",
+        "text": "Contour lines on globe"
+      }
+    ]
+  },
+  {
+    "slug": "network-graphs",
+    "name": "Network Graph",
+    "description": "How to make network graphs in R with Plotly.",
+    "permalink": "/r/network-graphs/",
+    "section": "scientific",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "read-graph-file",
+        "text": "Read Graph File"
+      },
+      {
+        "depth": 3,
+        "slug": "create-vertices-and-edges",
+        "text": "Create Vertices and Edges"
+      },
+      {
+        "depth": 3,
+        "slug": "create-nodes",
+        "text": "Create Nodes"
+      },
+      {
+        "depth": 3,
+        "slug": "creates-edges",
+        "text": "Creates Edges"
+      },
+      {
+        "depth": 3,
+        "slug": "create-network",
+        "text": "Create Network"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "pca-visualization",
+    "name": "PCA Visualization",
+    "description": "Visualize Principle Component Analysis (PCA) of your high-dimensional data in R with Plotly.",
+    "permalink": "/r/pca-visualization/",
+    "section": "ai_ml",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "high-dimensional-pca-analysis-with--splom",
+        "text": "High-dimensional PCA Analysis with  splom"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-all-the-original-dimensions",
+        "text": "Visualize all the original dimensions"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-all-the-principal-components",
+        "text": "Visualize all the principal components"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-a-subset-of-the-principal-components",
+        "text": "Visualize a subset of the principal components"
+      },
+      {
+        "depth": 2,
+        "slug": "2d-pca-scatter-plot",
+        "text": "2D PCA Scatter Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-pca-with-scatter3d",
+        "text": "Visualize PCA with scatter3d"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-explained-variance",
+        "text": "Plotting explained variance"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-loadings",
+        "text": "Visualize Loadings"
+      },
+      {
+        "depth": 2,
+        "slug": "references",
+        "text": "References"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "pie-charts",
+    "name": "Pie Charts",
+    "description": "How to make pie charts in R using plotly.",
+    "permalink": "/r/pie-charts/",
+    "section": "basic",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-pie-chart",
+        "text": "Basic Pie Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "styled-pie-chart",
+        "text": "Styled Pie Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "subplots",
+        "text": "Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "subplots-using-grid",
+        "text": "Subplots Using Grid"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "waterfall-charts",
+    "name": "Waterfall Charts",
+    "description": "How to make waterfall charts in R with Plotly.",
+    "permalink": "/r/waterfall-charts/",
+    "section": "financial",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-waterfall-chart",
+        "text": "Basic Waterfall Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-marker-size-and-color",
+        "text": "Setting Marker Size and Color"
+      }
+    ]
+  },
+  {
+    "slug": "cone-plot",
+    "name": "3D Cone Plots",
+    "description": "How to make 3D cone plots with Plotly.",
+    "permalink": "/r/cone-plot/",
+    "section": "3d_charts",
+    "order": 5,
+    "redirect_from": [
+      "/r/3d-cone/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-3d-cone",
+        "text": "Basic 3D Cone"
+      },
+      {
+        "depth": 3,
+        "slug": "mulitple-3d-cones",
+        "text": "Mulitple 3D Cones"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-cone-lighting",
+        "text": "3D Cone Lighting"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-cone-of-wind-dataset",
+        "text": "3D Cone of Wind Dataset"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-cone-vortex",
+        "text": "3D Cone Vortex"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-charts",
+    "name": "Bubble Charts",
+    "description": "How to make a bubble chart in R. A bubble chart is a scatter plot whose markers have variable color and size.",
+    "permalink": "/r/bubble-charts/",
+    "section": "basic",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "simple-bubble-chart",
+        "text": "Simple Bubble Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-markers-color",
+        "text": "Setting Markers Color"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-multiple-colors",
+        "text": "Setting Multiple Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "mapping-a-color-variable-continuous",
+        "text": "Mapping a Color Variable (Continuous)"
+      },
+      {
+        "depth": 3,
+        "slug": "mapping-a-color-variable-categorical",
+        "text": "Mapping a Color Variable (Categorical)"
+      },
+      {
+        "depth": 3,
+        "slug": "scaling-the-size-of-bubble-charts",
+        "text": "Scaling the Size of Bubble Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "scaling-using-sizeref",
+        "text": "Scaling using Sizeref"
+      },
+      {
+        "depth": 3,
+        "slug": "scaling-v2",
+        "text": "Scaling V2"
+      },
+      {
+        "depth": 3,
+        "slug": "hover-text-with-bubble-charts",
+        "text": "Hover Text with Bubble Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "styled-buble-chart",
+        "text": "Styled Buble Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "configuration-options",
+    "name": "Configuration",
+    "description": "How to set the configuration options of figures using the Plotly R graphing library.",
+    "permalink": "/r/configuration-options/",
+    "section": "file_settings",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "configuration-options",
+        "text": "Configuration Options"
+      },
+      {
+        "depth": 3,
+        "slug": "enabling-scroll-zoom",
+        "text": "Enabling Scroll Zoom"
+      },
+      {
+        "depth": 3,
+        "slug": "turning-off-responsiveness",
+        "text": "Turning Off Responsiveness"
+      },
+      {
+        "depth": 3,
+        "slug": "making-a-static-chart",
+        "text": "Making A Static Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "forcing-the-modebar-to-always-be-visible",
+        "text": "Forcing The Modebar to Always Be Visible"
+      },
+      {
+        "depth": 3,
+        "slug": "preventing-the-modebar-from-appearing",
+        "text": "Preventing the Modebar from Appearing"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-the-plotly-logo-on-the-modebar",
+        "text": "Hiding the Plotly Logo on the Modebar"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-modebar-download-plot-button",
+        "text": "Customizing Modebar \"Download Plot\" Button"
+      },
+      {
+        "depth": 3,
+        "slug": "removing-modebar-buttons",
+        "text": "Removing Modebar Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "add-optional-shape-drawing-buttons-to-modebar",
+        "text": "Add optional shape-drawing buttons to modebar"
+      },
+      {
+        "depth": 3,
+        "slug": "double-click-delay",
+        "text": "Double-Click Delay"
+      },
+      {
+        "depth": 3,
+        "slug": "configuring-figures-in-dash-apps",
+        "text": "Configuring Figures in Dash Apps"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "funnel-charts",
+    "name": "Funnel Charts",
+    "description": "How to create a Funnel Chart in R with Plotly",
+    "permalink": "/r/funnel-charts/",
+    "section": "financial",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "introduction",
+        "text": "Introduction"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-funnel-plot",
+        "text": "Basic Funnel Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-marker-size-and-color",
+        "text": "Setting Marker Size and Color"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-funnel-plot",
+        "text": "Stacked Funnel Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-area-funnel-plot",
+        "text": "Basic Area Funnel Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-area-funnels",
+        "text": "Multiple Area Funnels"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "mapbox-layers",
+    "name": "Mapbox Layers",
+    "description": "How to make Mapbox maps in R with various base layers, with or without needing a Mapbox Access token.",
+    "permalink": "/r/mapbox-layers/",
+    "section": "maps",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "how-layers-work-in-mapbox-maps",
+        "text": "How Layers Work in Mapbox Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "mapbox-access-tokens-and-when-you-need-them",
+        "text": "Mapbox Access Tokens and When You Need Them"
+      },
+      {
+        "depth": 3,
+        "slug": "openstreetmap-tiles-no-token-needed",
+        "text": "OpenStreetMap Tiles, no Token Needed"
+      },
+      {
+        "depth": 3,
+        "slug": "base-map-below-a-trace-no-token-needed",
+        "text": "Base Map Below A Trace: No Token Needed"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "t-sne-and-umap-projections",
+    "name": "t-SNE and UMAP projections",
+    "description": "Visualize t-SNE and UMAP in R with Plotly.",
+    "permalink": "/r/t-sne-and-umap-projections/",
+    "section": "ai_ml",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "t-sne-and-umap-projections-in-r",
+        "text": "t-SNE and UMAP projections in R"
+      },
+      {
+        "depth": 2,
+        "slug": "basic-t-sne-projections",
+        "text": "Basic t-SNE projections"
+      },
+      {
+        "depth": 3,
+        "slug": "visualizing-high-dimensional-data-with-splom",
+        "text": "Visualizing high-dimensional data with splom"
+      },
+      {
+        "depth": 3,
+        "slug": "project-data-into-2d-with-t-sne-and-pxscatter",
+        "text": "Project data into 2D with t-SNE and px.scatter"
+      },
+      {
+        "depth": 3,
+        "slug": "project-data-into-3d-with-t-sne-and-pxscatter_3d",
+        "text": "Project data into 3D with t-SNE and px.scatter_3d"
+      },
+      {
+        "depth": 2,
+        "slug": "projections-with-umap",
+        "text": "Projections with UMAP"
+      },
+      {
+        "depth": 2,
+        "slug": "visualizing-image-datasets",
+        "text": "Visualizing image datasets"
+      },
+      {
+        "depth": 2,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "ternary-contour",
+    "name": "Ternary Contour Plot",
+    "description": "How to create Ternary Contour Plots in R with Plotly.",
+    "permalink": "/r/ternary-contour/",
+    "section": "scientific",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-terary-contour-plot",
+        "text": "Basic Terary Contour Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "violin",
+    "name": "Violin Plots",
+    "description": "How to create violin plots in R with Plotly.",
+    "permalink": "/r/violin/",
+    "section": "statistical",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "2d-histogram-contour",
+    "name": "2D Histogram Contour",
+    "description": "How to create 2D Histogram Contour plots in R with Plotly.",
+    "permalink": "/r/2d-histogram-contour/",
+    "section": "statistical",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "streamtube-plot",
+    "name": "3D Streamtube Plots",
+    "description": "How to create streamtube plots with Plotly.",
+    "permalink": "/r/streamtube-plot/",
+    "section": "3d_charts",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "gauge-charts",
+    "name": "Gauge Chart",
+    "description": "How to create a Gauge Chart in R with Plotly",
+    "permalink": "/r/gauge-charts/",
+    "section": "financial",
+    "order": 6,
+    "redirect_from": [
+      "/r/gauge-meter/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-gauge",
+        "text": "Basic Gauge"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-gauge-chart",
+        "text": "Custom Gauge Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "parallel-coordinates-plot",
+    "name": "Parallel Coordinates Plot",
+    "description": "How to create parallel coordinates plots in R with Plotly.",
+    "permalink": "/r/parallel-coordinates-plot/",
+    "section": "scientific",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "adding-dimensions",
+        "text": "Adding Dimensions"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-parallel-cordinates-plot",
+        "text": "Basic Parallel Cordinates Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "advanced-parallel-coordinates-plot",
+        "text": "Advanced Parallel Coordinates Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "scattermapbox",
+    "name": "Scattermapbox",
+    "description": "How to create scattermapbox plots in R with Plotly.",
+    "permalink": "/r/scattermapbox/",
+    "section": "maps",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "mapbox-access-token",
+        "text": "Mapbox Access Token"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-example",
+        "text": "Basic Example"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-markers",
+        "text": "Multiple Markers"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-lines-to-mapbox",
+        "text": "Adding lines to Mapbox"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "setting-graph-size",
+    "name": "Setting Graph Size",
+    "description": "How to change the size of graphs in R.",
+    "permalink": "/r/setting-graph-size/",
+    "section": "file_settings",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "customize-margins-and-plot-size",
+        "text": "Customize Margins and Plot Size"
+      },
+      {
+        "depth": 3,
+        "slug": "automatically-adjust-margins",
+        "text": "Automatically Adjust Margins"
+      }
+    ]
+  },
+  {
+    "slug": "webgl-vs-svg",
+    "name": "WebGL vs SVG in R",
+    "description": "How to create plots using WebGL",
+    "permalink": "/r/webgl-vs-svg/",
+    "section": "basic",
+    "order": 6,
+    "redirect_from": [
+      "/r/webgl-vs-svg-line-chart/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "webgl-vs-svg-in-r",
+        "text": "WebGL vs SVG in R"
+      },
+      {
+        "depth": 3,
+        "slug": "webgl-with-50000-points",
+        "text": "WebGL with 50,000 points"
+      },
+      {
+        "depth": 3,
+        "slug": "more-examples",
+        "text": "More examples"
+      }
+    ]
+  },
+  {
+    "slug": "3d-isosurface-plots",
+    "name": "3D Isosurface Plots",
+    "description": "How to create 3D isosurface plots with Plotly.",
+    "permalink": "/r/3d-isosurface-plots/",
+    "section": "3d_charts",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bullet-charts",
+    "name": "Bullet Charts",
+    "description": "How to create a Bullet Chart in R with Plotly",
+    "permalink": "/r/bullet-charts/",
+    "section": "financial",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-bullet-charts",
+        "text": "Basic Bullet Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "add-steps-and-threshold",
+        "text": "Add Steps, and Threshold"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-bullet-chart",
+        "text": "Custom Bullet Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "carpet-plot",
+    "name": "Carpet Plot",
+    "description": "How to create carpet plots in R with Plotly.",
+    "permalink": "/r/carpet-plot/",
+    "section": "scientific",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "set-the-coordinates",
+        "text": "Set the Coordinates"
+      },
+      {
+        "depth": 3,
+        "slug": "add-parameter-values",
+        "text": "Add Parameter Values"
+      },
+      {
+        "depth": 3,
+        "slug": "add-carpet-axes",
+        "text": "Add Carpet Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "style-carpet-axes",
+        "text": "Style Carpet Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "add-points-and-contours",
+        "text": "Add Points and Contours"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "filled-area-plots",
+    "name": "Filled Area Plots",
+    "description": "How to make a filled area plot in R. An area chart displays a solid color between the traces of a graph.",
+    "permalink": "/r/filled-area-plots/",
+    "section": "basic",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-filled-area-plot",
+        "text": "Basic Filled Area Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "filled-area-plot-with-multiple-traces",
+        "text": "Filled Area Plot with Multiple Traces"
+      },
+      {
+        "depth": 3,
+        "slug": "selecting-hover-points",
+        "text": "Selecting Hover Points"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-colors",
+        "text": "Custom Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "area-plot-without-lines",
+        "text": "Area Plot without Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "interior-filling-for-area-chart",
+        "text": "Interior Filling for Area Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-area-chart-with-original-values",
+        "text": "Stacked Area Chart with Original Values"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-area-chart-with-cumulative-values",
+        "text": "Stacked Area Chart with Cumulative Values"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "tick-formatting",
+    "name": "Formatting Ticks",
+    "description": "How to format axes ticks in R.",
+    "permalink": "/r/tick-formatting/",
+    "section": "file_settings",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "tickmode---linear",
+        "text": "Tickmode - Linear"
+      },
+      {
+        "depth": 3,
+        "slug": "tickmode---array",
+        "text": "Tickmode - Array"
+      },
+      {
+        "depth": 3,
+        "slug": "using-tickformat",
+        "text": "Using Tickformat"
+      },
+      {
+        "depth": 3,
+        "slug": "using-tickformat-date",
+        "text": "Using Tickformat (Date)"
+      },
+      {
+        "depth": 3,
+        "slug": "tickformatstops-to-customize-for-different-zoom-levels",
+        "text": "Tickformatstops to customize for different zoom levels"
+      },
+      {
+        "depth": 3,
+        "slug": "using-exponentformat",
+        "text": "Using Exponentformat"
+      }
+    ]
+  },
+  {
+    "slug": "mapbox-county-choropleth",
+    "name": "Mapbox Choropleth Maps",
+    "description": "How to make a Mapbox Choropleth Map of US Counties in R with Plotly.",
+    "permalink": "/r/mapbox-county-choropleth/",
+    "section": "maps",
+    "order": 7,
+    "redirect_from": [
+      "/r/county-level-choropleth/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "mapbox-access-token-and-base-map-configuration",
+        "text": "Mapbox Access Token and Base Map Configuration"
+      },
+      {
+        "depth": 3,
+        "slug": "introduction-main-parameters-for-choropleth-tile-maps",
+        "text": "Introduction: main parameters for choropleth tile maps"
+      },
+      {
+        "depth": 3,
+        "slug": "data-indexed-by-id",
+        "text": "Data indexed by id"
+      },
+      {
+        "depth": 3,
+        "slug": "mapbox-choropleth-map-using-geojson",
+        "text": "Mapbox Choropleth Map Using GeoJSON"
+      },
+      {
+        "depth": 3,
+        "slug": "mapbox-choropleth-map-using-geojson-with-featureidkey",
+        "text": "Mapbox Choropleth Map Using GeoJSON with featureidkey"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "splom",
+    "name": "Splom",
+    "description": "How to make scatter-plot matrices or \"sploms\" natively with Plotly.",
+    "permalink": "/r/splom/",
+    "section": "statistical",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "trisurf",
+    "name": "3D Tri-Surf Plots",
+    "description": "How to make interactive 3D mesh plots in R.",
+    "permalink": "/r/trisurf/",
+    "section": "3d_charts",
+    "order": 8,
+    "redirect_from": [
+      "/r/3d-trisurf/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-tri-surf-plot",
+        "text": "Basic Tri-Surf Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "cube-with-different-face-colors",
+        "text": "Cube with Different Face Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "helicopter",
+        "text": "Helicopter"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "carpet-scatter",
+    "name": "Carpet Scatter Plot",
+    "description": "How to create carpet plots in R with Plotly.",
+    "permalink": "/r/carpet-scatter/",
+    "section": "scientific",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-carpet-plot",
+        "text": "Basic Carpet Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "add-carpet-scatter-trace",
+        "text": "Add Carpet Scatter Trace"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-multiple-traces",
+        "text": "Adding Multiple Traces"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "distplot",
+    "name": "Distplots",
+    "description": "How to make interactive Distplots in R with Plotly.",
+    "permalink": "/r/distplot/",
+    "section": "statistical",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "combined-statistical-representations-with-histogram",
+        "text": "Combined statistical representations with histogram"
+      },
+      {
+        "depth": 2,
+        "slug": "combined-statistical-representations-with-distplot-figure-factory",
+        "text": "Combined statistical representations with distplot figure factory"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "filled-area-on-mapbox",
+    "name": "Filled Area in Mapbox",
+    "description": "How to make an area on Map in R with plotly.",
+    "permalink": "/r/filled-area-on-mapbox/",
+    "section": "maps",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "mapbox-access-token",
+        "text": "Mapbox Access Token"
+      },
+      {
+        "depth": 3,
+        "slug": "how-to-show-an-area-on-a-map",
+        "text": "How to Show an Area on a Map"
+      },
+      {
+        "depth": 3,
+        "slug": "provide-gaps-on-map",
+        "text": "Provide Gaps on Map"
+      },
+      {
+        "depth": 3,
+        "slug": "use-the-corresponding-geojson",
+        "text": "Use the Corresponding Geojson"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "horizontal-bar-charts",
+    "name": "Horizontal Bar Charts",
+    "description": "How to make a horizontal bar chart in R. Examples of grouped, stacked, overlaid, and colored horizontal bar charts.",
+    "permalink": "/r/horizontal-bar-charts/",
+    "section": "basic",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-horizontal-bar-chart",
+        "text": "Basic Horizontal Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "colored-horizontal-bar-chart",
+        "text": "Colored Horizontal Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "color-palette-for-bar-chart",
+        "text": "Color Palette for Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-line-plot",
+        "text": "Bar Chart with Line Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "figure-labels",
+    "name": "Setting the Font, Title, Legend Entries, and Axis Titles",
+    "description": "How to set the global font, title, legend-entries, and axis-titles in R.",
+    "permalink": "/r/figure-labels/",
+    "section": "file_settings",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "setting-the-font-title-legend-entries-and-axis-titles-in-r",
+        "text": "Setting the Font, Title, Legend Entries, and Axis Titles in R"
+      },
+      {
+        "depth": 3,
+        "slug": "automatic-labelling-with-plotly",
+        "text": "Automatic Labelling with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "global-and-local-font-specification",
+        "text": "Global and Local Font Specification"
+      },
+      {
+        "depth": 3,
+        "slug": "fonts-and-labels-in-dash",
+        "text": "Fonts and Labels in Dash"
+      },
+      {
+        "depth": 3,
+        "slug": "manual-labelling-in-plotly",
+        "text": "Manual Labelling in Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "align-plot-title",
+        "text": "Align Plot Title"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "axes",
+    "name": "Axes",
+    "description": "How to adjust axes properties in R - axes titles, styling and coloring axes and grid lines, ticks, tick labels and more",
+    "permalink": "/r/axes/",
+    "section": "file_settings",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "2-d-cartesian-axis-types-and-auto-detection",
+        "text": "2-D Cartesian Axis Types and Auto-Detection"
+      },
+      {
+        "depth": 3,
+        "slug": "forcing-an-axis-to-be-categorical",
+        "text": "Forcing an axis to be categorical"
+      },
+      {
+        "depth": 3,
+        "slug": "set-axis-title-position",
+        "text": "Set axis title position"
+      },
+      {
+        "depth": 3,
+        "slug": "axis-lines-grid-and-zerolines",
+        "text": "Axis lines: grid and zerolines"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes",
+        "text": "Fixed Ratio Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes-with-compressed-domain",
+        "text": "Fixed Ratio Axes with Compressed domain"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes-with-compressed-domain-1",
+        "text": "Fixed Ratio Axes with Compressed domain"
+      },
+      {
+        "depth": 3,
+        "slug": "axis-range-for-log-axis-type",
+        "text": "Axis range for log axis type"
+      },
+      {
+        "depth": 3,
+        "slug": "subcategory-axes",
+        "text": "Subcategory Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes-1",
+        "text": "Fixed-Ratio Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "carpet-contour",
+    "name": "Carpet Contour Plot",
+    "description": "How to create Carpet Contour Plots in R with Plotly.",
+    "permalink": "/r/carpet-contour/",
+    "section": "scientific",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-carpet-plot",
+        "text": "Basic Carpet Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "add-contours",
+        "text": "Add Contours"
+      },
+      {
+        "depth": 3,
+        "slug": "add-multiple-traces",
+        "text": "Add Multiple Traces"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "gantt",
+    "name": "Gantt Charts",
+    "description": "How to make a gantt charts in R with Plotly",
+    "permalink": "/r/gantt/",
+    "section": "basic",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "alter-layout",
+        "text": "Alter Layout"
+      },
+      {
+        "depth": 3,
+        "slug": "add-annotations",
+        "text": "Add Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "lines-on-mapbox",
+    "name": "Lines on Mapbox",
+    "description": "How to draw a line on Map in R with plotly.",
+    "permalink": "/r/lines-on-mapbox/",
+    "section": "maps",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "mapbox-access-token",
+        "text": "Mapbox Access Token"
+      },
+      {
+        "depth": 3,
+        "slug": "lines-on-mapbox-maps-using-scattermapbox-traces",
+        "text": "Lines on Mapbox maps using \"Scattermapbox\" traces"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "legend",
+    "name": "Legends",
+    "description": "How to modify the legend in R graphs. Nine examples of how to move, color, and hide the legend.",
+    "permalink": "/r/legend/",
+    "section": "file_settings",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "legend-names",
+        "text": "Legend Names"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-the-legend",
+        "text": "Hiding the Legend"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-legend-entries",
+        "text": "Hiding Legend Entries"
+      },
+      {
+        "depth": 3,
+        "slug": "positioning-the-legend-inside-the-plot",
+        "text": "Positioning the Legend Inside the Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "positioning-the-legend-outside-the-plot",
+        "text": "Positioning the Legend Outside the Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "changing-the-legend-orientation",
+        "text": "Changing the Legend Orientation"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-the-legend",
+        "text": "Styling the Legend"
+      },
+      {
+        "depth": 3,
+        "slug": "size-of-legend-items",
+        "text": "Size of Legend Items"
+      },
+      {
+        "depth": 3,
+        "slug": "grouped-legend",
+        "text": "Grouped Legend"
+      },
+      {
+        "depth": 3,
+        "slug": "subplot-grouped-legend",
+        "text": "Subplot Grouped Legend"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "polar-chart",
+    "name": "Polar Charts",
+    "description": "How to create Polar Charts in R with Plotly.",
+    "permalink": "/r/polar-chart/",
+    "section": "scientific",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "maps-sf",
+    "name": "Simple Features",
+    "description": "How to make maps with Plotly and simple features.",
+    "permalink": "/r/maps-sf/",
+    "section": "maps",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "introduction",
+        "text": "Introduction"
+      },
+      {
+        "depth": 3,
+        "slug": "mapbox-access-token",
+        "text": "Mapbox Access Token"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-sf",
+        "text": "Basic sf"
+      },
+      {
+        "depth": 3,
+        "slug": "using-ggplot2",
+        "text": "Using ggplot2"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "sunburst-charts",
+    "name": "Sunburst Charts",
+    "description": "How to make sunburst charts in R with Plotly.",
+    "permalink": "/r/sunburst-charts/",
+    "section": "basic",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-sunburst-chart",
+        "text": "Basic Sunburst Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "branchvalues",
+        "text": "Branchvalues"
+      },
+      {
+        "depth": 3,
+        "slug": "sunburst-with-repeated-labels",
+        "text": "Sunburst with Repeated Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "subplots",
+        "text": "Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-maps",
+    "name": "Bubble Maps",
+    "description": "How to make a bubble chart and map in R.",
+    "permalink": "/r/bubble-maps/",
+    "section": "maps",
+    "order": 11,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "multiple-axes",
+    "name": "Multiple Axes",
+    "description": "How to make a graph with multiple axes (dual y-axis plots, plots with secondary axes) in R.",
+    "permalink": "/r/multiple-axes/",
+    "section": "file_settings",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "multiple-y-axes-and-plotly",
+        "text": "Multiple Y Axes and Plotly"
+      },
+      {
+        "depth": 2,
+        "slug": "two-y-axes",
+        "text": "Two Y Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-axes-in-dash",
+        "text": "Multiple axes in Dash"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-y-axes-subplots",
+        "text": "Multiple Y-Axes Subplots"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-axes",
+        "text": "Multiple Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "radar-chart",
+    "name": "Radar Charts",
+    "description": "How to create Radar Charts in R with Plotly.",
+    "permalink": "/r/radar-chart/",
+    "section": "scientific",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "table",
+    "name": "Tables",
+    "description": "How to make tables in R with Plotly.",
+    "permalink": "/r/table/",
+    "section": "basic",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-table",
+        "text": "Basic Table"
+      },
+      {
+        "depth": 3,
+        "slug": "styled-table",
+        "text": "Styled Table"
+      },
+      {
+        "depth": 3,
+        "slug": "table-from-a-dataframe",
+        "text": "Table From a Dataframe"
+      },
+      {
+        "depth": 3,
+        "slug": "changing-size-of-rows-and-columns",
+        "text": "Changing Size of Rows and Columns"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "dot-plots",
+    "name": "Dot Plots",
+    "description": "How to make a dot plot in R. Dot plots show changes between two points in time or between two conditions.",
+    "permalink": "/r/dot-plots/",
+    "section": "basic",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "dot-and-dumbbell-plots",
+        "text": "Dot and Dumbbell Plots"
+      }
+    ]
+  },
+  {
+    "slug": "map-configuration",
+    "name": "Map Configuration and Styling",
+    "description": "How to configure and style base maps for Choropleths and Bubble Maps.",
+    "permalink": "/r/map-configuration/",
+    "section": "maps",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "mapbox-maps-vs-geo-maps",
+        "text": "Mapbox Maps vs Geo Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "physical-base-maps",
+        "text": "Physical Base Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "disabling-base-maps",
+        "text": "Disabling Base Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "cultural-base-maps",
+        "text": "Cultural Base Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "map-projections",
+        "text": "Map Projections"
+      },
+      {
+        "depth": 3,
+        "slug": "automatic-zooming-or-bounds-fitting",
+        "text": "Automatic Zooming or Bounds Fitting"
+      },
+      {
+        "depth": 3,
+        "slug": "named-map-scopes-and-country-sub-units",
+        "text": "Named Map Scopes and Country Sub-Units"
+      },
+      {
+        "depth": 3,
+        "slug": "graticules-latitude-and-longitude-grid-lines",
+        "text": "Graticules (Latitude and Longitude Grid Lines)"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "shapes",
+    "name": "Shapes",
+    "description": "How to use shapes in R. Two examples on highlighting regions by adding shapes to your R charts.",
+    "permalink": "/r/shapes/",
+    "section": "file_settings",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "lines",
+        "text": "Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "rectangles",
+        "text": "Rectangles"
+      },
+      {
+        "depth": 3,
+        "slug": "circles",
+        "text": "Circles"
+      },
+      {
+        "depth": 3,
+        "slug": "drawing-shapes-on-cartesian-plots",
+        "text": "Drawing Shapes on Cartesian Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "style-of-user-drawn-shapes",
+        "text": "Style of user-drawn shapes"
+      }
+    ]
+  },
+  {
+    "slug": "heatmap-webgl",
+    "name": "WebGL Heatmaps",
+    "description": "How to make webGL based heatmaps in R with Plotly.",
+    "permalink": "/r/heatmap-webgl/",
+    "section": "scientific",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "dumbbell-plots",
+    "name": "Dumbbell Plots",
+    "description": "How to make a dumbbell plot in R. Dumbbell plots show changes between two points in time or between two conditions.",
+    "permalink": "/r/dumbbell-plots/",
+    "section": "basic",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "dot-and-dumbbell-plots",
+        "text": "Dot and Dumbbell Plots"
+      }
+    ]
+  },
+  {
+    "slug": "subplots",
+    "name": "Subplots",
+    "description": "How to make subplots in with Plotly's R graphing library. Examples of stacked, custom-sized, gridded, and annotated subplots.",
+    "permalink": "/r/subplots/",
+    "section": "file_settings",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "subplots-with-plotly",
+        "text": "Subplots with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "subplots-with-shared-colorscale",
+        "text": "Subplots with Shared Colorscale"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "ternary-plots",
+    "name": "Ternary Plots",
+    "description": "How to create ternary plots in R with Plotly.",
+    "permalink": "/r/ternary-plots/",
+    "section": "scientific",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-ternary-plot-with-markers",
+        "text": "Basic Ternary Plot with Markers"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "displaying-images",
+    "name": "Display Image Data",
+    "description": "How to display image data with R.",
+    "permalink": "/r/displaying-images/",
+    "section": "scientific",
+    "order": 14,
+    "redirect_from": [
+      "/r/imshow/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "display-rgb-image-data-with-image-trace",
+        "text": "Display RGB Image Data with Image Trace"
+      },
+      {
+        "depth": 3,
+        "slug": "drawing-shapes-on-images",
+        "text": "Drawing Shapes on Images"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "graphing-multiple-chart-types",
+    "name": "Multiple Chart Types",
+    "description": "How to design figures with multiple chart types in Plotly for R.",
+    "permalink": "/r/graphing-multiple-chart-types/",
+    "section": "file_settings",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "multiple-chart-types-in-r",
+        "text": "Multiple Chart Types in R"
+      },
+      {
+        "depth": 3,
+        "slug": "chart-types-versus-trace-types",
+        "text": "Chart Types versus Trace Types"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-trace-types-with-plotly",
+        "text": "Multiple Trace Types with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "sankey-diagram",
+    "name": "Sankey Diagram",
+    "description": "How to create sankey diagrams in R with Plotly.",
+    "permalink": "/r/sankey-diagram/",
+    "section": "basic",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-sankey-diagram",
+        "text": "Basic Sankey Diagram"
+      },
+      {
+        "depth": 3,
+        "slug": "create-canvas",
+        "text": "Create Canvas"
+      },
+      {
+        "depth": 3,
+        "slug": "add-nodes",
+        "text": "Add Nodes"
+      },
+      {
+        "depth": 3,
+        "slug": "add-links",
+        "text": "Add Links"
+      },
+      {
+        "depth": 3,
+        "slug": "style-sankey-diagram",
+        "text": "Style Sankey Diagram"
+      },
+      {
+        "depth": 3,
+        "slug": "define-node-position",
+        "text": "Define Node Position"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "marker-style",
+    "name": "Marker Styling",
+    "description": "How to style markers in R.",
+    "permalink": "/r/marker-style/",
+    "section": "file_settings",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "treemaps",
+    "name": "Treemap Charts",
+    "description": "How to make treemap charts in R with Plotly.",
+    "permalink": "/r/treemaps/",
+    "section": "basic",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-treemap",
+        "text": "Basic Treemap"
+      },
+      {
+        "depth": 3,
+        "slug": "set-color-of-treemap-sectors",
+        "text": "Set Color of Treemap Sectors"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "text-and-annotations",
+    "name": "Text and Annotations",
+    "description": "How to add text labels and annotations to plots in R.",
+    "permalink": "/r/text-and-annotations/",
+    "section": "file_settings",
+    "order": 16,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "text-mode",
+        "text": "Text Mode"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-text",
+        "text": "Styling Text"
+      },
+      {
+        "depth": 3,
+        "slug": "controlling-text-fontsize-with-uniformtext",
+        "text": "Controlling text fontsize with uniformtext"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-hover-text",
+        "text": "Custom Hover Text"
+      },
+      {
+        "depth": 3,
+        "slug": "single-annotation",
+        "text": "Single Annotation"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-annotations",
+        "text": "Multiple Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "subplot-annotations",
+        "text": "Subplot Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-annotations",
+        "text": "3D Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-annotations",
+        "text": "Styling Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "set-annotation-text-anchors",
+        "text": "Set Annotation Text Anchors"
+      },
+      {
+        "depth": 3,
+        "slug": "customize-text-template",
+        "text": "Customize Text Template"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "hover-text-and-formatting",
+    "name": "Hover Text and Formatting",
+    "description": "How to use hover text and formatting in R with Plotly.",
+    "permalink": "/r/hover-text-and-formatting/",
+    "section": "file_settings",
+    "order": 17,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "images",
+    "name": "Images",
+    "description": "How to add images to charts as background images or logos in R",
+    "permalink": "/r/images/",
+    "section": "file_settings",
+    "order": 18,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "add-a-background-image",
+        "text": "Add a Background Image"
+      },
+      {
+        "depth": 3,
+        "slug": "add-a-logo",
+        "text": "Add a Logo"
+      },
+      {
+        "depth": 3,
+        "slug": "zoom-on-static-images",
+        "text": "Zoom on Static Images"
+      },
+      {
+        "depth": 3,
+        "slug": "annotating-layout-image-with-shapes",
+        "text": "Annotating layout image with shapes"
+      },
+      {
+        "depth": 3,
+        "slug": "images-placed-relative-to-axes",
+        "text": "Images Placed Relative to Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "builtin-colorscales",
+    "name": "Built-in Continuous Color Scales",
+    "description": "A reference for the built-in named continuous (sequential, diverging and cyclical) color scales in Plotly.",
+    "permalink": "/r/builtin-colorscales/",
+    "section": "file_settings",
+    "order": 19,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "using-built-in-continuous-color-scales",
+        "text": "Using Built-In Continuous Color Scales"
+      },
+      {
+        "depth": 3,
+        "slug": "discrete-color-sequences",
+        "text": "Discrete Color Sequences"
+      },
+      {
+        "depth": 3,
+        "slug": "supported-built-in-continuous-color-scales",
+        "text": "Supported Built-In Continuous Color Scales"
+      },
+      {
+        "depth": 3,
+        "slug": "built-in-sequential-color-scales",
+        "text": "Built-In Sequential Color scales"
+      },
+      {
+        "depth": 3,
+        "slug": "built-in-diverging-color-scales",
+        "text": "Built-In Diverging Color scales"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "discrete-color",
+    "name": "Discrete Colors",
+    "description": "How to use and configure discrete color sequences, also known as categorical or qualitative color scales in R.",
+    "permalink": "/r/discrete-color/",
+    "section": "file_settings",
+    "order": 20,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "discrete-vs-continuous-color",
+        "text": "Discrete vs Continuous Color"
+      },
+      {
+        "depth": 3,
+        "slug": "discrete-color-concepts",
+        "text": "Discrete Color Concepts"
+      },
+      {
+        "depth": 3,
+        "slug": "discrete-color-with-plotly",
+        "text": "Discrete Color with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "color-sequences-in-plotly",
+        "text": "Color Sequences in Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "explicitly-constructing-a-color-sequence",
+        "text": "Explicitly Constructing a Color Sequence"
+      },
+      {
+        "depth": 3,
+        "slug": "directly-mapping-colors-to-data-values",
+        "text": "Directly Mapping Colors to Data Values"
+      },
+      {
+        "depth": 3,
+        "slug": "controlling-discrete-color-order",
+        "text": "Controlling Discrete Color Order"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "styling-figures",
+    "name": "Styling Plotly Figures in R",
+    "description": "How to customize figures with Plotly for R.",
+    "permalink": "/r/styling-figures/",
+    "section": "file_settings",
+    "order": 21,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "styling-figures-made-with-plotly",
+        "text": "Styling Figures made with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "built-in-plotly-styling-arguments",
+        "text": "Built-in Plotly Styling Arguments"
+      },
+      {
+        "depth": 3,
+        "slug": "updating-or-modifying-figures-made-with-plotly",
+        "text": "Updating or Modifying Figures made with Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "how-ggplot2-express-works-with-templates",
+        "text": "How ggplot2 Express Works with Templates"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "horizontal-vertical-shapes",
+    "name": "Horizontal and Vertical Lines and Rectangles",
+    "description": "How to add annotated horizontal and vertical lines in R",
+    "permalink": "/r/horizontal-vertical-shapes/",
+    "section": "file_settings",
+    "order": 22,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "horizontal-and-vertical-lines-and-rectangles-in-r",
+        "text": "Horizontal and Vertical Lines and Rectangles in R"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-and-vertical-lines-and-rectangles",
+        "text": "Horizontal and Vertical Lines and Rectangles"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-and-vertical-lines-in-dash",
+        "text": "Horizontal and Vertical Lines in Dash"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-text-annotations",
+        "text": "Adding Text Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-to-multiple-facets--subplots",
+        "text": "Adding to Multiple Facets / Subplots"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "3d-axes",
+    "name": "3D Axes",
+    "description": "How to format axes of 3d plots in R with Plotly.",
+    "permalink": "/r/3d-axes/",
+    "section": "file_settings",
+    "order": 23,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "range-of-axes",
+        "text": "Range of Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes",
+        "text": "Fixed Ratio Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "set-axes-title",
+        "text": "Set Axes Title"
+      },
+      {
+        "depth": 3,
+        "slug": "ticks-formatting",
+        "text": "Ticks Formatting"
+      },
+      {
+        "depth": 3,
+        "slug": "background-and-grid-color",
+        "text": "Background and Grid Color"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "3d-hover",
+    "name": "3D Hover Options",
+    "description": "How to customize 3d hover options for plots in R with Plotly.",
+    "permalink": "/r/3d-hover/",
+    "section": "file_settings",
+    "order": 24,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "3d-surface-lighting",
+    "name": "3D Surface Lighting",
+    "description": "How to add lighting effects in 3D R Plots.",
+    "permalink": "/r/3d-surface-lighting/",
+    "section": "file_settings",
+    "order": 25,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "ambient",
+        "text": "Ambient"
+      },
+      {
+        "depth": 3,
+        "slug": "roughness",
+        "text": "Roughness"
+      },
+      {
+        "depth": 3,
+        "slug": "diffuse",
+        "text": "Diffuse"
+      },
+      {
+        "depth": 3,
+        "slug": "specular",
+        "text": "Specular"
+      },
+      {
+        "depth": 3,
+        "slug": "fresnel",
+        "text": "Fresnel"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "LaTeX",
+    "name": "LaTeX Typesetting in R Graphs",
+    "description": "How to add LaTeX to R graphs.",
+    "permalink": "/r/LaTeX/",
+    "section": "file_settings",
+    "order": 26,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "logos",
+    "name": "Embedding Logos in Plotly Graphs",
+    "description": "How to embed logos and images into Plotly charts.",
+    "permalink": "/r/logos/",
+    "section": "file_settings",
+    "order": 27,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "embed-logos-on-a-graph",
+        "text": "Embed Logos on a Graph"
+      }
+    ]
+  },
+  {
+    "slug": "locales",
+    "name": "Locales",
+    "description": "How to set locales with Plotly.",
+    "permalink": "/r/locales/",
+    "section": "file_settings",
+    "order": 28,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "setting-locale",
+        "text": "Setting Locale"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "webgl-text-and-annotations",
+    "name": "WebGL Text and Annotations",
+    "description": "How to add WebGL text labels and annotations to plots in R.",
+    "permalink": "/r/webgl-text-and-annotations/",
+    "section": "file_settings",
+    "order": 29,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "heatmap-with-annotations",
+        "text": "Heatmap with Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "colorway",
+    "name": "Colorway",
+    "description": "How to set default trace colors using colorway in R with Plotly.",
+    "permalink": "/r/colorway/",
+    "section": "file_settings",
+    "order": 30,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "set-default-trace-colors-with-colorway",
+        "text": "Set Default Trace Colors with colorway"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "troubleshooting",
+    "name": "Troubleshooting",
+    "description": "How to troubleshoot import and rendering problems in Plotly with R.",
+    "permalink": "/r/troubleshooting/",
+    "section": "file_settings",
+    "order": 31,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "version-problems",
+        "text": "Version Problems"
+      },
+      {
+        "depth": 3,
+        "slug": "import-problems",
+        "text": "Import Problems"
+      },
+      {
+        "depth": 3,
+        "slug": "dash-problems",
+        "text": "Dash Problems"
+      },
+      {
+        "depth": 3,
+        "slug": "orca-problems",
+        "text": "Orca Problems"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "getting-started",
+    "name": "Getting Started with Plotly",
+    "description": "How to get started making charts with Plotly's R graphing library.",
+    "permalink": "/r/getting-started/",
+    "section": "base",
+    "order": 9999,
+    "redirect_from": [
+      "/r/user-guide/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "getting-started-with-plotly-for-r",
+        "text": "Getting Started with Plotly for R"
+      },
+      {
+        "depth": 3,
+        "slug": "installation",
+        "text": "Installation"
+      },
+      {
+        "depth": 3,
+        "slug": "rendering-charts",
+        "text": "Rendering Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "next-steps",
+        "text": "Next Steps"
+      }
+    ]
+  },
+  {
+    "slug": "github-getting-started-for-data-scientists",
+    "name": "GitHub for Data Scientists without the Terminal",
+    "description": "Introduction to GitHub for Data Scientists without the Terminal",
+    "permalink": "/r/github-getting-started-for-data-scientists/",
+    "section": "base",
+    "order": 9999,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "github-for-data-scientists-without-the-terminal",
+        "text": "GitHub for Data Scientists without the terminal"
+      },
+      {
+        "depth": 2,
+        "slug": "introduction",
+        "text": "Introduction"
+      },
+      {
+        "depth": 3,
+        "slug": "who",
+        "text": "Who"
+      },
+      {
+        "depth": 3,
+        "slug": "what",
+        "text": "What"
+      },
+      {
+        "depth": 3,
+        "slug": "why",
+        "text": "Why"
+      },
+      {
+        "depth": 3,
+        "slug": "how",
+        "text": "How"
+      },
+      {
+        "depth": 3,
+        "slug": "pre-requisites",
+        "text": "Pre-requisites"
+      },
+      {
+        "depth": 3,
+        "slug": "what-this-isnt",
+        "text": "What this isn't"
+      },
+      {
+        "depth": 3,
+        "slug": "related-work",
+        "text": "Related Work"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-1-installing-git",
+        "text": "Chapter 1: Installing Git"
+      },
+      {
+        "depth": 3,
+        "slug": "step-11",
+        "text": "Step 1.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-12",
+        "text": "Step 1.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-13",
+        "text": "Step 1.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-14",
+        "text": "Step 1.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-15",
+        "text": "Step 1.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-16",
+        "text": "Step 1.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-17",
+        "text": "Step 1.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-18",
+        "text": "Step 1.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-19",
+        "text": "Step 1.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-110",
+        "text": "Step 1.10"
+      },
+      {
+        "depth": 3,
+        "slug": "step-111",
+        "text": "Step 1.11"
+      },
+      {
+        "depth": 3,
+        "slug": "step-112",
+        "text": "Step 1.12"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-2-signup-for-a-github-account-and-a-hello-world-tutorial",
+        "text": "Chapter 2: Signup for a GitHub account and a Hello World tutorial"
+      },
+      {
+        "depth": 3,
+        "slug": "step-21",
+        "text": "Step 2.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-22",
+        "text": "Step 2.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-23",
+        "text": "Step 2.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-24",
+        "text": "Step 2.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-25",
+        "text": "Step 2.5"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-3-installing-github-desktop",
+        "text": "Chapter 3: Installing GitHub Desktop"
+      },
+      {
+        "depth": 3,
+        "slug": "step-31",
+        "text": "Step 3.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-32",
+        "text": "Step 3.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-33",
+        "text": "Step 3.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-34",
+        "text": "Step 3.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-35",
+        "text": "Step 3.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-36",
+        "text": "Step 3.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-37",
+        "text": "Step 3.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-38",
+        "text": "Step 3.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-39",
+        "text": "Step 3.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-310",
+        "text": "Step 3.10"
+      },
+      {
+        "depth": 3,
+        "slug": "step-311",
+        "text": "Step 3.11"
+      },
+      {
+        "depth": 3,
+        "slug": "step-312",
+        "text": "Step 3.12"
+      },
+      {
+        "depth": 3,
+        "slug": "step-313",
+        "text": "Step 3.13"
+      },
+      {
+        "depth": 3,
+        "slug": "step-314",
+        "text": "Step 3.14"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-4-version-control-r-code-using-an-example-of-pca",
+        "text": "Chapter 4: Version control R code using an example of PCA"
+      },
+      {
+        "depth": 3,
+        "slug": "step-41",
+        "text": "Step 4.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-42",
+        "text": "Step 4.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-43",
+        "text": "Step 4.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-44",
+        "text": "Step 4.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-45",
+        "text": "Step 4.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-46",
+        "text": "Step 4.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-47",
+        "text": "Step 4.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-48",
+        "text": "Step 4.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-49",
+        "text": "Step 4.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-410",
+        "text": "Step 4.10"
+      },
+      {
+        "depth": 3,
+        "slug": "step-411",
+        "text": "Step 4.11"
+      },
+      {
+        "depth": 3,
+        "slug": "step-412",
+        "text": "Step 4.12"
+      },
+      {
+        "depth": 3,
+        "slug": "step-413",
+        "text": "Step 4.13"
+      },
+      {
+        "depth": 3,
+        "slug": "step-414",
+        "text": "Step 4.14"
+      },
+      {
+        "depth": 3,
+        "slug": "step-415",
+        "text": "Step 4.15"
+      },
+      {
+        "depth": 3,
+        "slug": "step-416",
+        "text": "Step 4.16"
+      },
+      {
+        "depth": 3,
+        "slug": "step-417",
+        "text": "Step 4.17"
+      },
+      {
+        "depth": 3,
+        "slug": "step-418",
+        "text": "Step 4.18"
+      },
+      {
+        "depth": 3,
+        "slug": "step-419",
+        "text": "Step 4.19"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-5-create-a-branch-pull-request-and-merge",
+        "text": "Chapter 5: Create a branch, pull request and merge"
+      },
+      {
+        "depth": 3,
+        "slug": "step-51",
+        "text": "Step 5.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-52",
+        "text": "Step 5.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-53",
+        "text": "Step 5.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-54",
+        "text": "Step 5.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-55",
+        "text": "Step 5.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-56",
+        "text": "Step 5.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-57",
+        "text": "Step 5.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-58",
+        "text": "Step 5.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-59",
+        "text": "Step 5.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-510",
+        "text": "Step 5.10"
+      },
+      {
+        "depth": 3,
+        "slug": "step-511",
+        "text": "Step 5.11"
+      },
+      {
+        "depth": 3,
+        "slug": "step-512",
+        "text": "Step 5.12"
+      },
+      {
+        "depth": 3,
+        "slug": "step-513",
+        "text": "Step 5.13"
+      },
+      {
+        "depth": 3,
+        "slug": "step-514",
+        "text": "Step 5.14"
+      },
+      {
+        "depth": 3,
+        "slug": "step-515",
+        "text": "Step 5.15"
+      },
+      {
+        "depth": 3,
+        "slug": "step-516",
+        "text": "Step 5.16"
+      },
+      {
+        "depth": 3,
+        "slug": "step-517",
+        "text": "Step 5.17"
+      },
+      {
+        "depth": 3,
+        "slug": "step-518",
+        "text": "Step 5.18"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-6-introduction-to-git-functionality-in-rstudio",
+        "text": "Chapter 6: Introduction to Git functionality in Rstudio"
+      },
+      {
+        "depth": 3,
+        "slug": "step-61",
+        "text": "Step 6.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-62",
+        "text": "Step 6.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-63",
+        "text": "Step 6.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-64",
+        "text": "Step 6.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-65",
+        "text": "Step 6.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-66",
+        "text": "Step 6.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-67",
+        "text": "Step 6.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-68",
+        "text": "Step 6.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-69",
+        "text": "Step 6.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-610",
+        "text": "Step 6.10"
+      },
+      {
+        "depth": 3,
+        "slug": "step-611",
+        "text": "Step 6.11"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-7-create-and-publish-an-r-markdown-document",
+        "text": "Chapter 7: Create and publish an R Markdown document"
+      },
+      {
+        "depth": 3,
+        "slug": "step-71",
+        "text": "Step 7.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-72",
+        "text": "Step 7.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-73",
+        "text": "Step 7.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-74",
+        "text": "Step 7.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-75",
+        "text": "Step 7.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-76",
+        "text": "Step 7.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-77",
+        "text": "Step 7.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-78",
+        "text": "Step 7.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-79",
+        "text": "Step 7.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-710",
+        "text": "Step 7.10"
+      },
+      {
+        "depth": 3,
+        "slug": "step-711",
+        "text": "Step 7.11"
+      },
+      {
+        "depth": 3,
+        "slug": "step-712",
+        "text": "Step 7.12"
+      },
+      {
+        "depth": 3,
+        "slug": "step-713",
+        "text": "Step 7.13"
+      },
+      {
+        "depth": 3,
+        "slug": "step-714",
+        "text": "Step 7.14"
+      },
+      {
+        "depth": 3,
+        "slug": "step-715",
+        "text": "Step 7.15"
+      },
+      {
+        "depth": 3,
+        "slug": "step-716",
+        "text": "Step 7.16"
+      },
+      {
+        "depth": 3,
+        "slug": "step-717",
+        "text": "Step 7.17"
+      },
+      {
+        "depth": 2,
+        "slug": "chapter-8-create-an-online-cv",
+        "text": "Chapter 8: Create an online CV"
+      },
+      {
+        "depth": 3,
+        "slug": "step-81",
+        "text": "Step 8.1"
+      },
+      {
+        "depth": 3,
+        "slug": "step-82",
+        "text": "Step 8.2"
+      },
+      {
+        "depth": 3,
+        "slug": "step-83",
+        "text": "Step 8.3"
+      },
+      {
+        "depth": 3,
+        "slug": "step-84",
+        "text": "Step 8.4"
+      },
+      {
+        "depth": 3,
+        "slug": "step-85",
+        "text": "Step 8.5"
+      },
+      {
+        "depth": 3,
+        "slug": "step-86",
+        "text": "Step 8.6"
+      },
+      {
+        "depth": 3,
+        "slug": "step-87",
+        "text": "Step 8.7"
+      },
+      {
+        "depth": 3,
+        "slug": "step-88",
+        "text": "Step 8.8"
+      },
+      {
+        "depth": 3,
+        "slug": "step-89",
+        "text": "Step 8.9"
+      },
+      {
+        "depth": 3,
+        "slug": "step-810",
+        "text": "Step 8.10"
+      },
+      {
+        "depth": 2,
+        "slug": "conclusion",
+        "text": "Conclusion"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "webgl-vs-svg-million-points",
+    "name": "WebGL in Plotly and R",
+    "description": "How to create plots using WebGL and Plotly",
+    "permalink": "/r/webgl-vs-svg-million-points/",
+    "section": "base",
+    "order": 9999,
+    "redirect_from": [
+      "/r/compare-webgl-svg/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "webgl-with-1-million-points",
+        "text": "WebGL with 1 Million points"
+      },
+      {
+        "depth": 2,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "webgl-vs-svg-time-series",
+    "name": "WebGL in Plotly and R",
+    "description": "How to create plots using WebGL and Plotly",
+    "permalink": "/r/webgl-vs-svg-time-series/",
+    "section": "base",
+    "order": 9999,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "webgl-for-time-series-data-24381-points",
+        "text": "WebGL for time series data (24381 points)"
+      }
+    ]
+  }
+]

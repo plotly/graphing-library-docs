@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:c98bc7f4ab88cac2e709ffe8a45c0b8a0bb7b7f179f691743df6304b79bc7cf4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "legend-names",
+      "index": 2,
+      "name": "Legend Names",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 3, 6, 4, 5, 2, 3, 5, 4],
+      "name": "Blue Trace",
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 4, 7, 8, 3, 6, 3, 3, 4],
+      "name": "Orange Trace",
+      "type": "scatter"
+    }
+  ],
+  "layout": {}
+}

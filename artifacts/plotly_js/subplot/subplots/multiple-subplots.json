@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:a5ae3b000891e84e7384b538d691bcb8a52b9acde5a96dd9f45df4dae30db6df",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/subplots",
+      "permalink": "javascript/subplots/",
+      "name": "Subplots"
+    },
+    "example": {
+      "slug": "multiple-subplots",
+      "index": 3,
+      "name": "Multiple Subplots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [4, 5, 6],
+      "type": "scatter"
+    },
+    {
+      "x": [20, 30, 40],
+      "y": [50, 60, 70],
+      "xaxis": "x2",
+      "yaxis": "y2",
+      "type": "scatter"
+    },
+    {
+      "x": [300, 400, 500],
+      "y": [600, 700, 800],
+      "xaxis": "x3",
+      "yaxis": "y3",
+      "type": "scatter"
+    },
+    {
+      "x": [4000, 5000, 6000],
+      "y": [7000, 8000, 9000],
+      "xaxis": "x4",
+      "yaxis": "y4",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "grid": {
+      "rows": 2,
+      "columns": 2,
+      "pattern": "independent"
+    }
+  }
+}

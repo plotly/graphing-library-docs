@@ -1,0 +1,13 @@
+---
+/**
+ * Phone menu footer with the theme toggle and the GitHub link, matching the
+ * desktop sidebar footer. Replaces Starlight's default, whose theme slot is
+ * empty on this site.
+ */
+import ThemeSelect from "@astrojs/starlight/components/ThemeSelect.astro";
+import GitHubStars from "./GitHubStars.astro";
+---
+<div class="mobile-footer">
+  <ThemeSelect />
+  <GitHubStars />
+</div>

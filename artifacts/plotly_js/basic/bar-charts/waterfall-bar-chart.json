@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:faa2b97c3bd43d07f4efc5ae3511383586b707ff09ba0a49cab395dc12a354b1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "waterfall-bar-chart",
+      "index": 13,
+      "name": "Waterfall Bar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [
+        "Product<br>Revenue", "Services<br>Revenue", "Total<br>Revenue", "Fixed<br>Costs",
+        "Variable<br>Costs", "Total<br>Costs", "Total"
+      ],
+      "y": [0, 430, 0, 570, 370, 370, 0],
+      "marker": {
+        "color": "rgba(1,1,1,0.0)"
+      },
+      "type": "bar"
+    },
+    {
+      "x": [
+        "Product<br>Revenue", "Services<br>Revenue", "Total<br>Revenue", "Fixed<br>Costs",
+        "Variable<br>Costs", "Total<br>Costs", "Total"
+      ],
+      "y": [430, 260, 690, 0, 0, 0, 0],
+      "type": "bar",
+      "marker": {
+        "color": "rgba(55,128,191,0.7)",
+        "line": {
+          "color": "rgba(55,128,191,1.0)",
+          "width": 2
+        }
+      }
+    },
+    {
+      "x": [
+        "Product<br>Revenue", "Services<br>Revenue", "Total<br>Revenue", "Fixed<br>Costs",
+        "Variable<br>Costs", "Total<br>Costs", "Total"
+      ],
+      "y": [0, 0, 0, 120, 200, 320, 0],
+      "type": "bar",
+      "marker": {
+        "color": "rgba(219, 64, 82, 0.7)",
+        "line": {
+          "color": "rgba(219, 64, 82, 1.0)",
+          "width": 2
+        }
+      }
+    },
+    {
+      "x": [
+        "Product<br>Revenue", "Services<br>Revenue", "Total<br>Revenue", "Fixed<br>Costs",
+        "Variable<br>Costs", "Total<br>Costs", "Total"
+      ],
+      "y": [0, 0, 0, 0, 0, 0, 370],
+      "type": "bar",
+      "marker": {
+        "color": "rgba(50,171, 96, 0.7)",
+        "line": {
+          "color": "rgba(50,171,96,1.0)",
+          "width": 2
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Annual Profit 2015"
+    },
+    "barmode": "stack",
+    "paper_bgcolor": "rgba(245,246,249,1)",
+    "plot_bgcolor": "rgba(245,246,249,1)",
+    "width": 600,
+    "height": 600,
+    "showlegend": false,
+    "annotations": [
+      {
+        "x": "Product<br>Revenue",
+        "y": 400,
+        "text": "$430K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      },
+      {
+        "x": "Services<br>Revenue",
+        "y": 660,
+        "text": "$260K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      },
+      {
+        "x": "Total<br>Revenue",
+        "y": 660,
+        "text": "$690K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      },
+      {
+        "x": "Fixed<br>Costs",
+        "y": 590,
+        "text": "$-120K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      },
+      {
+        "x": "Variable<br>Costs",
+        "y": 400,
+        "text": "$-200K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      },
+      {
+        "x": "Total<br>Costs",
+        "y": 400,
+        "text": "$-320K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      },
+      {
+        "x": "Total",
+        "y": 340,
+        "text": "$370K",
+        "font": {
+          "family": "Arial",
+          "size": 14,
+          "color": "rgba(245,246,249,1)"
+        },
+        "showarrow": false
+      }
+    ]
+  }
+}

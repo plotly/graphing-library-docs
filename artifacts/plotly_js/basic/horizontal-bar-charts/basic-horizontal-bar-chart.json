@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:f7f0d55a025c46b04ca678529828ac79f16cc95615eb804cfbefb19d887e26eb",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/horizontal-bar-charts",
+      "permalink": "javascript/horizontal-bar-charts/",
+      "name": "Horizontal Bar Charts"
+    },
+    "example": {
+      "slug": "basic-horizontal-bar-chart",
+      "index": 1,
+      "name": "Basic Horizontal Bar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "x": [20, 14, 23],
+      "y": ["giraffes", "orangutans", "monkeys"],
+      "orientation": "h"
+    }
+  ],
+  "layout": {}
+}

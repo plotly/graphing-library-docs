@@ -1,0 +1,62 @@
+<h3 id="version-problems">Version Problems</h3>
+<p>In order to follow the examples in this documentation site, you should have the latest version of <code>plotly</code> installed (4.10.4.9000), as detailed in the <a href="https://plotly.com/r/getting-started/">Getting Started</a> guide. This documentation (under <a href="https://plotly.com/r">https://plotly.com/r</a>) is compatible with <code>plotly</code> version 4.x but <em>not</em> with version 3.x. In general you must also have the correct version of the underlying Plotly.js rendering engine installed, and the way to do that depends on the environment in which you are rendering figures: Dash. Read on for details about troubleshooting <code>plotly</code> in these environments.</p>
+<h3 id="import-problems">Import Problems</h3>
+<p>Most <code>import</code> problems or <code>AttributeErrors</code> can be traced back to having multiple versions of <code>plotly</code> installed. It's often worthwhile to uninstall before following the <a href="https://plotly.com/r/getting-started/">Getting Started</a> instructions from scratch with one or the other. You can run the following commands in the console to fully remove <code>plotly</code> before installing again:</p>
+<pre><code>remove.packages('plotly')
+</code></pre>
+<blockquote>
+<p>Problems can also arise if you have a file named <code>plotly.R</code> in the same directory as the code you are executing.</p>
+</blockquote>
+<h3 id="dash-problems">Dash Problems</h3>
+<p>If you are encountering problems using <code>plotly</code> with <a href="https://dashr.plotly.com/">Dash</a> please first ensure that you have upgraded <code>dash</code> to the latest version, which will automatically upgrade <code>dash-core-components</code> to the latest version, ensuring that Dash is using an up-to-date version of the Plotly.js rendering engine for <code>plotly</code>. If this does not resolve your issue, please visit our <a href="https://community.plotly.com/">Dash Community Forum</a> and we will be glad to help you out.</p>
+<p>This is an example of a <code>plotly</code> graph correctly rendering inside <code>dash</code>:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(x = c(0,1,2), y = c(3,7,9), type = 'bar')
+#fig
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+
+app$layout(
+  htmlDiv(
+    list(
+      dccGraph( id = 'graph',
+        figure= fig
+      )))
+
+  )
+
+#app$run_server()
+</code></pre>
+<p>Use <code>app$run_server()</code> to run the dash app.</p>
+<h3 id="orca-problems">Orca Problems</h3>
+<p>If you get an error message stating that the <code>orca</code> executable that was found is not valid, this may be because another executable with the same name was found on your system. Please specify the complete path to the Plotly-Orca binary that you downloaded.</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1fca13b70a3e4a5ad7f16bad3cd664fa3da5b88dd5dd954942a4cbed05ba4243",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/error-bars",
+      "permalink": "javascript/error-bars/",
+      "name": "Error Bars"
+    },
+    "example": {
+      "slug": "bar-chart-with-error-bars",
+      "index": 2,
+      "name": "Bar Chart with Error Bars",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["Trial 1", "Trial 2", "Trial 3"],
+      "y": [3, 6, 4],
+      "name": "Control",
+      "error_y": {
+        "type": "data",
+        "array": [1, 0.5, 1.5],
+        "visible": true
+      },
+      "type": "bar"
+    },
+    {
+      "x": ["Trial 1", "Trial 2", "Trial 3"],
+      "y": [4, 7, 3],
+      "name": "Experimental",
+      "error_y": {
+        "type": "data",
+        "array": [0.5, 1, 2],
+        "visible": true
+      },
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "barmode": "group"
+  }
+}

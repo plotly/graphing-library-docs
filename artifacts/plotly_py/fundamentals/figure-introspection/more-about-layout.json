@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:0057ce183414d9fe9c3857e6937260e6e406e334f1efd21cb7fd1db776d011f1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/figure-introspection",
+      "permalink": "python/figure-introspection/",
+      "name": "Introspecting Figures"
+    },
+    "example": {
+      "slug": "more-about-layout",
+      "index": 12,
+      "name": "More about Layout",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "lat": [10, 20],
+      "lon": [20, 10],
+      "mode": "markers+text",
+      "text": ["Point A", "Point B"],
+      "type": "scattergeo"
+    }
+  ],
+  "layout": {
+    "height": 400,
+    "margin": {
+      "b": 0,
+      "l": 0,
+      "r": 0,
+      "t": 0
+    },
+    "template": {
+      "data": {
+        "scatter": [
+          {
+            "type": "scatter"
+          }
+        ]
+      }
+    },
+    "width": 400
+  }
+}

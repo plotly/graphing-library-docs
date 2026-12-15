@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:82f076a1045d212bad22a2dcaade1ff8a05f399aff7e7effb2ade2ccbd15ddab",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/3d/cone-plot",
+      "permalink": "javascript/cone-plot/",
+      "name": "3D Cone Plots"
+    },
+    "example": {
+      "slug": "multiple-3d-cone",
+      "index": 2,
+      "name": "Multiple 3D Cone",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "cone",
+      "x": [1, 2, 3],
+      "y": [1, 2, 3],
+      "z": [1, 2, 3],
+      "u": [1, 0, 0],
+      "v": [0, 3, 0],
+      "w": [0, 0, 2],
+      "sizemode": "absolute",
+      "sizeref": 2,
+      "anchor": "tip",
+      "colorbar": {
+        "x": 0,
+        "xanchor": "right",
+        "side": "left"
+      }
+    }
+  ],
+  "layout": {
+    "scene": {
+      "domain": {
+        "x": [0, 1]
+      },
+      "camera": {
+        "eye": {
+          "x": -1.57,
+          "y": 1.36,
+          "z": 0.58
+        }
+      }
+    },
+    "width": 800
+  }
+}

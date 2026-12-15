@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3d360c4d7b9da3d30982152fecd7112a5bbdf120d645086776535a386c3f9342",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/contour-plots",
+      "permalink": "javascript/contour-plots/",
+      "name": "Contour Plots"
+    },
+    "example": {
+      "slug": "basic-contour-plot",
+      "index": 2,
+      "name": "Basic Contour Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [10, 10.625, 12.5, 15.625, 20],
+        [5.625, 6.25, 8.125, 11.25, 15.625],
+        [2.5, 3.125, 5, 8.125, 12.5],
+        [0.625, 1.25, 3.125, 6.25, 10.625],
+        [0, 0.625, 2.5, 5.625, 10]
+      ],
+      "type": "contour"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Basic Contour Plot"
+    }
+  }
+}

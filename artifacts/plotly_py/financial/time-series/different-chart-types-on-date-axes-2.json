@@ -1,0 +1,954 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3774714661879e0af2c64a181fbe93f8fde9bc972f68a61c5d429f03de3fbc12",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/financial/time-series",
+      "permalink": "python/time-series/",
+      "name": "Time Series and Date Axes"
+    },
+    "example": {
+      "slug": "different-chart-types-on-date-axes-2",
+      "index": 5,
+      "name": "Different Chart Types on Date Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "fillpattern": {
+        "shape": ""
+      },
+      "hovertemplate": "company=GOOG<br>date=%{x}<br>value=%{y}<extra></extra>",
+      "legendgroup": "GOOG",
+      "line": {
+        "color": "#636efa"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "GOOG",
+      "orientation": "v",
+      "showlegend": true,
+      "stackgroup": "1",
+      "x": [
+        "2018-01-01", "2018-01-08", "2018-01-15", "2018-01-22", "2018-01-29", "2018-02-05", "2018-02-12",
+        "2018-02-19", "2018-02-26", "2018-03-05", "2018-03-12", "2018-03-19", "2018-03-26", "2018-04-02",
+        "2018-04-09", "2018-04-16", "2018-04-23", "2018-04-30", "2018-05-07", "2018-05-14", "2018-05-21",
+        "2018-05-28", "2018-06-04", "2018-06-11", "2018-06-18", "2018-06-25", "2018-07-02", "2018-07-09",
+        "2018-07-16", "2018-07-23", "2018-07-30", "2018-08-06", "2018-08-13", "2018-08-20", "2018-08-27",
+        "2018-09-03", "2018-09-10", "2018-09-17", "2018-09-24", "2018-10-01", "2018-10-08", "2018-10-15",
+        "2018-10-22", "2018-10-29", "2018-11-05", "2018-11-12", "2018-11-19", "2018-11-26", "2018-12-03",
+        "2018-12-10", "2018-12-17", "2018-12-24", "2018-12-31", "2019-01-07", "2019-01-14", "2019-01-21",
+        "2019-01-28", "2019-02-04", "2019-02-11", "2019-02-18", "2019-02-25", "2019-03-04", "2019-03-11",
+        "2019-03-18", "2019-03-25", "2019-04-01", "2019-04-08", "2019-04-15", "2019-04-22", "2019-04-29",
+        "2019-05-06", "2019-05-13", "2019-05-20", "2019-05-27", "2019-06-03", "2019-06-10", "2019-06-17",
+        "2019-06-24", "2019-07-01", "2019-07-08", "2019-07-15", "2019-07-22", "2019-07-29", "2019-08-05",
+        "2019-08-12", "2019-08-19", "2019-08-26", "2019-09-02", "2019-09-09", "2019-09-16", "2019-09-23",
+        "2019-09-30", "2019-10-07", "2019-10-14", "2019-10-21", "2019-10-28", "2019-11-04", "2019-11-11",
+        "2019-11-18", "2019-11-25", "2019-12-02", "2019-12-09", "2019-12-16", "2019-12-23", "2019-12-30"
+      ],
+      "xaxis": "x5",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAAACA88r0wJuSP+AVQsdVY6A/YD+YLq0YsT+AidgXqveBPxDC+7EV8K2/AJLBYkKce7+AKvwXItGWP8ClZdHQp5W/gGVQA4Daqj9AAu8WUx+fPxB+ySTau7K/EB+bbTFcsL9Imn0Axhu2v0ifsQgH8rC/4LtwQ04xm7/4PvwWpsOwv9A1GmzOF6m/AL7MOHGBbb9gxbetfamgv2DDsFElr5i/AJkUxVYLkD/Am2toKlGRP6BQ1OtVPac/YIrxQj28qD+A9I/QZO+IP6DO5F6nn6E/AB0dgG8ctD9w5VEd9jOzP7By2GtLpr8/cLPw6Ok2vD9wzeVcYHG/P4CKVJRA7rY/sPaTIPqAuz9AhhXRtO66P6AJiiwYFK0/QOooHOBTsD+AEobL7amtP0C6R0PqMLU/YH6yRJyaqT8A2MqF2yt9PwDPg+AlcXW/INqqwKuTnL/gchqslqSkv2Cyn2B1wqC/4PBrmZvsor8A+/JMgTKyv4CGd2s+/Hy/EJr8scp+rr+wP0aCYO6rvygSe9Tbfry/oDiyiVVDrr9AKQ6ubEidvzCGYwvz66S/AL7MOHGBbb9A7R1BbeKEvwAZpQtJqX8/AGOH7+eker8A3elLEjiFPwB83jDHP34/gJXGbCgBoj9A0zRdT5+iP5BCiXszGbM/4OJBOjH8tz8w08MRQYKwPyDTp4BMXrg/gNNJ3q7buj9Q3qlHpie/P5jYdmlqvMM/oAtWVBhRsz+giA9tgtGsP0Ax4fI/56s/AI1jR9MFnT8AJDgOgM9UP+AqT5OJz6C/AEmRlCldj78ATBl+YEGSP6DElgOJzpO/AJ3z3rNGmz/gQSPpHtKjP8B+uWFW5Jk/OOos9jc1wT+Qd8mN1U+1PyBETVZH7LM/cHQ7klKBsT9AvDrC/cmmP8BzSLmg8bM/wJdj/U3atz8wiwO/UuW/P/Abp+y+qL0/wH7nLveIvD/wN0ZHS8y4P+AEav/KS7o/GAlglPOiwD9IrZJ10+rCP5Cpem3K6sM/eDW6inxJyD94LiQkHQTLP0heqL7ubMY/mBBGeeyKxz+wBvr3Da/LPwBXuPFlhcw/iPGJo7i5zD9wdb1XGf7MP1CDXBMIRMs/"
+      },
+      "yaxis": "y5",
+      "type": "scatter"
+    },
+    {
+      "fillpattern": {
+        "shape": ""
+      },
+      "hovertemplate": "company=AAPL<br>date=%{x}<br>value=%{y}<extra></extra>",
+      "legendgroup": "AAPL",
+      "line": {
+        "color": "#EF553B"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "AAPL",
+      "orientation": "v",
+      "showlegend": true,
+      "stackgroup": "1",
+      "x": [
+        "2018-01-01", "2018-01-08", "2018-01-15", "2018-01-22", "2018-01-29", "2018-02-05", "2018-02-12",
+        "2018-02-19", "2018-02-26", "2018-03-05", "2018-03-12", "2018-03-19", "2018-03-26", "2018-04-02",
+        "2018-04-09", "2018-04-16", "2018-04-23", "2018-04-30", "2018-05-07", "2018-05-14", "2018-05-21",
+        "2018-05-28", "2018-06-04", "2018-06-11", "2018-06-18", "2018-06-25", "2018-07-02", "2018-07-09",
+        "2018-07-16", "2018-07-23", "2018-07-30", "2018-08-06", "2018-08-13", "2018-08-20", "2018-08-27",
+        "2018-09-03", "2018-09-10", "2018-09-17", "2018-09-24", "2018-10-01", "2018-10-08", "2018-10-15",
+        "2018-10-22", "2018-10-29", "2018-11-05", "2018-11-12", "2018-11-19", "2018-11-26", "2018-12-03",
+        "2018-12-10", "2018-12-17", "2018-12-24", "2018-12-31", "2019-01-07", "2019-01-14", "2019-01-21",
+        "2019-01-28", "2019-02-04", "2019-02-11", "2019-02-18", "2019-02-25", "2019-03-04", "2019-03-11",
+        "2019-03-18", "2019-03-25", "2019-04-01", "2019-04-08", "2019-04-15", "2019-04-22", "2019-04-29",
+        "2019-05-06", "2019-05-13", "2019-05-20", "2019-05-27", "2019-06-03", "2019-06-10", "2019-06-17",
+        "2019-06-24", "2019-07-01", "2019-07-08", "2019-07-15", "2019-07-22", "2019-07-29", "2019-08-05",
+        "2019-08-12", "2019-08-19", "2019-08-26", "2019-09-02", "2019-09-09", "2019-09-16", "2019-09-23",
+        "2019-09-30", "2019-10-07", "2019-10-14", "2019-10-21", "2019-10-28", "2019-11-04", "2019-11-11",
+        "2019-11-18", "2019-11-25", "2019-12-02", "2019-12-09", "2019-12-16", "2019-12-23", "2019-12-30"
+      ],
+      "xaxis": "x6",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAAAAA9W0VfHWIP4D5ocv4PpQ/QA+5Z+hrlL/Iuc8uIDa1v6ANBE7LMbu/AG/+kpATjr8AqjTk3GdnPwBpES0yUnw/QBH0/twjnT8AQnXJ3KuRP/CbhBvEbq2/4FWuL6gfpb+ggNpEQ16jvwDWEMlOR1m/EEj+Zo8mq7/gYyJ3jIyyv+BCAyeF1ak/oJizRlbhsz9Aa5ZPf4uwP9BDQSeY3bM/cPCEUUBLtj8Q/8J3AW64P0BrRLr1PrQ/4CrYj+gFrT9A4cypN5StP/AX2nkn+bI/8FB6HnLjtz8A6zTMowy4PwA5oRxfYLc/WK5XrzwhyD9Q1Y1XGsvHP7BbcELsJM8/CE4Yywgbzj8AcakWXz/TP0gXsxK97tA/mOddO4rc0T8Axsol5zPPPzxy9ppsjtI/SEhdg6sG0j9ADiipkjrRP1TCkLltNNA/CPS9oT81zj8AxPtzvcHHP3AzmKIhjsU/MJZtZ1Mbuz9AM7DB/raPvwBngWK48pQ/gExl6d8Lo7/gaiXeUdqrv/CguUh0wMG/iCcBozR1u784ZcWK847Dv0Dtu/pZnMC/OH6UZUCYur+ohQvuOzi5v/ASUSNfz6i/gORXGajbmr9gkY6br8yav8A5uuC8wYe/AOBjIf93Jr8A9W0VfHWIvxAQnMJXRLA/UMxYq5Z6tz+APM1Opd61P6g05NxnF8A/oAM75I11wT/AEypY6RvFP3A0KsxMbsU/4HoUrkfhyj9Q1FDPGznAP4AUrkfherQ/wOHx5ew6lz8AUJO3jjc6P4DsOfuKKbY/ACst1XrzuT/4bifxs2TBP6hvq+Crw8A/0GrOBDFhxT8gjwjlDbPEP5DWMMcbLsQ/CEWP9Wzyxz8ocpkS3znFPzgpbF2EAsM/CNejcD0Kxz/o58KqeDfEP1jqsNyrrcg/gJPFJAX8yz8AAAAAAADQP1iiFDUCQc8/1OSt440G0D80GmoHUwXTP7Skpd6nYtY/tNDASWF11j+8CqA4hi3aP+xWnJeZjt0/KHaULA0j3z/Mec8Qm5jgP4SON2mXvN8/TPR3slre4D84K79HUoDhPz428g4qUOI/DNJqVvwY4z8iP3WR8/3kP8TS7fsssuU/"
+      },
+      "yaxis": "y6",
+      "type": "scatter"
+    },
+    {
+      "fillpattern": {
+        "shape": ""
+      },
+      "hovertemplate": "company=AMZN<br>date=%{x}<br>value=%{y}<extra></extra>",
+      "legendgroup": "AMZN",
+      "line": {
+        "color": "#00cc96"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "AMZN",
+      "orientation": "v",
+      "showlegend": true,
+      "stackgroup": "1",
+      "x": [
+        "2018-01-01", "2018-01-08", "2018-01-15", "2018-01-22", "2018-01-29", "2018-02-05", "2018-02-12",
+        "2018-02-19", "2018-02-26", "2018-03-05", "2018-03-12", "2018-03-19", "2018-03-26", "2018-04-02",
+        "2018-04-09", "2018-04-16", "2018-04-23", "2018-04-30", "2018-05-07", "2018-05-14", "2018-05-21",
+        "2018-05-28", "2018-06-04", "2018-06-11", "2018-06-18", "2018-06-25", "2018-07-02", "2018-07-09",
+        "2018-07-16", "2018-07-23", "2018-07-30", "2018-08-06", "2018-08-13", "2018-08-20", "2018-08-27",
+        "2018-09-03", "2018-09-10", "2018-09-17", "2018-09-24", "2018-10-01", "2018-10-08", "2018-10-15",
+        "2018-10-22", "2018-10-29", "2018-11-05", "2018-11-12", "2018-11-19", "2018-11-26", "2018-12-03",
+        "2018-12-10", "2018-12-17", "2018-12-24", "2018-12-31", "2019-01-07", "2019-01-14", "2019-01-21",
+        "2019-01-28", "2019-02-04", "2019-02-11", "2019-02-18", "2019-02-25", "2019-03-04", "2019-03-11",
+        "2019-03-18", "2019-03-25", "2019-04-01", "2019-04-08", "2019-04-15", "2019-04-22", "2019-04-29",
+        "2019-05-06", "2019-05-13", "2019-05-20", "2019-05-27", "2019-06-03", "2019-06-10", "2019-06-17",
+        "2019-06-24", "2019-07-01", "2019-07-08", "2019-07-15", "2019-07-22", "2019-07-29", "2019-08-05",
+        "2019-08-12", "2019-08-19", "2019-08-26", "2019-09-02", "2019-09-09", "2019-09-16", "2019-09-23",
+        "2019-09-30", "2019-10-07", "2019-10-14", "2019-10-21", "2019-10-28", "2019-11-04", "2019-11-11",
+        "2019-11-18", "2019-11-25", "2019-12-02", "2019-12-09", "2019-12-16", "2019-12-23", "2019-12-30"
+      ],
+      "xaxis": "x3",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAAAAgWBDH0K6vP2DP3lVUQqs/0MsvoqgBwj+oV+dGc+nEP5BTq3iRAbc/wAlxjQvdxj+gw1JT7zTMP0ASIYWZO8w/6NU3Fws20j8Abffl79XRPzAAfraRvss/OLLERQ65xj9YrxX1blbCP+DG9bDY/8Q/kDURacwRzz9YqL1Xd+LRP3hs1GSAUdI/REjuvTh20z+Euw8Gy/nRP/QQqme61tM/uFepWSV51T9IvMYZ/a7XP+SvUj1FWdk/hDWcxUVV2T/cyn8su4HYPxgYnjIXEtk/kASh7Atn3j84ZHj1+W/eP+CXZmyQn94/wPsZEs/v3j/sLAzf2hvhP0bn43apAOE/5jE7ERab4T8YJlXGWmbkP/AGgxwz0uI/Km0hWfdK4z/Q+3+mM9vhPxQtMbGjJeQ/CuCTlC4y4T/Iqm47iSHdP1jrptvk2ds/CHMUJxOK1T9QauSH7LjWP9ThUqoVKtk/aHKeC5f30j9o/HHF2mvMP6iLgtldAdg/TAhCfLnT1D+IhjN2mOPSPwCxVdes474/MGo21vbqyT+Ir5O6YwfSPzwR9EYVbNU/cDcWPb5R2D88JE+wGvzWP8CXvngRrdQ/SDfrh2iy0j8sAlnmZrnTP/yJcsYd9NQ/mIoULZEL1z8sRCtvsGTUP4zUCJAmKdk/TFjI/sHj2z+E1arnw7jcP9zpNlxKqt8/MHRWElb33z9mGjE91XfgP/bBuEqayOI/NjeWf3IX4z8ezayMYTThP2IFNJ+NqOA/YFCm6azv3j/EVL1ZDW3cP1R9H2wU790/8mbp2ASt4D+I2jG8ecLhP1xAyTO1TOE/gpD3hCaV4j8SoqM/9VrkP2wFHlwtJeM/3hqIaRWW4j84RbdIJO/eP7z2kidmHt4/pBTyKFJW3T90YQY30BnbPwwdWchQfdw/0Oejlgl43z/MIrOqv8XfPzTCriiEa90/+C67nqLX2T+0nGPL6pTaP9AwTRjhLdo/4DglBPyC2z/4jYco57XbPwgOqCRCR90/GFFneiX93D+Y0zqyyJLaPwj2xdDT5do/CNVJeQbE3T+U5zeuNDTbP/BRf0a0sNs/tF1vJGkF3T+aG0Cp4q3gP7Qts3yGG+A/"
+      },
+      "yaxis": "y3",
+      "type": "scatter"
+    },
+    {
+      "fillpattern": {
+        "shape": ""
+      },
+      "hovertemplate": "company=FB<br>date=%{x}<br>value=%{y}<extra></extra>",
+      "legendgroup": "FB",
+      "line": {
+        "color": "#ab63fa"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "FB",
+      "orientation": "v",
+      "showlegend": true,
+      "stackgroup": "1",
+      "x": [
+        "2018-01-01", "2018-01-08", "2018-01-15", "2018-01-22", "2018-01-29", "2018-02-05", "2018-02-12",
+        "2018-02-19", "2018-02-26", "2018-03-05", "2018-03-12", "2018-03-19", "2018-03-26", "2018-04-02",
+        "2018-04-09", "2018-04-16", "2018-04-23", "2018-04-30", "2018-05-07", "2018-05-14", "2018-05-21",
+        "2018-05-28", "2018-06-04", "2018-06-11", "2018-06-18", "2018-06-25", "2018-07-02", "2018-07-09",
+        "2018-07-16", "2018-07-23", "2018-07-30", "2018-08-06", "2018-08-13", "2018-08-20", "2018-08-27",
+        "2018-09-03", "2018-09-10", "2018-09-17", "2018-09-24", "2018-10-01", "2018-10-08", "2018-10-15",
+        "2018-10-22", "2018-10-29", "2018-11-05", "2018-11-12", "2018-11-19", "2018-11-26", "2018-12-03",
+        "2018-12-10", "2018-12-17", "2018-12-24", "2018-12-31", "2019-01-07", "2019-01-14", "2019-01-21",
+        "2019-01-28", "2019-02-04", "2019-02-11", "2019-02-18", "2019-02-25", "2019-03-04", "2019-03-11",
+        "2019-03-18", "2019-03-25", "2019-04-01", "2019-04-08", "2019-04-15", "2019-04-22", "2019-04-29",
+        "2019-05-06", "2019-05-13", "2019-05-20", "2019-05-27", "2019-06-03", "2019-06-10", "2019-06-17",
+        "2019-06-24", "2019-07-01", "2019-07-08", "2019-07-15", "2019-07-22", "2019-07-29", "2019-08-05",
+        "2019-08-12", "2019-08-19", "2019-08-26", "2019-09-02", "2019-09-09", "2019-09-16", "2019-09-23",
+        "2019-09-30", "2019-10-07", "2019-10-14", "2019-10-21", "2019-10-28", "2019-11-04", "2019-11-11",
+        "2019-11-18", "2019-11-25", "2019-12-02", "2019-12-09", "2019-12-16", "2019-12-23", "2019-12-30"
+      ],
+      "xaxis": "x4",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAAAAAMnewGH+kvyAYDcqAeJ6/wBuQvVRDkT+AqMXnKMySPyCPK87sba2/AMXcaxIBqr8gkarCkoKTv9DuilUsCKy/wFHRY6LBgb+AtvjpdkqDv8Qcm6Gtz8K/eAgu84eJwr/YqFKAvU/Ev2BWqmANmL6/+Co23L8uvL/ouNwH1Sqyv0A+Pw0vD6y/AEA75DyNSD9g0VvCYdqWvwDizop3J4W/QFl9gJWQoz8AsJ2QV6mIP+CvnZBXqag/cB9mV4lmtD9gHzQZE3ikP6CFI0QjcbY/ICuaWKwLvD/QujUNnaK/P+hT5xTeYrC/sBExY3PaqL9w34rtxg6iv1gbzo0s4bG/QMpLEgy3sL8QVX7qfXiuvwgFrpmTT8C/OAZ4SNfNwL/UGGkJ3mLAvxB+Un4Yrb6/eIFb8fA4xL9chXRqha7Gv1ysBBgoeMa/bCvP+19qzL8MxNgABwHJv5hTKVhGssy/nuc58UQ10L9ORHcHN+HSv2R/7VMjrc+/frdMD0nu0L/Q8TYjHFDNv4KgmqO4M9W/sjmzRVFg0r+omZrwz7/Qv9zKv5S0fc2/wBKu/2Q3yb+UJ8+hBuzJv/gYK02r9ry/KNp7WXi+ur+UVP+ERq7Av6i3c3BAGcG/PLfzb9vUwL8oc+w/SaK3vxg/Pw75l7y/EKVmQDDXvr8477bK8Z67v+CQK9CAf66/oOVOLn08pb/QwESitXunv8CJv3fBbZk/4OlKdMaepz+AgAeuzlSAPwDKgxkz/YC/QMwYkS27n7/AdfCs6LOpv9hDdqwBf7K/gLc9Ml9Anr+AOWOotYKXP0DzUeQc2qA/oCmQIyYrqj9wdU5fWrC4P+B/6DoPiq8/kBtkSI+ssT8AOZuv3MiHPwAOxQ7c63U/oMm7IFpDkb9wr9WXfu+ov4D4iQoK3nm/AN7TRysPbD8AtGINCtBdP0BYaRgd4ZA/ECkAMnS3qr+A8l12fomhv4A+e9TIJ42/AA7FDtzrdb8AeIxxS8x2PyDP10kHjaI/AOk+4NDdlT+ANjvvOpumP6B7wXBfZrA/oB/K03VDtD+wgFk7hnSzP4DQD1PC5KM/MCkycOqluj+wtp1DQB29P4DYd+2iNbk/"
+      },
+      "yaxis": "y4",
+      "type": "scatter"
+    },
+    {
+      "fillpattern": {
+        "shape": ""
+      },
+      "hovertemplate": "company=NFLX<br>date=%{x}<br>value=%{y}<extra></extra>",
+      "legendgroup": "NFLX",
+      "line": {
+        "color": "#FFA15A"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "NFLX",
+      "orientation": "v",
+      "showlegend": true,
+      "stackgroup": "1",
+      "x": [
+        "2018-01-01", "2018-01-08", "2018-01-15", "2018-01-22", "2018-01-29", "2018-02-05", "2018-02-12",
+        "2018-02-19", "2018-02-26", "2018-03-05", "2018-03-12", "2018-03-19", "2018-03-26", "2018-04-02",
+        "2018-04-09", "2018-04-16", "2018-04-23", "2018-04-30", "2018-05-07", "2018-05-14", "2018-05-21",
+        "2018-05-28", "2018-06-04", "2018-06-11", "2018-06-18", "2018-06-25", "2018-07-02", "2018-07-09",
+        "2018-07-16", "2018-07-23", "2018-07-30", "2018-08-06", "2018-08-13", "2018-08-20", "2018-08-27",
+        "2018-09-03", "2018-09-10", "2018-09-17", "2018-09-24", "2018-10-01", "2018-10-08", "2018-10-15",
+        "2018-10-22", "2018-10-29", "2018-11-05", "2018-11-12", "2018-11-19", "2018-11-26", "2018-12-03",
+        "2018-12-10", "2018-12-17", "2018-12-24", "2018-12-31", "2019-01-07", "2019-01-14", "2019-01-21",
+        "2019-01-28", "2019-02-04", "2019-02-11", "2019-02-18", "2019-02-25", "2019-03-04", "2019-03-11",
+        "2019-03-18", "2019-03-25", "2019-04-01", "2019-04-08", "2019-04-15", "2019-04-22", "2019-04-29",
+        "2019-05-06", "2019-05-13", "2019-05-20", "2019-05-27", "2019-06-03", "2019-06-10", "2019-06-17",
+        "2019-06-24", "2019-07-01", "2019-07-08", "2019-07-15", "2019-07-22", "2019-07-29", "2019-08-05",
+        "2019-08-12", "2019-08-19", "2019-08-26", "2019-09-02", "2019-09-09", "2019-09-16", "2019-09-23",
+        "2019-09-30", "2019-10-07", "2019-10-14", "2019-10-21", "2019-10-28", "2019-11-04", "2019-11-11",
+        "2019-11-18", "2019-11-25", "2019-12-02", "2019-12-09", "2019-12-16", "2019-12-23", "2019-12-30"
+      ],
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAAADAQ3sSzWerP+CXdg4wh6k/cEQE+Qyx0z+Ii+JfoIHRPwi2TzWtEMg/4IPPCObi1D8wItgrDCXXP2g7V1XAwNs/foAAm+6B4j/6cDCzLIfgPzB+9n0ruNs/ZMc94QUE2j/UHF0B4AjYP1g1jwTL+94/zFvdgMLy4T/IFlZ1YATfPyTcAxQnx+A/Vh2xqqe/4T9maS2GtWbhP7xjKOhOiOU/cj7XrV3Z5j82h4dxVfLmP3rCIG+uu+s/DoYoMzCl7j9atLJzOabrPww72WdlNu4/hoyzNrRQ7D/+69/4DgXnP9qCf207IeY/vpNCFmpI5D+Q4j+y3bTkP0q1uWwGRuA/VKtQWBCu5j9aVRNCtAfoP8JvLed8IuU/zD5eI/2N5z+CGqVHhQrnP9zIM/hTA+k/9l96F6aK5T8uHnNNtL7jP8CebJ7qseI/+DSgPpBh2z9Ea8D/1TTeP4gBBkGRfdw/DLiGzeQ61z9wo5ACtMPNP9x4Iy2nNNc/xBEgwPTO0D+I4Grgl1PRPwib3loOMMY/oIXSoyIYzD/UNqHLO7HaP/hyKBDaceM/xlz6ZsKs4z9gNKH2y4PjPyoEW5YEyuM/ptymkS/35D8aJHS+/WHmP5YWnDPpUec/kFyP+Ytz5j8UhEP+YEblPwJL+qINFec/QKUgt38D5z/AmqzU5VXmP25bQ+NEsuc/SKwF7nSC5T+COAJQwOnmP9AxpI5qH+k/vDQVRI2s6j+o4xBQqwTnPybTT5WVA+Y/7Nb9ZT4B5j+qJGah00/kPx72zGUJ/uY/HIsoNVbF4z/oYTY3ZEPoP55p7Rup+ec/1uuwyMf96T9kDZBv/+DoP6pw5Xp8BOA/4Jqfxz0r4z8UADZ6/5XgP2iRVTCSJ94/LPPEh0pJ3D+cmBAj9NLYP4h+FaMvh9k/nM65mN1v2D+wB0YMZabZP0wPmJ6phNI/4CGgGzou0D84lPJn1CPTPyjn0rD6OtY/aKu/Sqrn0z/gs2fjQl7UPxyZHz21adc/xMCW1Rjd2D+cfo0dDuvZP7QW3vqBoN4/fKa1b6Tm3z+As1LNS6zdP1BxiFDL+do/akioEu9W4z+wtItMQSbiP4jwkaXpTuE/"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "fillpattern": {
+        "shape": ""
+      },
+      "hovertemplate": "company=MSFT<br>date=%{x}<br>value=%{y}<extra></extra>",
+      "legendgroup": "MSFT",
+      "line": {
+        "color": "#19d3f3"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "MSFT",
+      "orientation": "v",
+      "showlegend": true,
+      "stackgroup": "1",
+      "x": [
+        "2018-01-01", "2018-01-08", "2018-01-15", "2018-01-22", "2018-01-29", "2018-02-05", "2018-02-12",
+        "2018-02-19", "2018-02-26", "2018-03-05", "2018-03-12", "2018-03-19", "2018-03-26", "2018-04-02",
+        "2018-04-09", "2018-04-16", "2018-04-23", "2018-04-30", "2018-05-07", "2018-05-14", "2018-05-21",
+        "2018-05-28", "2018-06-04", "2018-06-11", "2018-06-18", "2018-06-25", "2018-07-02", "2018-07-09",
+        "2018-07-16", "2018-07-23", "2018-07-30", "2018-08-06", "2018-08-13", "2018-08-20", "2018-08-27",
+        "2018-09-03", "2018-09-10", "2018-09-17", "2018-09-24", "2018-10-01", "2018-10-08", "2018-10-15",
+        "2018-10-22", "2018-10-29", "2018-11-05", "2018-11-12", "2018-11-19", "2018-11-26", "2018-12-03",
+        "2018-12-10", "2018-12-17", "2018-12-24", "2018-12-31", "2019-01-07", "2019-01-14", "2019-01-21",
+        "2019-01-28", "2019-02-04", "2019-02-11", "2019-02-18", "2019-02-25", "2019-03-04", "2019-03-11",
+        "2019-03-18", "2019-03-25", "2019-04-01", "2019-04-08", "2019-04-15", "2019-04-22", "2019-04-29",
+        "2019-05-06", "2019-05-13", "2019-05-20", "2019-05-27", "2019-06-03", "2019-06-10", "2019-06-17",
+        "2019-06-24", "2019-07-01", "2019-07-08", "2019-07-15", "2019-07-22", "2019-07-29", "2019-08-05",
+        "2019-08-12", "2019-08-19", "2019-08-26", "2019-09-02", "2019-09-09", "2019-09-16", "2019-09-23",
+        "2019-09-30", "2019-10-07", "2019-10-14", "2019-10-21", "2019-10-28", "2019-11-04", "2019-11-11",
+        "2019-11-18", "2019-11-25", "2019-12-02", "2019-12-09", "2019-12-16", "2019-12-23", "2019-12-30"
+      ],
+      "xaxis": "x2",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAAABASBpcM1+QPwDsk/kzBJU/8EhZtiAKsT8AFUn9ndekPwDAL2gZux2/IG1zuJcepj/wSFm2IAqxP0Av+6snN6w/ENTXExM9uD8gZ5oBapuyPwBOI6pxdIe/QJ+qAaHhoT/Ay1CJ4q+XP0AGRqi9Y6w/AND4KKrEsz8Qec1+Bia2P1Ct9jqRO7Q/sM4jDxibuz9QH8L6T7e3P/DaltiOhb0/YPGdVaxJwj+YMRSEyIHDP0hr5PBwVME/6IyiIHu8wT9wclG0Vj++PxhwOuom08I/KGN4ubcFyT9gZ0gA1D3KP7AMQBa7Scw/cIWvR37PzD+o+OQcMTTOP6ipNE6TJMw/MP4eeUFVzT84pND6voTRP9BZDXGoDs0/gBmrR/VF0j9wmpyBTevSP/SwZSO9/9I/DE8xxZZf0T+AAfJZ+wfPP+BPKcrctc0/MN+6yzQ+yz+gWoR/9RTKP4AB8ln7B88/KNGMNWIszT+YUHgx1ZjFP7iUHqQ4edA/qGKFshAjyD+oIZh1p+TJP3Ahpxn0JL0/8LzuQQy1wT8AP163QPHDPyhVtSeDNMU/WMJSleBUzD84b1jXO4zLPzhJW2EULcU/4KgoROReyT/IXzrUXxLNP2RQXoYViNA/ROkIz+ap0T+A4qAJoDLQP/hxHV7XHdQ/yJj9jqHx1D+4Ge/I+ZbVP8znrV0/Adc/9DR7uCzG1z8EBPXcw4fZP1DS9/INQ94/vI+ZcyGL3T/YLiClTELcP7QgL2Pv8Nw/6K0ua/Sc2z+UfclGW8HZP1gK7BiVW98/UoGui1MP4D8U2ajrMLPhP3o8+XmXm+A/WuH2Co274T8ivXEEeGbiP1Ile82tkuE/mJ+RFx9J4z+uJbcosKzhP3QY9zXu9+E/BkkL4Cll4T8ycgK6pGbgP44KuA7dBeI/yn7eSQx54j/UjNYJtNPhP/ZojV6hmOI/UPw8jMn54T/qFkeyAx7iP1pjnFbsruI/HJUkKRDc4T9+39RVdRDjPziYPnEzJuQ/NMlYoEb25D+GseX/w2rmP1ZQ84F3R+Y/2gt6y73t5j94o+0/HBDnPyTh0m1YEug/on9uvt4d6T+ioZW02a3pP2o5wsHOOOk/"
+      },
+      "yaxis": "y2",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "xaxis": {
+      "anchor": "y",
+      "domain": [0, 0.49],
+      "title": {
+        "text": "date"
+      }
+    },
+    "yaxis": {
+      "anchor": "x",
+      "domain": [0, 0.2866666666666666],
+      "title": {
+        "text": "value"
+      }
+    },
+    "xaxis2": {
+      "anchor": "y2",
+      "domain": [0.51, 1],
+      "matches": "x",
+      "title": {
+        "text": "date"
+      }
+    },
+    "yaxis2": {
+      "anchor": "x2",
+      "domain": [0, 0.2866666666666666],
+      "matches": "y",
+      "showticklabels": false
+    },
+    "xaxis3": {
+      "anchor": "y3",
+      "domain": [0, 0.49],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis3": {
+      "anchor": "x3",
+      "domain": [0.35666666666666663, 0.6433333333333333],
+      "matches": "y",
+      "title": {
+        "text": "value"
+      }
+    },
+    "xaxis4": {
+      "anchor": "y4",
+      "domain": [0.51, 1],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis4": {
+      "anchor": "x4",
+      "domain": [0.35666666666666663, 0.6433333333333333],
+      "matches": "y",
+      "showticklabels": false
+    },
+    "xaxis5": {
+      "anchor": "y5",
+      "domain": [0, 0.49],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis5": {
+      "anchor": "x5",
+      "domain": [0.7133333333333333, 0.9999999999999999],
+      "matches": "y",
+      "title": {
+        "text": "value"
+      }
+    },
+    "xaxis6": {
+      "anchor": "y6",
+      "domain": [0.51, 1],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis6": {
+      "anchor": "x6",
+      "domain": [0.7133333333333333, 0.9999999999999999],
+      "matches": "y",
+      "showticklabels": false
+    },
+    "annotations": [
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "company=NFLX",
+        "x": 0.245,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.2866666666666666,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "company=MSFT",
+        "x": 0.755,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.2866666666666666,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "company=AMZN",
+        "x": 0.245,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.6433333333333333,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "company=FB",
+        "x": 0.755,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.6433333333333333,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "company=GOOG",
+        "x": 0.245,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.9999999999999999,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "company=AAPL",
+        "x": 0.755,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 0.9999999999999999,
+        "yanchor": "bottom",
+        "yref": "paper"
+      }
+    ],
+    "legend": {
+      "title": {
+        "text": "company"
+      },
+      "tracegroupgap": 0
+    },
+    "margin": {
+      "t": 60
+    }
+  }
+}

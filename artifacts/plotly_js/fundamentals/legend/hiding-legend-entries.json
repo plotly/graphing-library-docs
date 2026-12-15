@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:10133572e22c7aee933f862a31dedb7160175de4526f61699013f7bf00f78771",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "hiding-legend-entries",
+      "index": 9,
+      "name": "Hiding Legend Entries",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [1, 2, 3],
+      "name": "First Trace",
+      "showlegend": false,
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3],
+      "y": [8, 4, 2, 0],
+      "name": "Second Trace",
+      "showlegend": true,
+      "type": "scatter"
+    }
+  ],
+  "layout": {}
+}

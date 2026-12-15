@@ -1,0 +1,132 @@
+<h4 id="gantt-chart">Gantt Chart</h4>
+<pre><code class="language-r">library(plotly)
+
+# Read in data
+df &#x3C;- read.csv("https://cdn.rawgit.com/plotly/datasets/master/GanttChart-updated.csv", stringsAsFactors = F)
+
+# Convert to dates
+df$Start &#x3C;- as.Date(df$Start, format = "%m/%d/%Y")
+
+# Sample client name
+client = "Sample Client"
+
+# Choose colors based on number of resources
+cols &#x3C;- RColorBrewer::brewer.pal(length(unique(df$Resource)), name = "Set3")
+df$color &#x3C;- factor(df$Resource, labels = cols)
+
+# Initialize empty plot
+fig &#x3C;- plot_ly()
+
+# Each task is a separate trace
+# Each trace is essentially a thick line plot
+# x-axis ticks are dates and handled automatically
+
+for(i in 1:(nrow(df) - 1)){
+ fig &#x3C;- add_trace(fig,
+                 x = c(df$Start[i], df$Start[i] + df$Duration[i]),  # x0, x1
+                 y = c(i, i),  # y0, y1
+                 mode = "lines",
+                 line = list(color = df$color[i], width = 20),
+                 showlegend = F,
+                 hoverinfo = "text",
+
+                 # Create custom hover text
+
+                 text = paste("Task: ", df$Task[i], "&#x3C;br>",
+                              "Duration: ", df$Duration[i], "days&#x3C;br>",
+                              "Resource: ", df$Resource[i]),
+
+                  evaluate = T  # needed to avoid lazy loading
+  )
+}
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-d2cf633e8e182936df08" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-d2cf633e8e182936df08">{"x":{"visdat":{"1f5e2908c410":["function () ","plotlyVisDat"]},"cur_data":"1f5e2908c410","attrs":{"1f5e2908c410":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-01-01","2016-02-20"],"y":[1,1],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 1 <br> Duration:  50 days<br> Resource:  A","evaluate":true,"inherit":true},"1f5e2908c410.1":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-02-20","2016-03-16"],"y":[2,2],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 2 <br> Duration:  25 days<br> Resource:  B","evaluate":true,"inherit":true},"1f5e2908c410.2":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-01-01","2016-04-10"],"y":[3,3],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 3 <br> Duration:  100 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.3":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-04-10","2016-06-09"],"y":[4,4],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 4 <br> Duration:  60 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.4":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-06-09","2016-07-09"],"y":[5,5],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 5 <br> Duration:  30 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.5":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-04-10","2016-09-07"],"y":[6,6],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 6 <br> Duration:  150 days<br> Resource:  A","evaluate":true,"inherit":true},"1f5e2908c410.6":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-09-07","2016-11-26"],"y":[7,7],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 7 <br> Duration:  80 days<br> Resource:  B","evaluate":true,"inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":[]},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["2016-01-01","2016-02-20"],"y":[1,1],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 1 <br> Duration:  50 days<br> Resource:  A","Task:  Task 1 <br> Duration:  50 days<br> Resource:  A"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-02-20","2016-03-16"],"y":[2,2],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 2 <br> Duration:  25 days<br> Resource:  B","Task:  Task 2 <br> Duration:  25 days<br> Resource:  B"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-01-01","2016-04-10"],"y":[3,3],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 3 <br> Duration:  100 days<br> Resource:  C","Task:  Task 3 <br> Duration:  100 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-04-10","2016-06-09"],"y":[4,4],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 4 <br> Duration:  60 days<br> Resource:  C","Task:  Task 4 <br> Duration:  60 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-06-09","2016-07-09"],"y":[5,5],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 5 <br> Duration:  30 days<br> Resource:  C","Task:  Task 5 <br> Duration:  30 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-04-10","2016-09-07"],"y":[6,6],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 6 <br> Duration:  150 days<br> Resource:  A","Task:  Task 6 <br> Duration:  150 days<br> Resource:  A"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(140,86,75,1)","line":{"color":"rgba(140,86,75,1)"}},"error_y":{"color":"rgba(140,86,75,1)"},"error_x":{"color":"rgba(140,86,75,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-09-07","2016-11-26"],"y":[7,7],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 7 <br> Duration:  80 days<br> Resource:  B","Task:  Task 7 <br> Duration:  80 days<br> Resource:  B"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(227,119,194,1)","line":{"color":"rgba(227,119,194,1)"}},"error_y":{"color":"rgba(227,119,194,1)"},"error_x":{"color":"rgba(227,119,194,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="alter-layout">Alter Layout</h3>
+<pre><code class="language-r"># Add information to plot and make the chart more presentable
+
+fig &#x3C;- layout(fig,
+
+            # Axis options:
+            # 1. Remove gridlines
+            # 2. Customize y-axis tick labels and show task names instead of numbers
+
+            xaxis = list(showgrid = F, tickfont = list(color = "#e6e6e6")),
+
+            yaxis = list(showgrid = F, tickfont = list(color = "#e6e6e6"),
+                         tickmode = "array", tickvals = 1:nrow(df), ticktext = unique(df$Task),
+                         domain = c(0, 0.9)),
+
+            plot_bgcolor = "#333333",  # Chart area color
+            paper_bgcolor = "#333333") # Axis area color
+
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-87ee2b96e640975a46a9" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-87ee2b96e640975a46a9">{"x":{"visdat":{"1f5e2908c410":["function () ","plotlyVisDat"]},"cur_data":"1f5e2908c410","attrs":{"1f5e2908c410":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-01-01","2016-02-20"],"y":[1,1],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 1 <br> Duration:  50 days<br> Resource:  A","evaluate":true,"inherit":true},"1f5e2908c410.1":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-02-20","2016-03-16"],"y":[2,2],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 2 <br> Duration:  25 days<br> Resource:  B","evaluate":true,"inherit":true},"1f5e2908c410.2":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-01-01","2016-04-10"],"y":[3,3],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 3 <br> Duration:  100 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.3":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-04-10","2016-06-09"],"y":[4,4],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 4 <br> Duration:  60 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.4":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-06-09","2016-07-09"],"y":[5,5],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 5 <br> Duration:  30 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.5":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-04-10","2016-09-07"],"y":[6,6],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 6 <br> Duration:  150 days<br> Resource:  A","evaluate":true,"inherit":true},"1f5e2908c410.6":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-09-07","2016-11-26"],"y":[7,7],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 7 <br> Duration:  80 days<br> Resource:  B","evaluate":true,"inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"showgrid":false,"tickfont":{"color":"#e6e6e6"},"title":[]},"yaxis":{"domain":[0,0.90000000000000002],"automargin":true,"showgrid":false,"tickfont":{"color":"#e6e6e6"},"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8],"ticktext":["Task 1","Task 2","Task 3","Task 4","Task 5","Task 6","Task 7","Task 8"],"title":[]},"plot_bgcolor":"#333333","paper_bgcolor":"#333333","hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["2016-01-01","2016-02-20"],"y":[1,1],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 1 <br> Duration:  50 days<br> Resource:  A","Task:  Task 1 <br> Duration:  50 days<br> Resource:  A"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-02-20","2016-03-16"],"y":[2,2],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 2 <br> Duration:  25 days<br> Resource:  B","Task:  Task 2 <br> Duration:  25 days<br> Resource:  B"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-01-01","2016-04-10"],"y":[3,3],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 3 <br> Duration:  100 days<br> Resource:  C","Task:  Task 3 <br> Duration:  100 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-04-10","2016-06-09"],"y":[4,4],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 4 <br> Duration:  60 days<br> Resource:  C","Task:  Task 4 <br> Duration:  60 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-06-09","2016-07-09"],"y":[5,5],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 5 <br> Duration:  30 days<br> Resource:  C","Task:  Task 5 <br> Duration:  30 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-04-10","2016-09-07"],"y":[6,6],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 6 <br> Duration:  150 days<br> Resource:  A","Task:  Task 6 <br> Duration:  150 days<br> Resource:  A"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(140,86,75,1)","line":{"color":"rgba(140,86,75,1)"}},"error_y":{"color":"rgba(140,86,75,1)"},"error_x":{"color":"rgba(140,86,75,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-09-07","2016-11-26"],"y":[7,7],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 7 <br> Duration:  80 days<br> Resource:  B","Task:  Task 7 <br> Duration:  80 days<br> Resource:  B"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(227,119,194,1)","line":{"color":"rgba(227,119,194,1)"}},"error_y":{"color":"rgba(227,119,194,1)"},"error_x":{"color":"rgba(227,119,194,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="add-annotations">Add Annotations</h3>
+<pre><code class="language-r"># Add total duration and total resources used
+# x and y coordinates are based on a domain of [0,1] and not
+# actual x-axis and y-axis values
+a &#x3C;- list(xref = "paper",
+          yref = "paper",
+          x = 0.80,
+          y = 0.1,
+          text = paste0("Total Duration: ", sum(df$Duration), " days&#x3C;br>",
+                        "Total Resources: ", length(unique(df$Resource)), "&#x3C;br>"),
+          font = list(color = '#264E86', size = 12),
+          ax = 0,
+          ay = 0,
+          align = "left",
+          showarrow = FALSE)
+
+# Add client name and title on top
+b &#x3C;- list(xref = "paper",
+          yref = "paper",
+          x = 0.1,
+          y = 1,
+          xanchor = "left",
+          text = paste0("Gantt Chart: ", client),
+          font = list(color = '#264E86', size = 20, family = "Times New Roman"),
+          ax = 0,
+          ay = 0,
+          align = "left",
+          showarrow = FALSE)
+
+
+fig &#x3C;- fig %>% layout(annotations = a) 
+fig &#x3C;- fig %>% layout(annotations = b)
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-22f09123c990cf0c3ef4" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-22f09123c990cf0c3ef4">{"x":{"visdat":{"1f5e2908c410":["function () ","plotlyVisDat"]},"cur_data":"1f5e2908c410","attrs":{"1f5e2908c410":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-01-01","2016-02-20"],"y":[1,1],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 1 <br> Duration:  50 days<br> Resource:  A","evaluate":true,"inherit":true},"1f5e2908c410.1":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-02-20","2016-03-16"],"y":[2,2],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 2 <br> Duration:  25 days<br> Resource:  B","evaluate":true,"inherit":true},"1f5e2908c410.2":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-01-01","2016-04-10"],"y":[3,3],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 3 <br> Duration:  100 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.3":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-04-10","2016-06-09"],"y":[4,4],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 4 <br> Duration:  60 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.4":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-06-09","2016-07-09"],"y":[5,5],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 5 <br> Duration:  30 days<br> Resource:  C","evaluate":true,"inherit":true},"1f5e2908c410.5":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-04-10","2016-09-07"],"y":[6,6],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 6 <br> Duration:  150 days<br> Resource:  A","evaluate":true,"inherit":true},"1f5e2908c410.6":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":["2016-09-07","2016-11-26"],"y":[7,7],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":"text","text":"Task:  Task 7 <br> Duration:  80 days<br> Resource:  B","evaluate":true,"inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"showgrid":false,"tickfont":{"color":"#e6e6e6"},"title":[]},"yaxis":{"domain":[0,0.90000000000000002],"automargin":true,"showgrid":false,"tickfont":{"color":"#e6e6e6"},"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8],"ticktext":["Task 1","Task 2","Task 3","Task 4","Task 5","Task 6","Task 7","Task 8"],"title":[]},"plot_bgcolor":"#333333","paper_bgcolor":"#333333","annotations":[{"xref":"paper","yref":"paper","x":0.80000000000000004,"y":0.10000000000000001,"text":"Total Duration: 505 days<br>Total Resources: 3<br>","font":{"color":"#264E86","size":12},"ax":0,"ay":0,"align":"left","showarrow":false},{"xref":"paper","yref":"paper","x":0.80000000000000004,"y":0.10000000000000001,"text":"Total Duration: 505 days<br>Total Resources: 3<br>","font":{"color":"#264E86","size":12},"ax":0,"ay":0,"align":"left","showarrow":false},{"xref":"paper","yref":"paper","x":0.10000000000000001,"y":1,"xanchor":"left","text":"Gantt Chart: Sample Client","font":{"color":"#264E86","size":20,"family":"Times New Roman"},"ax":0,"ay":0,"align":"left","showarrow":false},{"xref":"paper","yref":"paper","x":0.10000000000000001,"y":1,"xanchor":"left","text":"Gantt Chart: Sample Client","font":{"color":"#264E86","size":20,"family":"Times New Roman"},"ax":0,"ay":0,"align":"left","showarrow":false},{"xref":"paper","yref":"paper","x":0.10000000000000001,"y":1,"xanchor":"left","text":"Gantt Chart: Sample Client","font":{"color":"#264E86","size":20,"family":"Times New Roman"},"ax":0,"ay":0,"align":"left","showarrow":false}],"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["2016-01-01","2016-02-20"],"y":[1,1],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 1 <br> Duration:  50 days<br> Resource:  A","Task:  Task 1 <br> Duration:  50 days<br> Resource:  A"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-02-20","2016-03-16"],"y":[2,2],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 2 <br> Duration:  25 days<br> Resource:  B","Task:  Task 2 <br> Duration:  25 days<br> Resource:  B"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-01-01","2016-04-10"],"y":[3,3],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 3 <br> Duration:  100 days<br> Resource:  C","Task:  Task 3 <br> Duration:  100 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-04-10","2016-06-09"],"y":[4,4],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 4 <br> Duration:  60 days<br> Resource:  C","Task:  Task 4 <br> Duration:  60 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-06-09","2016-07-09"],"y":[5,5],"mode":"lines","line":{"color":"#BEBADA","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 5 <br> Duration:  30 days<br> Resource:  C","Task:  Task 5 <br> Duration:  30 days<br> Resource:  C"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-04-10","2016-09-07"],"y":[6,6],"mode":"lines","line":{"color":"#8DD3C7","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 6 <br> Duration:  150 days<br> Resource:  A","Task:  Task 6 <br> Duration:  150 days<br> Resource:  A"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(140,86,75,1)","line":{"color":"rgba(140,86,75,1)"}},"error_y":{"color":"rgba(140,86,75,1)"},"error_x":{"color":"rgba(140,86,75,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["2016-09-07","2016-11-26"],"y":[7,7],"mode":"lines","line":{"color":"#FFFFB3","width":20},"showlegend":false,"hoverinfo":["text","text"],"text":["Task:  Task 7 <br> Duration:  80 days<br> Resource:  B","Task:  Task 7 <br> Duration:  80 days<br> Resource:  B"],"evaluate":true,"type":"scatter","marker":{"color":"rgba(227,119,194,1)","line":{"color":"rgba(227,119,194,1)"}},"error_y":{"color":"rgba(227,119,194,1)"},"error_x":{"color":"rgba(227,119,194,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>for more information please refer to <a href="http://moderndata.plot.ly/gantt-charts-in-r-using-plotly/">http://moderndata.plot.ly/gantt-charts-in-r-using-plotly/</a></p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

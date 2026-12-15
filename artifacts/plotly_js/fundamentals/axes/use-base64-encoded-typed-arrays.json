@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1b05f7a43454b7e86e1c638a483dc0fceca0d3a74a0a300fa6ca038d6ddf3ace",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "use-base64-encoded-typed-arrays",
+      "index": 17,
+      "name": "Use Base64-Encoded Typed Arrays",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": {
+        "bdata": "VVVVVVVV1b8AAAAAAAAAAFVVVVVVVdU/",
+        "dtype": "f8"
+      },
+      "y": {
+        "bdata": "q6qqPquqqr4=",
+        "dtype": "f4"
+      },
+      "z": {
+        "bdata": "AABkAMgALAGQAfQB",
+        "dtype": "u2",
+        "shape": "2,3"
+      },
+      "type": "surface"
+    }
+  ],
+  "layout": {}
+}

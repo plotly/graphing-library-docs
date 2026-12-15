@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:48cd043a294a027935160a78a0a6af0a1d437c12c10ab42a5b802dfa2f5ed8de",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/templates",
+      "permalink": "python/templates/",
+      "name": "Theming and templates"
+    },
+    "example": {
+      "slug": "customizing-theme-tuple-elements-in-a-figure",
+      "index": 11,
+      "name": "Customizing theme tuple elements in a figure",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [],
+  "layout": {
+    "template": {
+      "layout": {
+        "annotations": [
+          {
+            "font": {
+              "color": "black",
+              "size": 100
+            },
+            "name": "draft watermark",
+            "opacity": 0.1,
+            "showarrow": false,
+            "text": "DRAFT",
+            "textangle": -30,
+            "x": 0.5,
+            "xref": "paper",
+            "y": 0.5,
+            "yref": "paper"
+          }
+        ]
+      }
+    },
+    "annotations": [
+      {
+        "templateitemname": "draft watermark",
+        "text": "CONFIDENTIAL"
+      }
+    ]
+  }
+}

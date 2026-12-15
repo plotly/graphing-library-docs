@@ -1,0 +1,88 @@
+<h2 id="basic-tree-map">Basic tree map</h2>
+<p><code>treemapify</code> includes an example dataset containing statistics about the G-20 group of major world economies.</p>
+<p>In a treemap, each tile represents a single observation, with the area of the tile proportional to a variable. Let’s start by drawing a treemap with each tile representing a G-20 country. The area of the tile will be mapped to the country’s GDP, and the tile’s fill colour mapped to its HDI (Human Development Index). <code>geom_treemap()</code> is the basic geom for this purpose.</p>
+<pre><code class="language-r">library(plotly)
+library(treemapify)
+library(ggplot2)
+
+p &#x3C;- ggplot(G20, aes(area = gdp_mil_usd, fill = hdi)) +
+  geom_treemap()
+</code></pre>
+<p>This plot isn’t very useful without the knowing what country is represented by each tile. <code>geom_treemap_text()</code> can be used to add a text label to each tile. It uses the <code>ggfittext</code> package to resize the text so it fits the tile. In addition to standard text formatting aesthetics you would use in <code>geom_text()</code>, like fontface or colour, we can pass additional options specific for <code>ggfittext</code>. For example, we can place the text in the centre of the tile with place = "centre", and expand it to fill as much of the tile as possible with grow = TRUE.</p>
+<h2 id="adding-legend">Adding legend</h2>
+<pre><code class="language-r">library(plotly)
+library(treemapify)
+library(ggplot2)
+
+p &#x3C;- ggplot(G20, aes(area = gdp_mil_usd, fill = hdi, label = country)) +
+  geom_treemap() +
+  geom_treemap_text(fontface = "italic", colour = "white", place = "centre",
+                    grow = TRUE)
+</code></pre>
+<p>Note that several tiles in the top right corner have no labels. <code>geom_treemap_text()</code> will hide text labels that cannot fit a tile without being shrunk below a minimum size, by default 4 points. This can be adjusted with the min.size argument.</p>
+<h2 id="subgrouping-tiles">Subgrouping tiles</h2>
+<p><code>geom_treemap()</code> supports subgrouping of tiles within a treemap by passing a subgroup aesthetic. Let’s subgroup the countries by region, draw a border around each subgroup with<code> geom_treemap_subgroup_border()</code>, and label each subgroup with <code>geom_treemap_subgroup_text()</code>. <code>geom_treemap_subgroup_text()</code> takes the same arguments for text placement and resizing as <code>geom_treemap_text()</code>.</p>
+<pre><code class="language-r">library(plotly)
+library(treemapify)
+library(ggplot2)
+
+p &#x3C;- ggplot(G20, aes(area = gdp_mil_usd, fill = hdi, label = country,
+                subgroup = region)) +
+  geom_treemap() +
+  geom_treemap_subgroup_border() +
+  geom_treemap_subgroup_text(place = "centre", grow = T, alpha = 0.5, colour =
+                             "black", fontface = "italic", min.size = 0) +
+  geom_treemap_text(colour = "white", place = "topleft", reflow = T)
+</code></pre>
+<p>Up to three nested levels of subgrouping are supported with the subgroup2 and subgroup3 aesthetics. Borders and text labels for these subgroups can be drawn with <code>geom_treemap_subgroup2_border()</code>, etc. Note that <code>ggplot2</code> draws plot layers in the order that they are added. This means it is possible to accidentally hide one layer of subgroup borders with another. Usually, it’s best to add the border layers in order from deepest to shallowest, i.e. <code>geom_treemap_subgroup3_border()</code> then <code>geom_treemap_subgroup2_border()</code> then <code>geom_treemap_subgroup_border()</code>.</p>
+<pre><code class="language-r">library(plotly)
+library(treemapify)
+library(ggplot2)
+
+p &#x3C;- ggplot(G20, aes(area = 1, label = country, subgroup = hemisphere,
+                subgroup2 = region, subgroup3 = econ_classification)) +
+  geom_treemap() +
+  geom_treemap_subgroup3_border(colour = "blue", size = 1) +
+  geom_treemap_subgroup2_border(colour = "white", size = 3) +
+  geom_treemap_subgroup_border(colour = "red", size = 5) +
+  geom_treemap_subgroup_text(
+    place = "middle",
+    colour = "red",
+    alpha = 0.5,
+    grow = T
+  ) +
+  geom_treemap_subgroup2_text(
+    colour = "white",
+    alpha = 0.5,
+    fontface = "italic"
+  ) +
+  geom_treemap_subgroup3_text(place = "top", colour = "blue", alpha = 0.5) +
+  geom_treemap_text(colour = "white", place = "middle", reflow = T)
+</code></pre>
+<p>As demonstrated, there is no assurance that the resulting plot will look good.</p>
+<p>Like any <code>ggplot2</code> plot, <code>treemapify</code> plots can be faceted, scaled, themed, etc.</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

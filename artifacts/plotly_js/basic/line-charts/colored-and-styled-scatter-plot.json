@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:38a2d313cb8c908f818b58cec65780dca07df7ca4880126a3f37a613734e9647",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-charts",
+      "permalink": "javascript/line-charts/",
+      "name": "Line Charts"
+    },
+    "example": {
+      "slug": "colored-and-styled-scatter-plot",
+      "index": 5,
+      "name": "Colored and Styled Scatter Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [52698, 43117],
+      "y": [53, 31],
+      "mode": "markers",
+      "name": "North America",
+      "text": ["United States", "Canada"],
+      "marker": {
+        "color": "rgb(164, 194, 244)",
+        "size": 12,
+        "line": {
+          "color": "white",
+          "width": 0.5
+        }
+      },
+      "type": "scatter"
+    },
+    {
+      "x": [39317, 37236, 35650, 30066, 29570, 27159, 23557, 21046, 18007],
+      "y": [33, 20, 13, 19, 27, 19, 49, 44, 38],
+      "mode": "markers",
+      "name": "Europe",
+      "text": ["Germany", "Britain", "France", "Spain", "Italy", "Czech Rep.", "Greece", "Poland"],
+      "marker": {
+        "color": "rgb(255, 217, 102)",
+        "size": 12
+      },
+      "type": "scatter"
+    },
+    {
+      "x": [42952, 37037, 33106, 17478, 9813, 5253, 4692, 3899],
+      "y": [23, 42, 54, 89, 14, 99, 93, 70],
+      "mode": "markers",
+      "name": "Asia/Pacific",
+      "text": ["Australia", "Japan", "South Korea", "Malaysia", "China", "Indonesia", "Philippines", "India"],
+      "marker": {
+        "color": "rgb(234, 153, 153)",
+        "size": 12
+      },
+      "type": "scatter"
+    },
+    {
+      "x": [19097, 18601, 15595, 13546, 12026, 7434, 5419],
+      "y": [43, 47, 56, 80, 86, 93, 80],
+      "mode": "markers",
+      "name": "Latin America",
+      "text": ["Chile", "Argentina", "Mexico", "Venezuela", "Venezuela", "El Salvador", "Bolivia"],
+      "marker": {
+        "color": "rgb(142, 124, 195)",
+        "size": 12
+      },
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Quarter 1 Growth"
+    },
+    "xaxis": {
+      "title": {
+        "text": "GDP per Capita"
+      },
+      "showgrid": false,
+      "zeroline": false
+    },
+    "yaxis": {
+      "title": {
+        "text": "Percent"
+      },
+      "showline": false
+    }
+  }
+}

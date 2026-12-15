@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:fd3e7eb78c63a35721fe327ef014e60eb17c58056d033734c3e6f0b52f056a03",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/bullet-charts",
+      "permalink": "javascript/bullet-charts/",
+      "name": "Bullet Charts"
+    },
+    "example": {
+      "slug": "custom-bullet-chart",
+      "index": 3,
+      "name": "Custom Bullet Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "indicator",
+      "mode": "number+gauge+delta",
+      "value": 220,
+      "domain": {
+        "x": [0, 1],
+        "y": [0, 1]
+      },
+      "delta": {
+        "reference": 280,
+        "position": "top"
+      },
+      "title": {
+        "text": "<b>Profit</b><br><span style='color: gray; font-size:0.8em'>U.S. $</span>",
+        "font": {
+          "size": 14
+        }
+      },
+      "gauge": {
+        "shape": "bullet",
+        "axis": {
+          "range": [null, 300]
+        },
+        "threshold": {
+          "line": {
+            "color": "red",
+            "width": 2,
+            "gradient": {
+              "yanchor": "vertical"
+            }
+          },
+          "thickness": 0.75,
+          "value": 270
+        },
+        "bgcolor": "white",
+        "steps": [
+          {
+            "range": [0, 150],
+            "color": "cyan"
+          }
+        ],
+        "bar": {
+          "color": "darkblue"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "width": 400,
+    "height": 230
+  },
+  "config": {
+    "responsive": true
+  }
+}

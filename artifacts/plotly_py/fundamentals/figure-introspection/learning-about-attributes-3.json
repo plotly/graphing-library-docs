@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:51d5b616bc369ed9110799160d58fffe63902f23857431c6f39d3d44c9a36365",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/figure-introspection",
+      "permalink": "python/figure-introspection/",
+      "name": "Introspecting Figures"
+    },
+    "example": {
+      "slug": "learning-about-attributes-3",
+      "index": 10,
+      "name": "Learning About Attributes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "mode": "markers+text",
+      "text": ["Point A", "Point B"],
+      "x": [10, 20],
+      "y": [20, 10],
+      "type": "scatter",
+      "cliponaxis": false,
+      "textposition": "top right"
+    }
+  ],
+  "layout": {
+    "height": 400,
+    "template": {
+      "data": {
+        "scatter": [
+          {
+            "type": "scatter"
+          }
+        ]
+      }
+    },
+    "width": 400
+  }
+}

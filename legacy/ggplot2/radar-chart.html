@@ -1,0 +1,96 @@
+<h2 id="default-radar-plot">Default radar plot</h2>
+<p>Radar charts are also called Spider or Web or Polar charts.</p>
+<p>Input data format is very specific. Each row must be an entity. Each column is a quantitative variable. First 2 rows provide the min and the max that will be used for each variable.</p>
+<p>Once you have this format, the radarchart() function makes all the job for you.</p>
+<pre><code class="language-r">library(plotly)
+library(ggplot2)
+library(fmsb)
+
+data &#x3C;- as.data.frame(matrix( sample( 2:20 , 10 , replace=T) , ncol=10))
+colnames(data) &#x3C;- c("math" , "english" , "biology" , "music" , "R-coding", "data-viz" , "french" , "physic", "statistic", "sport" )
+
+data &#x3C;- rbind(rep(20,10) , rep(0,10) , data)
+
+p &#x3C;- radarchart(data)
+
+ggplotly(p)
+</code></pre>
+<h2 id="adding-style">Adding style</h2>
+<pre><code class="language-r">library(plotly)
+library(fmsb)
+
+data &#x3C;- as.data.frame(matrix( sample( 2:20 , 10 , replace=T) , ncol=10))
+colnames(data) &#x3C;- c("math" , "english" , "biology" , "music" , "R-coding", "data-viz" , "french" , "physic", "statistic", "sport" )
+
+data &#x3C;- rbind(rep(20,10) , rep(0,10) , data)
+
+p &#x3C;- radarchart( data  , axistype=1 ,
+    pcol=rgb(0.2,0.5,0.5,0.9) , pfcol=rgb(0.2,0.5,0.5,0.5) , plwd=4 ,
+    cglcol="grey", cglty=1, axislabcol="grey", caxislabels=seq(0,20,5), cglwd=0.8,
+    vlcex=0.8
+    )
+
+ggplotly(p)
+</code></pre>
+<h2 id="plotting-multiple-groups">Plotting multiple groups</h2>
+<pre><code class="language-r">library(plotly)
+library(fmsb)
+
+data &#x3C;- as.data.frame(matrix( sample( 0:20 , 15 , replace=F) , ncol=5))
+colnames(data) &#x3C;- c("math" , "english" , "biology" , "music" , "R-coding" )
+rownames(data) &#x3C;- paste("mister" , letters[1:3] , sep="-")
+
+data &#x3C;- rbind(rep(20,5) , rep(0,5) , data)
+
+p &#x3C;- radarchart(data)
+
+ggplotly(p)
+</code></pre>
+<p>Adding style:</p>
+<pre><code class="language-r">library(plotly)
+library(fmsb)
+
+data &#x3C;- as.data.frame(matrix( sample( 0:20 , 15 , replace=F) , ncol=5))
+colnames(data) &#x3C;- c("math" , "english" , "biology" , "music" , "R-coding" )
+rownames(data) &#x3C;- paste("mister" , letters[1:3] , sep="-")
+
+data &#x3C;- rbind(rep(20,5) , rep(0,5) , data)
+
+colors_border=c( rgb(0.2,0.5,0.5,0.9), rgb(0.8,0.2,0.5,0.9) , rgb(0.7,0.5,0.1,0.9) )
+colors_in=c( rgb(0.2,0.5,0.5,0.4), rgb(0.8,0.2,0.5,0.4) , rgb(0.7,0.5,0.1,0.4) )
+
+p &#x3C;- radarchart( data  , axistype=1 ,
+    pcol=colors_border , pfcol=colors_in , plwd=4 , plty=1,
+    cglcol="grey", cglty=1, axislabcol="grey", caxislabels=seq(0,20,5), cglwd=0.8,
+    vlcex=0.8
+    )
+
+legend(x=0.7, y=1, legend = rownames(data[-c(1,2),]), bty = "n", pch=20 , col=colors_in , text.col = "grey", cex=1.2, pt.cex=3)
+
+ggplotly(p)
+</code></pre>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

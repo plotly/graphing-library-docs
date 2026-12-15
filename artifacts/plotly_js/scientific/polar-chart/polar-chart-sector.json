@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:fc74baf71fcf82d8088708c162ea531249fcc5e8353e32fe8230ef5e89d6285a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/polar-chart",
+      "permalink": "javascript/polar-chart/",
+      "name": "Polar Charts"
+    },
+    "example": {
+      "slug": "polar-chart-sector",
+      "index": 5,
+      "name": "Polar Chart Sector",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterpolar",
+      "mode": "lines+markers",
+      "r": [1, 2, 3, 4, 5],
+      "theta": [0, 90, 180, 360, 0],
+      "line": {
+        "color": "#ff66ab"
+      },
+      "marker": {
+        "color": "#8090c7",
+        "symbol": "square",
+        "size": 8
+      },
+      "subplot": "polar"
+    },
+    {
+      "type": "scatterpolar",
+      "mode": "lines+markers",
+      "r": [1, 2, 3, 4, 5],
+      "theta": [0, 90, 180, 360, 0],
+      "line": {
+        "color": "#ff66ab"
+      },
+      "marker": {
+        "color": "#8090c7",
+        "symbol": "square",
+        "size": 8
+      },
+      "subplot": "polar2"
+    }
+  ],
+  "layout": {
+    "showlegend": false,
+    "polar": {
+      "sector": [145, 215],
+      "domain": {
+        "x": [0, 0.4],
+        "y": [0, 1]
+      },
+      "radialaxis": {
+        "tickfont": {
+          "size": 8
+        }
+      },
+      "angularaxis": {
+        "tickfont": {
+          "size": 8
+        }
+      }
+    },
+    "polar2": {
+      "domain": {
+        "x": [0.6, 1],
+        "y": [0, 1]
+      },
+      "radialaxis": {
+        "tickfont": {
+          "size": 8
+        }
+      },
+      "angularaxis": {
+        "tickfont": {
+          "size": 8
+        }
+      }
+    }
+  }
+}

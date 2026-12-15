@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:73a4d5ab91c4ce56bf7a0255c14fc25be31d7c0f389588da267f00ae6527a77a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/bubble-maps",
+      "permalink": "javascript/bubble-maps/",
+      "name": "Bubble Maps"
+    },
+    "example": {
+      "slug": "europe-bubble-map",
+      "index": 1,
+      "name": "Europe Bubble Map",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattergeo",
+      "mode": "markers",
+      "locations": ["FRA", "DEU", "RUS", "ESP"],
+      "marker": {
+        "size": [20, 30, 15, 10],
+        "color": [10, 20, 40, 50],
+        "cmin": 0,
+        "cmax": 50,
+        "colorscale": "Greens",
+        "colorbar": {
+          "title": {
+            "text": "Some rate"
+          },
+          "ticksuffix": "%",
+          "showticksuffix": "last"
+        },
+        "line": {
+          "color": "black"
+        }
+      },
+      "name": "europe data"
+    }
+  ],
+  "layout": {
+    "geo": {
+      "scope": "europe",
+      "resolution": 50,
+      "fitbounds": false
+    }
+  }
+}

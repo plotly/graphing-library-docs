@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:44fb3d1ea5689320bc095e44d74f2f47bb71b6355b8ef22ec5ee66c833932e1c",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/polar-chart",
+      "permalink": "javascript/polar-chart/",
+      "name": "Polar Charts"
+    },
+    "example": {
+      "slug": "polar-chart-directions",
+      "index": 4,
+      "name": "Polar Chart Directions",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterpolar",
+      "mode": "lines+markers",
+      "r": [1, 2, 3, 4, 5],
+      "theta": [0, 90, 180, 360, 0],
+      "line": {
+        "color": "#ff66ab"
+      },
+      "marker": {
+        "color": "#8090c7",
+        "symbol": "square",
+        "size": 8
+      },
+      "subplot": "polar"
+    },
+    {
+      "type": "scatterpolar",
+      "mode": "lines+markers",
+      "r": [1, 2, 3, 4, 5],
+      "theta": [0, 90, 180, 360, 0],
+      "line": {
+        "color": "#ff66ab"
+      },
+      "marker": {
+        "color": "#8090c7",
+        "symbol": "square",
+        "size": 8
+      },
+      "subplot": "polar2"
+    }
+  ],
+  "layout": {
+    "showlegend": false,
+    "polar": {
+      "domain": {
+        "x": [0, 0.4],
+        "y": [0, 1]
+      },
+      "radialaxis": {
+        "tickfont": {
+          "size": 8
+        }
+      },
+      "angularaxis": {
+        "tickfont": {
+          "size": 8
+        },
+        "rotation": 90,
+        "direction": "counterclockwise"
+      }
+    },
+    "polar2": {
+      "domain": {
+        "x": [0.6, 1],
+        "y": [0, 1]
+      },
+      "radialaxis": {
+        "tickfont": {
+          "size": 8
+        }
+      },
+      "angularaxis": {
+        "tickfont": {
+          "size": 8
+        },
+        "direction": "clockwise"
+      }
+    }
+  }
+}

@@ -1,0 +1,1936 @@
+[
+  {
+    "slug": "getting-started-with-chart-studio",
+    "name": "Getting Started with Plotly",
+    "description": "Installation and Initialization Steps for Using Chart Studio in Julia",
+    "permalink": "/julia/getting-started-with-chart-studio/",
+    "section": "chart_studio",
+    "order": 0.1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "installation",
+        "text": "Installation"
+      },
+      {
+        "depth": 3,
+        "slug": "initialization-for-online-plotting",
+        "text": "Initialization for Online Plotting"
+      },
+      {
+        "depth": 3,
+        "slug": "online-plot-privacy",
+        "text": "Online Plot Privacy"
+      },
+      {
+        "depth": 3,
+        "slug": "special-instructions-for-chart-studio-enterprise-users",
+        "text": "Special Instructions for Chart Studio Enterprise Users"
+      },
+      {
+        "depth": 3,
+        "slug": "start-plotting-online",
+        "text": "Start Plotting Online"
+      }
+    ]
+  },
+  {
+    "slug": "3d-axes",
+    "name": "3D Axes",
+    "description": "How to format axes of 3d plots in Julia with Plotly.",
+    "permalink": "/julia/3d-axes/",
+    "section": "3d_charts",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "range-of-axes",
+        "text": "Range of axes"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes",
+        "text": "Fixed Ratio Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "set-axes-title",
+        "text": "Set Axes Title"
+      },
+      {
+        "depth": 3,
+        "slug": "ticks-formatting",
+        "text": "Ticks Formatting"
+      },
+      {
+        "depth": 3,
+        "slug": "background-and-grid-color",
+        "text": "Background and Grid Color"
+      },
+      {
+        "depth": 3,
+        "slug": "disabling-tooltip-spikes",
+        "text": "Disabling tooltip spikes"
+      }
+    ]
+  },
+  {
+    "slug": "contour-plots",
+    "name": "Contour Plots",
+    "description": "How to make Contour plots in Julia with Plotly.",
+    "permalink": "/julia/contour-plots/",
+    "section": "scientific",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-contour-plot",
+        "text": "Basic Contour Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-x-and-y-coordinates-in-a-contour-plot",
+        "text": "Setting X and Y Coordinates in a Contour Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "colorscale-for-contour-plot",
+        "text": "Colorscale for Contour Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-size-and-range-of-a-contour-plots-contours",
+        "text": "Customizing Size and Range of a Contour Plot's Contours"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-spacing-between-x-and-y-axis-ticks",
+        "text": "Customizing Spacing Between X and Y Axis Ticks"
+      },
+      {
+        "depth": 3,
+        "slug": "connect-the-gaps-between-none-values-in-the-z-matrix",
+        "text": "Connect the Gaps Between None Values in the Z Matrix"
+      },
+      {
+        "depth": 3,
+        "slug": "smoothing-the-contour-lines",
+        "text": "Smoothing the Contour lines"
+      },
+      {
+        "depth": 3,
+        "slug": "smooth-contour-coloring",
+        "text": "Smooth Contour Coloring"
+      },
+      {
+        "depth": 3,
+        "slug": "contour-line-labels",
+        "text": "Contour Line Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "contour-lines",
+        "text": "Contour Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-contour-plot-colorscale",
+        "text": "Custom Contour Plot Colorscale"
+      },
+      {
+        "depth": 3,
+        "slug": "color-bar-title",
+        "text": "Color Bar Title"
+      },
+      {
+        "depth": 3,
+        "slug": "color-bar-size-for-contour-plots",
+        "text": "Color Bar Size for Contour Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-color-bar-ticks-for-contour-plots",
+        "text": "Styling Color Bar Ticks for Contour Plots"
+      }
+    ]
+  },
+  {
+    "slug": "custom-buttons",
+    "name": "Custom Buttons",
+    "description": "How to add custom buttons to update Plotly chart attributes in Julia.",
+    "permalink": "/julia/custom-buttons/",
+    "section": "controls",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "error-bars",
+    "name": "Error Bars",
+    "description": "How to add error-bars to charts in Julia with Plotly.",
+    "permalink": "/julia/error-bars/",
+    "section": "statistical",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "error-bars",
+        "text": "Error Bars"
+      }
+    ]
+  },
+  {
+    "slug": "mixed-subplots",
+    "name": "Mixed Subplots",
+    "description": "How to make mixed subplots in Julia with Plotly.",
+    "permalink": "/julia/mixed-subplots/",
+    "section": "multiple_axes",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "line-and-scatter",
+    "name": "Scatter Plots",
+    "description": "How to make scatter plots in Julia with Plotly.",
+    "permalink": "/julia/line-and-scatter/",
+    "section": "basic",
+    "order": 1,
+    "redirect_from": [
+      "/julia/line-and-scatter-plots-tutorial/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "scatter-trace-type",
+        "text": "Scatter Trace Type"
+      },
+      {
+        "depth": 2,
+        "slug": "line-plots",
+        "text": "Line plots"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "time-series",
+    "name": "Time Series and Date Axes",
+    "description": "How to plot date and time in Julia.",
+    "permalink": "/julia/time-series/",
+    "section": "financial",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "time-series-using-axes-of-type-date",
+        "text": "Time Series using Axes of type date"
+      },
+      {
+        "depth": 3,
+        "slug": "different-chart-types-on-date-axes",
+        "text": "Different Chart Types on Date Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "configuring-tick-labels",
+        "text": "Configuring Tick Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "moving-tick-labels-to-the-middle-of-the-period",
+        "text": "Moving Tick Labels to the Middle of the Period"
+      },
+      {
+        "depth": 3,
+        "slug": "summarizing-time-series-data-with-histograms",
+        "text": "Summarizing Time-series Data with Histograms"
+      },
+      {
+        "depth": 3,
+        "slug": "displaying-period-data",
+        "text": "Displaying Period Data"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-plot-with-custom-date-range",
+        "text": "Time Series Plot with Custom Date Range"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-with-range-slider",
+        "text": "Time Series With Range Slider"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-with-range-selector-buttons",
+        "text": "Time Series with Range Selector Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-tick-label-formatting-by-zoom-level",
+        "text": "Customizing Tick Label Formatting by Zoom Level"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-weekends-and-holidays",
+        "text": "Hiding Weekends and Holidays"
+      }
+    ]
+  },
+  {
+    "slug": "3d-scatter-plots",
+    "name": "3D Scatter Plots",
+    "description": "How to make 3D scatter plots in Julia with Plotly.",
+    "permalink": "/julia/3d-scatter-plots/",
+    "section": "3d_charts",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "3d-scatter-plot",
+        "text": "3D scatter plot"
+      }
+    ]
+  },
+  {
+    "slug": "box-plots",
+    "name": "Box Plots",
+    "description": "How to make Box Plots in Julia with Plotly.",
+    "permalink": "/julia/box-plots/",
+    "section": "statistical",
+    "order": 2,
+    "redirect_from": [
+      "/julia/box/",
+      "/julia/basic_statistics/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "box-plot",
+        "text": "Box Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "display-the-underlying-data",
+        "text": "Display the underlying data"
+      },
+      {
+        "depth": 3,
+        "slug": "choosing-the-algorithm-for-computing-quartiles",
+        "text": "Choosing The Algorithm For Computing Quartiles"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-horizontal-box-plot",
+        "text": "Basic Horizontal Box Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "box-plot-with-precomputed-quartiles",
+        "text": "Box Plot With Precomputed Quartiles"
+      },
+      {
+        "depth": 3,
+        "slug": "colored-box-plot",
+        "text": "Colored Box Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "box-plot-styling-mean--standard-deviation",
+        "text": "Box Plot Styling Mean & Standard Deviation"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-outliers",
+        "text": "Styling Outliers"
+      },
+      {
+        "depth": 3,
+        "slug": "grouped-box-plots",
+        "text": "Grouped Box Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "grouped-horizontal-box-plot",
+        "text": "Grouped Horizontal Box Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "rainbow-box-plots",
+        "text": "Rainbow Box Plots"
+      },
+      {
+        "depth": 3,
+        "slug": "fully-styled-box-plots",
+        "text": "Fully Styled Box Plots"
+      }
+    ]
+  },
+  {
+    "slug": "candlestick-charts",
+    "name": "Candlestick Charts",
+    "description": "How to make interactive candlestick charts in Julia with Plotly. Six examples of candlestick charts with Pandas, time series, and yahoo finance data.",
+    "permalink": "/julia/candlestick-charts/",
+    "section": "financial",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "dropdowns",
+    "name": "Dropdown Menus",
+    "description": "How to add dropdowns to update Plotly chart attributes in Julia.",
+    "permalink": "/julia/dropdowns/",
+    "section": "controls",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "restyle-dropdown",
+        "text": "Restyle Dropdown"
+      },
+      {
+        "depth": 3,
+        "slug": "update-one-data-attribute",
+        "text": "Update One Data Attribute"
+      },
+      {
+        "depth": 3,
+        "slug": "update-several-data-attributes",
+        "text": "Update Several Data Attributes"
+      },
+      {
+        "depth": 2,
+        "slug": "relayout-dropdown",
+        "text": "Relayout Dropdown"
+      },
+      {
+        "depth": 3,
+        "slug": "update-one-layout-attribute",
+        "text": "Update One Layout Attribute"
+      },
+      {
+        "depth": 3,
+        "slug": "update-dropdown",
+        "text": "Update Dropdown"
+      }
+    ]
+  },
+  {
+    "slug": "heatmaps",
+    "name": "Heatmaps",
+    "description": "How to make Heatmaps in Julia with Plotly.",
+    "permalink": "/julia/heatmaps/",
+    "section": "scientific",
+    "order": 2,
+    "redirect_from": [
+      "/julia/heatmap/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "heatmap",
+        "text": "Heatmap"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-the-axes-and-labels-on-a-heatmap",
+        "text": "Customizing the axes and labels on a heatmap"
+      },
+      {
+        "depth": 3,
+        "slug": "heatmap-with-categorical-axis-labels",
+        "text": "Heatmap with Categorical Axis Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "heatmap-with-unequal-block-sizes",
+        "text": "Heatmap with Unequal Block Sizes"
+      },
+      {
+        "depth": 3,
+        "slug": "heatmap-with-datetime-axis",
+        "text": "Heatmap with Datetime Axis"
+      }
+    ]
+  },
+  {
+    "slug": "knn-classification",
+    "name": "kNN Classification",
+    "description": "Visualize scikit-learn's k-Nearest Neighbors (kNN) classification in Julia with Plotly.",
+    "permalink": "/julia/knn-classification/",
+    "section": "ai_ml",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-binary-classification-with-knn",
+        "text": "Basic binary classification with kNN"
+      },
+      {
+        "depth": 3,
+        "slug": "display-training-and-test-splits",
+        "text": "Display training and test splits"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-predictions-on-test-split",
+        "text": "Visualize predictions on test split"
+      },
+      {
+        "depth": 2,
+        "slug": "probability-estimates-with-contour",
+        "text": "Probability Estimates with contour"
+      },
+      {
+        "depth": 2,
+        "slug": "multi-class-prediction-confidence-with-heatmap",
+        "text": "Multi-class prediction confidence with heatmap"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "line-charts",
+    "name": "Line Charts",
+    "description": "How to make line charts in Julia with Plotly. Examples on creating and styling line charts in Julia with Plotly.",
+    "permalink": "/julia/line-charts/",
+    "section": "basic",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "line-plots-with-dataframes",
+        "text": "Line Plots with DataFrames"
+      },
+      {
+        "depth": 3,
+        "slug": "line-plots-with-column-encoding-color",
+        "text": "Line Plots with column encoding color"
+      },
+      {
+        "depth": 3,
+        "slug": "data-order-in-line-charts",
+        "text": "Data Order in Line Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "connected-scatterplots",
+        "text": "Connected Scatterplots"
+      },
+      {
+        "depth": 3,
+        "slug": "line-charts-with-markers",
+        "text": "Line charts with markers"
+      }
+    ]
+  },
+  {
+    "slug": "3d-surface-plots",
+    "name": "3D Surface Plots",
+    "description": "How to make 3D-surface plots in Julia",
+    "permalink": "/julia/3d-surface-plots/",
+    "section": "3d_charts",
+    "order": 3,
+    "redirect_from": [
+      "/julia/3d-surface-coloring/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "passing-x-and-y-data-to-3d-surface-plot",
+        "text": "Passing x and y data to 3D Surface Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-the-surface-color",
+        "text": "Setting the Surface Color"
+      }
+    ]
+  },
+  {
+    "slug": "bar-charts",
+    "name": "Bar Charts",
+    "description": "How to make Bar Charts in Julia with Plotly.",
+    "permalink": "/julia/bar-charts/",
+    "section": "basic",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-dataframes",
+        "text": "Bar chart with DataFrames"
+      },
+      {
+        "depth": 3,
+        "slug": "customize-bar-chart",
+        "text": "Customize bar chart"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-bar-chart",
+        "text": "Stacked Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-hover-text",
+        "text": "Bar Chart with Hover Text"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-direct-labels",
+        "text": "Bar Chart with Direct Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "controlling-text-fontsize-with-uniformtext",
+        "text": "Controlling text fontsize with uniformtext"
+      },
+      {
+        "depth": 3,
+        "slug": "rotated-bar-chart-labels",
+        "text": "Rotated Bar Chart Labels"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-individual-bar-colors",
+        "text": "Customizing Individual Bar Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-individual-bar-widths",
+        "text": "Customizing Individual Bar Widths"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-individual-bar-base",
+        "text": "Customizing Individual Bar Base"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-relative-barmode",
+        "text": "Bar Chart with Relative Barmode"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-chart-with-sorted-or-ordered-categories",
+        "text": "Bar Chart with Sorted or Ordered Categories"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-bar-charts",
+        "text": "Horizontal Bar Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "bar-charts-with-multicategory-axis-type",
+        "text": "Bar Charts With Multicategory Axis Type"
+      }
+    ]
+  },
+  {
+    "slug": "histograms",
+    "name": "Histograms",
+    "description": "How to make Histograms in Julia with Plotly.",
+    "permalink": "/julia/histograms/",
+    "section": "statistical",
+    "order": 3,
+    "redirect_from": [
+      "/julia/histogram-tutorial/",
+      "/julia/histogram/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "histograms-with-dataframes",
+        "text": "Histograms with DataFrames"
+      },
+      {
+        "depth": 3,
+        "slug": "histograms-on-date-data",
+        "text": "Histograms on Date Data"
+      },
+      {
+        "depth": 3,
+        "slug": "histograms-on-categorical-data",
+        "text": "Histograms on Categorical Data"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-histogram",
+        "text": "Horizontal Histogram"
+      },
+      {
+        "depth": 3,
+        "slug": "overlaid-histogram",
+        "text": "Overlaid Histogram"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-histograms",
+        "text": "Stacked Histograms"
+      },
+      {
+        "depth": 3,
+        "slug": "styled-histogram",
+        "text": "Styled Histogram"
+      },
+      {
+        "depth": 3,
+        "slug": "cumulative-histogram",
+        "text": "Cumulative Histogram"
+      },
+      {
+        "depth": 3,
+        "slug": "specify-aggregation-function",
+        "text": "Specify Aggregation Function"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-binning",
+        "text": "Custom Binning"
+      },
+      {
+        "depth": 3,
+        "slug": "see-also-bar-charts",
+        "text": "See also: Bar Charts"
+      }
+    ]
+  },
+  {
+    "slug": "insets",
+    "name": "Inset Plots",
+    "description": "How to make an inset graph in julia.",
+    "permalink": "/julia/insets/",
+    "section": "multiple_axes",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "simple-inset-plot",
+        "text": "Simple Inset Plot"
+      }
+    ]
+  },
+  {
+    "slug": "3d-subplots",
+    "name": "3D Subplots",
+    "description": "3D Subplots in Plotly",
+    "permalink": "/julia/3d-subplots/",
+    "section": "3d_charts",
+    "order": 4,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "click-events",
+    "name": "Click Events",
+    "description": "Click Events With FigureWidget",
+    "permalink": "/julia/click-events/",
+    "section": "chart_events",
+    "order": 4,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "pca-visualization",
+    "name": "PCA Visualization",
+    "description": "Visualize Principle Component Analysis (PCA) of your high-dimensional data in Julia with PlotlyJS.jl.",
+    "permalink": "/julia/pca-visualization/",
+    "section": "ai_ml",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "high-dimensional-pca-analysis-with--plot40dataframe-kind61splom-41",
+        "text": "High-dimensional PCA Analysis with  plot&#40;::DataFrame, kind&#61;\"splom\", ...&#41;"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-all-the-original-dimensions",
+        "text": "Visualize all the original dimensions"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-all-the-principal-components",
+        "text": "Visualize all the principal components"
+      },
+      {
+        "depth": 3,
+        "slug": "visualize-a-subset-of-the-principal-components",
+        "text": "Visualize a subset of the principal components"
+      },
+      {
+        "depth": 2,
+        "slug": "2d-pca-scatter-plot",
+        "text": "2D PCA Scatter Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-pca-with-scatter3d",
+        "text": "Visualize PCA with scatter3d"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-explained-variance",
+        "text": "Plotting explained variance"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-loadings",
+        "text": "Visualize Loadings"
+      },
+      {
+        "depth": 2,
+        "slug": "references",
+        "text": "References"
+      }
+    ]
+  },
+  {
+    "slug": "2D-Histogram",
+    "name": "2D Histograms",
+    "description": "How to make 2D Histograms in Julia with Plotly.",
+    "permalink": "/julia/2D-Histogram/",
+    "section": "statistical",
+    "order": 5,
+    "redirect_from": [
+      "/julia/2d-histogram/",
+      "/julia/2d-histograms/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "2d-histograms-or-density-heatmaps",
+        "text": "2D Histograms or Density Heatmaps"
+      },
+      {
+        "depth": 2,
+        "slug": "density-heatmaps",
+        "text": "Density Heatmaps"
+      },
+      {
+        "depth": 3,
+        "slug": "2d-histogram-of-a-bivariate-normal-distribution",
+        "text": "2D Histogram of a Bivariate Normal Distribution"
+      },
+      {
+        "depth": 3,
+        "slug": "2d-histogram-overlaid-with-a-scatter-chart",
+        "text": "2D Histogram Overlaid with a Scatter Chart"
+      }
+    ]
+  },
+  {
+    "slug": "3d-camera-controls",
+    "name": "3D Camera Controls",
+    "description": "How to Control the Camera in your 3D Charts in Julia with Plotly.",
+    "permalink": "/julia/3d-camera-controls/",
+    "section": "3d_charts",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "how-camera-controls-work",
+        "text": "How camera controls work"
+      },
+      {
+        "depth": 3,
+        "slug": "default-parameters",
+        "text": "Default parameters"
+      },
+      {
+        "depth": 3,
+        "slug": "changing-the-camera-position-by-setting-the-eye-parameter",
+        "text": "Changing the camera position by setting the eye parameter"
+      },
+      {
+        "depth": 3,
+        "slug": "tilting-the-camera-vertical-by-setting-the-up-parameter",
+        "text": "Tilting the camera vertical by setting the up parameter"
+      },
+      {
+        "depth": 3,
+        "slug": "changing-the-focal-point-by-setting-center",
+        "text": "Changing the focal point by setting center"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-charts",
+    "name": "Bubble Charts",
+    "description": "How to make bubble charts in Julia with Plotly.",
+    "permalink": "/julia/bubble-charts/",
+    "section": "basic",
+    "order": 5,
+    "redirect_from": [
+      "/julia/bubble-charts-tutorial/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "bubble-chart-with-dataframes",
+        "text": "Bubble chart with DataFrames"
+      },
+      {
+        "depth": 3,
+        "slug": "simple-bubble-chart",
+        "text": "Simple Bubble Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-marker-size-and-color",
+        "text": "Setting Marker Size and Color"
+      },
+      {
+        "depth": 3,
+        "slug": "scaling-the-size-of-bubble-charts",
+        "text": "Scaling the Size of Bubble Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "hover-text-with-bubble-charts",
+        "text": "Hover Text with Bubble Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "bubble-charts-with-colorscale",
+        "text": "Bubble Charts with Colorscale"
+      },
+      {
+        "depth": 3,
+        "slug": "categorical-bubble-charts",
+        "text": "Categorical Bubble Charts"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "LaTeX",
+    "name": "LaTeX",
+    "description": "How to add LaTeX to julia graphs.",
+    "permalink": "/julia/LaTeX/",
+    "section": "advanced_opt",
+    "order": 5,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "log-plot",
+    "name": "Log Plots",
+    "description": "How to make Log plots in Julia with Plotly.",
+    "permalink": "/julia/log-plot/",
+    "section": "scientific",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "logarithmic-axes",
+        "text": "Logarithmic Axes"
+      }
+    ]
+  },
+  {
+    "slug": "3d-bubble-charts",
+    "name": "3D Bubble Charts",
+    "description": "How to make 3D Bubble Charts in Julia with Plotly. Three examples of 3D Bubble Charts.",
+    "permalink": "/julia/3d-bubble-charts/",
+    "section": "3d_charts",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "3d-bubble-chart-with-plotly-express",
+        "text": "3d Bubble chart with Plotly Express"
+      }
+    ]
+  },
+  {
+    "slug": "dot-plots",
+    "name": "Dot Plots",
+    "description": "How to make dot plots in Julia with Plotly.",
+    "permalink": "/julia/dot-plots/",
+    "section": "basic",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "indicator",
+    "name": "Indicators",
+    "description": "How to make gauge charts in Julia with Plotly.",
+    "permalink": "/julia/indicator/",
+    "section": "financial",
+    "order": 6,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-line-plots",
+    "name": "3D Line Plots",
+    "description": "How to make 3D Line Plots",
+    "permalink": "/julia/3d-line-plots/",
+    "section": "3d_charts",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "3d-line-plots",
+        "text": "3D Line plots"
+      }
+    ]
+  },
+  {
+    "slug": "filled-area-plots",
+    "name": "Filled Area Plots",
+    "description": "How to make filled area plots in Julia with Plotly.",
+    "permalink": "/julia/filled-area-plots/",
+    "section": "basic",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "filled-area-chart-with-plotlygraph_objects",
+        "text": "Filled area chart with plotly.graph_objects"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-area-chart-with-normalized-values",
+        "text": "Stacked Area Chart with Normalized Values"
+      }
+    ]
+  },
+  {
+    "slug": "gauge-charts",
+    "name": "Gauge Charts",
+    "description": "How to make gauge meter charts in Julia with Plotly.",
+    "permalink": "/julia/gauge-charts/",
+    "section": "financial",
+    "order": 7,
+    "redirect_from": [
+      "/julia/gauge-chart/",
+      "/julia/gauge-meter/"
+    ],
+    "headings": []
+  },
+  {
+    "slug": "bullet-charts",
+    "name": "Bullet Charts",
+    "description": "How to make bullet charts in Julia with Plotly.",
+    "permalink": "/julia/bullet-charts/",
+    "section": "financial",
+    "order": 8,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "horizontal-bar-charts",
+    "name": "Horizontal Bar Charts",
+    "description": "How to make horizontal bar charts in Julia with Plotly.",
+    "permalink": "/julia/horizontal-bar-charts/",
+    "section": "basic",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "horizontal-bar-chart",
+        "text": "Horizontal Bar Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "3d-mesh",
+    "name": "3D Mesh Plots",
+    "description": "How to make 3D Mesh Plots",
+    "permalink": "/julia/3d-mesh/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-3d-mesh-example",
+        "text": "Basic 3D Mesh example"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-mesh-example-with-alphahull",
+        "text": "3D Mesh example with Alphahull"
+      },
+      {
+        "depth": 3,
+        "slug": "mesh-tetrahedron",
+        "text": "Mesh Tetrahedron"
+      },
+      {
+        "depth": 3,
+        "slug": "mesh-cube",
+        "text": "Mesh Cube"
+      },
+      {
+        "depth": 3,
+        "slug": "intensity-values-defined-on-vertices-or-cells",
+        "text": "Intensity values defined on vertices or cells"
+      },
+      {
+        "depth": 2,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "3d-isosurface-plots",
+    "name": "3D Isosurface Plots",
+    "description": "How to make 3D Isosurface Plots in Julia with Plotly.",
+    "permalink": "/julia/3d-isosurface-plots/",
+    "section": "3d_charts",
+    "order": 10,
+    "redirect_from": [
+      "/julia/isosurfaces-with-marching-cubes/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "removing-caps-when-visualizing-isosurfaces",
+        "text": "Removing caps when visualizing isosurfaces"
+      },
+      {
+        "depth": 3,
+        "slug": "modifying-the-number-of-isosurfaces",
+        "text": "Modifying the number of isosurfaces"
+      },
+      {
+        "depth": 3,
+        "slug": "changing-the-opacity-of-isosurfaces",
+        "text": "Changing the opacity of isosurfaces"
+      },
+      {
+        "depth": 3,
+        "slug": "changing-the-default-colorscale-of-isosurfaces",
+        "text": "Changing the default colorscale of isosurfaces"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-the-layout-and-appearance-of-isosurface-plots",
+        "text": "Customizing the layout and appearance of isosurface plots"
+      }
+    ]
+  },
+  {
+    "slug": "configuration-options",
+    "name": "Configuration",
+    "description": "How to set the configuration options of figures using PlotlyJS.jl.",
+    "permalink": "/julia/configuration-options/",
+    "section": "file_settings",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "configuration-options",
+        "text": "Configuration Options"
+      },
+      {
+        "depth": 3,
+        "slug": "enabling-scroll-zoom",
+        "text": "Enabling Scroll Zoom"
+      },
+      {
+        "depth": 3,
+        "slug": "turning-off-responsiveness",
+        "text": "Turning Off Responsiveness"
+      },
+      {
+        "depth": 3,
+        "slug": "making-a-static-chart",
+        "text": "Making A Static Chart"
+      },
+      {
+        "depth": 3,
+        "slug": "forcing-the-modebar-to-always-be-visible",
+        "text": "Forcing The Modebar to Always Be Visible"
+      },
+      {
+        "depth": 3,
+        "slug": "preventing-the-modebar-from-appearing",
+        "text": "Preventing the Modebar from Appearing"
+      },
+      {
+        "depth": 3,
+        "slug": "customizing-modebar-download-plot-button",
+        "text": "Customizing Modebar \"Download Plot\" Button"
+      },
+      {
+        "depth": 3,
+        "slug": "removing-modebar-buttons",
+        "text": "Removing Modebar Buttons"
+      },
+      {
+        "depth": 3,
+        "slug": "add-optional-shape-drawing-buttons-to-modebar",
+        "text": "Add optional shape-drawing buttons to modebar"
+      },
+      {
+        "depth": 3,
+        "slug": "double-click-delay",
+        "text": "Double-Click Delay"
+      }
+    ]
+  },
+  {
+    "slug": "2d-histogram-contour",
+    "name": "2D Histogram Contour",
+    "description": "How to make 2D Histogram Contour plots in Julia with Plotly.",
+    "permalink": "/julia/2d-histogram-contour/",
+    "section": "statistical",
+    "order": 11,
+    "redirect_from": [
+      "/julia/2d-density-plots/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "2d-histogram-contours-or-density-contours",
+        "text": "2D Histogram Contours or Density Contours"
+      },
+      {
+        "depth": 3,
+        "slug": "2d-histograms-with-graph-objects",
+        "text": "2D Histograms with Graph Objects"
+      }
+    ]
+  },
+  {
+    "slug": "3d-volume-plots",
+    "name": "3D Volume Plots",
+    "description": "How to make 3D Volume Plots in Julia with Plotly.",
+    "permalink": "/julia/3d-volume-plots/",
+    "section": "3d_charts",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-volume-plot",
+        "text": "Basic volume plot"
+      },
+      {
+        "depth": 3,
+        "slug": "defining-the-opacity-scale-of-volume-plots",
+        "text": "Defining the opacity scale of volume plots"
+      },
+      {
+        "depth": 3,
+        "slug": "defining-a-custom-opacity-scale",
+        "text": "Defining a custom opacity scale"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-caps-to-a-volume-plot",
+        "text": "Adding caps to a volume plot"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-slices-to-a-volume-plot",
+        "text": "Adding slices to a volume plot"
+      }
+    ]
+  },
+  {
+    "slug": "setting-graph-size",
+    "name": "Setting Graph Size",
+    "description": "How to manipulate the graph size, margins and background color.",
+    "permalink": "/julia/setting-graph-size/",
+    "section": "file_settings",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "adjusting-height-width--margins",
+        "text": "Adjusting Height, Width, & Margins"
+      },
+      {
+        "depth": 3,
+        "slug": "adjusting-height-width--margins-with-trace-methods",
+        "text": "Adjusting Height, Width, & Margins With Trace Methods"
+      },
+      {
+        "depth": 3,
+        "slug": "automatically-adjust-margins",
+        "text": "Automatically Adjust Margins"
+      }
+    ]
+  },
+  {
+    "slug": "table",
+    "name": "Tables",
+    "description": "How to make tables in Julia with Plotly.",
+    "permalink": "/julia/table/",
+    "section": "basic",
+    "order": 11,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "cone-plot",
+    "name": "3D Cone Plots",
+    "description": "How to make 3D Cone plots in Julia with Plotly.",
+    "permalink": "/julia/cone-plot/",
+    "section": "3d_charts",
+    "order": 12,
+    "redirect_from": [
+      "/julia/3d-cone/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-3d-cone",
+        "text": "Basic 3D Cone"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-3d-cones",
+        "text": "Multiple 3D Cones"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-cone-lighting",
+        "text": "3D Cone Lighting"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-cone-vortex",
+        "text": "3D Cone Vortex"
+      }
+    ]
+  },
+  {
+    "slug": "tick-formatting",
+    "name": "Formatting Ticks",
+    "description": "How to format axes ticks in Julia with Plotly.",
+    "permalink": "/julia/tick-formatting/",
+    "section": "file_settings",
+    "order": 12,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "network-graphs",
+    "name": "Network Graphs",
+    "description": "How to make Network Graphs in Julia with Plotly. One examples of a network graph with LightGraphs.jl",
+    "permalink": "/julia/network-graphs/",
+    "section": "scientific",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "create-random-graph",
+        "text": "Create random graph"
+      }
+    ]
+  },
+  {
+    "slug": "sankey-diagram",
+    "name": "Sankey Diagram",
+    "description": "How to make Sankey Diagrams in Julia with Plotly.",
+    "permalink": "/julia/sankey-diagram/",
+    "section": "basic",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-sankey-diagram",
+        "text": "Basic Sankey Diagram"
+      },
+      {
+        "depth": 3,
+        "slug": "more-complex-sankey-diagram-with-colored-links",
+        "text": "More complex Sankey diagram with colored links"
+      },
+      {
+        "depth": 3,
+        "slug": "style-sankey-diagram",
+        "text": "Style Sankey Diagram"
+      },
+      {
+        "depth": 3,
+        "slug": "hovertemplate-and-customdata-of-sankey-diagrams",
+        "text": "Hovertemplate and customdata of Sankey diagrams"
+      },
+      {
+        "depth": 3,
+        "slug": "define-node-position",
+        "text": "Define Node Position"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "figure-labels",
+    "name": "Setting the Font, Title, Legend Entries, and Axis Titles",
+    "description": "How to set the global font, title, legend-entries, and axis-titles in Julia.",
+    "permalink": "/julia/figure-labels/",
+    "section": "file_settings",
+    "order": 13,
+    "redirect_from": [
+      "/julia/font/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "automatic-labelling",
+        "text": "Automatic Labelling"
+      },
+      {
+        "depth": 3,
+        "slug": "global-and-local-font-specification",
+        "text": "Global and Local Font Specification"
+      },
+      {
+        "depth": 3,
+        "slug": "manual-labelling",
+        "text": "Manual Labelling"
+      },
+      {
+        "depth": 3,
+        "slug": "align-plot-title",
+        "text": "Align Plot Title"
+      }
+    ]
+  },
+  {
+    "slug": "axes",
+    "name": "Axes",
+    "description": "How to adjust axes properties in Julia - axes titles, styling and coloring axes and grid lines, ticks, tick labels and more.",
+    "permalink": "/julia/axes/",
+    "section": "file_settings",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "2-d-cartesian-axis-types-and-auto-detection",
+        "text": "2-D Cartesian Axis Types and Auto-Detection"
+      },
+      {
+        "depth": 3,
+        "slug": "forcing-an-axis-to-be-categorical",
+        "text": "Forcing an axis to be categorical"
+      },
+      {
+        "depth": 3,
+        "slug": "set-axis-title-position",
+        "text": "Set axis title position"
+      },
+      {
+        "depth": 3,
+        "slug": "axis-lines-grid-and-zerolines",
+        "text": "Axis lines: grid and zerolines"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes",
+        "text": "Fixed Ratio Axes"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes-with-compressed-domain",
+        "text": "Fixed Ratio Axes with Compressed domain"
+      },
+      {
+        "depth": 3,
+        "slug": "fixed-ratio-axes-with-compressed-domain-1",
+        "text": "Fixed Ratio Axes with Compressed domain"
+      },
+      {
+        "depth": 3,
+        "slug": "axis-range-for-log-axis-type",
+        "text": "Axis range for log axis type"
+      }
+    ]
+  },
+  {
+    "slug": "carpet-contour",
+    "name": "Carpet Contour Plot",
+    "description": "How to make carpet contour plots in Julia with Plotly.",
+    "permalink": "/julia/carpet-contour/",
+    "section": "scientific",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-carpet-plot",
+        "text": "Basic Carpet Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "add-contours",
+        "text": "Add Contours"
+      },
+      {
+        "depth": 3,
+        "slug": "add-multiple-traces",
+        "text": "Add Multiple Traces"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "carpet-scatter",
+    "name": "Carpet Scatter Plot",
+    "description": "How to make carpet scatter plots in Julia with Plotly.",
+    "permalink": "/julia/carpet-scatter/",
+    "section": "scientific",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-carpet-plot",
+        "text": "Basic Carpet Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "add-carpet-scatter-trace",
+        "text": "Add Carpet Scatter Trace"
+      },
+      {
+        "depth": 3,
+        "slug": "add-multiple-scatter-traces",
+        "text": "Add Multiple Scatter Traces"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "continuous-error-bars",
+    "name": "Continuous Error Bands",
+    "description": "Add continuous error bands to charts in Julia with Plotly.",
+    "permalink": "/julia/continuous-error-bars/",
+    "section": "statistical",
+    "order": 15,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "legend",
+    "name": "Legends",
+    "description": "How to configure and style the legend in Plotly with Julia.",
+    "permalink": "/julia/legend/",
+    "section": "file_settings",
+    "order": 15,
+    "redirect_from": [
+      "/julia/horizontal-legend/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "trace-types-legends-and-color-bars",
+        "text": "Trace Types, Legends and Color Bars"
+      },
+      {
+        "depth": 3,
+        "slug": "legends-with-dataframe",
+        "text": "Legends with DataFrame"
+      },
+      {
+        "depth": 3,
+        "slug": "legend-order",
+        "text": "Legend Order"
+      },
+      {
+        "depth": 3,
+        "slug": "legend-positioning",
+        "text": "Legend Positioning"
+      },
+      {
+        "depth": 3,
+        "slug": "hiding-legend-items",
+        "text": "Hiding Legend Items"
+      }
+    ]
+  },
+  {
+    "slug": "multiple-axes",
+    "name": "Multiple Axes",
+    "description": "How to make a graph with multiple axes (dual y-axis plots, plots with secondary axes) in julia.",
+    "permalink": "/julia/multiple-axes/",
+    "section": "file_settings",
+    "order": 16,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "polar-chart",
+    "name": "Polar Charts",
+    "description": "How to make polar charts in Julia with Plotly.",
+    "permalink": "/julia/polar-chart/",
+    "section": "scientific",
+    "order": 16,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "polar-chart",
+        "text": "Polar chart"
+      }
+    ]
+  },
+  {
+    "slug": "subplots",
+    "name": "Subplots",
+    "description": "How to make subplots in with Plotly's Julia graphing library. Examples of stacked, custom-sized, gridded, and annotated subplots.",
+    "permalink": "/julia/subplots/",
+    "section": "file_settings",
+    "order": 17,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "the-subplots-type",
+        "text": "The Subplots type"
+      },
+      {
+        "depth": 3,
+        "slug": "low-level-api",
+        "text": "Low Level API"
+      }
+    ]
+  },
+  {
+    "slug": "graphing-multiple-chart-types",
+    "name": "Multiple Chart Types",
+    "description": "How to design figures with multiple chart types in julia.",
+    "permalink": "/julia/graphing-multiple-chart-types/",
+    "section": "file_settings",
+    "order": 18,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "chart-types-versus-trace-types",
+        "text": "Chart Types versus Trace Types"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-trace-types",
+        "text": "Multiple Trace Types"
+      }
+    ]
+  },
+  {
+    "slug": "marker-style",
+    "name": "Styling Markers",
+    "description": "How to style markers in Julia with Plotly.",
+    "permalink": "/julia/marker-style/",
+    "section": "file_settings",
+    "order": 20,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "add-marker-border",
+        "text": "Add Marker Border"
+      },
+      {
+        "depth": 3,
+        "slug": "opacity",
+        "text": "Opacity"
+      },
+      {
+        "depth": 3,
+        "slug": "marker-opacity",
+        "text": "Marker Opacity"
+      },
+      {
+        "depth": 3,
+        "slug": "color-opacity",
+        "text": "Color Opacity"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-marker-symbols",
+        "text": "Custom Marker Symbols"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "embedding-plotly-graphs-in-html",
+    "name": "Embedding Plotly Graphs in HTML",
+    "description": "How to embed plotly graphs in an iframe in HTML.",
+    "permalink": "/julia/embedding-plotly-graphs-in-html/",
+    "section": "file_settings",
+    "order": 22,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "text-and-annotations",
+    "name": "Text and Annotations",
+    "description": "How to add text labels and annotations to plots in julia.",
+    "permalink": "/julia/text-and-annotations/",
+    "section": "file_settings",
+    "order": 22,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "adding-text-to-figures",
+        "text": "Adding Text to Figures"
+      },
+      {
+        "depth": 3,
+        "slug": "setting-the-title",
+        "text": "Setting the Title"
+      },
+      {
+        "depth": 3,
+        "slug": "text-on-scatter-plots",
+        "text": "Text on scatter plots"
+      },
+      {
+        "depth": 3,
+        "slug": "text-positioning-on-scatter-and-line-plots",
+        "text": "Text positioning on scatter and line plots"
+      },
+      {
+        "depth": 3,
+        "slug": "controlling-text-fontsize-with-uniformtext",
+        "text": "Controlling text fontsize with uniformtext"
+      },
+      {
+        "depth": 3,
+        "slug": "controlling-text-fontsize-with-textfont",
+        "text": "Controlling text fontsize with textfont"
+      },
+      {
+        "depth": 3,
+        "slug": "text-annotations",
+        "text": "Text Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "3d-annotations",
+        "text": "3D Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-text-color-and-styling",
+        "text": "Custom Text Color and Styling"
+      },
+      {
+        "depth": 3,
+        "slug": "styling-and-coloring-annotations",
+        "text": "Styling and Coloring Annotations"
+      },
+      {
+        "depth": 3,
+        "slug": "text-font-as-an-array---styling-each-text-element",
+        "text": "Text Font as an Array - Styling Each Text Element"
+      },
+      {
+        "depth": 3,
+        "slug": "positioning-text-annotations-absolutely",
+        "text": "Positioning Text Annotations Absolutely"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-annotations-referenced-to-an-axis",
+        "text": "Adding Annotations Referenced to an Axis"
+      },
+      {
+        "depth": 3,
+        "slug": "specifying-the-texts-position-absolutely",
+        "text": "Specifying the Text's Position Absolutely"
+      },
+      {
+        "depth": 3,
+        "slug": "customize-displayed-text-with-a-text-template",
+        "text": "Customize Displayed Text with a Text Template"
+      },
+      {
+        "depth": 3,
+        "slug": "customize-text-template",
+        "text": "Customize Text Template"
+      },
+      {
+        "depth": 3,
+        "slug": "set-date-in-text-template",
+        "text": "Set Date in Text Template"
+      }
+    ]
+  },
+  {
+    "slug": "images",
+    "name": "Images",
+    "description": "How to add images to charts as background images or logos.",
+    "permalink": "/julia/images/",
+    "section": "file_settings",
+    "order": 24,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "annotating-layout-image-with-shapes",
+        "text": "Annotating layout image with shapes"
+      },
+      {
+        "depth": 3,
+        "slug": "images-placed-relative-to-axes",
+        "text": "Images Placed Relative to Axes"
+      }
+    ]
+  },
+  {
+    "slug": "shapes",
+    "name": "Shapes",
+    "description": "How to make SVG shapes in Julia. Examples of lines, circle, rectangle, and path.",
+    "permalink": "/julia/shapes/",
+    "section": "file_settings",
+    "order": 25,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "adding-lines-and-polygons-to-figures",
+        "text": "Adding Lines and Polygons to Figures"
+      },
+      {
+        "depth": 3,
+        "slug": "shape-drawing-with-scatter-traces",
+        "text": "Shape-drawing with Scatter traces"
+      },
+      {
+        "depth": 3,
+        "slug": "drawing-shapes-with-a-mouse-on-cartesian-plots",
+        "text": "Drawing shapes with a Mouse on Cartesian plots"
+      },
+      {
+        "depth": 3,
+        "slug": "style-of-user-drawn-shapes",
+        "text": "Style of user-drawn shapes"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "interactive-html-export",
+    "name": "Interactive HTML Export",
+    "description": "Plotly allows you to save interactive HTML versions of your figures to your local disk.",
+    "permalink": "/julia/interactive-html-export/",
+    "section": "file_settings",
+    "order": 31,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "interactive-vs-static-export",
+        "text": "Interactive vs Static Export"
+      },
+      {
+        "depth": 3,
+        "slug": "saving-to-an-html-file",
+        "text": "Saving to an HTML file"
+      },
+      {
+        "depth": 3,
+        "slug": "controlling-the-size-of-the-html-file",
+        "text": "Controlling the size of the HTML file"
+      },
+      {
+        "depth": 3,
+        "slug": "full-parameter-documentation",
+        "text": "Full Parameter Documentation"
+      }
+    ]
+  },
+  {
+    "slug": "getting-started",
+    "name": "Getting started with Plotly",
+    "description": "Getting Started with Plotly for Julia.",
+    "permalink": "/julia/getting-started/",
+    "section": "base",
+    "order": 9999,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "installation",
+        "text": "Installation"
+      },
+      {
+        "depth": 3,
+        "slug": "where-to-next",
+        "text": "Where to next?"
+      }
+    ]
+  }
+]

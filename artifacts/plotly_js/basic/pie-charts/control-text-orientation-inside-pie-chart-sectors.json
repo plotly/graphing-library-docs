@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4243738c83f4cf4b77c02bbb21cd08e95afc31c8418d8e9b0a6d65344ed51942",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/pie-charts",
+      "permalink": "javascript/pie-charts/",
+      "name": "Pie Charts"
+    },
+    "example": {
+      "slug": "control-text-orientation-inside-pie-chart-sectors",
+      "index": 5,
+      "name": "Control Text Orientation Inside Pie Chart Sectors",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "pie",
+      "values": [2, 3, 4, 4],
+      "labels": ["Wages", "Operating expenses", "Cost of sales", "Insurance"],
+      "textinfo": "label+percent",
+      "insidetextorientation": "radial"
+    }
+  ],
+  "layout": [
+    {
+      "height": 700,
+      "width": 700
+    }
+  ]
+}

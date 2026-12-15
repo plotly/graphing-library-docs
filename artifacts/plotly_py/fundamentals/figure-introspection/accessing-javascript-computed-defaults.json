@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b5e4513a56ec7746e01fa7cc860ea3d40ba13daab19f5171f397c8859eeffc2d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/figure-introspection",
+      "permalink": "python/figure-introspection/",
+      "name": "Introspecting Figures"
+    },
+    "example": {
+      "slug": "accessing-javascript-computed-defaults",
+      "index": 4,
+      "name": "Accessing Javascript-Computed Defaults",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "mode": "markers+text",
+      "text": ["Point A", "Point B"],
+      "x": [10, 20],
+      "y": [20, 10],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "height": 400,
+    "template": {
+      "data": {
+        "scatter": [
+          {
+            "type": "scatter"
+          }
+        ]
+      }
+    },
+    "width": 400
+  }
+}

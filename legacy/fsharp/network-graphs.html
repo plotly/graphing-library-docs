@@ -1,0 +1,339 @@
+
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.2/require.js"></script>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[1]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Plotly.NET,  2.0.0-preview.8&quot;</span>
+<span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Plotly.NET.Interactive,  2.0.0-preview.8&quot;</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_html rendered_html output_subarea ">
+
+<div>
+    <div id='dotnet-interactive-this-cell-9222.Microsoft.DotNet.Interactive.Http.HttpPort' style='display: none'>
+        The below script needs to be able to find the current output cell; this is an easy method to get it.
+    </div>
+    <script type='text/javascript'>
+async function probeAddresses(probingAddresses) {
+    function timeout(ms, promise) {
+        return new Promise(function (resolve, reject) {
+            setTimeout(function () {
+                reject(new Error('timeout'))
+            }, ms)
+            promise.then(resolve, reject)
+        })
+    }
+
+    if (Array.isArray(probingAddresses)) {
+        for (let i = 0; i < probingAddresses.length; i++) {
+
+            let rootUrl = probingAddresses[i];
+
+            if (!rootUrl.endsWith('/')) {
+                rootUrl = `${rootUrl}/`;
+            }
+
+            try {
+                let response = await timeout(1000, fetch(`${rootUrl}discovery`, {
+                    method: 'POST',
+                    cache: 'no-cache',
+                    mode: 'cors',
+                    timeout: 1000,
+                    headers: {
+                        'Content-Type': 'text/plain'
+                    },
+                    body: probingAddresses[i]
+                }));
+
+                if (response.status == 200) {
+                    return rootUrl;
+                }
+            }
+            catch (e) { }
+        }
+    }
+}
+
+function loadDotnetInteractiveApi() {
+    probeAddresses(["http://192.168.0.3:1000/", "http://127.0.0.1:1000/"])
+        .then((root) => {
+        // use probing to find host url and api resources
+        // load interactive helpers and language services
+        let dotnetInteractiveRequire = require.config({
+        context: '9222.Microsoft.DotNet.Interactive.Http.HttpPort',
+                paths:
+            {
+                'dotnet-interactive': `${root}resources`
+                }
+        }) || require;
+
+            window.dotnetInteractiveRequire = dotnetInteractiveRequire;
+
+            window.configureRequireFromExtension = function(extensionName, extensionCacheBuster) {
+                let paths = {};
+                paths[extensionName] = `${root}extensions/${extensionName}/resources/`;
+                
+                let internalRequire = require.config({
+                    context: extensionCacheBuster,
+                    paths: paths,
+                    urlArgs: `cacheBuster=${extensionCacheBuster}`
+                    }) || require;
+
+                return internalRequire
+            };
+        
+            dotnetInteractiveRequire([
+                    'dotnet-interactive/dotnet-interactive'
+                ],
+                function (dotnet) {
+                    dotnet.init(window);
+                },
+                function (error) {
+                    console.log(error);
+                }
+            );
+        })
+        .catch(error => {console.log(error);});
+    }
+
+// ensure `require` is available globally
+if ((typeof(require) !==  typeof(Function)) || (typeof(require.config) !== typeof(Function))) {
+    let require_script = document.createElement('script');
+    require_script.setAttribute('src', 'https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js');
+    require_script.setAttribute('type', 'text/javascript');
+    
+    
+    require_script.onload = function() {
+        loadDotnetInteractiveApi();
+    };
+
+    document.getElementsByTagName('head')[0].appendChild(require_script);
+}
+else {
+    loadDotnetInteractiveApi();
+}
+
+    </script>
+</div>
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_html rendered_html output_subarea ">
+<div><div></div><div></div><div><strong>Installed Packages</strong><ul><li><span>Plotly.NET, 2.0.0-preview.8</span></li><li><span>Plotly.NET.Interactive, 2.0.0-preview.8</span></li></ul></div></div>
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_markdown rendered_html output_subarea ">
+<p>Loading extensions from <code>Plotly.NET.Interactive.dll</code></p>
+
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_markdown rendered_html output_subarea ">
+<p>Added Kernel Extension including formatters for Plotly.NET charts.</p>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Create-Nodes">Create Nodes<a class="anchor-link" href="#Create-Nodes">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[2]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="c1">//open QuickGraph</span>
+<span class="k">open</span> <span class="nn">Plotly.NET</span>
+<span class="k">open</span> <span class="nn">Plotly.NET.LayoutObjects</span>
+
+
+<span class="k">let</span> <span class="nv">x</span> <span class="o">=</span> <span class="o">[</span><span class="mi">2</span><span class="o">;</span><span class="mi">3</span><span class="o">;</span><span class="mi">5</span><span class="o">;</span><span class="mi">1</span><span class="o">;</span><span class="mi">10</span><span class="o">;</span><span class="mi">3</span><span class="o">]</span>
+<span class="k">let</span> <span class="nv">y</span> <span class="o">=</span> <span class="o">[</span><span class="mi">12</span><span class="o">;</span><span class="mi">14</span><span class="o">;</span><span class="mi">7</span><span class="o">;</span><span class="mi">2</span><span class="o">;</span><span class="mi">15</span><span class="o">;</span><span class="mi">4</span><span class="o">]</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Point</span><span class="o">(</span><span class="n">x</span><span class="o">,</span><span class="n">y</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withMarkerStyle</span><span class="o">(</span><span class="n">Size</span><span class="o">=</span><span class="mi">10</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withXAxis</span><span class="o">(</span><span class="nn">LinearAxis</span><span class="p">.</span><span class="n">init</span><span class="o">(</span><span class="n">ShowTickLabels</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowGrid</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowLine</span><span class="o">=</span><span class="k">false</span><span class="o">))</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYAxis</span><span class="o">(</span><span class="nn">LinearAxis</span><span class="p">.</span><span class="n">init</span><span class="o">(</span><span class="n">ShowTickLabels</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowGrid</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowLine</span><span class="o">=</span><span class="k">false</span><span class="o">))</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[2]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="86b403b3-623b-4cdb-a545-94ad7358764c" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_86b403b3623b4cdba54594ad7358764c = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-latest.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"markers","x":[2,3,5,1,10,3],"y":[12,14,7,2,15,4],"marker":{"size":10}}];
+            var layout = {"xaxis":{"showticklabels":false,"showline":false,"showgrid":false},"yaxis":{"showticklabels":false,"showline":false,"showgrid":false}};
+            var config = {};
+            Plotly.newPlot('86b403b3-623b-4cdb-a545-94ad7358764c', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_86b403b3623b4cdba54594ad7358764c();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_86b403b3623b4cdba54594ad7358764c();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Create-Edges">Create Edges<a class="anchor-link" href="#Create-Edges">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[3]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">System</span>
+
+<span class="k">let</span> <span class="nv">rand</span> <span class="o">=</span> <span class="k">new</span> <span class="n">Random</span><span class="bp">()</span>
+
+<span class="k">let</span> <span class="nv">x</span> <span class="o">=</span> <span class="o">[</span><span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="mi">0</span><span class="o">..</span><span class="mi">100</span> <span class="o">-&gt;</span> <span class="n">rand</span><span class="o">.</span><span class="n">Next</span><span class="o">(</span><span class="mi">0</span><span class="o">,</span><span class="mi">100</span><span class="o">)</span> <span class="o">]</span>
+<span class="k">let</span> <span class="nv">y</span> <span class="o">=</span> <span class="o">[</span><span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="n">x</span> <span class="o">-&gt;</span> <span class="n">rand</span><span class="o">.</span><span class="n">Next</span><span class="o">(</span><span class="mi">0</span><span class="o">,</span><span class="mi">100</span><span class="o">)</span> <span class="o">]</span>
+
+<span class="k">let</span> <span class="nv">edges</span> <span class="o">=</span> <span class="o">[</span><span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="n">x</span> <span class="o">-&gt;</span>  <span class="k">let</span> <span class="nv">i</span> <span class="o">=</span> <span class="n">rand</span><span class="o">.</span><span class="n">Next</span><span class="o">(</span><span class="mi">0</span><span class="o">,</span><span class="mi">100</span><span class="o">)</span>
+                            <span class="k">let</span> <span class="nv">j</span> <span class="o">=</span> <span class="n">rand</span><span class="o">.</span><span class="n">Next</span><span class="o">(</span><span class="mi">0</span><span class="o">,</span><span class="mi">100</span><span class="o">)</span>                            
+                            <span class="nn">Shape</span><span class="p">.</span><span class="n">init</span><span class="o">(</span><span class="nn">StyleParam</span><span class="p">.</span><span class="nn">ShapeType</span><span class="p">.</span><span class="n">Line</span><span class="o">,</span><span class="n">X0</span><span class="o">=</span><span class="n">x</span><span class="o">.[</span><span class="n">i</span><span class="o">],</span><span class="n">X1</span><span class="o">=</span><span class="n">x</span><span class="o">.[</span><span class="n">j</span><span class="o">],</span><span class="n">Y0</span><span class="o">=</span><span class="n">y</span><span class="o">.[</span><span class="n">i</span><span class="o">],</span><span class="n">Y1</span><span class="o">=</span><span class="n">y</span><span class="o">.[</span><span class="n">j</span><span class="o">],</span><span class="n">Line</span><span class="o">=</span><span class="nn">Line</span><span class="p">.</span><span class="n">init</span><span class="o">(</span><span class="n">Color</span><span class="o">=</span><span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;#888&quot;</span><span class="o">,</span><span class="n">Width</span><span class="o">=</span><span class="mi">0</span><span class="o">.</span><span class="mi">5</span><span class="o">))]</span>
+
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Point</span><span class="o">(</span><span class="n">x</span><span class="o">,</span><span class="n">y</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withMarkerStyle</span><span class="o">(</span><span class="n">Size</span><span class="o">=</span><span class="mi">10</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withXAxis</span><span class="o">(</span><span class="nn">LinearAxis</span><span class="p">.</span><span class="n">init</span><span class="o">(</span><span class="n">ShowTickLabels</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowGrid</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowLine</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ZeroLine</span><span class="o">=</span><span class="k">false</span><span class="o">))</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYAxis</span><span class="o">(</span><span class="nn">LinearAxis</span><span class="p">.</span><span class="n">init</span><span class="o">(</span><span class="n">ShowTickLabels</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowGrid</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ShowLine</span><span class="o">=</span><span class="k">false</span><span class="o">,</span><span class="n">ZeroLine</span><span class="o">=</span><span class="k">false</span><span class="o">))</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withShapes</span> <span class="n">edges</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[3]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="86455218-2c27-4d73-a093-b2a3dc731e76" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_864552182c274d73a093b2a3dc731e76 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-latest.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"markers","x":[78,99,72,96,38,87,86,42,72,51,75,72,66,69,84,46,25,29,61,81,76,87,43,82,91,46,5,30,71,24,83,15,95,9,74,56,76,30,24,68,1,7,87,24,6,22,70,15,39,40,63,28,9,42,22,90,55,89,4,91,82,55,70,47,68,60,76,57,94,27,69,94,4,92,79,68,99,19,75,69,76,89,90,31,60,54,5,52,87,84,1,86,26,32,86,45,37,40,55,46,45],"y":[13,21,11,70,69,23,16,62,53,91,35,13,35,15,93,64,38,86,13,54,24,69,10,26,82,68,71,6,34,31,58,63,29,24,63,67,79,61,91,31,88,90,33,92,65,72,90,17,93,80,98,53,42,92,21,43,11,85,87,1,52,10,28,22,32,72,84,11,51,25,85,77,95,82,65,33,36,17,61,9,77,54,13,53,33,5,20,36,2,20,56,94,74,89,78,78,62,11,60,92,88],"marker":{"size":10}}];
+            var layout = {"xaxis":{"showticklabels":false,"showline":false,"showgrid":false,"zeroline":false},"yaxis":{"showticklabels":false,"showline":false,"showgrid":false,"zeroline":false},"shapes":[{"type":"line","x0":69,"x1":76,"y0":9,"y1":84,"line":{"color":"#888","width":0.5}},{"type":"line","x0":57,"x1":45,"y0":11,"y1":78,"line":{"color":"#888","width":0.5}},{"type":"line","x0":87,"x1":89,"y0":69,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":82,"x1":5,"y0":52,"y1":71,"line":{"color":"#888","width":0.5}},{"type":"line","x0":52,"x1":86,"y0":36,"y1":16,"line":{"color":"#888","width":0.5}},{"type":"line","x0":86,"x1":82,"y0":78,"y1":26,"line":{"color":"#888","width":0.5}},{"type":"line","x0":19,"x1":82,"y0":17,"y1":26,"line":{"color":"#888","width":0.5}},{"type":"line","x0":55,"x1":37,"y0":60,"y1":62,"line":{"color":"#888","width":0.5}},{"type":"line","x0":79,"x1":84,"y0":65,"y1":20,"line":{"color":"#888","width":0.5}},{"type":"line","x0":30,"x1":28,"y0":6,"y1":53,"line":{"color":"#888","width":0.5}},{"type":"line","x0":15,"x1":72,"y0":17,"y1":53,"line":{"color":"#888","width":0.5}},{"type":"line","x0":15,"x1":94,"y0":63,"y1":51,"line":{"color":"#888","width":0.5}},{"type":"line","x0":86,"x1":96,"y0":94,"y1":70,"line":{"color":"#888","width":0.5}},{"type":"line","x0":87,"x1":96,"y0":23,"y1":70,"line":{"color":"#888","width":0.5}},{"type":"line","x0":5,"x1":94,"y0":20,"y1":77,"line":{"color":"#888","width":0.5}},{"type":"line","x0":91,"x1":89,"y0":82,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":94,"x1":87,"y0":51,"y1":69,"line":{"color":"#888","width":0.5}},{"type":"line","x0":40,"x1":52,"y0":11,"y1":36,"line":{"color":"#888","width":0.5}},{"type":"line","x0":22,"x1":89,"y0":72,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":66,"x1":15,"y0":35,"y1":17,"line":{"color":"#888","width":0.5}},{"type":"line","x0":82,"x1":75,"y0":52,"y1":35,"line":{"color":"#888","width":0.5}},{"type":"line","x0":46,"x1":69,"y0":64,"y1":15,"line":{"color":"#888","width":0.5}},{"type":"line","x0":70,"x1":69,"y0":28,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":37,"x1":76,"y0":62,"y1":84,"line":{"color":"#888","width":0.5}},{"type":"line","x0":76,"x1":89,"y0":77,"y1":54,"line":{"color":"#888","width":0.5}},{"type":"line","x0":52,"x1":43,"y0":36,"y1":10,"line":{"color":"#888","width":0.5}},{"type":"line","x0":9,"x1":7,"y0":24,"y1":90,"line":{"color":"#888","width":0.5}},{"type":"line","x0":1,"x1":94,"y0":88,"y1":77,"line":{"color":"#888","width":0.5}},{"type":"line","x0":74,"x1":46,"y0":63,"y1":92,"line":{"color":"#888","width":0.5}},{"type":"line","x0":38,"x1":29,"y0":69,"y1":86,"line":{"color":"#888","width":0.5}},{"type":"line","x0":9,"x1":89,"y0":42,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":68,"x1":25,"y0":31,"y1":38,"line":{"color":"#888","width":0.5}},{"type":"line","x0":90,"x1":76,"y0":13,"y1":79,"line":{"color":"#888","width":0.5}},{"type":"line","x0":90,"x1":90,"y0":43,"y1":43,"line":{"color":"#888","width":0.5}},{"type":"line","x0":46,"x1":75,"y0":68,"y1":35,"line":{"color":"#888","width":0.5}},{"type":"line","x0":28,"x1":25,"y0":53,"y1":38,"line":{"color":"#888","width":0.5}},{"type":"line","x0":99,"x1":69,"y0":36,"y1":9,"line":{"color":"#888","width":0.5}},{"type":"line","x0":86,"x1":30,"y0":94,"y1":61,"line":{"color":"#888","width":0.5}},{"type":"line","x0":26,"x1":29,"y0":74,"y1":86,"line":{"color":"#888","width":0.5}},{"type":"line","x0":86,"x1":76,"y0":16,"y1":24,"line":{"color":"#888","width":0.5}},{"type":"line","x0":86,"x1":68,"y0":16,"y1":31,"line":{"color":"#888","width":0.5}},{"type":"line","x0":43,"x1":87,"y0":10,"y1":23,"line":{"color":"#888","width":0.5}},{"type":"line","x0":31,"x1":99,"y0":53,"y1":21,"line":{"color":"#888","width":0.5}},{"type":"line","x0":82,"x1":30,"y0":26,"y1":6,"line":{"color":"#888","width":0.5}},{"type":"line","x0":89,"x1":5,"y0":54,"y1":71,"line":{"color":"#888","width":0.5}},{"type":"line","x0":9,"x1":70,"y0":42,"y1":90,"line":{"color":"#888","width":0.5}},{"type":"line","x0":42,"x1":86,"y0":92,"y1":78,"line":{"color":"#888","width":0.5}},{"type":"line","x0":45,"x1":96,"y0":78,"y1":70,"line":{"color":"#888","width":0.5}},{"type":"line","x0":69,"x1":46,"y0":85,"y1":92,"line":{"color":"#888","width":0.5}},{"type":"line","x0":83,"x1":46,"y0":58,"y1":68,"line":{"color":"#888","width":0.5}},{"type":"line","x0":46,"x1":7,"y0":64,"y1":90,"line":{"color":"#888","width":0.5}},{"type":"line","x0":1,"x1":69,"y0":88,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":83,"x1":69,"y0":58,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":22,"x1":42,"y0":72,"y1":92,"line":{"color":"#888","width":0.5}},{"type":"line","x0":63,"x1":96,"y0":98,"y1":70,"line":{"color":"#888","width":0.5}},{"type":"line","x0":75,"x1":29,"y0":61,"y1":86,"line":{"color":"#888","width":0.5}},{"type":"line","x0":26,"x1":31,"y0":74,"y1":53,"line":{"color":"#888","width":0.5}},{"type":"line","x0":72,"x1":66,"y0":13,"y1":35,"line":{"color":"#888","width":0.5}},{"type":"line","x0":74,"x1":74,"y0":63,"y1":63,"line":{"color":"#888","width":0.5}},{"type":"line","x0":95,"x1":89,"y0":29,"y1":54,"line":{"color":"#888","width":0.5}},{"type":"line","x0":66,"x1":30,"y0":35,"y1":6,"line":{"color":"#888","width":0.5}},{"type":"line","x0":79,"x1":46,"y0":65,"y1":92,"line":{"color":"#888","width":0.5}},{"type":"line","x0":89,"x1":38,"y0":85,"y1":69,"line":{"color":"#888","width":0.5}},{"type":"line","x0":47,"x1":90,"y0":22,"y1":13,"line":{"color":"#888","width":0.5}},{"type":"line","x0":60,"x1":52,"y0":33,"y1":36,"line":{"color":"#888","width":0.5}},{"type":"line","x0":76,"x1":32,"y0":84,"y1":89,"line":{"color":"#888","width":0.5}},{"type":"line","x0":52,"x1":89,"y0":36,"y1":54,"line":{"color":"#888","width":0.5}},{"type":"line","x0":87,"x1":60,"y0":23,"y1":72,"line":{"color":"#888","width":0.5}},{"type":"line","x0":46,"x1":28,"y0":92,"y1":53,"line":{"color":"#888","width":0.5}},{"type":"line","x0":79,"x1":69,"y0":65,"y1":15,"line":{"color":"#888","width":0.5}},{"type":"line","x0":90,"x1":69,"y0":43,"y1":85,"line":{"color":"#888","width":0.5}},{"type":"line","x0":19,"x1":75,"y0":17,"y1":61,"line":{"color":"#888","width":0.5}},{"type":"line","x0":15,"x1":56,"y0":17,"y1":67,"line":{"color":"#888","width":0.5}},{"type":"line","x0":42,"x1":27,"y0":92,"y1":25,"line":{"color":"#888","width":0.5}},{"type":"line","x0":90,"x1":31,"y0":13,"y1":53,"line":{"color":"#888","width":0.5}},{"type":"line","x0":94,"x1":56,"y0":51,"y1":67,"line":{"color":"#888","width":0.5}},{"type":"line","x0":76,"x1":40,"y0":84,"y1":80,"line":{"color":"#888","width":0.5}},{"type":"line","x0":66,"x1":52,"y0":35,"y1":36,"line":{"color":"#888","width":0.5}},{"type":"line","x0":76,"x1":1,"y0":84,"y1":88,"line":{"color":"#888","width":0.5}},{"type":"line","x0":69,"x1":5,"y0":15,"y1":71,"line":{"color":"#888","width":0.5}},{"type":"line","x0":42,"x1":70,"y0":62,"y1":28,"line":{"color":"#888","width":0.5}},{"type":"line","x0":94,"x1":70,"y0":51,"y1":28,"line":{"color":"#888","width":0.5}},{"type":"line","x0":76,"x1":54,"y0":79,"y1":5,"line":{"color":"#888","width":0.5}},{"type":"line","x0":24,"x1":72,"y0":31,"y1":13,"line":{"color":"#888","width":0.5}},{"type":"line","x0":75,"x1":70,"y0":61,"y1":90,"line":{"color":"#888","width":0.5}},{"type":"line","x0":66,"x1":31,"y0":35,"y1":53,"line":{"color":"#888","width":0.5}},{"type":"line","x0":82,"x1":81,"y0":52,"y1":54,"line":{"color":"#888","width":0.5}},{"type":"line","x0":46,"x1":87,"y0":68,"y1":33,"line":{"color":"#888","width":0.5}},{"type":"line","x0":63,"x1":37,"y0":98,"y1":62,"line":{"color":"#888","width":0.5}},{"type":"line","x0":9,"x1":87,"y0":42,"y1":69,"line":{"color":"#888","width":0.5}},{"type":"line","x0":28,"x1":32,"y0":53,"y1":89,"line":{"color":"#888","width":0.5}},{"type":"line","x0":78,"x1":99,"y0":13,"y1":21,"line":{"color":"#888","width":0.5}},{"type":"line","x0":81,"x1":83,"y0":54,"y1":58,"line":{"color":"#888","width":0.5}},{"type":"line","x0":30,"x1":30,"y0":6,"y1":61,"line":{"color":"#888","width":0.5}},{"type":"line","x0":94,"x1":29,"y0":51,"y1":86,"line":{"color":"#888","width":0.5}},{"type":"line","x0":55,"x1":4,"y0":60,"y1":87,"line":{"color":"#888","width":0.5}},{"type":"line","x0":30,"x1":39,"y0":61,"y1":93,"line":{"color":"#888","width":0.5}},{"type":"line","x0":87,"x1":26,"y0":23,"y1":74,"line":{"color":"#888","width":0.5}},{"type":"line","x0":99,"x1":84,"y0":21,"y1":93,"line":{"color":"#888","width":0.5}},{"type":"line","x0":87,"x1":70,"y0":33,"y1":28,"line":{"color":"#888","width":0.5}},{"type":"line","x0":86,"x1":7,"y0":16,"y1":90,"line":{"color":"#888","width":0.5}}]};
+            var config = {};
+            Plotly.newPlot('86455218-2c27-4d73-a093-b2a3dc731e76', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_864552182c274d73a093b2a3dc731e76();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_864552182c274d73a093b2a3dc731e76();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+ 
+
+

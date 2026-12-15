@@ -1,0 +1,12 @@
+<h2 id="overwrite-chart-data-with-new-data">Overwrite chart data with new data</h2>
+<pre>plotly([1, 2], [1, 2], struct('filename', 'name-of-my-plotly-file'));
+</pre>
+<img src="http://i.imgur.com/VuobuN3.gif">
+<h2 id="add-data-to-an-existing-trace">Add data to an existing trace</h2>
+<pre>plotly([1, 2], [1, 2], struct('filename', 'name-of-my-plotly-file', <b>'fileopt', 'extend'</b>));
+</pre>
+<img src="http://i.imgur.com/2LhVSX6.gif">
+<h2 id="add-new-traces-to-a-chart">Add new traces to a chart</h2>
+<pre>plotly([1, 2], [1, 2], struct('filename', 'name-of-my-plotly-file', <b>'fileopt', 'append'</b>));
+</pre>
+<img src="http://i.imgur.com/RzrURdn.gif">

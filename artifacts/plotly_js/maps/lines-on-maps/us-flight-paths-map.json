@@ -1,0 +1,2182 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:eeca80a63d4fc86d56e210da81848bc5a8a0610162c4cff807493e1a937cd292",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/lines-on-maps",
+      "permalink": "javascript/lines-on-maps/",
+      "name": "Lines on Maps"
+    },
+    "example": {
+      "slug": "us-flight-paths-map",
+      "index": 3,
+      "name": "US Flight Paths Map",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-106.6091944"],
+      "lat": ["32.89595056", "35.04022222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.48577680525164113
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-97.66987194"],
+      "lat": ["41.979595", "30.19453278"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.18161925601750548
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-72.68322833"],
+      "lat": ["32.89595056", "41.93887417"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1772428884026258
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-72.68322833"],
+      "lat": ["18.43941667", "41.93887417"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-86.75354972"],
+      "lat": ["32.89595056", "33.56294306"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-86.67818222"],
+      "lat": ["25.79325", "36.12447667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-71.00517917"],
+      "lat": ["32.89595056", "42.3643475"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.4617067833698031
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-71.00517917"],
+      "lat": ["25.79325", "42.3643475"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.4288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-71.00517917"],
+      "lat": ["41.979595", "42.3643475"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.47045951859956237
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-71.00517917"],
+      "lat": ["18.43941667", "42.3643475"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-64.97336111", "-71.00517917"],
+      "lat": ["18.33730556", "42.3643475"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.04814004376367615
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-76.66819833"],
+      "lat": ["25.79325", "39.17540167"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-76.66819833"],
+      "lat": ["18.43941667", "39.17540167"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-80.94312583"],
+      "lat": ["32.89595056", "35.21401111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3938730853391685
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-104.70025"],
+      "lat": ["32.89595056", "38.80580556"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3041575492341357
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-84.219375"],
+      "lat": ["32.89595056", "39.90237583"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1137855579868709
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-77.03772222"],
+      "lat": ["32.89595056", "38.85208333"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6433260393873085
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-104.6670019"],
+      "lat": ["25.79325", "39.85840806"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-104.6670019"],
+      "lat": ["41.979595", "39.85840806"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-84.42694444", "-97.0372"],
+      "lat": ["33.64044444", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6345733041575492
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.66987194", "-97.0372"],
+      "lat": ["30.19453278", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.8971553610503282
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-86.67818222", "-97.0372"],
+      "lat": ["36.12447667", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.47702407002188185
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.3584969", "-97.0372"],
+      "lat": ["34.20061917", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.2275711159737418
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-76.66819833", "-97.0372"],
+      "lat": ["39.17540167", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.35667396061269147
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-82.89188278", "-97.0372"],
+      "lat": ["39.99798528", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1137855579868709
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-104.6670019", "-97.0372"],
+      "lat": ["39.85840806", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6105032822757112
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-83.34883583", "-97.0372"],
+      "lat": ["42.21205889", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.2844638949671772
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-106.9176953", "-97.0372"],
+      "lat": ["39.64256778", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1487964989059081
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-74.16866056", "-97.0372"],
+      "lat": ["40.69249722", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.33916849015317285
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-119.7181389", "-97.0372"],
+      "lat": ["36.77619444", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.15275", "-97.0372"],
+      "lat": ["26.07258333", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3676148796498906
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-86.77310944", "-97.0372"],
+      "lat": ["34.6404475", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.17286652078774617
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-95.33972222", "-97.0372"],
+      "lat": ["29.98047222", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3544857768052516
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-97.0372"],
+      "lat": ["33.94253611", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 1
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-94.71390556", "-97.0372"],
+      "lat": ["39.29760528", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.47702407002188185
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-81.31602778", "-97.0372"],
+      "lat": ["28.42888889", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5470459518599562
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-89.97666667", "-97.0372"],
+      "lat": ["35.04241667", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.23413566739606126
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-98.23861111", "-97.0372"],
+      "lat": ["26.17583333", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.23413566739606126
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-97.0372"],
+      "lat": ["25.79325", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.612691466083151
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-93.2169225", "-97.0372"],
+      "lat": ["44.88054694", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.35667396061269147
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-107.8938333", "-97.0372"],
+      "lat": ["38.50886722", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0175054704595186
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-156.4304578", "-97.0372"],
+      "lat": ["20.89864972", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.60073389", "-97.0372"],
+      "lat": ["35.39308833", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.42669584245076586
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-95.89417306", "-97.0372"],
+      "lat": ["41.30251861", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.2975929978118162
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-97.0372"],
+      "lat": ["41.979595", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.9026258205689278
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-75.24114083", "-97.0372"],
+      "lat": ["39.87195278", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3522975929978118
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-112.0080556", "-97.0372"],
+      "lat": ["33.43416667", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6017505470459519
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-77.31966667", "-97.0372"],
+      "lat": ["37.50516667", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.18161925601750548
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-119.7680647", "-97.0372"],
+      "lat": ["39.49857611", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.16411378555798686
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-117.1896567", "-97.0372"],
+      "lat": ["32.73355611", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5470459518599562
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-98.46977778", "-97.0372"],
+      "lat": ["29.53369444", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.9037199124726477
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-85.736", "-97.0372"],
+      "lat": ["38.17438889", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.17943107221006566
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-122.3748433", "-97.0372"],
+      "lat": ["37.61900194", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5754923413566739
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-121.9290089", "-97.0372"],
+      "lat": ["37.36186194", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3479212253829322
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-111.9777731", "-97.0372"],
+      "lat": ["40.78838778", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3063457330415755
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-90.35998972", "-97.0372"],
+      "lat": ["38.74768694", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5317286652078774
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-94.30681111", "-97.0372"],
+      "lat": ["36.28186944", "32.89595056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.05470459518599562
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-83.34883583"],
+      "lat": ["25.79325", "42.21205889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.87260917", "-106.9176953"],
+      "lat": ["40.77724306", "39.64256778"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0087527352297593
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-106.9176953"],
+      "lat": ["41.979595", "39.64256778"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0700218818380744
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-106.3778056"],
+      "lat": ["32.89595056", "31.80666667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.474835886214442
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-74.16866056"],
+      "lat": ["33.94253611", "40.69249722"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.05908096280087528
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-74.16866056"],
+      "lat": ["25.79325", "40.69249722"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.77892556", "-80.15275"],
+      "lat": ["40.63975111", "26.07258333"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-107.2176597"],
+      "lat": ["32.89595056", "40.48118028"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0700218818380744
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-157.9224072"],
+      "lat": ["32.89595056", "21.31869111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-157.9224072"],
+      "lat": ["33.94253611", "21.31869111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.2363238512035011
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-77.45580972"],
+      "lat": ["32.89595056", "38.94453194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.33698030634573306
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-77.45580972"],
+      "lat": ["33.94253611", "38.94453194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.18161925601750548
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-77.45580972"],
+      "lat": ["25.79325", "38.94453194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-95.33972222"],
+      "lat": ["25.79325", "29.98047222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-97.43304583"],
+      "lat": ["32.89595056", "37.64995889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.23413566739606126
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-86.29438417"],
+      "lat": ["32.89595056", "39.71732917"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3041575492341357
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-110.7377389"],
+      "lat": ["32.89595056", "43.60732417"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0262582056892779
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-81.68786111"],
+      "lat": ["32.89595056", "30.49405556"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.2363238512035011
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.66987194", "-73.77892556"],
+      "lat": ["30.19453278", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-73.77892556"],
+      "lat": ["32.89595056", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-106.9176953", "-73.77892556"],
+      "lat": ["39.64256778", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-81.31602778", "-73.77892556"],
+      "lat": ["28.42888889", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24507658643326038
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-73.77892556"],
+      "lat": ["25.79325", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.4288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-122.3093131", "-73.77892556"],
+      "lat": ["47.44898194", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-122.3748433", "-73.77892556"],
+      "lat": ["37.61900194", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3041575492341357
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-64.97336111", "-73.77892556"],
+      "lat": ["18.33730556", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-82.53325", "-73.77892556"],
+      "lat": ["27.97547222", "40.63975111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-115.1523333"],
+      "lat": ["32.89595056", "36.08036111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6225382932166302
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.77892556", "-115.1523333"],
+      "lat": ["40.63975111", "36.08036111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-115.1523333"],
+      "lat": ["33.94253611", "36.08036111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-115.1523333"],
+      "lat": ["41.979595", "36.08036111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3063457330415755
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.66987194", "-118.4080744"],
+      "lat": ["30.19453278", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1772428884026258
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-86.67818222", "-118.4080744"],
+      "lat": ["36.12447667", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-71.00517917", "-118.4080744"],
+      "lat": ["42.3643475", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-106.9176953", "-118.4080744"],
+      "lat": ["39.64256778", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.77892556", "-118.4080744"],
+      "lat": ["40.63975111", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5995623632385121
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-156.0456314", "-118.4080744"],
+      "lat": ["19.73876583", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-156.4304578", "-118.4080744"],
+      "lat": ["20.89864972", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-118.4080744"],
+      "lat": ["41.979595", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5426695842450766
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-90.35998972", "-118.4080744"],
+      "lat": ["38.74768694", "33.94253611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.18161925601750548
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-86.67818222", "-73.87260917"],
+      "lat": ["36.12447667", "40.77724306"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.11159737417943107
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-73.87260917"],
+      "lat": ["32.89595056", "40.77724306"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.849015317286652
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-90.35998972", "-73.87260917"],
+      "lat": ["38.74768694", "40.77724306"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.22538293216630198
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-159.3389581"],
+      "lat": ["33.94253611", "21.97598306"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-81.31602778"],
+      "lat": ["33.94253611", "28.42888889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-81.31602778"],
+      "lat": ["25.79325", "28.42888889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.49015317286652077
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-84.42694444", "-80.29055556"],
+      "lat": ["33.64044444", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24507658643326038
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-72.68322833", "-80.29055556"],
+      "lat": ["41.93887417", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-77.03772222", "-80.29055556"],
+      "lat": ["38.85208333", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5514223194748359
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-106.9176953", "-80.29055556"],
+      "lat": ["39.64256778", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0525164113785558
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-115.1523333", "-80.29055556"],
+      "lat": ["36.08036111", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-80.29055556"],
+      "lat": ["33.94253611", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.4288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.87260917", "-80.29055556"],
+      "lat": ["40.77724306", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6728665207877462
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-93.2169225", "-80.29055556"],
+      "lat": ["44.88054694", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-80.29055556"],
+      "lat": ["41.979595", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5525164113785558
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-75.24114083", "-80.29055556"],
+      "lat": ["39.87195278", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-112.0080556", "-80.29055556"],
+      "lat": ["33.43416667", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-122.3748433", "-80.29055556"],
+      "lat": ["37.61900194", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-80.29055556"],
+      "lat": ["18.43941667", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.49015317286652077
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-95.88824167", "-80.29055556"],
+      "lat": ["36.19837222", "25.79325"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.00437636761487965
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-93.2169225"],
+      "lat": ["41.979595", "44.88054694"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.175054704595186
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-90.25802778"],
+      "lat": ["32.89595056", "29.99338889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3676148796498906
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-90.25802778"],
+      "lat": ["25.79325", "29.99338889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-90.25802778"],
+      "lat": ["41.979595", "29.99338889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.16301969365426697
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-117.6011944"],
+      "lat": ["32.89595056", "34.056"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-77.03772222", "-87.90446417"],
+      "lat": ["38.85208333", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3544857768052516
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-74.16866056", "-87.90446417"],
+      "lat": ["40.69249722", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.15275", "-87.90446417"],
+      "lat": ["26.07258333", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-107.2176597", "-87.90446417"],
+      "lat": ["40.48118028", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0525164113785558
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-157.9224072", "-87.90446417"],
+      "lat": ["21.31869111", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.05032822757111598
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-110.7377389", "-87.90446417"],
+      "lat": ["43.60732417", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.77892556", "-87.90446417"],
+      "lat": ["40.63975111", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.87260917", "-87.90446417"],
+      "lat": ["40.77724306", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.9409190371991247
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-94.71390556", "-87.90446417"],
+      "lat": ["39.29760528", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.23413566739606126
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-81.31602778", "-87.90446417"],
+      "lat": ["28.42888889", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24507658643326038
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-78.78747222", "-87.90446417"],
+      "lat": ["35.87763889", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.17067833698030635
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-119.7680647", "-87.90446417"],
+      "lat": ["39.49857611", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-117.1896567", "-87.90446417"],
+      "lat": ["32.73355611", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24507658643326038
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-98.46977778", "-87.90446417"],
+      "lat": ["29.53369444", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-121.9290089", "-87.90446417"],
+      "lat": ["37.36186194", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-87.90446417"],
+      "lat": ["18.43941667", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-90.35998972", "-87.90446417"],
+      "lat": ["38.74768694", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.5284463894967177
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-95.88824167", "-87.90446417"],
+      "lat": ["36.19837222", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-110.9410278", "-87.90446417"],
+      "lat": ["32.11608333", "41.979595"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-76.20122222"],
+      "lat": ["32.89595056", "36.89461111"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-80.09559417"],
+      "lat": ["32.89595056", "26.68316194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-80.09559417"],
+      "lat": ["41.979595", "26.68316194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.16411378555798686
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-122.5975"],
+      "lat": ["32.89595056", "45.58872222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24507658643326038
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-75.24114083"],
+      "lat": ["41.979595", "39.87195278"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12035010940919037
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-75.24114083"],
+      "lat": ["18.43941667", "39.87195278"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-112.0080556"],
+      "lat": ["41.979595", "33.43416667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3063457330415755
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-80.23287083"],
+      "lat": ["32.89595056", "40.49146583"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.18599562363238512
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-116.5062531"],
+      "lat": ["32.89595056", "33.82921556"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-116.5062531"],
+      "lat": ["41.979595", "33.82921556"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0700218818380744
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-78.78747222"],
+      "lat": ["32.89595056", "35.87763889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3041575492341357
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-78.78747222"],
+      "lat": ["25.79325", "35.87763889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-81.75516667"],
+      "lat": ["32.89595056", "26.53616667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-81.75516667"],
+      "lat": ["41.979595", "26.53616667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.77892556", "-117.1896567"],
+      "lat": ["40.63975111", "32.73355611"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-122.3093131"],
+      "lat": ["32.89595056", "47.44898194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.4288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-122.3093131"],
+      "lat": ["41.979595", "47.44898194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.23413566739606126
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-157.9224072", "-122.3748433"],
+      "lat": ["21.31869111", "37.61900194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-122.3748433"],
+      "lat": ["33.94253611", "37.61900194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.3676148796498906
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-122.3748433"],
+      "lat": ["41.979595", "37.61900194"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.35667396061269147
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-66.00183333"],
+      "lat": ["32.89595056", "18.43941667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.13129102844638948
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-77.45580972", "-66.00183333"],
+      "lat": ["38.94453194", "18.43941667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-73.77892556", "-66.00183333"],
+      "lat": ["40.63975111", "18.43941667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-118.4080744", "-66.00183333"],
+      "lat": ["33.94253611", "18.43941667"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.0175054704595186
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-121.5907669"],
+      "lat": ["32.89595056", "38.69542167"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.24507658643326038
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-117.8682225"],
+      "lat": ["32.89595056", "33.67565861"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.6323851203501094
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-117.8682225"],
+      "lat": ["41.979595", "33.67565861"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.16630196936542668
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-77.03772222", "-90.35998972"],
+      "lat": ["38.85208333", "38.74768694"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.2188183807439825
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-90.35998972"],
+      "lat": ["25.79325", "38.74768694"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.1838074398249453
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-64.97336111"],
+      "lat": ["25.79325", "18.33730556"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.12253829321663019
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-64.79855556"],
+      "lat": ["25.79325", "17.70188889"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.06783369803063458
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-82.53325"],
+      "lat": ["32.89595056", "27.97547222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.4288840262582057
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-80.29055556", "-82.53325"],
+      "lat": ["25.79325", "27.97547222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.32603938730853393
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-87.90446417", "-82.53325"],
+      "lat": ["41.979595", "27.97547222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.16411378555798686
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-66.00183333", "-82.53325"],
+      "lat": ["18.43941667", "27.97547222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.061269146608315096
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-95.88824167"],
+      "lat": ["32.89595056", "36.19837222"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.42669584245076586
+    },
+    {
+      "type": "scattergeo",
+      "locationmode": "USA-states",
+      "lon": ["-97.0372", "-110.9410278"],
+      "lat": ["32.89595056", "32.11608333"],
+      "mode": "lines",
+      "line": {
+        "width": 1,
+        "color": "red"
+      },
+      "opacity": 0.45842450765864334
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Feb. 2011 American Airline flight paths"
+    },
+    "showlegend": false,
+    "geo": {
+      "scope": "north america",
+      "fitbounds": false,
+      "projection": {
+        "type": "azimuthal equal area"
+      },
+      "showland": true,
+      "landcolor": "rgb(243,243,243)",
+      "countrycolor": "rgb(204,204,204)"
+    }
+  }
+}

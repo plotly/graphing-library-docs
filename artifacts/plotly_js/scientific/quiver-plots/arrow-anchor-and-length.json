@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:96b14f907e72bc6c8535798eee10d7fd8b078a7c79fc80ad6deb0723b7387952",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/quiver-plots",
+      "permalink": "javascript/quiver-plots/",
+      "name": "Quiver Plots"
+    },
+    "example": {
+      "slug": "arrow-anchor-and-length",
+      "index": 2,
+      "name": "Arrow Anchor and Length",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "quiver",
+      "x": [-2, -2, -2, -2, -2, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2],
+      "y": [-2, -1, 0, 1, 2, -2, -1, 0, 1, 2, -2, -1, 0, 1, 2, -2, -1, 0, 1, 2, -2, -1, 0, 1, 2],
+      "u": [2, 1, 0, -1, -2, 2, 1, 0, -1, -2, 2, 1, 0, -1, -2, 2, 1, 0, -1, -2, 2, 1, 0, -1, -2],
+      "v": [-2, -2, -2, -2, -2, -1, -1, -1, -1, -1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2],
+      "anchor": "center",
+      "lengthfactor": 0.8,
+      "marker": {
+        "color": "#636efa"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Rotational Field, Arrows Centered on Each Point"
+    },
+    "xaxis": {
+      "title": {
+        "text": "x"
+      }
+    },
+    "yaxis": {
+      "title": {
+        "text": "y"
+      },
+      "scaleanchor": "x"
+    },
+    "width": 600,
+    "height": 500
+  }
+}

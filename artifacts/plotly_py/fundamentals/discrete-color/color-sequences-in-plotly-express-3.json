@@ -1,0 +1,4402 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:0eba6fe059119d2ea550c9d9d32261fe41e28528f919d69e2044a7c068373721",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/discrete-color",
+      "permalink": "python/discrete-color/",
+      "name": "Discrete Colors"
+    },
+    "example": {
+      "slug": "color-sequences-in-plotly-express-3",
+      "index": 8,
+      "name": "Color Sequences in Plotly Express",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "hovertemplate": "continent=Asia<br>country=Afghanistan<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "kxgEVg7NPECiRbbz/VQ+QKwcWmQ7/z9Aw/UoXI8CQUAlBoGVQwtCQPLSTWIQOENAWmQ730/tQ0Dwp8ZLN2lEQIPAyqFF1kRAjWzn+6nhRECNl24SgxBFQESLbOf76UVA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Bahrain<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "1HjpJjF4SUDRItv5fupKQKAaL90kdkxAoBov3ST2TUBmZmZmZqZPQMuhRbbzZVBAFtnO91NDUUAAAAAAALBRQFg5tMh2JlJAMzMzMzN7UkB7FK5H4bJSQHE9Ctej6FJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Bangladesh<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "y6FFtvO9QkAGgZVDi6xDQM/3U+Olm0RARIts5/u5RUDHSzeJQaBGQKAaL90kdkdA/dR46SYBSUBGtvP91GhKQPyp8dJNAkxA2/l+ary0TUCNbOf7qQFPQIcW2c73A1BA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Cambodia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "TDeJQWC1Q0ADK4cW2a5EQIXrUbgetUVAhetRuB61RkB/arx0kyhEQLgehetROD9A0SLb+X56SUCiRbbz/fRKQBBYObTI5ktAMQisHFpETEDHSzeJQWBMQAaBlUOL3E1A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=China<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAARkD1Zz9SREZJQOPCgZAsQEZA/+xHisgwTUABE7h1N49PQLK61XPS+09AmpmZmZlhUECoxks3idFQQFyPwvUoLFFAJQaBlUObUUBvEoPAygFSQC/dJAaBPVJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Hong Kong, China<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "exSuR+F6TkAAAAAAADBQQJqZmZmZ6VBAAAAAAACAUUAAAAAAAABSQGZmZmZmZlJAzczMzMzcUkDNzMzMzAxTQFg5tMh2ZlNAAAAAAAAAVEBI4XoUrl9UQFpkO99PjVRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=India<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "O7TIdr6vQkAdWmQ73x9EQD0K16NwzUVAZBBYObSYR0AX2c73U1NJQLTIdr6fGktAPzVeuklMTEAQWDm0yEZNQAaBlUOLHE5AUrgehevhTkCNl24Sg3BPQOomMQisLFBA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Indonesia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "lkOLbOe7QkAv3SQGgfVDQPyp8dJNQkVACKwcWmT7RkBEi2zn+5lIQGDl0CLbWUpAMQisHFoUTECoxks3iRFOQLpJDAIrV09AtMh2vp+CUEATg8DKoSVRQJqZmZmZqVFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Iran<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "rBxaZDtvRkC6SQwCK5dHQJqZmZmZqUhAeekmMQg8SkDLoUW2851LQGDl0CLb2UxAj8L1KFzPTUCF61G4HoVPQHNoke18b1BAppvEILACUUC/nxov3VxRQARWDi2yvVFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Iraq<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "KVyPwvWoRkAOLbKd7zdIQNEi2/l+uklAmG4Sg8A6S0CamZmZmXlMQL6fGi/dNE5Avp8aL90ET0CJQWDl0EJQQGC6SQwCu01ALIcW2c5nTUDazvdT44VMQPYoXI/CxU1A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Israel<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "KVyPwvVYUED2KFyPwvVQQClcj8L1WFFAAAAAAACwUUC4HoXrUehRQKRwPQrXQ1JAzczMzMycUkBmZmZmZuZSQOxRuB6FO1NA7qfGSzeRU0AGgZVDi+xTQEjhehSuL1RA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Japan<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "pHA9CteDT0AAAAAAAGBQQB+F61G4LlFA7FG4HoXbUUB7FK5H4VpSQLgehetR2FJA16NwPQpHU0B7FK5H4apTQNejcD0K11NAXI/C9SgsVEAAAAAAAIBUQDvfT42XplRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Jordan<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "TmIQWDmURUASg8DKodVGQOWlm8QgEEhAjZduEoPQSUDdJAaBlUNMQP3UeOkmkU5AO99PjZfeT0BWDi2ynXdQQClcj8L1AFFAxCCwcmhxUUBGtvP91NBRQArXo3A9IlJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Korea, Dem. Rep.<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ukkMAisHSUDufD81XgpLQIkW2c73U0xAf2q8dJP4TUDn+6nx0v1PQBgEVg4tylBAZmZmZmZGUUDDILByaKlRQDzfT42XflFASgwCK4fuUEDtfD81XqpQQF66SQwC01BA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Korea, Rep.<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "RIts5/u5R0C6SQwCK1dKQEw3iUFgpUtAz/dT46XbTEB1kxgEVk5PQBsv3SQGMVBAHVpkO9/HUECkcD0K13NRQFYOLbKdD1JAwyCwcmipUkB7FK5H4UJTQB1aZDvfp1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Kuwait<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "uB6F61HIS0BOYhBYOQRNQFyPwvUoPE5ADi2yne8nUEAhsHJoke1QQMuhRbbzVVFAsp3vp8bTUUBAYOXQIotSQFyPwvUozFJARIts5/sJU0Bg5dAi2zlTQBSDwMqhZVNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Lebanon<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "EFg5tMj2S0A730+Nl75NQHnpJjEIDE9Aj8L1KFzvT0Bt5/up8VpQQHSTGARWhlBA9P3UeOm+UEAlBoGVQ/tQQKabxCCwUlFAKVyPwvWQUUBvEoPAysFRQGQ730+N/1FA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Malaysia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "JQaBlUM7SECTGARWDg1KQHWTGARW3ktAc2iR7XyvTUDhehSuR4FPQKrx0k1iUFBAAAAAAAAAUUAAAAAAAGBRQDEIrBxarFFAeekmMQj8UUCJQWDl0EJSQIGVQ4tsj1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Mongolia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "rBxaZDsfRUA7tMh2vp9GQOWlm8QgIEhAqvHSTWKgSUCNl24Sg+BKQAMrhxbZvktAO99PjZe+TEAj2/l+ahxOQKabxCCwok5AAAAAAADQT0AnMQisHEJQQAisHFpks1BA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Myanmar<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "Rrbz/dQoQkCkcD0K1/NEQOf7qfHSjUZAjZduEoOwSEApXI/C9YhKQGQ730+NB0xAukkMAisHTUAIrBxaZCtNQClcj8L1qE1ARIts5/spTkBOYhBYOfRNQEa28/3UCE9A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Nepal<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "arx0kxgUQkArhxbZztdCQPyp8dJNskNAI9v5fmq8REA/NV66SfxFQDu0yHa+X0dAeekmMQjMSEDb+X5qvERKQJMYBFYO3UtASgwCK4e2TUDsUbgehatOQBSuR+F65E9A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Oman<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "RIts5/vJQkAK16NwPQpEQIXrUbgelUVAWDm0yHZ+R0D8qfHSTRJKQOXQItv5rkxAd76fGi9dT0Dl0CLb+e5QQPhT46WbzFFADi2yne8fUkAxCKwcWoxSQClcj8L16FJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Pakistan<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "LIcW2c63RUCe76fGS8dGQPYoXI/C1UdAZmZmZmbmSED0/dR46fZJQC/dJAaBBUtATmIQWDkUTECPwvUoXB9NQCUGgZVDa05AZBBYObToTkCuR+F6FM5PQPT91HjpXlBA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Philippines<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "x0s3iUHgR0CYbhKDwKpJQDeJQWDlYEtA/Knx0k0yTEC4HoXrUQhNQEjhehSuB05A0SLb+X4KT0CMbOf7qQlQQFpkO99PnVBAarx0kxgkUUAIrBxaZJNRQHnpJjEI7FFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Saudi Arabia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAADwQ0DJdr6fGm9FQKJFtvP99EZAF9nO91PzSEDFILByaPFKQLgehetRWE1AqMZLN4mBT0B7FK5H4ZJQQP7UeOkmMVFAJzEIrByiUUDy0k1iEOhRQH0/NV66MVJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Singapore<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ppvEILAyTkD0/dR46ZZPQFCNl24Sc1BABoGVQ4v8UEDTTWIQWGFRQHsUrkfhslFAcT0K16PwUUCkcD0K12NSQN9PjZdu8lJAJzEIrBxKU0DhehSuR7FTQJHtfD81/lNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Sri Lanka<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "lkOLbOfLTEDufD81XrpOQH9qvHSTGE9AGy/dJAYRUECmm8QgsEJQQNv5fmq8fFBAnMQgsHIwUUBjEFg5tEBRQMVLN4lBmFFAaJHtfD+dUUBcj8L1KLRRQNNNYhBYGVJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Syria<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "Gy/dJAbxRkAxCKwcWiRIQNejcD0KJ0lApHA9CtfTSkDazvdT46VMQClcj8L1mE5A9ihcj8IlUEB0kxgEVr5QQA4tsp3vT1FAfT81XrrhUUAIrBxaZENSQP7UeOkmiVJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Taiwan<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAABATUAzMzMzMzNPQM3MzMzMTFBAAAAAAADgUEApXI/C9VhRQPYoXI/CpVFACtejcD0KUkCamZmZmVlSQHE9CtejkFJAAAAAAADQUkCPwvUoXD9TQJqZmZmZmVNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Thailand<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "BoGVQ4tsSUBxPQrXo9BKQCyHFtnOB0xAFK5H4XokTUCkcD0K1zNOQKwcWmQ7P09Ake18PzUmUEBMN4lBYIVQQFCNl24S01BA001iEFjhUEBqvHSTGCRRQIGVQ4tsp1FA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Vietnam<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "2/l+arw0RECoxks3iXFFQFg5tMh2rkZAJQaBlUPrR0CNl24SgyBJQG8Sg8DK4UtAnMQgsHJoTUApXI/C9WhPQO18PzVe6lBAXrpJDAKrUUAMAiuHFkFSQA4tsp3vj1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=West Bank and Gaza<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "FK5H4XqURUDazvdT49VGQMdLN4lBEEhAVOOlm8TQSUBqvHSTGERMQFK4HoXrYU5ARIts5/sZUEBt5/up8cJQQMuhRbbzbVFAoBov3STGUUBI4XoUrhdSQF66SQwCW1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Asia<br>country=Yemen, Rep.<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Asia",
+      "line": {
+        "color": "#3366CC",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Asia",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "oBov3SRGQEBcj8L1KPxAQNejcD0Kl0FAy6FFtvN9QkAGgZVDi+xDQGZmZmZmFkZAWDm0yHaOSEC8dJMYBHZKQOkmMQiszEtAw/UoXI8CTUCBlUOLbCdOQNNNYhBYWU9A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Albania<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "PQrXo3CdS0CkcD0K16NNQBSuR+F6NFBArkfhehSOUEBcj8L1KOxQQOxRuB6FO1FAexSuR+GaUUAAAAAAAABSQHe+nxov5VFAzczMzMw8UkCNbOf7qelSQFCNl24SG1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Austria<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "MzMzMzOzUEAfhetRuN5QQMP1KFyPYlFAKVyPwvWIUUC4HoXrUahRQHsUrkfhClJA7FG4HoVLUkBcj8L1KLxSQMP1KFyPAlNAcT0K16NgU0AfhetRuL5TQJMYBFYO9VNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Belgium<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAUUCPwvUoXE9RQAAAAAAAkFFAXI/C9Si8UUBcj8L1KNxRQDMzMzMzM1JA7FG4HoV7UkBmZmZmZtZSQD0K16NwHVNAUrgehethU0AUrkfhepRTQE5iEFg53FNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Bosnia and Herzegovina<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "KVyPwvXoSkCamZmZmTlNQNejcD0K905Aw/UoXI8yUEDNzMzMzNxQQNejcD0Kd1FAXI/C9SisUUApXI/C9chRQAisHFpkC1JAVg4tsp1PUkD2KFyPwoVSQEoMAiuHtlJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Bulgaria<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "zczMzMzMTUDXo3A9CqdQQHE9CtejYFFAexSuR+GaUUCamZmZmblRQKRwPQrXs1FAhetRuB7FUUD2KFyPwtVRQFyPwvUozFFAFK5H4XqUUUApXI/C9QhSQLgehetRQFJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Croatia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "exSuR+GaTkDhehSuRzFQQLgehetRyFBAAAAAAAAgUUDXo3A9CmdRQClcj8L1qFFAPQrXo3CdUUDhehSuR+FRQH0/NV66IVJA7FG4HoVrUkDy0k1iELhSQB1aZDvf71JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Czech Republic<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "SOF6FK63UEBSuB6F60FRQJqZmZmZeVFAuB6F61GYUUDD9Shcj5JRQD0K16NwrVFAPQrXo3C9UUCF61G4HuVRQJqZmZmZGVJAcT0K16OAUkBxPQrXo+BSQMl2vp8aH1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Denmark<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "UrgeheuxUUCkcD0K1/NRQGZmZmZmFlJAPQrXo3A9UkCuR+F6FF5SQFyPwvUorFJAuB6F61GoUkAzMzMzM7NSQIXrUbge1VJA16NwPQoHU0DsUbgehUtTQGiR7Xw/lVNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Finland<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "MzMzMzOjUECPwvUoXN9QQAAAAAAAMFFAhetRuB51UUBI4XoUrrdRQOF6FK5HIVJAMzMzMzOjUkCF61G4HrVSQM3MzMzM7FJAuB6F61FIU0BI4XoUrpdTQHnpJjEI1FNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=France<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "CtejcD3aUEDsUbgehTtRQHE9CtejoFFAMzMzMzPjUUC4HoXrURhSQIXrUbgedVJAKVyPwvW4UkD2KFyPwhVTQD0K16NwXVNAKVyPwvWoU0D2KFyPwuVTQDVeukkMKlRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Germany<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAADgUEBmZmZmZkZRQDMzMzMzk1FAMzMzMzOzUUAAAAAAAMBRQAAAAAAAIFJAMzMzMzNzUkCR7Xw/NbZSQBSuR+F6BFNA9ihcj8JVU0B7FK5H4apTQESLbOf72VNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Greece<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "16NwPQp3UEDXo3A9CvdQQHE9CtejYFFAAAAAAADAUUD2KFyPwhVSQOxRuB6Fa1JAj8L1KFzPUkB7FK5H4SpTQFK4HoXrQVNAVg4tsp13U0Cq8dJNYpBTQPT91Hjp3lNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Hungary<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "UrgehesBUEAK16NwPZpQQD0K16Nw/VBAAAAAAABgUUBxPQrXo3BRQM3MzMzMfFFAKVyPwvVYUUCF61G4HmVRQHsUrkfhSlFAw/UoXI/CUUD2KFyPwiVSQBSDwMqhVVJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Iceland<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "j8L1KFwfUkCuR+F6FF5SQOxRuB6Fa1JAH4XrUbhuUkA9CtejcJ1SQNejcD0KB1NAj8L1KFw/U0AfhetRuE5TQOF6FK5HsVNAzczMzMy8U0AAAAAAACBUQJzEILBycFRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Ireland<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "CtejcD26UECamZmZmTlRQMP1KFyPklFAhetRuB7FUUBSuB6F69FRQFK4HoXrAVJAZmZmZmZGUkDXo3A9CpdSQNnO91Pj3VJAK4cW2c4HU0AnMQisHHJTQHE9CtejuFNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Italy<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "XI/C9Sh8UECkcD0K1/NQQI/C9ShcT1FApHA9CtfDUUBcj8L1KAxSQB+F61G4XlJAH4XrUbi+UkB7FK5H4RpTQFyPwvUoXFNAFK5H4Xq0U0CPwvUoXA9UQG3n+6nxIlRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Montenegro<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "okW28/2UTUDTTWIQWLlOQHe+nxov3U9ACKwcWmTLUEBkEFg5tKhRQE5iEFg5RFJAWDm0yHaGUkCPwvUoXLdSQKRwPQrX21JAFK5H4XrcUkASWDm0yH5SQJhuEoPAolJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Netherlands<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "uB6F61EIUkCPwvUoXD9SQB+F61G4TlJAFK5H4Xp0UkAAAAAAAHBSQI/C9Shcz1JAMzMzMzMDU0CF61G4HjVTQHsUrkfhWlNAUrgeheuBU0BSuB6F66FTQFTjpZvE8FNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Norway<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "exSuR+EqUkBcj8L1KFxSQK5H4XoUXlJAhetRuB6FUkD2KFyPwpVSQEjhehSu11JArkfhehT+UkApXI/C9fhSQBSuR+F6VFNAFK5H4XqUU0AzMzMzM8NTQAaBlUOLDFRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Poland<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "SOF6FK6nTkDhehSuR3FQQClcj8L16FBA16NwPQpnUUBmZmZmZrZRQHsUrkfhqlFAFK5H4XrUUUAfhetRuL5RQI/C9Shcv1FAAAAAAAAwUkB7FK5H4apSQHnpJjEI5FJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Portugal<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "KVyPwvXoTUDhehSuR8FOQClcj8L1GFBAZmZmZmamUEBxPQrXo1BRQArXo3A9mlFA4XoUrkcxUkCkcD0K14NSQNejcD0Kt1JArkfhehT+UkDD9Shcj1JTQIPAyqFFhlNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Romania<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ZmZmZmaGTkBmZmZmZgZQQDMzMzMzs1BAMzMzMzOzUEA9CtejcE1RQD0K16NwXVFACtejcD1qUUBSuB6F62FRQNejcD0KV1FArkfhehRuUUD4U+Olm9RRQFg5tMh2HlJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Serbia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "c2iR7Xz/TEBI4XoUrtdOQESLbOf7IVBA0SLb+X66UEDNzMzMzCxRQDMzMzMzk1FA7Xw/NV6KUUDLoUW2881RQBcEVg4t6lFAAiuHFtkOUkAUg8DKoU1SQOOlm8QggFJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Slovak Republic<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "16NwPQoXUEDNzMzMzNxQQIXrUbgelVFAH4XrUbi+UUBmZmZmZpZRQM3MzMzMnFFAMzMzMzOzUUCF61G4HsVRQLgehetR2FFAPQrXo3AtUkAzMzMzM3NSQN9PjZduqlJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Slovenia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "FK5H4XpkUEBmZmZmZvZQQJqZmZmZSVFA7FG4HoVLUUAUrkfhenRRQK5H4XoUvlFAeekmMQjEUUAAAAAAABBSQClcj8L1aFJAuB6F61HIUkAK16NwPSpTQCUGgZVDe1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Spain<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "XI/C9Sg8UEAK16NwPapQQFyPwvUobFFAXI/C9SjcUUCkcD0K10NSQClcj8L1mFJAMzMzMzMTU0CamZmZmTlTQBSuR+F6ZFNA4XoUrkexU0BSuB6F6/FTQE5iEFg5PFRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Sweden<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "16NwPQr3UUCPwvUoXB9SQEjhehSuV1JACtejcD2KUkCuR+F6FK5SQFyPwvUo3FJAexSuR+EaU0Bcj8L1KExTQArXo3A9ilNAKVyPwvXYU0DD9ShcjwJUQH9qvHSTOFRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Switzerland<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "SOF6FK5nUUCkcD0K16NRQBSuR+F61FFA4XoUrkcxUkBSuB6F63FSQClcj8L12FJAPQrXo3ANU0AK16NwPVpTQFK4HoXrgVNASOF6FK7XU0BI4XoUridUQMCfGi/dbFRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=Turkey<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "exSuR+HKRUAmMQisHApIQAaBlUOLDEpAYLpJDAIrS0BxPQrXo4BMQDeJQWDlwE1A+FPjpZuETkDn+6nx0o1PQNNNYhBYiVBAPQrXo3A1UUCuR+F6FLZRQH0/NV668VFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Europe<br>country=United Kingdom<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Europe",
+      "line": {
+        "color": "#DC3912",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Europe",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "7FG4HoVLUUB7FK5H4ZpRQHE9CtejsFFA16NwPQrXUUBxPQrXowBSQHE9CtejMFJAw/UoXI+CUkCcxCCwcsBSQHsUrkfhGlNAy6FFtvNNU0CgGi/dJJ5TQDMzMzMz21NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Algeria<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "YOXQItuJRUBI4XoUrtdGQBBYObTIJkhAarx0kxi0SUD8qfHSTUJLQG8Sg8DKAU1AyXa+nxqvTkBBYOXQInNQQFYOLbKd71BAfT81XrpJUUBWDi2ynb9RQCUGgZVDE1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Angola<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "pHA9CtcDPkA5tMh2vv8/QAAAAAAAAEFArkfhehT+QUAQWDm0yPZCQOf7qfHSvUNAf2q8dJP4Q0CHFtnO9/NDQIlBYOXQUkRAJQaBlUN7RECq8dJNYoBEQCGwcmiRXUVA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Benin<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "BoGVQ4scQ0Dn+6nx0i1EQMl2vp8aT0VA4XoUrkdxRkBvEoPAyoFHQLgehetRmEhAwcqhRbZzSUBCYOXQIitKQBKDwMqh9UpA+n5qvHRjS0CJFtnO9zNLQHe+nxovXUxA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Botswana<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "Vg4tsp3PR0DJdr6fGs9IQMP1KFyPwklAoBov3SSmSkBQjZduEgNMQEa28/3UqE1Ay6FFtvO9TkBWDi2ync9PQI/C9ShcX09AukkMAitHSkD91HjpJlFHQHe+nxovXUlA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Burkina Faso<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "mpmZmZn5P0CHFtnO93NBQNV46SYx6EJA8KfGSzdZREDP91PjpctFQKjGSzeJEUdAVg4tsp0PSECe76fGS8dIQOF6FK5HIUlAtvP91HgpSUAzMzMzM1NJQPYoXI/CJUpA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Burundi<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "hxbZzveDQ0BOYhBYOUREQPYoXI/CBUVAoBov3STGRUCe76fGSwdGQBSuR+F69EZAPzVeukm8R0BgukkMAhtIQJHtfD81XkZAfT81XrqpRkCuR+F6FK5HQArXo3A9ykhA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Cameroon<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "bef7qfFCQ0AQWDm0yDZEQPyp8dJNUkVAg8DKoUVmRkCDwMqhRYZHQD0K16NwrUhAYLpJDAJ7SkCuR+F6FH5LQNR46SYxKEtAtvP91HgZSkAhsHJoke1IQNejcD0KN0lA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Central African Republic<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "JQaBlUO7QUAIrBxaZLtCQM3MzMzMvENAd76fGi+9REDRItv5frpFQDMzMzMzY0dA9ihcj8IlSECuR+F6FD5JQKabxCCwskhAnMQgsHIIR0CBlUOLbKdFQAMrhxbZXkZA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Chad<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "sp3vp8YLQ0BU46WbxPBDQM/3U+Ol20RAsXJoke3MRUBGtvP91MhGQBsv3SQGsUdAGQRWDi3CSEBKDAIrh4ZJQOkmMQis3ElA001iEFjJSUAzMzMzM0NJQBfZzvdTU0lA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Comoros<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "7FG4HoVbREB7FK5H4TpFQLKd76fGO0ZAI9v5fmo8R0BGtvP91HhIQNR46SYxeElAgZVDi2x3SkBKDAIrh3ZLQNR46SYx+ExAFK5H4XpUTkDpJjEIrHxPQH0/NV66SVBA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Congo, Dem. Rep.<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "/Knx0k2SQ0D6fmq8dFNEQFYOLbKdD0VAukkMAisHRkA730+Nl/5GQPT91Hjp5kdAMQisHFrkR0Db+X5qvLRHQKAaL90kxkZAQmDl0CJLRUDP91PjpXtGQEJg5dAiO0dA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Congo, Rep.<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ke18PzUORUAQWDm0yIZGQEjhehSuN0hAhetRuB4FSkBqvHSTGHRLQAAAAAAA0EtAKVyPwvVYTEBcj8L1KLxMQIGVQ4tsN0xAQmDl0CJ7SkBcj8L1KHxKQPCnxks3qUtA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Cote d'Ivoire<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "kxgEVg49REB56SYxCDxFQNejcD0Kd0ZAzczMzMysR0BKDAIrh+ZIQB1aZDvfL0pA5/up8dL9SkCkcD0K11NLQBKDwMqhBUpAAyuHFtn+R0DRItv5fmpHQESLbOf7KUhA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Djibouti<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "Di2yne9nQUBEi2zn+6lCQGQQWDm02ENAtvP91HgJRUADK4cW2S5GQN9PjZduQkdADi2yne9nSECF61G4HgVJQFpkO99PzUlAarx0kxiUSkA7tMh2vq9KQGiR7Xw/ZUtA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Egypt<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "/Knx0k3yREBGtvP91DhGQOXQItv5fkdAL90kBoGlSECoxks3iZFJQEa28/3UqEpAVOOlm8QATEC8dJMYBOZNQIPAyqFF1k9A2c73U+PNUEDdJAaBlXNRQBSDwMqh1VFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Equatorial Guinea<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "BFYOLbI9QUDp+6nx0v1BQK5H4XoUvkJAdZMYBFZ+Q0A1XrpJDEJEQFCNl24SA0VA2/l+arzURUCiRbbz/dRGQPYoXI/CxUdAj8L1KFwfSEAGgZVDi6xIQCYxCKwcyklA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Eritrea<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "Elg5tMj2QUC8dJMYBAZDQE5iEFg5FERA1HjpJjEYRUAZBFYOLRJGQBSuR+F6REZAUrgehevxRUBEi2zn+zlHQAMrhxbZ/khAqvHSTWKwSkAfhetRuJ5LQIXrUbgeBU1A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Ethiopia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "RIts5/sJQUBMN4lBYFVCQGQ730+NB0RAH4XrUbgORUBSuB6F68FFQOF6FK5HQUZAaJHtfD91RkBkO99PjVdHQM/3U+OlC0hA+n5qvHSzSEDNzMzMzFxJQPCnxks3eUpA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Gabon<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "qvHSTWKAQkAdWmQ7339DQDvfT42XPkRABoGVQ4tMRkC4HoXrUVhIQIXrUbgeZUpA1HjpJjFITEC4HoXrURhOQAMrhxbZrk5AYLpJDAI7TkDFILByaGFMQK5H4XoUXkxA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Gambia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAPkC4HoXrUQhAQKabxCCw8kBABFYOLbLtQUCBlUOLbCdDQLKd76fG60RACtejcD3KRkBSuB6F66FIQN9PjZduUkpAke18PzXuS0Boke18PwVNQNNNYhBYuU1A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Ghana<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "UI2XbhKTRUDByqFFtmNGQGDl0CLbOUdA8KfGSzcJSEAAAAAAAPBIQFTjpZvE4ElArBxaZDvfSkBaZDvfT91LQOWlm8QgwExAukkMAitHTUBEi2zn+zlNQIlBYOXQAk5A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Guinea<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "y6FFtvPNQECBlUOLbEdBQKrx0k1i4EFA8KfGSzeZQkCyne+nxmtDQKjGSzeJYURAN166SQxyRUAtsp3vp8ZGQH0/NV66SUhACtejcD26SUBKDAIrh9ZKQDeJQWDlAExA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Guinea-Bissau<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAABAQEA830+Nl75AQFg5tMh2PkFA5dAi2/m+QUCR7Xw/NT5CQOxRuB6Fu0JAYOXQItupQ0CPwvUoXJ9EQDdeukkMokVAO7TIdr5vRkCNl24Sg8BGQI1s5/upMUdA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Kenya<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "w/UoXI8iRUAshxbZzldGQLbz/dR4+UdAwcqhRbZTSUBkO99PjcdKQKRwPQrXE0xAN166SQxiTUAIrBxaZKtNQBSuR+F6pE1Aarx0kxg0S0Dl0CLb+X5JQK5H4XoUDktA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Lesotho<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "jWzn+6kRRUC8dJMYBIZGQFYOLbKd30dA5dAi2/k+SEAZBFYOLeJIQLTIdr6fGkpARIts5/uJS0DXo3A9CpdMQEjhehSu101AgZVDi2zHS0CWQ4ts50tGQLKd76fGS0VA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Liberia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "PQrXo3A9Q0CR7Xw/Nb5DQMdLN4lBQERA+FPjpZvEREA730+Nl05FQG8Sg8DK4UVAkxgEVg5tRkD6fmq8dANHQC2yne+nZkRAPzVeukkcRUCq8dJNYuBFQBBYObTI1kZA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Libya<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "BoGVQ4tcRUCiRbbz/aRGQIGVQ4ts50dAkxgEVg4dSUBt5/up8WJKQH9qvHSTuExApHA9CtcTT0Dl0CLb+Y5QQLgehetRMFFA7FG4HoXjUUC6SQwCKy9SQLByaJHtfFJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Madagascar<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ukkMAitXQkAfhetRuG5DQAaBlUOLbERAVOOlm8RwRUCxcmiR7WxGQFTjpZvEcEdAeekmMQh8SEDNzMzMzKxIQAisHFpkG0pAd76fGi99S0D4U+Olm6RMQGQQWDm0uE1A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Malawi<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "VOOlm8QgQkDRItv5fppCQBSuR+F6NENAdZMYBFa+Q0A3XrpJDOJEQBkEVg4t4kVAGQRWDi3SRkDRItv5frpHQPYoXI/CtUhAj8L1KFy/R0D91HjpJoFGQBBYObTIJkhA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Mali<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "SOF6FK7XQECc76fGS6dBQCuHFtnOd0JAdZMYBFY+Q0CTGARWDv1DQAisHFpk20RAaJHtfD/1RUA730+Nly5HQI1s5/upMUhA3SQGgZXzSEBkEFg5tOhJQLKd76fGO0tA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Mauritania<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "L90kBoFFREAlBoGVQytFQDu0yHa+H0ZAokW28/0kR0AOLbKd7zdIQJMYBFYObUlA6SYxCKzMSkDD9ShcjxJMQLTIdr6fKk1A16NwPQo3TkBWDi2ynR9PQNEi2/l+ClBA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Mauritius<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ke18PzV+SUAIrBxaZAtNQHNoke18H05Anu+nxkvHTkBGtvP91HhPQOxRuB6FO1BAL90kBoGtUECPwvUoXC9RQEjhehSub1FAyXa+nxqvUUCTGARWDv1RQCUGgZVDM1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Morocco<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "O7TIdr5vRUCgGi/dJLZGQIPAyqFF9kdAexSuR+EqSUB1kxgEVm5KQD0K16Nw3UtAMzMzMzPTTUAtsp3vp1ZPQP7UeOkmWVBACtejcD3qUECPwvUoXGdRQNEi2/l+ylFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Mozambique<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "8KfGSzdJP0DByqFFtuNAQPhT46WbFEJAWDm0yHYOQ0BEi2zn+ylEQI/C9ShcP0VA9ihcj8JlRUCR7Xw/NW5FQDEIrBxaJEZAeekmMQgsR0AX2c73UwNGQNEi2/l+CkVA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Namibia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "zczMzMzcRECxcmiR7ZxGQMUgsHJoMUhAMQisHFqUSUDl0CLb+e5KQA4tsp3vN0xAlkOLbOd7TUB7FK5H4WpOQB1aZDvf/05AMQisHFp0TUBaZDvfT71JQIkW2c73c0pA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Niger<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "Rrbz/dS4QkAGgZVDi0xDQHWTGARWvkNAyXa+nxoPREDZzvdT40VEQGiR7Xw/pURABoGVQ4tMRUDXo3A9CkdGQDdeukkMskdA8tJNYhCoSUBzaJHtfD9LQOXQItv5bkxA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Nigeria<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "tvP91HgpQkAtsp3vp+ZCQK5H4XoUrkNAhetRuB6FREAOAiuHFmlFQG8Sg8DKQUZAfT81XrrpRkDFILByaHFHQCPb+X5qvEdACKwcWmS7R0Dn+6nx0k1HQMuhRbbzbUdA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Reunion<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "6SYxCKxcSkDsUbgehYtLQGiR7Xw/1UxATDeJQWBFTkCoxks3iRFQQGq8dJMYxFBAcT0K16N4UUDfT42XbvpRQI/C9ShcZ1JAwyCwcmixUkBWDi2yne9SQD81XrpJHFNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Rwanda<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAREAAAAAAAMBEQAAAAAAAgEVAzczMzMwMRkDNzMzMzExGQAAAAAAAgEZAlkOLbOcbR0DD9ShcjwJGQNNNYhBYmTdAQmDl0CILQkC+nxov3bRFQOXQItv5HkdA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Sao Tome and Principe<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "PzVeukk8R0ApXI/C9XhIQPyp8dJN8klAZmZmZmY2S0A9CtejcD1MQGZmZmZmRk1AsXJoke0sTkB3vp8aL91OQOXQItv5Xk9AukkMAiunT0AhsHJokRVQQG8Sg8DKYVBA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Senegal<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "3SQGgZWjQkAnMQisHKpDQCYxCKwcukRA8tJNYhDIRUC4HoXrUehGQI2XbhKDcEhAjZduEoMwSkDfT42XbuJLQA4CK4cWGU1ADi2yne8XTkDNzMzMzMxOQA4tsp3vh09A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Sierra Leone<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "2/l+arxUPkBSuB6F65E/QBkEVg4tYkBAWDm0yHYOQUAzMzMzM7NBQL6fGi/dZEJAKVyPwvU4Q0BU46WbxABEQLTIdr6fKkNAiUFg5dDyQ0Coxks3iYFEQGQQWDm0SEVA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Somalia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "d76fGi99QECTGARWDn1BQCGwcmiRfUJAkxgEVg59Q0AGgZVDi3xEQOkmMQis/ERACtejcD16RUDlpZvEIEBGQE5iEFg51ENA9ihcj8LlRUAshxbZzvdGQDEIrBxaFEhA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=South Africa<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "/dR46SaBRkCuR+F6FP5HQH0/NV66+UhALbKd76f2SUAOAiuHFtlKQPp+arx0w0tA+FPjpZsUTUCYbhKDwGpOQI1s5/up8U5Ake18PzUeTkAfhetRuK5KQAisHFpkq0hA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Sudan<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "4XoUrkdRQ0AdWmQ7389DQI/C9Shcb0RA5/up8dJtRUC0yHa+n4pGQGZmZmZm5kdAJQaBlUMrSUCsHFpkO99JQLpJDAIrx0pAO7TIdr6vS0CsHFpkOy9MQLpJDAIrR01A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Swaziland<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "arx0kxi0RECDwMqhRbZFQOXQItv5fkZAGy/dJAZRR0Atsp3vp8ZIQNv5fmq8REpALIcW2c7HS0AQWDm0yNZMQOkmMQisPE1AokW28/0kS0CsHFpkO+9FQFg5tMh2zkNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Tanzania<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "7FG4HoWbREDpJjEIrHxFQHNoke18H0ZAN4lBYOXgRkCPwvUoXM9HQBKDwMqh9UhA5/up8dJNSUAUrkfhesRJQLgehetROElAz/dT46U7SEAX2c73U9NIQBkEVg4tQkpA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Togo<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "PzVeuklMQ0C0yHa+n5pEQLx0kxgE9kVA30+Nl25iR0D91HjpJuFIQKjGSzeJcUpAPzVeukm8S0CcxCCwcnhMQCyHFtnOB01AUrgehesxTUAshxbZzsdMQPYoXI/CNU1A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Tunisia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "zczMzMxMRkDNzMzMzIxHQCYxCKwcykhAEFg5tMgGSkCTGARWDs1LQEJg5dAi601AUI2XbhIDUEDvp8ZLN7lQQPLSTWIQgFFAg8DKoUX+UUCmm8QgsEJSQFCNl24Se1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Uganda<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "d76fGi/9Q0AOAiuHFklFQHnpJjEIrEZASgwCK4cGSEA3XrpJDIJJQM3MzMzMLElA6SYxCKzsSED91HjpJsFJQJqZmZmZaUhARIts5/tJRkDy0k1iEOhHQEw3iUFgxUlA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Zambia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "vp8aL90ERUBg5dAi2wlGQG3n+6nxAkdA/Knx0k3iR0AEVg4tsg1JQMUgsHJosUlADgIrhxbpSUAOAiuHFmlJQM3MzMzMDEdAWDm0yHYeREBkEFg5tJhDQP3UeOkmMUVA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Africa<br>country=Zimbabwe<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Africa",
+      "line": {
+        "color": "#FF9900",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Africa",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "fT81Xro5SEB56SYxCDxJQOf7qfHSLUpAj8L1KFz/SkDhehSuR9FLQIPAyqFF1kxAWDm0yHYuTkCxcmiR7SxPQMdLN4lBME5AZDvfT41nR0A730+Nl/5DQHWTGARWvkVA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Argentina<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "rkfhehQ+T0Coxks3iRlQQAwCK4cWSVBAf2q8dJNoUEBcj8L1KMRQQBFYObTIHlFAPzVeukl8UUCoxks3ibFRQGQ730+N91FAmpmZmZlRUkD2KFyPwpVSQBSuR+F61FJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Bolivia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "okW28/00REBSuB6F6/FEQBBYObTItkVAarx0kxiERkAIrBxaZFtHQG3n+6nxAklAy6FFtvPtSkDlpZvEIKBMQNEi2/l++k1AZmZmZmYGT0AbL90kBvFPQPp+arx0Y1BA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Brazil<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "TDeJQWB1SUAUrkfheqRKQIXrUbge1UtAN4lBYOXQTECNl24Sg8BNQDvfT42Xvk5AYLpJDAKrT0CF61G4Hk1QQM/3U+Olw1BARrbz/dRYUUCq8dJNYsBRQClcj8L1GFJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Canada<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAwUUA9CtejcH1RQDMzMzMz01FAuB6F61EIUkC4HoXrUThSQD0K16NwjVJAcT0K16PwUkDXo3A9CjdTQM3MzMzMfFNA16NwPQqnU0DhehSuR/FTQG8Sg8DKKVRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Chile<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "j8L1KFxfS0C28/3UeAlMQIPAyqFF9kxAbef7qfFCTkCcxCCwcrhPQBbZzvdTw1BAXI/C9SikUUBzaJHtfB9SQPLSTWIQiFJATmIQWDn0UkDXo3A9CndTQAisHFpko1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Colombia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "/Knx0k1SSUDJdr6fGo9LQFg5tMh27kxAJQaBlUP7TUA7tMh2vs9OQEJg5dAi609AbxKDwMqpUED+1HjpJvFQQG3n+6nxGlFAeekmMQiUUUDP91PjpetRQDeJQWDlOFJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Costa Rica<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "7nw/NV6aTEAX2c73UwNOQLKd76fGa09AQWDl0CJbUEB0kxgEVvZQQAAAAAAAsFFAzczMzMxcUkDjpZvEILBSQBSDwMqh7VJAcT0K16NQU0AdWmQ734dTQDVeukkMslNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Cuba<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "2s73U+O1TUCamZmZmSlPQDq0yHa+T1BAw/UoXI8SUUCDwMqhRa5RQKjGSzeJKVJA2c73U+NtUkBAYOXQIotSQNEi2/l+mlJAjWzn+6kJU0AnMQisHEpTQLbz/dR4kVNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Dominican Republic<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "EFg5tMj2RkBEi2zn++lIQJhuEoPAukpA5aWbxCBgTEBU46WbxNBNQL6fGi/d5E5AkxgEVg7dT0Bt5/up8YJQQGiR7Xw/HVFAaJHtfD99UUCR7Xw/NbZRQNejcD0KD1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Ecuador<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "BFYOLbItSEAhsHJoka1JQFK4HoXrUUtAEFg5tMhWTEDazvdT42VNQEjhehSup05A2c73U+MVUEARWDm0yM5QQKwcWmQ7Z1FAhxbZzvcTUkBQjZduEotSQFYOLbKdv1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=El Salvador<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "qMZLN4mhRkApXI/C9UhIQJ7vp8ZLJ0pAPQrXo3DtS0DRItv5fhpNQA4CK4cWWUxAWmQ7309NTEDByqFFtpNPQFCNl24Ss1BACtejcD1iUUDl0CLb+a5RQNV46SYx+FFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Guatemala<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "bef7qfECRUAZBFYOLRJGQCYxCKwcekdAN166SQwCSUBYObTIdt5KQMHKoUW2A0xAqMZLN4kRTUBqvHSTGGROQDu0yHa+r09A+FPjpZuUUEA830+Nlz5RQH9qvHSTkFFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Haiti<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "JzEIrBzKQkAMAiuHFllEQOxRuB6Fy0VAyXa+nxofR0BMN4lBYAVIQKAaL90k9khAYLpJDAK7SUDFILByaNFKQAisHFpki0tA2s73U+NVTECoxks3iRFNQGiR7Xw/dU5A"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Honduras<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "2/l+arz0RECF61G4HlVGQGiR7Xw/BUhAg8DKoUV2SUD91HjpJvFKQPp+arx0s0xAMQisHFp0TkBzaJHtfB9QQKjGSzeJmVBAGARWDi3qUEBcj8L1KCRRQOomMQisjFFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Jamaica<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "pHA9CtdDTUCuR+F6FE5PQNejcD0KZ1BAcT0K16PgUEAAAAAAAEBRQNejcD0Kh1FAPQrXo3DNUUDhehSuR/FRQBsv3SQG8VFAVOOlm8QQUkBeukkMAgNSQD81XrpJJFJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Mexico<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "okW28/1kSUC4HoXrUZhLQIPAyqFFJk1ArkfhehQOTkCR7Xw/NS5PQDVeukkMQlBAUrgehevZUEAdWmQ7319RQIXrUbge3VFAexSuR+FqUkB9PzVeurlSQBSuR+F6DFNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Nicaragua<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "1HjpJjEoRUCe76fGS7dGQDeJQWDlUEhA/dR46SbxSUAX2c73U5NLQFyPwvUovExAoBov3SSmTUAbL90kBgFPQMuhRbbzdVBAJQaBlUMbUUAv3SQGgbVRQKjGSzeJOVJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Panama<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "nMQgsHKYS0B9PzVeuplNQH9qvHST6E5ABoGVQ4sEUEDo+6nx0o1QQN0kBoGVK1FAke18PzWeUUC28/3UeOFRQCGwcmiRHVJArBxaZDtvUkAhsHJoka1SQOx8PzVe4lJA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Paraguay<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "UI2XbhJTT0AOAiuHFplPQMl2vp8aF1BAv58aL908UEBcj8L1KHRQQDzfT42XllBADi2yne+3UEDVeOkmMdhQQGZmZmZmDlFAmpmZmZlZUUC4HoXrUbBRQOOlm8Qg8FFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Peru<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "+n5qvHTzRUCNbOf7qSFHQD81XrpJjEhAKVyPwvW4SUDTTWIQWLlLQPCnxks3OU1AiRbZzvezTkB/arx0kwhQQFpkO99PnVBAYxBYObQYUUBEi2zn+3lRQG3n+6nx2lFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Puerto Rico<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "UrgehesRUEDD9ShcjyJRQEjhehSuZ1FAZmZmZmbGUUAK16NwPQpSQFyPwvUoXFJAAAAAAABwUkC4HoXrUahSQPyp8dJNelJAppvEILC6UkBvEoPAynFTQDu0yHa+r1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Trinidad and Tobago<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "zczMzMyMTUBmZmZmZuZOQJqZmZmZOVBAmpmZmZlZUECamZmZmXlQQDMzMzMzE1FAaJHtfD81UUBoke18P2VRQLpJDAIrd1FA9ihcj8JdUUBYObTIdj5RQCPb+X5qdFFA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=United States<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "XI/C9SgcUUCPwvUoXF9RQD0K16NwjVFAcT0K16OwUUD2KFyPwtVRQLgehetRWFJAmpmZmZmpUkDhehSuR8FSQPYoXI/CBVNApHA9CtczU0CkcD0K11NTQHNoke18j1NA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Uruguay<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "BoGVQ4uEUECJQWDl0MJQQNV46SYxEFFAy6FFtvMdUUBQjZduEitRQBFYObTIXlFA7FG4HoWzUUCYbhKDwPpRQOOlm8QgMFJAg8DKoUWOUkDP91PjpdNSQH9qvHSTGFNA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Americas<br>country=Venezuela<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Americas",
+      "line": {
+        "color": "#109618",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Americas",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "JQaBlUOLS0BqvHSTGPRMQMP1KFyPYk5AWmQ730+9T0AhsHJokW1QQHe+nxov3VBAz/dT46UjUUBcj8L1KIxRQJqZmZmZyVFA001iEFgJUkAbL90kBjFSQCuHFtnOb1JA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Oceania<br>country=Australia<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Oceania",
+      "line": {
+        "color": "#990099",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Oceania",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "SOF6FK5HUUCF61G4HpVRQOxRuB6Fu1FAZmZmZmbGUUDsUbgehftRQI/C9ShcX1JAj8L1KFyvUkAUrkfhehRTQKRwPQrXY1NAhetRuB61U0BI4XoUrhdUQNejcD0KT1RA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "continent=Oceania<br>country=New Zealand<br>year=%{x}<br>lifeExp=%{y}<extra></extra>",
+      "legendgroup": "Oceania",
+      "line": {
+        "color": "#990099",
+        "dash": "solid",
+        "shape": "spline"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Oceania",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "KVyPwvVYUUBxPQrXo5BRQI/C9Shcz1FA4XoUrkfhUUApXI/C9fhRQK5H4XoUDlJA9ihcj8J1UkAUrkfhepRSQIXrUbgeFVNAMzMzMzNjU0DXo3A9CsdTQJMYBFYODVRA"
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "xaxis": {
+      "anchor": "y",
+      "domain": [0, 1],
+      "title": {
+        "text": "year"
+      }
+    },
+    "yaxis": {
+      "anchor": "x",
+      "domain": [0, 1],
+      "title": {
+        "text": "lifeExp"
+      }
+    },
+    "legend": {
+      "title": {
+        "text": "continent"
+      },
+      "tracegroupgap": 0
+    },
+    "title": {
+      "text": "Built-in G10 color sequence"
+    }
+  }
+}

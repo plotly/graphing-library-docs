@@ -1,0 +1,281 @@
+<h3 id="legend-names">Legend Names</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines', name = 'Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, name = 'Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, name = 'Tree 3')
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, name = 'Tree 4')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, name = 'Tree 5')
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-b0002b94c171ace6261b" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-b0002b94c171ace6261b">{"x":{"visdat":{"187e4a9c1790":["function () ","plotlyVisDat"]},"cur_data":"187e4a9c1790","attrs":{"187e4a9c1790":{"x":{},"y":{},"mode":"lines","name":"Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e4a9c1790.1":{"x":{},"y":{},"mode":"lines","name":"Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e4a9c1790.2":{"x":{},"y":{},"mode":"lines","name":"Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e4a9c1790.3":{"x":{},"y":{},"mode":"lines","name":"Tree 4","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e4a9c1790.4":{"x":{},"y":{},"mode":"lines","name":"Tree 5","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","name":"Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","name":"Tree 2","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","name":"Tree 3","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","name":"Tree 4","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","name":"Tree 5","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="hiding-the-legend">Hiding the Legend</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2)
+fig &#x3C;- fig %>% add_trace(y = ~Tree3)
+fig &#x3C;- fig %>% add_trace(y = ~Tree4)
+fig &#x3C;- fig %>% add_trace(y = ~Tree5)
+fig &#x3C;- fig %>% layout(showlegend = FALSE)
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-4794b0843ca2cbdd6ae6" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-4794b0843ca2cbdd6ae6">{"x":{"visdat":{"187e69db0fa":["function () ","plotlyVisDat"]},"cur_data":"187e69db0fa","attrs":{"187e69db0fa":{"x":{},"y":{},"mode":"lines","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e69db0fa.1":{"x":{},"y":{},"mode":"lines","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e69db0fa.2":{"x":{},"y":{},"mode":"lines","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e69db0fa.3":{"x":{},"y":{},"mode":"lines","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e69db0fa.4":{"x":{},"y":{},"mode":"lines","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"showlegend":false,"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest"},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="hiding-legend-entries">Hiding Legend Entries</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines', name = 'Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, name = 'Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, name = 'Tree 3', showlegend = FALSE)
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, name = 'Tree 4')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, name = 'Tree 5')
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-b5ddfaa0bbcfcebd5f79" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-b5ddfaa0bbcfcebd5f79">{"x":{"visdat":{"187e26bdc815":["function () ","plotlyVisDat"]},"cur_data":"187e26bdc815","attrs":{"187e26bdc815":{"x":{},"y":{},"mode":"lines","name":"Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e26bdc815.1":{"x":{},"y":{},"mode":"lines","name":"Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e26bdc815.2":{"x":{},"y":{},"mode":"lines","name":"Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","showlegend":false,"inherit":true},"187e26bdc815.3":{"x":{},"y":{},"mode":"lines","name":"Tree 4","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e26bdc815.4":{"x":{},"y":{},"mode":"lines","name":"Tree 5","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","name":"Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","name":"Tree 2","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","name":"Tree 3","type":"scatter","showlegend":false,"marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","name":"Tree 4","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","name":"Tree 5","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="positioning-the-legend-inside-the-plot">Positioning the Legend Inside the Plot</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines', name = 'Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, name = 'Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, name = 'Tree 3')
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, name = 'Tree 4')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, name = 'Tree 5')
+fig &#x3C;- fig %>% layout(legend = list(x = 0.1, y = 0.9))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-837fc42a35a7b76773c4" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-837fc42a35a7b76773c4">{"x":{"visdat":{"187e61e4970b":["function () ","plotlyVisDat"]},"cur_data":"187e61e4970b","attrs":{"187e61e4970b":{"x":{},"y":{},"mode":"lines","name":"Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e61e4970b.1":{"x":{},"y":{},"mode":"lines","name":"Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e61e4970b.2":{"x":{},"y":{},"mode":"lines","name":"Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e61e4970b.3":{"x":{},"y":{},"mode":"lines","name":"Tree 4","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e61e4970b.4":{"x":{},"y":{},"mode":"lines","name":"Tree 5","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"x":0.10000000000000001,"y":0.90000000000000002},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","name":"Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","name":"Tree 2","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","name":"Tree 3","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","name":"Tree 4","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","name":"Tree 5","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="positioning-the-legend-outside-the-plot">Positioning the Legend Outside the Plot</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines', name = 'Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, name = 'Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, name = 'Tree 3')
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, name = 'Tree 4')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, name = 'Tree 5')
+fig &#x3C;- fig %>% layout(legend = list(x = 100, y = 0.5))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-3a044877e3eb3fd8aeca" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-3a044877e3eb3fd8aeca">{"x":{"visdat":{"187e34cd91ed":["function () ","plotlyVisDat"]},"cur_data":"187e34cd91ed","attrs":{"187e34cd91ed":{"x":{},"y":{},"mode":"lines","name":"Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e34cd91ed.1":{"x":{},"y":{},"mode":"lines","name":"Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e34cd91ed.2":{"x":{},"y":{},"mode":"lines","name":"Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e34cd91ed.3":{"x":{},"y":{},"mode":"lines","name":"Tree 4","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e34cd91ed.4":{"x":{},"y":{},"mode":"lines","name":"Tree 5","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"x":100,"y":0.5},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","name":"Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","name":"Tree 2","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","name":"Tree 3","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","name":"Tree 4","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","name":"Tree 5","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="changing-the-legend-orientation">Changing the Legend Orientation</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines', name = 'Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, name = 'Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, name = 'Tree 3')
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, name = 'Tree 4')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, name = 'Tree 5')
+fig &#x3C;- fig %>% layout(legend = list(orientation = 'h'))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-938e5ec68e7b461d14ec" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-938e5ec68e7b461d14ec">{"x":{"visdat":{"187e6ba14d67":["function () ","plotlyVisDat"]},"cur_data":"187e6ba14d67","attrs":{"187e6ba14d67":{"x":{},"y":{},"mode":"lines","name":"Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e6ba14d67.1":{"x":{},"y":{},"mode":"lines","name":"Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e6ba14d67.2":{"x":{},"y":{},"mode":"lines","name":"Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e6ba14d67.3":{"x":{},"y":{},"mode":"lines","name":"Tree 4","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e6ba14d67.4":{"x":{},"y":{},"mode":"lines","name":"Tree 5","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"orientation":"h"},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","name":"Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","name":"Tree 2","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","name":"Tree 3","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","name":"Tree 4","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","name":"Tree 5","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="styling-the-legend">Styling the Legend</h3>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+l &#x3C;- list(
+  font = list(
+    family = "sans-serif",
+    size = 12,
+    color = "#000"),
+  bgcolor = "#E2E2E2",
+  bordercolor = "#FFFFFF",
+  borderwidth = 2)
+
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines', name = 'Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, name = 'Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, name = 'Tree 3')
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, name = 'Tree 4')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, name = 'Tree 5')
+fig &#x3C;- fig %>% layout(legend = l)
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-c9933058a5ae849f29d1" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-c9933058a5ae849f29d1">{"x":{"visdat":{"187e8e023fa":["function () ","plotlyVisDat"]},"cur_data":"187e8e023fa","attrs":{"187e8e023fa":{"x":{},"y":{},"mode":"lines","name":"Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e8e023fa.1":{"x":{},"y":{},"mode":"lines","name":"Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e8e023fa.2":{"x":{},"y":{},"mode":"lines","name":"Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e8e023fa.3":{"x":{},"y":{},"mode":"lines","name":"Tree 4","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e8e023fa.4":{"x":{},"y":{},"mode":"lines","name":"Tree 5","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"font":{"family":"sans-serif","size":12,"color":"#000"},"bgcolor":"#E2E2E2","bordercolor":"#FFFFFF","borderwidth":2},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","name":"Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","name":"Tree 2","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","name":"Tree 3","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","name":"Tree 4","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","name":"Tree 5","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="size-of-legend-items">Size of Legend Items</h3>
+<p>In this example, since the <a href="https://plotly.com/r/reference/#layout-legend-itemsizing">itemsizing</a> attribute is set to <code>constant</code>, the size of legend items symbols remains the same, regardless of how tiny/huge the bubbles are in the graph.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type='scatter',
+  x=c(1, 2, 3, 4, 5),
+  y=c(1, 2, 3, 4, 5),
+  mode='markers',
+  marker=list(size=10))
+
+fig &#x3C;- fig %>% add_trace(
+  type='scatter',
+  x=c(1, 2, 3, 4, 5),
+  y=c(5, 4, 3, 2, 1),
+  mode='markers',
+  marker=list(size=100))
+
+fig &#x3C;- fig %>% layout(legend= list(itemsizing='constant'))
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-6c4bc16ad50aaa67721a" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-6c4bc16ad50aaa67721a">{"x":{"visdat":{"187e18d154e3":["function () ","plotlyVisDat"]},"cur_data":"187e18d154e3","attrs":{"187e18d154e3":{"x":[1,2,3,4,5],"y":[1,2,3,4,5],"mode":"markers","marker":{"size":10},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e18d154e3.1":{"x":[1,2,3,4,5],"y":[5,4,3,2,1],"mode":"markers","marker":{"size":100},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"itemsizing":"constant"},"xaxis":{"domain":[0,1],"automargin":true,"title":[]},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[1,2,3,4,5],"y":[1,2,3,4,5],"mode":"markers","marker":{"color":"rgba(31,119,180,1)","size":10,"line":{"color":"rgba(31,119,180,1)"}},"type":"scatter","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[1,2,3,4,5],"y":[5,4,3,2,1],"mode":"markers","marker":{"color":"rgba(255,127,14,1)","size":100,"line":{"color":"rgba(255,127,14,1)"}},"type":"scatter","error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+### Legend Title
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type='scatter',
+  mode='line',
+  x=c(1, 2, 3, 4, 5),
+  y=c(1, 2, 3, 4, 5),
+  name="Increasing"
+)
+
+fig &#x3C;- fig %>% add_trace(
+  type='scatter',
+  mode='line',
+  x=c(1, 2, 3, 4, 5),
+  y=c(5, 4, 3, 2, 1),
+  name="Decreasing"
+) 
+
+fig &#x3C;- fig %>% layout(legend=list(title=list(text='&#x3C;b> Trend &#x3C;/b>')))
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-0897130971df400c7a87" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-0897130971df400c7a87">{"x":{"visdat":{"187e6b7cad5b":["function () ","plotlyVisDat"]},"cur_data":"187e6b7cad5b","attrs":{"187e6b7cad5b":{"mode":"line","x":[1,2,3,4,5],"y":[1,2,3,4,5],"name":"Increasing","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e6b7cad5b.1":{"mode":"line","x":[1,2,3,4,5],"y":[5,4,3,2,1],"name":"Decreasing","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"<b> Trend <\/b>"}},"xaxis":{"domain":[0,1],"automargin":true,"title":[]},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"line","x":[1,2,3,4,5],"y":[1,2,3,4,5],"name":"Increasing","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"mode":"line","x":[1,2,3,4,5],"y":[5,4,3,2,1],"name":"Decreasing","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="grouped-legend">Grouped Legend</h3>
+<p>Plotly legends are interactive. Click on the legend entries to hide and show traces. The <em>legendgroup</em> key groups legend entries so that clicking on one legend entry will hide or show all of the traces in that group.</p>
+<pre><code class="language-r">library(plotly)
+library(tidyr)
+library(plyr)
+
+data &#x3C;- spread(Orange, Tree, circumference)
+data &#x3C;- rename(data, c("1" = "Tree1", "2" = "Tree2", "3" = "Tree3", "4" = "Tree4", "5" = "Tree5"))
+
+fig &#x3C;- plot_ly(data, x = ~age, y = ~Tree1, type = 'scatter', mode = 'lines',
+        legendgroup = 'group1', name = 'Zone 1 - Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree2, legendgroup = 'group2', name = 'Zone 2 - Tree 1')
+fig &#x3C;- fig %>% add_trace(y = ~Tree3, legendgroup = 'group1', name = 'Zone 1 - Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree4, legendgroup = 'group2', name = 'Zone 2 - Tree 2')
+fig &#x3C;- fig %>% add_trace(y = ~Tree5, legendgroup = 'group1', name = 'Zone 1 - Tree 3')
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-d4ce509ee8db0ae7dd5b" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-d4ce509ee8db0ae7dd5b">{"x":{"visdat":{"187e7ba85d0d":["function () ","plotlyVisDat"]},"cur_data":"187e7ba85d0d","attrs":{"187e7ba85d0d":{"x":{},"y":{},"mode":"lines","legendgroup":"group1","name":"Zone 1 - Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"},"187e7ba85d0d.1":{"x":{},"y":{},"mode":"lines","legendgroup":"group2","name":"Zone 2 - Tree 1","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e7ba85d0d.2":{"x":{},"y":{},"mode":"lines","legendgroup":"group1","name":"Zone 1 - Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e7ba85d0d.3":{"x":{},"y":{},"mode":"lines","legendgroup":"group2","name":"Zone 2 - Tree 2","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true},"187e7ba85d0d.4":{"x":{},"y":{},"mode":"lines","legendgroup":"group1","name":"Zone 1 - Tree 3","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":"age"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Tree1"},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[118,484,664,1004,1231,1372,1582],"y":[30,58,87,115,120,142,145],"mode":"lines","legendgroup":"group1","name":"Zone 1 - Tree 1","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[33,69,111,156,172,203,203],"mode":"lines","legendgroup":"group2","name":"Zone 2 - Tree 1","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,51,75,108,115,139,140],"mode":"lines","legendgroup":"group1","name":"Zone 1 - Tree 2","type":"scatter","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"error_x":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[32,62,112,167,179,209,214],"mode":"lines","legendgroup":"group2","name":"Zone 2 - Tree 2","type":"scatter","marker":{"color":"rgba(214,39,40,1)","line":{"color":"rgba(214,39,40,1)"}},"error_y":{"color":"rgba(214,39,40,1)"},"error_x":{"color":"rgba(214,39,40,1)"},"line":{"color":"rgba(214,39,40,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[118,484,664,1004,1231,1372,1582],"y":[30,49,81,125,142,174,177],"mode":"lines","legendgroup":"group1","name":"Zone 1 - Tree 3","type":"scatter","marker":{"color":"rgba(148,103,189,1)","line":{"color":"rgba(148,103,189,1)"}},"error_y":{"color":"rgba(148,103,189,1)"},"error_x":{"color":"rgba(148,103,189,1)"},"line":{"color":"rgba(148,103,189,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="subplot-grouped-legend">Subplot Grouped Legend</h3>
+<pre><code class="language-r">library(plotly)
+
+df &#x3C;- data.frame(x = c("a","b","c"), y = c(2,3,2), y2 = c(4,2,4))
+
+fig1 &#x3C;- df
+fig1 &#x3C;- fig1 %>% plot_ly(
+    type = 'bar', 
+    x = ~x, 
+    y = ~y, 
+    color = ~x, 
+    legendgroup = ~x
+  )
+fig1 &#x3C;- fig1 %>% layout(
+    xaxis = list(
+      showgrid = F
+    ),
+    yaxis = list(
+      showgrid = F
+    )
+  )
+
+fig2 &#x3C;- df
+fig2 &#x3C;- fig2 %>% plot_ly(
+    type = 'bar', 
+    x = ~x, 
+    y = ~y2, 
+    color =  ~x, 
+    legendgroup = ~x, 
+    showlegend = F
+  )
+fig2 &#x3C;- fig2 %>% layout(
+    xaxis = list(
+      showgrid = F
+    ),
+    yaxis = list(
+      showgrid = F
+    )
+  )
+
+fig &#x3C;- subplot(fig1, fig2, nrows = 2, shareX = T)
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-f87e419ec379499c7138" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-f87e419ec379499c7138">{"x":{"data":[{"x":["a"],"y":[2],"legendgroup":"a","type":"bar","name":"a","marker":{"color":"rgba(102,194,165,1)","line":{"color":"rgba(102,194,165,1)"}},"textfont":{"color":"rgba(102,194,165,1)"},"error_y":{"color":"rgba(102,194,165,1)"},"error_x":{"color":"rgba(102,194,165,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["b"],"y":[3],"legendgroup":"b","type":"bar","name":"b","marker":{"color":"rgba(252,141,98,1)","line":{"color":"rgba(252,141,98,1)"}},"textfont":{"color":"rgba(252,141,98,1)"},"error_y":{"color":"rgba(252,141,98,1)"},"error_x":{"color":"rgba(252,141,98,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["c"],"y":[2],"legendgroup":"c","type":"bar","name":"c","marker":{"color":"rgba(141,160,203,1)","line":{"color":"rgba(141,160,203,1)"}},"textfont":{"color":"rgba(141,160,203,1)"},"error_y":{"color":"rgba(141,160,203,1)"},"error_x":{"color":"rgba(141,160,203,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["a"],"y":[4],"legendgroup":"a","showlegend":false,"type":"bar","name":"a","marker":{"color":"rgba(102,194,165,1)","line":{"color":"rgba(102,194,165,1)"}},"textfont":{"color":"rgba(102,194,165,1)"},"error_y":{"color":"rgba(102,194,165,1)"},"error_x":{"color":"rgba(102,194,165,1)"},"xaxis":"x","yaxis":"y2","frame":null},{"x":["b"],"y":[2],"legendgroup":"b","showlegend":false,"type":"bar","name":"b","marker":{"color":"rgba(252,141,98,1)","line":{"color":"rgba(252,141,98,1)"}},"textfont":{"color":"rgba(252,141,98,1)"},"error_y":{"color":"rgba(252,141,98,1)"},"error_x":{"color":"rgba(252,141,98,1)"},"xaxis":"x","yaxis":"y2","frame":null},{"x":["c"],"y":[4],"legendgroup":"c","showlegend":false,"type":"bar","name":"c","marker":{"color":"rgba(141,160,203,1)","line":{"color":"rgba(141,160,203,1)"}},"textfont":{"color":"rgba(141,160,203,1)"},"error_y":{"color":"rgba(141,160,203,1)"},"error_x":{"color":"rgba(141,160,203,1)"},"xaxis":"x","yaxis":"y2","frame":null}],"layout":{"xaxis":{"domain":[0,1],"automargin":true,"showgrid":false,"title":"x","type":"category","categoryorder":"array","categoryarray":["a","b","c"],"anchor":"y2"},"yaxis2":{"domain":[0,0.47999999999999998],"automargin":true,"showgrid":false,"anchor":"x"},"yaxis":{"domain":[0.52000000000000002,1],"automargin":true,"showgrid":false,"anchor":"x"},"annotations":[],"shapes":[],"images":[],"margin":{"b":40,"l":60,"t":25,"r":10},"hovermode":"closest","showlegend":true},"attrs":{"187e4d469207":{"x":{},"y":{},"legendgroup":{},"color":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"},"187e3ff4846b":{"x":{},"y":{},"legendgroup":{},"showlegend":false,"color":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"subplot":true,"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>Reference</p>
+<p>See <a href="https://plotly.com/r/reference/#layout-legend">https://plotly.com/r/reference/#layout-legend</a> for more information and chart attribute options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

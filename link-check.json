@@ -1,0 +1,83 @@
+{
+  "$comment": "Paths that links may point to even though the build has no such page. A missing page under a prefix is not broken. A page that exists is still checked, and so is a missing page under an exception.",
+  "ignoreExternal": [
+    "https://github.com/plotly/graphing-library-docs/edit/"
+  ],
+  "ignore": [
+    {
+      "prefix": "/python/",
+      "except": [
+        "/python/reference/"
+      ],
+      "reason": "plotly.py tutorials, built from the plotly.py repository"
+    },
+    {
+      "prefix": "/404/",
+      "reason": "canonical URL of the 404 page"
+    },
+    {
+      "prefix": "/blog/",
+      "reason": "the Plotly blog, outside the documentation"
+    },
+    {
+      "prefix": "/dash",
+      "reason": "Dash product pages, outside the documentation"
+    },
+    {
+      "prefix": "/python-api-reference/",
+      "reason": "the plotly.py API reference, built from the plotly.py repository"
+    },
+    {
+      "prefix": "/cloud/",
+      "reason": "Plotly Cloud pages, outside the documentation"
+    },
+    {
+      "prefix": "/studio",
+      "reason": "Plotly Studio product pages, outside the documentation"
+    }
+  ],
+  "skipSources": [
+    {
+      "prefix": "/r/",
+      "except": [
+        "/r/reference/"
+      ],
+      "reason": "legacy tutorials, a snapshot of the old pages"
+    },
+    {
+      "prefix": "/ggplot2/",
+      "except": [
+        "/ggplot2/reference/"
+      ],
+      "reason": "legacy tutorials, a snapshot of the old pages"
+    },
+    {
+      "prefix": "/julia/",
+      "except": [
+        "/julia/reference/"
+      ],
+      "reason": "legacy tutorials, a snapshot of the old pages"
+    },
+    {
+      "prefix": "/matlab/",
+      "except": [
+        "/matlab/reference/"
+      ],
+      "reason": "legacy tutorials, a snapshot of the old pages"
+    },
+    {
+      "prefix": "/fsharp/",
+      "except": [
+        "/fsharp/reference/"
+      ],
+      "reason": "legacy tutorials, a snapshot of the old pages"
+    },
+    {
+      "prefix": "/csharp/",
+      "except": [
+        "/csharp/reference/"
+      ],
+      "reason": "legacy tutorials, a snapshot of the old pages"
+    }
+  ]
+}

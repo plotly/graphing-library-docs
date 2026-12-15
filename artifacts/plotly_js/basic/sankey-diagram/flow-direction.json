@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:6282ed4f89c81524ee32e8bb4d718b6d0f3fac9eff6e888e933a63d38cba7684",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sankey-diagram",
+      "permalink": "javascript/sankey-diagram/",
+      "name": "Sankey Diagrams"
+    },
+    "example": {
+      "slug": "flow-direction",
+      "index": 7,
+      "name": "Flow Direction",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sankey",
+      "orientation": "h",
+      "direction": "reversed",
+      "node": {
+        "label": ["Coal", "Gas", "Solar", "Grid", "Residential", "Industrial"],
+        "pad": 15,
+        "thickness": 20
+      },
+      "link": {
+        "source": [0, 1, 2, 3, 3],
+        "target": [3, 3, 3, 4, 5],
+        "value": [8, 4, 3, 9, 6]
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Reversed Flow (sources on the right)"
+    },
+    "width": 700,
+    "height": 450
+  }
+}

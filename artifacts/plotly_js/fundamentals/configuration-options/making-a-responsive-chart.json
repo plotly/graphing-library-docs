@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:73d30d9011391ff22ec83101aa8afa06de9e1ac25a24d3e76a50f3e5f462fc4b",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "making-a-responsive-chart",
+      "index": 14,
+      "name": "Making a Responsive Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "x": [1, 2, 3, 4],
+      "y": [5, 10, 2, 8],
+      "marker": {
+        "color": "#C8A2C8",
+        "line": {
+          "width": 2.5
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Responsive to window size!"
+    },
+    "font": {
+      "size": 18
+    }
+  },
+  "config": {
+    "responsive": true
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8c2d6dbd83fac1f2a8df522059d3a61e9c5634393087b6edb9894a6717a3695d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/hover-text-and-formatting",
+      "permalink": "javascript/hover-text-and-formatting/",
+      "name": "Hover Text and Formatting"
+    },
+    "example": {
+      "slug": "custom-unified-hover-title",
+      "index": 5,
+      "name": "Custom Unified Hover Title",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["2020-01-01", "2020-02-01", "2020-03-01", "2020-04-01"],
+      "y": [150.25, 165.5, 142.75, 178.9],
+      "mode": "lines+markers",
+      "name": "Stock A",
+      "type": "scatter"
+    },
+    {
+      "x": ["2020-01-01", "2020-02-01", "2020-03-01", "2020-04-01"],
+      "y": [85.3, 92.15, 88.45, 95.2],
+      "mode": "lines+markers",
+      "name": "Stock B",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Stock Prices with Custom Unified Hover Title"
+    },
+    "hovermode": "x unified",
+    "xaxis": {
+      "title": "Date",
+      "unifiedhovertitle": {
+        "text": "<b>%{x|%A, %B %d, %Y}</b>"
+      }
+    },
+    "yaxis": {
+      "title": "Price (USD)",
+      "tickprefix": "$"
+    }
+  }
+}

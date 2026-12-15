@@ -1,0 +1,1415 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:801f0036c2322dcc0e1e56b2cf4b525828e663cded519633b6c5134bbbfb28b4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/3d/3d-line-plots",
+      "permalink": "python/3d-line-plots/",
+      "name": "3D Line Plots"
+    },
+    "example": {
+      "slug": "3d-line-plot-with-plotly-express-2",
+      "index": 2,
+      "name": "3D Line plot with Plotly Express",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "hovertemplate": "country=Albania<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Albania",
+      "line": {
+        "color": "#636efa",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Albania",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "gzC3ezkEmUBW8NsQI1meQAnDgCXHEaJAI9kj1GSQpUCHiQYp2OKpQEPUfQACmqtAvHX+7cJdrECrIXGP3TWtQMVTjzTggqNAdjQO9RvyqEBaYmU0NvyxQGAUBI8HMbdA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "iZITAJmHFgCJXhoAPEYeAAKKIgD4SCYAwWsqAPnsLgAiwjIAxk40ACCJNQCL8DYA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Austria<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Austria",
+      "line": {
+        "color": "#EF553B",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Austria",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "aM76lBP5t0ADPj+MTEXBQGkdVU1c/8RAjnVxG00RyUAYldQJaEXQQEaU9gZbSdNAU7MHWkUX1UCNtFTe9CHXQEaZDTKBaNpAsOsX7Ppp3EAHmWTkZqjfQFjKMsTPo+FA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "nLVpAGRKagAIy2wAZpBwAIkdcwAufHMAVZRzABelcwDZxXgA9CJ7AFhVfABnHn0A"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Belgium<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Belgium",
+      "line": {
+        "color": "#00cc96",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Belgium",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "djHNdI1LwEBlyLH1evnCQA+XHHead8VAdsO2RYWuyUBBSBYwCUjQQKdc4V1+q9JAgc8PI/Z81EBCsoAJZP/VQIpZL4bk+dhA2v6VlUzq2kD2KFyPeMXdQG+70FyTc+BA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "JTeFALcpiQBgqYwAFNKRACwmlABo3pUAL2WWAHiblgC2SJkA66KbACJZnQCikp4A"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Bosnia and Herzegovina<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Bosnia and Herzegovina",
+      "line": {
+        "color": "#ab63fa",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Bosnia and Herzegovina",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "LqOi+0NsjkD0p43q9CeVQNkHWRa8tppAuZbJcLT4oED+1HjpVlimQM3km232kKtAUG7b95wesED9+bZgHdqwQD8djxmQ5aNAhEiGHFueskDJWkOp+YK3QPJ4Wn5MFr1A"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "WJYqAKDvLgAIGjMA6LM2APhFOgDwWD4Alas/ACE1QgAN8UAA2Ak3ACiPPwAGdkUA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Bulgaria<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Bulgaria",
+      "line": {
+        "color": "#FFA15A",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Bulgaria",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "7dKGw5IYo0AXg4dpV4GnQFDgnXxWnrBAbjSAtwDJtUA1Cd6QfsW5QLdCWI09vL1AsI7jhxgQwEDrcd9q7RfAQBf9oZmfnrhA/n3GhWNSt0BIUPwYxxC+QM8xIHtl3MRA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "lAFvALa/dACSRHoA0s1+AMjcggBeO4YAwq6HALbmiABKHoQACRR7AOfodADqvG8A"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Croatia<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Croatia",
+      "line": {
+        "color": "#19d3f3",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Croatia",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "s0EmGXleqEAzcEBLO/KwQNo6ONjjZbVAwVWeQEwwu0C+EkiJC+bBQLMkQE2xFMZARpkNMunSyUBqwYu+Sv/KQL0BZr7lf8BAeV2/YM1Jw0DkFB3JMbbGQBTGFoKcjcxA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "9Tw7AMrmPAANND4AHrI/AB55QADR5UEAuFdDANZsRAC9kkQAs9FDAPxfRAAAkEQA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Czech Republic<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Czech Republic",
+      "line": {
+        "color": "#FF6692",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Czech Republic",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "RIts5yPcukBBSYEFLCDAQLGnHf5uzMNAKdAn8rhDxkC8lpAPOprJQIs3Mo8U6MxAwFsgQZ0IzkCGyVTBONvPQANDVreC7MtAJsed0kFYz0A8lj50DS/RQB+6oL5TTNZA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "Pz2LAB4rkQA6y5IAZRKWAA58lgD7DpsA2DidAK1XnQC2Z50AIy2dAKd/nAAIFJwA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Denmark<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Denmark",
+      "line": {
+        "color": "#B6E880",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Denmark",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "+Um1TzHuwkBPr5Rl1K3FQHx+GCGoh8pA+KqVCZsgz0Bau+1CjWzSQFYOLbK58dNACW05lwIu1UAUlnhAC4fYQH3Qs1mvydlATRB1HxYb3UCCqPsAoGnfQLFtUWbNOeFA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "sCFCAJd6RADz50YAkNVJAGwqTACjpE0AchdOAHA7TgDB6E4AT59QAOUCUgDYb1MA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Finland<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Finland",
+      "line": {
+        "color": "#FF97FF",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Finland",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "TUnW4YQYuUA3pbxWanm9QPHxCdnrTcJA4Ln3cNFUxUBIv30dcAvMQOIeSx+2es5A4UBIFkoZ0kCCVmDIQKXUQIs3Mo/KKdRAKqkT0Pwq10AAHebLJYvbQPmgZ7PiNuBA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "hGo+AKD6QQCziEQAMEdGAKnLRgBWT0gANadJAJFASwCP60wARlhOAE89TwC87k8A"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=France<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "France",
+      "line": {
+        "color": "#FECB52",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "France",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "xeQNMM91u0DACvDdauvAQJ3X2CU+oMRAbATidfVjyUAoCvSJmHXPQBg+IqYo3dFAXhH8b3nR00AQkgVMnIzVQC0hH/TyH9hAZ2FPO3JI2UCXytsRgj/cQHbgnBGBwd1A"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "E+KHAk8hpAIgDs8C6Fz0AiBeFQPbOysDHZc+AxTZUAPjdWsDxIV+AytikgMMEaQD"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Germany<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Germany",
+      "line": {
+        "color": "#636efa",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Germany",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "5hHcSB3ou0CfzarP6eXDQH+HokA7M8lABg39E9DMzECdLouJC5jRQIasbvU6CNRAUYNpGOKD1UALe9rhyw/YQMgkI2dT4tlAHNMTljgj20AD7KNT81TdQL5Nf/aXat9A"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "YBUfBD2qOwRtK2UERUqNBKAgsQSFo6gEIk2rBBrjoQQE080EwWPjBE+S6ATkVukE"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Greece<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Greece",
+      "line": {
+        "color": "#EF553B",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Greece",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "GTp2UGGVq0Buh4bFTDSzQES94NMwgbdAmDEFa4ygwEDfiVkvatrIQPlmmxvDuctAmzi53zXSzUDElEiiQ3zPQO3YCMRfIdFAAmVTruxO0kDBqKROkPzVQHjuPVya5NpA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "AgB2ANqJewDp6IAAmQCFADShhwA/CY4AcFSVANoymAC1jZ0A5ECgAFfNoQByXaMA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Hungary<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Hungary",
+      "line": {
+        "color": "#00cc96",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Hungary",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "hpM0f6yPtEDsbTMVLpi3QJUp5iBcfr1AW+uLhFI3wkBKmGn7U9zDQFOu8C5rzcZAumbyzf6AyEBeEfxvPV3JQPOOU3TQk8RAxLEubmPgxkC5GW7A9/3MQEJ4tHE8ltFA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "AAWRAJghlgCYjJkAPv+bAOuZngBzT6IAf1qjAATwoQCM6J0ATFKcAPHbmQAM65cA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Iceland<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Iceland",
+      "line": {
+        "color": "#ab63fa",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Iceland",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "p0HRPLBjvEDptkQuAA7CQA39E1wUN8RA12mkpfIDykCwPbMkCNvOQFjFG5m9MdNAFK5H4Wa51kB0B7EzzUraQG0csRYZjthAL1bUYEZn20DGounszG7eQAtjC0GZquFA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "+kECAPaEAgAlxwIAFAgDAHsxAwB/YgMADZIDAMS7AwDE8wMAWCMEAB5lBABrmwQA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Ireland<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Ireland",
+      "line": {
+        "color": "#FFA15A",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Ireland",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "J2iTw0datEBGXWvvE9+1QHH/kemY57lAoiWPp5HnvUCbkUHuYp3CQJD3qpV9x8VATn/2IymlyECqmiDqbhjLQJCg+DG0JdFAxCXHnXzy10BYVpqUoaPgQCxlGeJ/3ONA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "3AstAAzrKwCwLisAhEAsABAmLgDc7DEAwBk1ALwDNgCBSTYAIfU3APMwOwAesz4A"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Italy<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Italy",
+      "line": {
+        "color": "#19d3f3",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Italy",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "gruzdmdDs0CXAtL+p2i4QJT7HYrKGcBAx0YgXjOTw0AmGTkLo/bHQF66SQz+18tA5/up8V4m0EAdd0oHz8HSQKDgYkVpf9VABK3AkMEY2EDd0mpIBlDbQLyWkA9u5ttA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "UFPXAjB17gJAzgcD3KIjA3yNPQNtZVcDVKpeA2egYQOPUmMDLRFtA1flcwOVQ3cD"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Montenegro<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Montenegro",
+      "line": {
+        "color": "#FF6692",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Montenegro",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "A+/k0yuvpEBEigEShcSsQNszSwKYKbJA9dkB19kTt0D9ogT9aWK+QLKFIAf3vcJAPdUhN0vrxUCzJEBNQerGQCT7IMtWW7tACahwBJ1BuUA0FHe8MZ25QEvnw7PyEsJA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "ilAGAM3BBgCgPQcAK6UHAD4NCADJiwgAdJUIAIGwCAA1fAkAq5EKAGb9CgDAcgoA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Netherlands<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Netherlands",
+      "line": {
+        "color": "#B6E880",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Netherlands",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "+pekMsl2wUDeVKTCGAbGQP/PYb5s+8hAw4GQLKABzkDnqQ65r1rSQPvL7slDttRARzgteN3l1ECqtwa21BjXQH0Faca8KdpAeO49XIiJ3UCy17s/mHfgQJbnwd299+FA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "pGqeAM8/qAD5I7QAVjbAANJlywA9YdMAAVzaAD7G3wBkiucA8BruAM4D9gD12PwA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Norway<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Norway",
+      "line": {
+        "color": "#FF97FF",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Norway",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "CcTr+rW3w0DaIJOM/MLGQIL/rWQzRcpA9kArMPD0z0Cm0HmNQ4XSQOPfZ1zWw9ZANUbrqKiu2UAJih9jPs3eQHgLJCi1leBA+PwwQmUo5EDufD81f9HlQFZl3xWmGehA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "8MYyAGJINQCHhjcAI8U5AEwDPADFsT0AY8k+ACPgPwCVZ0EAqDlDACc1RQDWnUYA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Poland<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Poland",
+      "line": {
+        "color": "#FECB52",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Poland",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "DK1Ozqh6r0BEatrFQH6yQOqScYzA2rRAnfNTHCeduUBOEkvKgUa/QPInKhsSksJABmfw98OBwECjPzTzLL3BQLNEZ5nhOr5AqrcGtsrXw0CQZiyaHnHHQKML6lv2Ds5A"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "952IAVLWrgERy84BogHlAbkk+AFGRxACNckoAqbgPwKJfUkC7dNNArhiTQLhvUsC"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Portugal<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Portugal",
+      "line": {
+        "color": "#636efa",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Portugal",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "JICbxaP4p0BvnX+7JH2tQE8Cm3P0d7JAj3Iwm4TZuEC9OVyrH5/BQIKtEiw+3sNAvJF55Ov0xkAom3KFp3fJQBKN7iCip89A9zsUBUI60UDBxYoauoDTQFVNEHVpB9RA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "4hiCAPKLhgCYoYkAmOaKANLgiACIcJMAQnKWAJlLlwAAfJcAf/maAEs1nwCUZaIA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Romania<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Romania",
+      "line": {
+        "color": "#EF553B",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Romania",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "u/CD8zmRqEBTliGOvc6uQPPMy2H/frJAg6Pk1d1GuUBk3T8Waku/QFWkwtgyRsJAG4LjMqjCwkCVn1T7IvDCQIgrZ+9oxrlAsQ+yLIyyvEDptkQuXM2+QNPZyeA8HMVA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "8MD9AM8NEAGRCx0BTkMmAXhJOwHle0oB9iJVAaMqWgHj2lsBmkZYAfHcVQHY51MB"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Serbia<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Serbia",
+      "line": {
+        "color": "#00cc96",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Serbia",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "bazEPOv6q0CA8KFEF3WzQA3jbhChkbhAHQJHArU3v0BnJ4OjCI3EQFtfJLRVWslAK/aX3YumzUCbAwRzcP/OQCzVBbyINsJAyWRx/1HqvkD+R6ZDE0S8QFsjgnFEHcNA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "c61oAN/ybgA8NnQAlqF5AMjZfgAfi4QAeNSJAL/ZjABd8JUAUrmdAEdKmgB54ZoA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Slovak Republic<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Slovak Republic",
+      "line": {
+        "color": "#ab63fa",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Slovak Republic",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "qiwKu6jSs0CBQ6hSQ823QB3jiosbOb1AgbG+gXNuwED7zcR0FeXCQJ5BQ/9UVcVAQ61p3kUqxkCIug9AooLHQEvmWN47jcJAaW/whR2vx0AXz6ChY6PKQGB2Tx6UPdJA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "+Uo2ALWoOgBIqEAAfshDABkXRgCbqkkA6wZNANZVTwBo6lAAYiNSAASNUgBOH1MA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Slovenia<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Slovenia",
+      "line": {
+        "color": "#FFA15A",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Slovenia",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "58WJrwp3sEAgfCjRRua2QMVyS6tN6rxA4ZaPpL5ewkCoNc07vi/IQKhNnNyD1s1AeekmMa5y0UB+GCE8oj3SQLkZbsBbw8tAzojS3kbC0EC2uTE9AS3UQHLEWnwQKtlA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "broWAI5kFwByJxgAQCEZAC7bGQDnpxoAhGYcAA6xHQBqgR4A3LEeAGmxHgCdqB4A"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Spain<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Spain",
+      "line": {
+        "color": "#19d3f3",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Spain",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "mBO0yRH0rUD8471qzdSxQMhCdAjYPbZA8BezJYM5v0CUE+0qYMfEQAcI5uh12slAp7OTwRUzy0DcLjTXfcrOQHx+GCHEKtJAtB8pIlP300C1bK0v3kDYQDAqqRNEJdxA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "7qKzAc5YxwEtb9sBY0H1AQmhDgLYAywCTpRDAr5FUQL+eVsCUiVgAsWtZAK/MGkC"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Sweden<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Sweden",
+      "line": {
+        "color": "#FF6692",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Sweden",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "F2niHeynwEBAprVp8FvDQLml1ZC4FMhA8uocAybNzUCLprOTAWrRQC8012nuadJAZmZmZtgu1EDK4Ch5uwjXQOYivhMBUtdA3e9QFKas2EAGOShhaKfcQP+ye/J3iOBA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "wbZsANpccAB0YXMAGw54ALXvewAA6X0AjAh/ABuAgAATCoUAU8SHAD+hiACwzYkA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Switzerland<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Switzerland",
+      "line": {
+        "color": "#B6E880",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Switzerland",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "EoPAyh3HzEB4f7xXX33RQBb7y+7F89NACvSJPIlt1kDJHww8x47aQLUy4ZeSWdpALq2GxG2720DGpwAYbZLdQERpb/DhH99AkyIyrNRh30AicY+lHtbgQBh9BWlNUOJA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "mHhJAHA3TgDQdFYAmINcAHitYQCIYWAAHrJiAFZ4ZQD3vWoAocRtAN1UcABlRnMA"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=Turkey<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "Turkey",
+      "line": {
+        "color": "#FF97FF",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Turkey",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "MxZNZ2fEnkCPN/ktglWhQA/VlGS9JaJAcltbeLYUpkAtW+uLZPWqQHO5wVAfrbBAIEJcOVuRsEBLdQEvC+GzQCXLSShZLrZAD9HoDm7JuUCuZp3xFWy5QJIIjWAjhcBA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "HUpTARu1hwEXisYB9dD9AdkYPALBCIcCFy7SArDnJgNIvncD3wfCA4ANAwR3yz0E"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    },
+    {
+      "hovertemplate": "country=United Kingdom<br>gdpPercap=%{x}<br>pop=%{y}<br>year=%{z}<extra></extra>",
+      "legendgroup": "United Kingdom",
+      "line": {
+        "color": "#FECB52",
+        "dash": "solid"
+      },
+      "marker": {
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "United Kingdom",
+      "scene": "scene",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "uB0aFsF9w0ApyxDHlgnGQI3ROqqWXshAP6n26Wyfy0B324XmjgvPQJfFxOYvBdFAIO9VKxvO0UCDbi9pMijVQGXkLOxFLNZAml/NAaJ22UAfnbryv8ncQOPfZ1xoNuBA"
+      },
+      "y": {
+        "dtype": "i4",
+        "bdata": "MIABA3DCEAPgKy0DmJtGA5iyVwM4OVkD+KxbA3R4ZQNt+HIDyleBA+8wkgMuX58D"
+      },
+      "z": {
+        "dtype": "i2",
+        "bdata": "oAelB6oHrwe0B7kHvgfDB8gHzQfSB9cH"
+      },
+      "type": "scatter3d"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "scene": {
+      "domain": {
+        "x": [0, 1],
+        "y": [0, 1]
+      },
+      "xaxis": {
+        "title": {
+          "text": "gdpPercap"
+        }
+      },
+      "yaxis": {
+        "title": {
+          "text": "pop"
+        }
+      },
+      "zaxis": {
+        "title": {
+          "text": "year"
+        }
+      }
+    },
+    "legend": {
+      "title": {
+        "text": "country"
+      },
+      "tracegroupgap": 0
+    },
+    "margin": {
+      "t": 60
+    }
+  }
+}

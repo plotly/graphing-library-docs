@@ -1,0 +1,112 @@
+<section class="section">
+    <h2 id="installation">Installation</h2>
+    <div class="content-box">
+        <p>
+            If you have not done so already, download and uncompress the <a href="https://github.com/plotly/MATLAB-api/archive/master.zip">Plotly Graphing Library for MATLAB<sup>®</sup></a>.
+        </p>
+    </div>
+</section>
+<section class="section">
+    <h2 id="initialization">Initialization</h2>
+    <div class="content-box">
+        <p>
+            In your MATLAB<sup>®</sup> console, begin by locating the downloaded directory, and running <code class="no-padding">plotlysetup_online()</code>.
+        </p>
+<pre><code>    &#x3C;pre>&#x3C;code>cd ~/Downloads/plotly-graphing-library-for-matlab-master
+</code></pre>
+<p>plotlysetup_online('DemoAccount', 'lr1c37zw81')</p>
+<pre><code>    &#x3C;p >
+        You'll need to replace &#x3C;code class="no-padding">"DemoAccount"&#x3C;/code> and &#x3C;code class="no-padding">"lr1c37zw81"&#x3C;/code> with your Plotly username and &#x3C;a href="https://plotly.com/settings/api/" target="_blank">API key&#x3C;/a>.
+    &#x3C;/p>
+
+    &#x3C;p >
+        &#x3C;a href="https://plotly.com/settings/api/" target="_blank">Find my API key.&#x3C;/a>
+    &#x3C;/p>
+
+    &#x3C;p >
+        You only have to set this up if it's your first time using a Plotly API.
+    &#x3C;/p>
+
+    &#x3C;p >
+        This will set up your credentials and import the Plotly library into your MATLAB&#x3C;sup>&#x26;reg;&#x3C;/sup> toolboxes. You can now delete the downloaded folder.
+    &#x3C;/p>
+&#x3C;/div>
+</code></pre>
+</div></section>
+<section class="section">
+    <h2 id="special-instructions-for-chart-studio-enterprise-users">Special Instructions for <a class="no_underline" href="https://plotly.com/product/enterprise/">Chart Studio Enterprise</a> Users</h2>
+    <div class="content-box">
+        <p>
+            Your API key for a Chart Studio Enterprise account will be different from an account on the Plotly cloud. Visit  https://plotly.your-company.com/settings/api/ to find your Chart Studio Enterprise API key. Remember to replace "your-company.com" with the URL of your Chart Studio Enterprise server.
+        </p>
+        <p>Additionally, you'll have to change the MATLAB<sup>®</sup> Open Source Graphing Library endpoint so that it points to your company's Plotly server instead of Plotly's cloud. In your MATLAB<sup>®</sup> console, enter:</p><p>
+        <br>
+        </p><pre><code class="MATLAB">saveplotlyconfig('https://plotly.your-company.com', 'https://stream-plotly.your-company.com')</code></pre>
+        <br>
+        <p>Alternatively, if you'd like to set your configuration to create <a href="http://help.plot.ly/how-sharing-works-in-plotly/">private plots</a> by default you should enter:
+        </p><p>
+        <br>
+        </p><pre><code class="MATLAB">saveplotlyconfig('https://plotly.your-company.com', 'https://stream-plotly.your-company.com', 'private')</code></pre>
+        <br>
+<pre><code>    &#x3C;p>
+        Make sure to replace "your-company.com" with the URL of your Chart Studio Enterprise server.&#x3C;b>Questions? Contact your Plotly representative.&#x3C;/b>
+    &#x3C;/p>
+&#x3C;/div>
+</code></pre>
+</div></section>
+<section class="section">
+    <h2 id="start-plotting-online">Start Plotting <b>Online</b>!</h2>
+    <div class="content-box">
+        <p>
+            Now you can convert your MATLAB<sup>®</sup> figures into beautiful, interactive, online graphs with <code class="no-padding">fig2plotly(gcf);</code>:
+        </p>
+<pre><code>    &#x3C;pre>&#x3C;code>[X,Y,Z] = peaks;
+</code></pre>
+<p>contour(X,Y,Z,20);</p>
+<p>fig2plotly(gcf, 'offline', false)</p>
+<pre><code>    &#x3C;p >
+            Note: &#x3C;code class="no-padding">fig2plotly(gcf);&#x3C;/code> will render your plot using Plotly's own color and styling by default. To preserve your original MATLAB&#x3C;sup>&#x26;reg;&#x3C;/sup> color and styling, use: &#x3C;code class="no-padding">fig2plotly(gcf,'strip',false)&#x3C;/code>.
+    &#x3C;/p>
+
+    &#x3C;p >
+            &#x3C;a href="https://plotly.com/matlab/offline/">Learn more about using Plotly Offline for Matlab.&#x3C;/a>
+    &#x3C;/p>
+&#x3C;/div>
+</code></pre>
+</div></section>
+<section class="section">
+    <h2 id="response">Response</h2>
+        <div class="content-box">
+            <p>
+                Copy and paste the URL into your browser to see your graph!
+            </p>
+<pre><code>        &#x3C;pre>&#x3C;code>url: 'https://plotly.com/~MATLABAPI/72'
+</code></pre>
+<p>message: [1x0 char]
+warning: [1x0 char]
+filename: 'untitled'
+error: [1x0 char]
+</p></div><p></p>
+</section>
+<section class="section">
+    <h2 id="credentials">Credentials</h2>
+    <div class="content-box">
+        <p>
+            The initialization step places a special
+            <strong>.plotly/.credentials</strong> file in your home
+            directory. Your <strong>~/.plotly/.credentials</strong> file
+            should look something like this:
+        </p>
+        <pre><code>
+{
+"username": "DemoAccount",
+"stream_ids": ["ylosqsyet5", "h2ct8btk1s", "oxz4fm883b"],
+"api_key": "lr1c37zw81"
+}
+        </code></pre>
+        <p>
+            You can change the contents of this file manually or as
+            described in the <strong>Initialization</strong> section.
+        </p>
+    </div>
+</section>

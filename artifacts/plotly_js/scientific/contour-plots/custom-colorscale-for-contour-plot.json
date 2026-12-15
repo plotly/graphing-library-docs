@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d7a48b25ce9e134864a2a57d3c8a98151da14350aaa9d32c4e15def00c8f2aa9",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/contour-plots",
+      "permalink": "javascript/contour-plots/",
+      "name": "Contour Plots"
+    },
+    "example": {
+      "slug": "custom-colorscale-for-contour-plot",
+      "index": 12,
+      "name": "Custom Colorscale for Contour Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [10, 10.625, 12.5, 15.625, 20],
+        [5.625, 6.25, 8.125, 11.25, 15.625],
+        [2.5, 3.125, 5, 8.125, 12.5],
+        [0.625, 1.25, 3.125, 6.25, 10.625],
+        [0, 0.625, 2.5, 5.625, 10]
+      ],
+      "type": "contour",
+      "colorscale": [
+        [0, "rgb(166,206,227)"],
+        [0.25, "rgb(31,120,180)"],
+        [0.45, "rgb(178,223,138)"],
+        [0.65, "rgb(51,160,44)"],
+        [0.85, "rgb(251,154,153)"],
+        [1, "rgb(227,26,28)"]
+      ]
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Custom Contour Plot Colorscale"
+    }
+  }
+}

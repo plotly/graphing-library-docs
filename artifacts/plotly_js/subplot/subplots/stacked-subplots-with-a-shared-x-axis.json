@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:46e2e9b0cb2cf1da518832292376df9a7c36c4cea683e8d8f7b3e20295e104d5",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/subplots",
+      "permalink": "javascript/subplots/",
+      "name": "Subplots"
+    },
+    "example": {
+      "slug": "stacked-subplots-with-a-shared-x-axis",
+      "index": 6,
+      "name": "Stacked Subplots with a Shared X-Axis",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [10, 11, 12],
+      "type": "scatter"
+    },
+    {
+      "x": [2, 3, 4],
+      "y": [100, 110, 120],
+      "yaxis": "y2",
+      "type": "scatter"
+    },
+    {
+      "x": [3, 4, 5],
+      "y": [1000, 1100, 1200],
+      "yaxis": "y3",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "yaxis": {
+      "domain": [0, 0.33]
+    },
+    "legend": {
+      "traceorder": "reversed"
+    },
+    "yaxis2": {
+      "domain": [0.33, 0.66]
+    },
+    "yaxis3": {
+      "domain": [0.66, 1]
+    }
+  }
+}

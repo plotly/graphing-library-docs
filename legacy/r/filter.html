@@ -1,0 +1,51 @@
+<h4 id="basic-example">Basic Example</h4>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = 'scatter',
+  x = mtcars$hp,
+  y = mtcars$qsec,
+  text = rownames(mtcars),
+  hoverinfo = 'text',
+  mode = 'markers',
+  transforms = list(
+    list(
+      type = 'filter',
+      target = 'y',
+      operation = '>',
+      value = mean(mtcars$qsec)
+    )
+  )
+)
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-0a6deac6d46896d76d80" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-0a6deac6d46896d76d80">{"x":{"visdat":{"248b31195395":["function () ","plotlyVisDat"]},"cur_data":"248b31195395","attrs":{"248b31195395":{"x":[110,110,93,110,175,105,245,62,95,123,123,180,180,180,205,215,230,66,52,65,97,150,150,245,175,66,91,113,264,175,335,109],"y":[16.460000000000001,17.02,18.609999999999999,19.440000000000001,17.02,20.219999999999999,15.84,20,22.899999999999999,18.300000000000001,18.899999999999999,17.399999999999999,17.600000000000001,18,17.98,17.82,17.420000000000002,19.469999999999999,18.52,19.899999999999999,20.010000000000002,16.870000000000001,17.300000000000001,15.41,17.050000000000001,18.899999999999999,16.699999999999999,16.899999999999999,14.5,15.5,14.6,18.600000000000001],"text":["Mazda RX4","Mazda RX4 Wag","Datsun 710","Hornet 4 Drive","Hornet Sportabout","Valiant","Duster 360","Merc 240D","Merc 230","Merc 280","Merc 280C","Merc 450SE","Merc 450SL","Merc 450SLC","Cadillac Fleetwood","Lincoln Continental","Chrysler Imperial","Fiat 128","Honda Civic","Toyota Corolla","Toyota Corona","Dodge Challenger","AMC Javelin","Camaro Z28","Pontiac Firebird","Fiat X1-9","Porsche 914-2","Lotus Europa","Ford Pantera L","Ferrari Dino","Maserati Bora","Volvo 142E"],"hoverinfo":"text","mode":"markers","transforms":[{"type":"filter","target":"y","operation":">","value":17.848749999999999}],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis":{"domain":[0,1],"automargin":true,"title":[]},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[110,110,93,110,175,105,245,62,95,123,123,180,180,180,205,215,230,66,52,65,97,150,150,245,175,66,91,113,264,175,335,109],"y":[16.460000000000001,17.02,18.609999999999999,19.440000000000001,17.02,20.219999999999999,15.84,20,22.899999999999999,18.300000000000001,18.899999999999999,17.399999999999999,17.600000000000001,18,17.98,17.82,17.420000000000002,19.469999999999999,18.52,19.899999999999999,20.010000000000002,16.870000000000001,17.300000000000001,15.41,17.050000000000001,18.899999999999999,16.699999999999999,16.899999999999999,14.5,15.5,14.6,18.600000000000001],"text":["Mazda RX4","Mazda RX4 Wag","Datsun 710","Hornet 4 Drive","Hornet Sportabout","Valiant","Duster 360","Merc 240D","Merc 230","Merc 280","Merc 280C","Merc 450SE","Merc 450SL","Merc 450SLC","Cadillac Fleetwood","Lincoln Continental","Chrysler Imperial","Fiat 128","Honda Civic","Toyota Corolla","Toyota Corona","Dodge Challenger","AMC Javelin","Camaro Z28","Pontiac Firebird","Fiat X1-9","Porsche 914-2","Lotus Europa","Ford Pantera L","Ferrari Dino","Maserati Bora","Volvo 142E"],"hoverinfo":["text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text","text"],"mode":"markers","transforms":[{"type":"filter","target":"y","operation":">","value":17.848749999999999}],"type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h4 id="reference">Reference</h4>
+<p>See <a href="https://plotly.com/r/reference/">https://plotly.com/r/reference/</a> for more information and options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1695c494abed399a9999b5220f2c435cbc9d3a79663861cb25999347a4eb289a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/text-and-annotations",
+      "permalink": "javascript/text-and-annotations/",
+      "name": "Text and Annotations"
+    },
+    "example": {
+      "slug": "paper-referenced-annotations",
+      "index": 3,
+      "name": "Paper Referenced Annotations",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [2, 1, 2]
+    }
+  ],
+  "layout": {
+    "annotations": [
+      {
+        "xref": "paper",
+        "yref": "paper",
+        "x": 0,
+        "xanchor": "right",
+        "y": 1,
+        "yanchor": "bottom",
+        "text": "X axis label",
+        "showarrow": false
+      },
+      {
+        "xref": "paper",
+        "yref": "paper",
+        "x": 1,
+        "xanchor": "left",
+        "y": 0,
+        "yanchor": "top",
+        "text": "Y axis label",
+        "showarrow": false
+      }
+    ]
+  }
+}

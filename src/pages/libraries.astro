@@ -1,0 +1,33 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import registry from "../../registry.json";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const libs = Object.entries(registry.libraries as Record<string, any>);
+const group = (status: string) => libs.filter(([, l]) => l.status === status);
+---
+<StarlightPage frontmatter={{ title: "Libraries", description: "Libraries Plotly maintains, legacy libraries, and community libraries." }}>
+  <p>This page is generated from <code>registry.json</code>. Each entry is maintained, legacy or community.</p>
+  <h2 id="maintained">Maintained by Plotly</h2>
+  <ul class="cards">
+    {group("hosted").map(([, l]) => (
+      <li><a href={`${base}/${l.path}/`}><strong>{l.name}</strong><span>Current: {Object.entries(l.current).map(([k, v]) => `${k} ${v}`).join(", ")}</span></a></li>
+    ))}
+  </ul>
+  <h2 id="legacy">Legacy libraries</h2>
+  <div class="notice">The libraries below are no longer rebuilt. Each page in a legacy library shows this notice and links to the library's community home.</div>
+  <table>
+    <thead><tr><th>Section</th><th>Last built</th><th>Renders with</th><th>Community home</th></tr></thead>
+    <tbody>
+      {group("legacy").map(([, l]) => (
+        <tr><td><a href={`${base}/${l.path}/`}>{l.name}</a></td><td>{l.last_built}</td><td>{l.render ? `plotly.js ${l.render["plotly.js"]}` : "executed HTML"}</td><td><a href={l.community}>{l.community.replace("https://github.com/", "")}</a></td></tr>
+      ))}
+    </tbody>
+  </table>
+  <h2 id="community">Community libraries</h2>
+  <p>Maintained by their own communities. Plotly links to them and does not host their documentation.</p>
+  <ul class="cards">
+    {group("linked").map(([, l]) => (
+      <li><a href={l.url}><strong>{l.name}</strong><span>{l.language}</span></a></li>
+    ))}
+  </ul>
+</StarlightPage>

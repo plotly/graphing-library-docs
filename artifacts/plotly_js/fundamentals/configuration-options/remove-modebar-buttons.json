@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d5be35c7e235c5fdbbfe8704d847a4cc600b4f15309c5772a74d3258d93f3482",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "remove-modebar-buttons",
+      "index": 7,
+      "name": "Remove ModeBar Buttons",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["trees", "flowers", "hedges"],
+      "y": [90, 130, 40],
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Remove Modebar Buttons"
+    },
+    "showlegend": false
+  },
+  "config": {
+    "modeBarButtonsToRemove": ["toImage"]
+  }
+}

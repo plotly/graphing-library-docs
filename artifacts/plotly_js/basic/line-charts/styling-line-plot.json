@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:894d2efba0bb5ee134f070fa7a5c186853cc619a6244464565d88276829b3f9a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-charts",
+      "permalink": "javascript/line-charts/",
+      "name": "Line Charts"
+    },
+    "example": {
+      "slug": "styling-line-plot",
+      "index": 6,
+      "name": "Styling Line Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatter",
+      "x": [1, 2, 3, 4],
+      "y": [10, 15, 13, 17],
+      "mode": "lines",
+      "name": "Red",
+      "line": {
+        "color": "rgb(219, 64, 82)",
+        "width": 3
+      }
+    },
+    {
+      "type": "scatter",
+      "x": [1, 2, 3, 4],
+      "y": [12, 9, 15, 12],
+      "mode": "lines",
+      "name": "Blue",
+      "line": {
+        "color": "rgb(55, 128, 191)",
+        "width": 1
+      }
+    }
+  ],
+  "layout": {
+    "width": 500,
+    "height": 500
+  }
+}

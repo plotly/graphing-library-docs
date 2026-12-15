@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b120bc82020c897088bcc429472fadec68d57596a10a11601b96f64ce3901fb4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/shapes",
+      "permalink": "javascript/shapes/",
+      "name": "Shapes"
+    },
+    "example": {
+      "slug": "basic-arbitrary-svg-paths",
+      "index": 8,
+      "name": "Basic Arbitrary SVG Paths",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [2, 1, 8, 8],
+      "y": [0.25, 9, 2, 6],
+      "text": ["filled triangle", "filled Polygon", "Quadratic Bezier Curves", "Cubic Bezier Curves"],
+      "mode": "text"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Basic Arbitrary SVG Paths"
+    },
+    "xaxis": {
+      "range": [0, 9],
+      "zeroline": false
+    },
+    "yaxis": {
+      "range": [0, 11],
+      "showgrid": false
+    },
+    "width": 500,
+    "height": 500,
+    "shapes": [
+      {
+        "type": "path",
+        "path": "M 4,4 Q 6,0 8,4",
+        "line": {
+          "color": "rgb(93, 164, 214)"
+        }
+      },
+      {
+        "type": "path",
+        "path": "M 1,4 C 2,8 6,4 8,8",
+        "line": {
+          "color": "rgb(207, 114, 255)"
+        }
+      },
+      {
+        "type": "path",
+        "path": "M 1 1 L 1 3 L 4 1 Z",
+        "fillcolor": "rgba(44, 160, 101, 0.5)",
+        "line": {
+          "color": "rgb(44, 160, 101)"
+        }
+      },
+      {
+        "type": "path",
+        "path": " M 3,7 L2,8 L2,9 L3,10, L4,10 L5,9 L5,8 L4,7 Z",
+        "fillcolor": "rgba(255, 140, 184, 0.5)",
+        "line": {
+          "color": "rgb(255, 140, 184)"
+        }
+      }
+    ]
+  }
+}

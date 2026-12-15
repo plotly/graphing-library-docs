@@ -1,0 +1,275 @@
+/*
+ * Design tokens from the Dash docs redesign (plotly/ddk-dash-docs#4123),
+ * applied through Starlight's own variables. Only values change here; the
+ * layout and every component stay Starlight's defaults.
+ *
+ * Starlight defines dark mode on :root and light mode under
+ * :root[data-theme='light'], so the dark set comes first.
+ */
+:root {
+  --sl-font: "Inter", sans-serif;
+  --sl-content-width: 60rem; /* 960px container in the redesign */
+  --sl-text-h1: 2.1875rem;
+  --sl-text-h2: 1.5rem;
+  --sl-text-h3: 1.25rem;
+  --sl-line-height: 1.6;
+
+  /* Dark */
+  --sl-color-accent-low: #221c45;
+  --sl-color-accent: #6550b9;
+  --sl-color-accent-high: #958beb;
+  --sl-color-white: #ffffff;
+  --sl-color-gray-1: #e5e7eb;
+  --sl-color-gray-2: #c8ccd4;
+  --sl-color-gray-3: #a0aaba;
+  --sl-color-gray-4: #5c6168;
+  --sl-color-gray-5: #3f3f3f;
+  --sl-color-gray-6: #161a1d;
+  --sl-color-black: #0e1012;
+  --sl-color-text: rgba(255, 255, 255, 0.72);
+  --sl-color-text-accent: #958beb;
+  --sl-color-bg: #0e1012;
+  --sl-color-bg-nav: #0e1012;
+  --sl-color-bg-sidebar: #0e1012;
+  --sl-color-bg-inline-code: #161a1d;
+  --sl-color-hairline: rgb(63, 63, 63);
+  --sl-color-hairline-light: rgb(63, 63, 63);
+  --sl-color-hairline-shade: #0e1012;
+
+  --plotly-link: #958beb;
+  --plotly-link-hover: #c4b8ff;
+  --plotly-heading: #ffffff;
+  --plotly-callout-bg: #221c45;
+  --plotly-callout-border: #3b3270;
+  --plotly-code-bg: #161a1d;
+  --plotly-button-bg: #ffffff;
+  --plotly-button-text: #0e1012;
+}
+
+:root[data-theme="light"] {
+  --sl-color-accent-low: #f4f0fe;
+  --sl-color-accent: #6550b9;
+  --sl-color-accent-high: #2f265f;
+  --sl-color-white: #1e1e1e;
+  --sl-color-gray-1: #282d33;
+  --sl-color-gray-2: #3f3f3f;
+  --sl-color-gray-3: #606060;
+  --sl-color-gray-4: #a3a3a3;
+  --sl-color-gray-5: #e2e2e2;
+  --sl-color-gray-6: #f0f0f0;
+  --sl-color-gray-7: #f7f7f7;
+  --sl-color-black: #ffffff;
+  --sl-color-text: #3f3f3f;
+  --sl-color-text-accent: #6550b9;
+  --sl-color-bg: #ffffff;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #ffffff;
+  --sl-color-bg-inline-code: #f7f7f7;
+  --sl-color-hairline: #e2e2e2;
+  --sl-color-hairline-light: #e2e2e2;
+  --sl-color-hairline-shade: #ffffff;
+
+  --plotly-link: #2f265f;
+  --plotly-link-hover: #6550b9;
+  --plotly-heading: #282d33;
+  --plotly-callout-bg: #f4f0fe;
+  --plotly-callout-border: #e4dcff;
+  --plotly-code-bg: #f7f7f7;
+  --plotly-button-bg: #000000;
+  --plotly-button-text: #ffffff;
+}
+
+/* Typography: headings in the title color, links deep violet with no underline */
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6),
+h1#_top {
+  color: var(--plotly-heading);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+h1#_top { font-weight: 700; }
+/* Bold text in a heading keeps the heading's weight. Inter loads only up to 700, so `bolder` would be a faked 900. */
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6) :is(strong, b),
+h1#_top :is(strong, b) { font-weight: inherit; }
+
+/* The header logo is 32px tall at every width, as on the Dash docs */
+.site-title img { height: 2rem; }
+.sl-markdown-content a:not(:where(.not-content *)) {
+  color: var(--plotly-link);
+  font-weight: 600;
+  text-decoration: none;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover { color: var(--plotly-link-hover); }
+
+/* Sidebar: muted text; the current page keeps Starlight's filled highlight */
+.sidebar-content a:not([aria-current="page"]):not(.starlight-sidebar-topics a) { color: rgba(0, 0, 0, 0.61); }
+:root:not([data-theme="light"]) .sidebar-content a:not([aria-current="page"]):not(.starlight-sidebar-topics a) { color: rgba(255, 255, 255, 0.72); }
+.sidebar-content summary .group-label span { font-weight: 500; }
+
+/* Callouts: light violet rounded panel, no colored side strip */
+.starlight-aside {
+  border: 1px solid var(--plotly-callout-border);
+  border-inline-start-width: 1px;
+  border-radius: 6px;
+  background: var(--plotly-callout-bg);
+  color: var(--sl-color-text);
+}
+.starlight-aside__title { color: var(--plotly-heading); }
+
+/* Inline code framed like a code block: the shared gray with the same hairline border */
+.sl-markdown-content code:not(:where(.not-content *)) {
+  padding: 1px 6px;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 4px;
+  background: var(--plotly-code-bg);
+}
+
+/* Examples: figure frames share the code block gray and 6px corners */
+.example { margin: 0.5rem 0 2.5rem; }
+.figure { min-height: 450px; border: 1px solid var(--sl-color-hairline); border-radius: 6px; background: var(--plotly-code-bg); overflow: hidden; }
+.figure--missing { padding: 1rem; color: #b00020; background: #fff3f3; }
+.codepen { text-align: right; margin-bottom: 0.5rem; }
+.codepen button {
+  background: var(--plotly-button-bg);
+  color: var(--plotly-button-text);
+  border: 0;
+  border-radius: 6px;
+  padding: 0.4rem 0.9rem;
+  font: 500 0.875rem var(--__sl-font);
+  cursor: pointer;
+}
+.badge { display: inline-block; font-size: 0.75rem; background: var(--sl-color-accent-low); color: var(--sl-color-text-accent); border-radius: 999px; padding: 0.1rem 0.6rem; margin-bottom: 0.5rem; }
+.notice { background: var(--plotly-callout-bg); border: 1px solid var(--plotly-callout-border); border-radius: 6px; padding: 0.75rem 1rem; margin: 1rem 0; }
+
+/* Cards on section pages */
+.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.cards li { margin: 0; }
+.cards a { display: block; padding: 1rem; border: 1px solid var(--sl-color-hairline); border-radius: 6px; text-decoration: none; color: var(--sl-color-text); background: var(--plotly-code-bg); height: 100%; font-weight: 400; }
+.cards a:hover { border-color: var(--sl-color-accent); }
+.cards img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; margin-bottom: 0.5rem; }
+.cards strong { display: block; margin-bottom: 0.25rem; color: var(--plotly-heading); }
+.cards span { color: var(--sl-color-gray-3); font-size: 0.9rem; }
+
+/* Tables */
+.sl-markdown-content table { font-size: 0.95rem; }
+
+/* Breadcrumb row above the page title: trail on the left, Copy page on the right */
+.page-tools { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 0.75rem; min-height: 1.75rem; }
+.breadcrumbs { font-size: 0.8125rem; color: var(--sl-color-gray-3); }
+.page-tools > .copy-page { margin-left: auto; }
+.breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.breadcrumbs li { display: flex; gap: 0.35rem; align-items: center; }
+.breadcrumbs a { color: inherit; text-decoration: none; }
+.breadcrumbs a:hover { color: var(--plotly-link-hover); }
+.breadcrumbs .sep { color: var(--sl-color-gray-4); }
+
+/* Copy page dropdown */
+.copy-page { position: relative; font-size: 0.8125rem; }
+.copy-page summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 0.35rem; color: var(--sl-color-gray-2); padding: 0.25rem 0.5rem; border-radius: 6px; }
+.copy-page summary::-webkit-details-marker { display: none; }
+.copy-page summary:hover, .copy-page[open] summary { background: var(--plotly-code-bg); }
+.copy-page summary svg, .copy-page li svg { width: 1.125em; height: 1.125em; color: var(--sl-color-accent); }
+.copy-page .caret svg { width: 0.9em; height: 0.9em; color: var(--sl-color-gray-3); }
+.copy-page ul { position: absolute; right: 0; top: calc(100% + 0.25rem); z-index: 5; min-width: 13rem; margin: 0; padding: 0.25rem; list-style: none; background: var(--sl-color-bg); border: 1px solid var(--sl-color-hairline); border-radius: 6px; box-shadow: var(--sl-shadow-md); }
+.copy-page li { margin: 0; }
+.copy-page li > * { display: flex; align-items: center; gap: 0.5rem; width: 100%; padding: 0.45rem 0.6rem; border: 0; border-radius: 4px; background: none; color: var(--sl-color-text); font: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.copy-page li > *:hover { background: var(--plotly-code-bg); }
+
+/* Sidebar footer pinned to the bottom of the sidebar, as on the Dash redesign */
+.sidebar-footer {
+  position: sticky; bottom: 0; margin-top: auto;
+  justify-content: space-between; align-items: center; gap: 0.5rem;
+  padding: 0.75rem 0; border-top: 1px solid var(--sl-color-hairline);
+  background: var(--sl-color-bg-sidebar);
+}
+.mobile-footer { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 0.75rem 0 1rem; border-top: 1px solid var(--sl-color-hairline); }
+
+/* GitHub link with the star count */
+.github-stars { display: inline-flex; align-items: center; gap: 0.25rem; color: var(--sl-color-text); text-decoration: none; font-size: 0.8125rem; font-weight: 500; padding: 0.3rem 0.5rem; border-radius: 6px; }
+.github-stars:hover { color: var(--sl-color-text-accent); background: var(--plotly-code-bg); }
+.github-stars .icon svg { width: 1.25rem; height: 1.25rem; display: block; }
+
+/* Library tabs at the top of the sidebar: the current library is marked by text color alone */
+.sidebar-content .starlight-sidebar-topics a { display: block; padding: 0.3em 0.5rem; font-weight: 600; text-decoration: none; }
+.sidebar-content .starlight-sidebar-topics a.starlight-sidebar-topics-current { color: var(--sl-color-text-accent); }
+.sidebar-content .starlight-sidebar-topics a:not(.starlight-sidebar-topics-current):hover { color: var(--plotly-heading); }
+
+/* Page filter box between the library tabs and the section list */
+.sidebar-filter { display: flex; align-items: center; gap: 0.4rem; margin: 0 0 0.75rem; padding: 0.35rem 0.6rem; border: 1px solid var(--sl-color-hairline); border-radius: 6px; background: var(--plotly-code-bg); color: var(--sl-color-gray-3); }
+.sidebar-filter .icon svg { width: 1rem; height: 1rem; display: block; }
+.sidebar-filter input { flex: 1; min-width: 0; border: 0; background: none; color: var(--sl-color-text); font: inherit; font-size: 0.875rem; outline: none; }
+.sidebar-filter input::placeholder { color: var(--sl-color-gray-3); }
+.sidebar-filter:focus-within { border-color: var(--sl-color-accent); }
+.sidebar-filter input::-webkit-search-cancel-button { display: none; }
+.sidebar-filter .clear[hidden] { display: none; }
+.sidebar-filter .clear { display: flex; padding: 0.1rem; border: 0; border-radius: 4px; background: none; color: var(--sl-color-gray-3); cursor: pointer; }
+.sidebar-filter .clear:hover { color: var(--plotly-heading); background: var(--sl-color-hairline); }
+.sidebar-filter .clear svg { width: 1rem; height: 1rem; display: block; }
+
+/* Buttons that drive an interactive example */
+.example-controls button { background: var(--plotly-button-bg); color: var(--plotly-button-text); border: 0; border-radius: 6px; padding: 0.4rem 0.9rem; font: 500 0.875rem var(--__sl-font); cursor: pointer; }
+.example-controls label { margin-right: 0.75rem; }
+
+/* Top navbar bottom border. Starlight draws one in the hairline-shade color, which this theme sets to the page background, so it was invisible */
+header.header { border-bottom: 1px solid var(--sl-color-hairline); }
+
+/* Left sidebar right border, same cause as the navbar: Starlight's own border uses the hairline-shade color */
+.sidebar-pane { border-inline-end-color: var(--sl-color-hairline); }
+
+/* Figure reference: attribute lists rendered from the plotly.js schema */
+.reference-lead {
+  color: var(--sl-color-gray-3);
+  margin-block: 0 1rem;
+}
+.reference-intro {
+  margin-bottom: 1.5rem;
+}
+.reference-intro pre {
+  overflow-x: auto;
+  padding: 1rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 6px;
+}
+.reference ul {
+  list-style: none;
+  padding-inline-start: 0;
+}
+.reference ul ul {
+  padding-inline-start: 1.25rem;
+  border-inline-start: 1px solid var(--sl-color-hairline);
+}
+.reference li {
+  margin-block: 0;
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--sl-color-hairline);
+}
+.reference ul ul li:first-child {
+  margin-top: 0.75rem;
+}
+.reference a.attribute-name {
+  font-family: var(--sl-font-mono);
+  font-weight: 600;
+  font-size: var(--sl-text-body);
+}
+.reference li > em {
+  color: var(--sl-color-gray-3);
+}
+.reference li > p {
+  margin-block: 0.5rem 0;
+}
+.reference .description {
+  margin-bottom: 1rem;
+}
+.reference h2 {
+  margin-top: 2.5rem;
+}
+.reference li:target > a.attribute-name {
+  background: var(--sl-color-accent-low);
+}
+
+/* plotly.js draws parallel coordinates axes in black at 25% opacity with inline styles, which
+   disappear on a dark page. The layout has no setting for this, so dark mode overrides it. */
+:root[data-theme="dark"] .example .parcoords .axis .domain,
+:root[data-theme="dark"] .example .parcoords .axis .tick > line {
+  stroke: var(--sl-color-white) !important;
+  stroke-opacity: 0.55 !important;
+}

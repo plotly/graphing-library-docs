@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3feada011b631ab9b285cc489743c845ce33fbaccb582ac71fdc036582336a51",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/tick-formatting",
+      "permalink": "javascript/tick-formatting/",
+      "name": "Formatting Ticks"
+    },
+    "example": {
+      "slug": "using-exponentformat",
+      "index": 8,
+      "name": "Using Exponentformat",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "y": [68000, 52000, 60000, 20000, 95000, 40000, 60000, 79000, 74000, 42000, 20000, 90000],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "yaxis": {
+      "showexponent": "all",
+      "exponentformat": "e"
+    }
+  }
+}

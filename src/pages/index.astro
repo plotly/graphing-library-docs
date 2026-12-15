@@ -1,0 +1,12 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import registry from "../../registry.json";
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const hosted = Object.entries(registry.libraries as Record<string, any>).filter(([, l]) => l.status === "hosted");
+---
+<StarlightPage frontmatter={{ title: "Plotly graphing libraries", description: "Plotly's open-source graphing libraries.", template: "splash" }}>
+  <ul class="cards">
+    {hosted.map(([, l]) => <li><a href={`${base}/${l.path}/`}><strong>{l.name}</strong><span>{l.note ?? "Tutorials and reference"}</span></a></li>)}
+    <li><a href={`${base}/libraries/`}><strong>All libraries</strong><span>Legacy and community libraries</span></a></li>
+  </ul>
+</StarlightPage>

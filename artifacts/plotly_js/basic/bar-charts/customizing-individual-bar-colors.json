@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:7824d82a5d3a5a46035011a79b89ca15042aaaa8222a0eaf1b9ad07fdb5e2fe2",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "customizing-individual-bar-colors",
+      "index": 8,
+      "name": "Customizing Individual Bar Colors",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["Feature A", "Feature B", "Feature C", "Feature D", "Feature E"],
+      "y": [20, 14, 23, 25, 22],
+      "marker": {
+        "color": [
+          "rgba(204,204,204,1)", "rgba(222,45,38,0.8)", "rgba(204,204,204,1)", "rgba(204,204,204,1)",
+          "rgba(204,204,204,1)"
+        ]
+      },
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Least Used Feature"
+    }
+  }
+}

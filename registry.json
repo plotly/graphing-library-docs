@@ -1,0 +1,110 @@
+{
+  "$comment": "Each documentation source is hosted, legacy or linked. The site reads this file for navigation, the plotly.js pin, banners, and the community libraries page.",
+  "libraries": {
+    "plotly_js": {
+      "name": "plotly.js",
+      "status": "hosted",
+      "path": "javascript",
+      "repo": "https://github.com/plotly/plotly.js",
+      "content": "content/plotly_js",
+      "executor": "plotly_js",
+      "current": {
+        "plotly.js": "4.3.1"
+      }
+    },
+    "plotly_py": {
+      "name": "plotly.py",
+      "status": "hosted",
+      "path": "python",
+      "repo": "https://github.com/plotly/plotly.py",
+      "content": "content/plotly_py",
+      "executor": "plotly_py",
+      "current": {
+        "plotly": "7.2.0",
+        "plotly.js": "4.3.1"
+      }
+    },
+    "r": {
+      "name": "R",
+      "status": "legacy",
+      "path": "r",
+      "last_built": "2024-05-29",
+      "render": {
+        "plotly.js": "1.58.4"
+      },
+      "community": "https://github.com/plotly/plotly.R"
+    },
+    "ggplot2": {
+      "name": "ggplot2",
+      "status": "legacy",
+      "path": "ggplot2",
+      "last_built": "2024-05-29",
+      "render": {
+        "plotly.js": "1.58.4"
+      },
+      "community": "https://github.com/plotly/plotly.R"
+    },
+    "julia": {
+      "name": "Julia",
+      "status": "legacy",
+      "path": "julia",
+      "last_built": "2025-01-27",
+      "render": {
+        "plotly.js": "2.35.3"
+      },
+      "community": "https://github.com/JuliaPlots/PlotlyJS.jl"
+    },
+    "matlab": {
+      "name": "MATLAB",
+      "status": "legacy",
+      "path": "matlab",
+      "last_built": "2024-06-07",
+      "render": {
+        "plotly.js": "2.35.3"
+      },
+      "community": "https://github.com/plotly/plotly_matlab"
+    },
+    "fsharp": {
+      "name": "F#",
+      "status": "legacy",
+      "path": "fsharp",
+      "last_built": "2021-11-03",
+      "community": "https://github.com/plotly/Plotly.NET"
+    },
+    "csharp": {
+      "name": "C#",
+      "status": "legacy",
+      "path": "csharp",
+      "last_built": "2021-11-03",
+      "community": "https://github.com/plotly/Plotly.NET"
+    },
+    "plotly_rs": {
+      "name": "plotly.rs",
+      "status": "linked",
+      "language": "Rust",
+      "url": "https://plotly.github.io/plotly.rs/",
+      "repo": "https://github.com/plotly/plotly.rs"
+    },
+    "angular_plotly": {
+      "name": "angular-plotly.js",
+      "status": "linked",
+      "language": "TypeScript",
+      "url": "https://github.com/plotly/angular-plotly.js",
+      "repo": "https://github.com/plotly/angular-plotly.js"
+    },
+    "plotly_net": {
+      "name": "Plotly.NET",
+      "status": "linked",
+      "language": "F# and C#",
+      "url": "https://plotly.net/",
+      "repo": "https://github.com/plotly/Plotly.NET"
+    },
+    "plotlyjs_jl": {
+      "name": "PlotlyJS.jl",
+      "status": "linked",
+      "language": "Julia",
+      "url": "https://plotly.com/julia/",
+      "repo": "https://github.com/JuliaPlots/PlotlyJS.jl"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b7e76a68b9cb9c8cae5bec0c7da8a1b8ecf0ffee0b2bffbc459c44190200c175",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/error-bars",
+      "permalink": "javascript/error-bars/",
+      "name": "Error Bars"
+    },
+    "example": {
+      "slug": "asymmetric-error-bars-with-a-constant-offset",
+      "index": 7,
+      "name": "Asymmetric Error Bars with a Constant Offset",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4],
+      "y": [2, 1, 3, 4],
+      "error_y": {
+        "type": "percent",
+        "symmetric": false,
+        "value": 15,
+        "valueminus": 25
+      },
+      "type": "scatter"
+    }
+  ],
+  "layout": {}
+}

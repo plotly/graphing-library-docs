@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:bd813100a73a6a837ea0d1ae4c9133a3def58b51c5d5753d48652c4395a1b479",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/table",
+      "permalink": "javascript/table/",
+      "name": "Tables"
+    },
+    "example": {
+      "slug": "styled-table",
+      "index": 2,
+      "name": "Styled Table",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "table",
+      "header": {
+        "values": [
+          ["<b>EXPENSES</b>"],
+          ["<b>Q1</b>"],
+          ["<b>Q2</b>"],
+          ["<b>Q3</b>"],
+          ["<b>Q4</b>"]
+        ],
+        "align": ["left", "center"],
+        "line": {
+          "width": 1,
+          "color": "#506784"
+        },
+        "fill": {
+          "color": "#119DFF"
+        },
+        "font": {
+          "family": "Arial",
+          "size": 12,
+          "color": "white"
+        }
+      },
+      "cells": {
+        "values": [
+          ["Salaries", "Office", "Merchandise", "Legal", "<b>TOTAL</b>"],
+          [1200000, 20000, 80000, 2000, 12120000],
+          [1300000, 20000, 70000, 2000, 130902000],
+          [1300000, 20000, 120000, 2000, 131222000],
+          [1400000, 20000, 90000, 2000, 14102000]
+        ],
+        "align": ["left", "center"],
+        "line": {
+          "color": "#506784",
+          "width": 1
+        },
+        "fill": {
+          "color": ["#25FEFD", "white"]
+        },
+        "font": {
+          "family": "Arial",
+          "size": 11,
+          "color": ["#506784"]
+        }
+      }
+    }
+  ],
+  "layout": {}
+}

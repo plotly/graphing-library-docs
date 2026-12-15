@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b688d66af07917b52e69f5ce0c564a539a0522ac4ec93526b99572418b1eaa0c",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/heatmaps",
+      "permalink": "javascript/heatmaps/",
+      "name": "Heatmaps"
+    },
+    "example": {
+      "slug": "heatmap-with-categorical-axis-labels",
+      "index": 2,
+      "name": "Heatmap with Categorical Axis Labels",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [1, null, 30, 50, 1],
+        [20, 1, 60, 80, 30],
+        [30, 60, 1, -10, 20]
+      ],
+      "x": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "y": ["Morning", "Afternoon", "Evening"],
+      "type": "heatmap",
+      "hoverongaps": false
+    }
+  ],
+  "layout": {}
+}

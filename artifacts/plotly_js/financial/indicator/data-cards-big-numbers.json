@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:5539dc051029fbe4c18416a5b66f09738ebdabc7dce2a1fda35ea37fc3ac1146",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/indicator",
+      "permalink": "javascript/indicator/",
+      "name": "Indicators"
+    },
+    "example": {
+      "slug": "data-cards-big-numbers",
+      "index": 5,
+      "name": "Data Cards / Big Numbers",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "indicator",
+      "mode": "number+delta",
+      "value": 400,
+      "number": {
+        "prefix": "$"
+      },
+      "delta": {
+        "position": "top",
+        "reference": 320
+      },
+      "domain": {
+        "x": [0, 1],
+        "y": [0, 1]
+      }
+    }
+  ],
+  "layout": {
+    "paper_bgcolor": "lightgray",
+    "width": 600,
+    "height": 200,
+    "margin": {
+      "t": 0,
+      "b": 0,
+      "l": 0,
+      "r": 0
+    }
+  }
+}

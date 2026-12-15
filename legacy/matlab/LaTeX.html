@@ -1,0 +1,47 @@
+<h2 id="basic-example">Basic example</h2>
+<pre><code class="language-{matlab}">fib = zeros(1, 12);
+for i = 1:12
+    fib(i) = (((1+sqrt(5))/2)^i - ((1-sqrt(5))/2)^i)/sqrt(5);
+end
+
+figure
+plot(1:12, fib, 'k^-')
+
+
+title('Fibonacci Numbers from 1-12')
+xlabel('n')
+ylabel('F_n')
+
+eqtext = '$$F_n={1 \over \sqrt{5}}';
+eqtext = [eqtext '\left[\left({1+\sqrt{5}\over 2}\right)^n -'];
+eqtext = [eqtext '\left({1-\sqrt{5}\over 2}\right)^n\right]$$'];
+
+text(0.5, 125, eqtext, 'Interpreter', 'Latex', 'FontSize', 12, 'Color', 'k')
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_671431139674" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_671431139674">{"data": [{"type": "scatter", "xaxis": "x1", "yaxis": "y1", "visible": true, "name": "", "mode": "lines+markers", "x": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "y": [1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144], "line": {"color": "rgb(0,0,0)", "width": 0.5, "dash": "solid"}, "marker": {"size": 3.6, "symbol": "triangle-up", "maxdisplayed": 13, "line": {"width": 0.5, "color": "rgb(0,0,0)"}, "color": "rgba(0,0,0,0)"}, "showlegend": false}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "inside", "showgrid": false, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 2, 4, 6, 8, 10, 12], "range": [0, 12], "mirror": "ticks", "ticktext": ["0", "2", "4", "6", "8", "10", "12"], "title": "n", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "inside", "showgrid": false, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 50, 100, 150], "range": [0, 150], "mirror": "ticks", "ticktext": ["0", "50", "100", "150"], "title": "$\\text{F}_n$", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>Fibonacci Numbers from 1-12<\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "x1", "yref": "y1", "xanchor": "left", "align": "left", "yanchor": "middle", "text": "$$F_n={1 \\over \\sqrt{5}}\\left[\\left({1+\\sqrt{5}\\over 2}\\right)^n -\\left({1-\\sqrt{5}\\over 2}\\right)^n\\right]$$", "x": 0.5, "y": 125, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 12}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<h2 id="latex-typesetting">LaTeX Typesetting</h2>
+<pre><code class="language-{matlab}">trace1 = struct(...
+  'x', [1, 2, 3, 4], ...
+  'y', [1, 4, 9, 16], ...
+  'name', '$\alpha_{1c} = 352 \pm 11 \text{ km s}^{-1}$', ...
+  'type', 'scatter');
+
+trace2 = struct(...
+  'x', [1, 2, 3, 4], ...
+  'y', [0.5, 2, 4.5, 8], ...
+  'name', '$\beta_{1c} = 25 \pm 11 \text{ km s}^{-1}$', ...
+  'type', 'scatter');
+
+data = {trace1, trace2};
+
+layout = struct(...
+    'xaxis', struct('title', '$\sqrt{(n_\text{c}(t|{T_\text{early}}))}$'), ...
+    'yaxis', struct('title', '$d, r \text{ (solar radius)}$'));
+
+plotly(data, struct('layout', layout));
+</code></pre>
+<div id="plot_741257943454" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_741257943454">{"data": [{"x": [1, 2, 3, 4], "y": [1, 4, 9, 16], "name": "$\\alpha_{1c} = 352 \\pm 11 \\text{ km s}^{-1}$", "type": "scatter"}, {"x": [1, 2, 3, 4], "y": [0.5, 2, 4.5, 8], "name": "$\\beta_{1c} = 25 \\pm 11 \\text{ km s}^{-1}$", "type": "scatter"}], "layout": {"xaxis": {"title": "$\\sqrt{(n_\\text{c}(t|{T_\\text{early}}))}$"}, "yaxis": {"title": "$d, r \\text{ (solar radius)}$"}, "width": 840, "height": 630}, "frames": []}</script>

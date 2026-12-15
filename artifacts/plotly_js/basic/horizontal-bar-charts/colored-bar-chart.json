@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4f0da375ff83a68c24afa6f1762f18e794af88972e54947cdb6dd548dc991528",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/horizontal-bar-charts",
+      "permalink": "javascript/horizontal-bar-charts/",
+      "name": "Horizontal Bar Charts"
+    },
+    "example": {
+      "slug": "colored-bar-chart",
+      "index": 2,
+      "name": "Colored Bar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [20, 14, 23],
+      "y": ["giraffes", "orangutans", "monkeys"],
+      "name": "SF Zoo",
+      "orientation": "h",
+      "marker": {
+        "color": "rgba(55,128,191,0.6)",
+        "width": 1
+      },
+      "type": "bar"
+    },
+    {
+      "x": [12, 18, 29],
+      "y": ["giraffes", "orangutans", "monkeys"],
+      "name": "LA Zoo",
+      "orientation": "h",
+      "type": "bar",
+      "marker": {
+        "color": "rgba(255,153,51,0.6)",
+        "width": 1
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Colored Bar Chart"
+    },
+    "barmode": "stack"
+  }
+}

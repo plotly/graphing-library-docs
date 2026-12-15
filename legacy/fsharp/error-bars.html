@@ -1,0 +1,785 @@
+
+
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.2/require.js"></script>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[1]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Newtonsoft.Json, 12.0.3&quot;</span>
+<span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Plotly.NET, 2.0.0-preview.10&quot;</span>
+<span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: Plotly.NET.Interactive, 2.0.0-preview.10&quot;</span>
+<span class="o">#</span><span class="n">r</span> <span class="s">&quot;nuget: FSharp.Data&quot;</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_html rendered_html output_subarea ">
+
+<div>
+    <div id='dotnet-interactive-this-cell-5382.Microsoft.DotNet.Interactive.Http.HttpPort' style='display: none'>
+        The below script needs to be able to find the current output cell; this is an easy method to get it.
+    </div>
+    <script type='text/javascript'>
+async function probeAddresses(probingAddresses) {
+    function timeout(ms, promise) {
+        return new Promise(function (resolve, reject) {
+            setTimeout(function () {
+                reject(new Error('timeout'))
+            }, ms)
+            promise.then(resolve, reject)
+        })
+    }
+
+    if (Array.isArray(probingAddresses)) {
+        for (let i = 0; i < probingAddresses.length; i++) {
+
+            let rootUrl = probingAddresses[i];
+
+            if (!rootUrl.endsWith('/')) {
+                rootUrl = `${rootUrl}/`;
+            }
+
+            try {
+                let response = await timeout(1000, fetch(`${rootUrl}discovery`, {
+                    method: 'POST',
+                    cache: 'no-cache',
+                    mode: 'cors',
+                    timeout: 1000,
+                    headers: {
+                        'Content-Type': 'text/plain'
+                    },
+                    body: probingAddresses[i]
+                }));
+
+                if (response.status == 200) {
+                    return rootUrl;
+                }
+            }
+            catch (e) { }
+        }
+    }
+}
+
+function loadDotnetInteractiveApi() {
+    probeAddresses(["http://192.168.0.3:1000/", "http://127.0.0.1:1000/"])
+        .then((root) => {
+        // use probing to find host url and api resources
+        // load interactive helpers and language services
+        let dotnetInteractiveRequire = require.config({
+        context: '5382.Microsoft.DotNet.Interactive.Http.HttpPort',
+                paths:
+            {
+                'dotnet-interactive': `${root}resources`
+                }
+        }) || require;
+
+            window.dotnetInteractiveRequire = dotnetInteractiveRequire;
+
+            window.configureRequireFromExtension = function(extensionName, extensionCacheBuster) {
+                let paths = {};
+                paths[extensionName] = `${root}extensions/${extensionName}/resources/`;
+                
+                let internalRequire = require.config({
+                    context: extensionCacheBuster,
+                    paths: paths,
+                    urlArgs: `cacheBuster=${extensionCacheBuster}`
+                    }) || require;
+
+                return internalRequire
+            };
+        
+            dotnetInteractiveRequire([
+                    'dotnet-interactive/dotnet-interactive'
+                ],
+                function (dotnet) {
+                    dotnet.init(window);
+                },
+                function (error) {
+                    console.log(error);
+                }
+            );
+        })
+        .catch(error => {console.log(error);});
+    }
+
+// ensure `require` is available globally
+if ((typeof(require) !==  typeof(Function)) || (typeof(require.config) !== typeof(Function))) {
+    let require_script = document.createElement('script');
+    require_script.setAttribute('src', 'https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js');
+    require_script.setAttribute('type', 'text/javascript');
+    
+    
+    require_script.onload = function() {
+        loadDotnetInteractiveApi();
+    };
+
+    document.getElementsByTagName('head')[0].appendChild(require_script);
+}
+else {
+    loadDotnetInteractiveApi();
+}
+
+    </script>
+</div>
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_html rendered_html output_subarea ">
+<div><div></div><div></div><div><strong>Installed Packages</strong><ul><li><span>FSharp.Data, 4.2.4</span></li><li><span>Newtonsoft.Json, 12.0.3</span></li><li><span>Plotly.NET, 2.0.0-preview.10</span></li><li><span>Plotly.NET.Interactive, 2.0.0-preview.10</span></li></ul></div></div>
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_markdown rendered_html output_subarea ">
+<p>Loading extensions from <code>Plotly.NET.Interactive.dll</code></p>
+
+</div>
+
+</div>
+
+<div class="output_area">
+
+    <div class="prompt"></div>
+
+
+
+<div class="output_markdown rendered_html output_subarea ">
+<p>Added Kernel Extension including formatters for Plotly.NET charts.</p>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<p>For functions representing 2D data points such as Chart.Scatter, Chart.Line, Chart.Bar etc., error bars are given by setting the ErrorX (for the error on x position) and ErrorY (for the error on y position).</p>
+
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Basic-Symmetric-Error-Bars">Basic Symmetric Error Bars<a class="anchor-link" href="#Basic-Symmetric-Error-Bars">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[2]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">;</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">2</span> <span class="o">],</span> <span class="n">y</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">6</span><span class="o">;</span> <span class="mi">10</span><span class="o">;</span> <span class="mi">2</span> <span class="o">],</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Lines_Markers</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYErrorStyle</span> <span class="o">(</span><span class="n">Array</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">3</span> <span class="o">])</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[2]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="9ba27796-db2c-456a-ad12-d0a2198dc516" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_9ba27796db2c456aad12d0a2198dc516 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"lines+markers","x":[0,1,2],"y":[6,10,2],"line":{},"marker":{},"error_y":{"array":[1,2,3]}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('9ba27796-db2c-456a-ad12-d0a2198dc516', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_9ba27796db2c456aad12d0a2198dc516();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_9ba27796db2c456aad12d0a2198dc516();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Asymmetric-Error-Bars">Asymmetric Error Bars<a class="anchor-link" href="#Asymmetric-Error-Bars">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[3]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">y</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Lines_Markers</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYErrorStyle</span> <span class="o">(</span><span class="n">Array</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span> <span class="o">],</span> <span class="n">Arrayminus</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">4</span><span class="o">;</span> <span class="mi">1</span><span class="o">.;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span> <span class="o">],</span> <span class="n">Symmetric</span> <span class="o">=</span> <span class="k">false</span><span class="o">)</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[3]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="c0a59ba1-54ad-46db-8235-2939a9c58fa9" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_c0a59ba154ad46db82352939a9c58fa9 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"lines+markers","x":[1,2,3,4],"y":[2,1,3,4],"line":{},"marker":{},"error_y":{"symmetric":false,"array":[0.1,0.2,0.1,0.1],"arrayminus":[0.2,0.4,1.0,0.2]}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('c0a59ba1-54ad-46db-8235-2939a9c58fa9', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_c0a59ba154ad46db82352939a9c58fa9();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_c0a59ba154ad46db82352939a9c58fa9();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Error-Bars-as-a-Percentage-of-the-y-Value">Error Bars as a Percentage of the y Value<a class="anchor-link" href="#Error-Bars-as-a-Percentage-of-the-y-Value">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[4]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+<span class="k">open</span> <span class="nn">Plotly.NET.TraceObjects</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">;</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">2</span> <span class="o">],</span> <span class="n">y</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">6</span><span class="o">;</span> <span class="mi">10</span><span class="o">;</span> <span class="mi">2</span> <span class="o">],</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Lines_Markers</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYError</span> <span class="o">(</span><span class="nn">Error</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Type</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">ErrorType</span><span class="p">.</span><span class="n">Percent</span><span class="o">,</span> <span class="n">Value</span> <span class="o">=</span> <span class="mi">50</span><span class="o">.))</span> <span class="c1">// value of error bar given as percentage of y value</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[4]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="6dfaf57d-64a6-4eff-8984-62344ec0ace8" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_6dfaf57d64a64eff898462344ec0ace8 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"lines+markers","x":[0,1,2],"y":[6,10,2],"line":{},"marker":{},"error_y":{"value":50.0}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('6dfaf57d-64a6-4eff-8984-62344ec0ace8', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_6dfaf57d64a64eff898462344ec0ace8();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_6dfaf57d64a64eff898462344ec0ace8();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Asymmetric-Error-Bars-with-a-Constant-Offset">Asymmetric Error Bars with a Constant Offset<a class="anchor-link" href="#Asymmetric-Error-Bars-with-a-Constant-Offset">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[5]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">y</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Lines_Markers</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYError</span> <span class="o">(</span>
+    <span class="nn">Error</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span>
+        <span class="n">Array</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span> <span class="o">],</span>
+        <span class="n">Arrayminus</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">4</span><span class="o">;</span> <span class="mi">1</span><span class="o">.;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span> <span class="o">],</span>
+        <span class="n">Symmetric</span> <span class="o">=</span> <span class="k">false</span><span class="o">,</span>
+        <span class="n">Value</span> <span class="o">=</span> <span class="mi">15</span><span class="o">.,</span>
+        <span class="n">Valueminus</span> <span class="o">=</span> <span class="mi">25</span><span class="o">.</span>
+    <span class="o">)</span>
+<span class="o">)</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[5]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="0bbd966c-7ffe-43f0-a3d8-3330eb5cf934" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_0bbd966c7ffe43f0a3d83330eb5cf934 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"lines+markers","x":[1,2,3,4],"y":[2,1,3,4],"line":{},"marker":{},"error_y":{"symmetric":false,"array":[0.1,0.2,0.1,0.1],"arrayminus":[0.2,0.4,1.0,0.2],"value":15.0,"valueminus":25.0}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('0bbd966c-7ffe-43f0-a3d8-3330eb5cf934', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_0bbd966c7ffe43f0a3d83330eb5cf934();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_0bbd966c7ffe43f0a3d83330eb5cf934();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Horizontal-Error-Bars">Horizontal Error Bars<a class="anchor-link" href="#Horizontal-Error-Bars">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[6]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">y</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">2</span><span class="o">;</span> <span class="mi">1</span><span class="o">;</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Lines_Markers</span><span class="o">)</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withXError</span> <span class="o">(</span><span class="nn">Error</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span><span class="n">Type</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">ErrorType</span><span class="p">.</span><span class="n">Percent</span><span class="o">,</span> <span class="n">Value</span> <span class="o">=</span> <span class="mi">10</span><span class="o">.))</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[6]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="1debafac-f18e-4d6c-8a6c-a818dd85d1dc" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_1debafacf18e4d6c8a6ca818dd85d1dc = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"lines+markers","x":[1,2,3,4],"y":[2,1,3,4],"line":{},"marker":{},"error_x":{"value":10.0}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('1debafac-f18e-4d6c-8a6c-a818dd85d1dc', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_1debafacf18e4d6c8a6ca818dd85d1dc();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_1debafacf18e4d6c8a6ca818dd85d1dc();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Bar-Chart-with-Error-Bars">Bar Chart with Error Bars<a class="anchor-link" href="#Bar-Chart-with-Error-Bars">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[7]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+
+<span class="o">[</span> 
+    <span class="nn">Chart</span><span class="p">.</span><span class="n">Column</span><span class="o">(</span><span class="n">Keys</span> <span class="o">=</span> <span class="o">[</span> <span class="s">&quot;Trial 1&quot;</span><span class="o">;</span> <span class="s">&quot;Trial 2&quot;</span><span class="o">;</span> <span class="s">&quot;Trial 3&quot;</span> <span class="o">],</span> <span class="n">values</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">3</span><span class="o">;</span> <span class="mi">6</span><span class="o">;</span> <span class="mi">4</span> <span class="o">],</span> <span class="n">Name</span> <span class="o">=</span> <span class="s">&quot;Control&quot;</span><span class="o">,</span> <span class="n">ShowLegend</span> <span class="o">=</span> <span class="k">true</span><span class="o">)</span>
+    <span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYErrorStyle</span> <span class="o">(</span><span class="n">Array</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">1</span><span class="o">.;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">5</span><span class="o">;</span> <span class="mi">1</span><span class="o">.</span><span class="mi">5</span> <span class="o">])</span>
+
+    <span class="nn">Chart</span><span class="p">.</span><span class="n">Column</span><span class="o">(</span>
+      <span class="n">Keys</span> <span class="o">=</span> <span class="o">[</span> <span class="s">&quot;Trial 1&quot;</span><span class="o">;</span> <span class="s">&quot;Trial 2&quot;</span><span class="o">;</span> <span class="s">&quot;Trial 3&quot;</span> <span class="o">],</span>
+      <span class="n">values</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">4</span><span class="o">;</span> <span class="mi">7</span><span class="o">;</span> <span class="mi">3</span> <span class="o">],</span>
+      <span class="n">Name</span> <span class="o">=</span> <span class="s">&quot;Experimental&quot;</span><span class="o">,</span>
+      <span class="n">ShowLegend</span> <span class="o">=</span> <span class="k">true</span><span class="o">)</span>
+    <span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYErrorStyle</span> <span class="o">(</span><span class="n">Array</span> <span class="o">=</span> <span class="o">[</span> <span class="mi">0</span><span class="o">.</span><span class="mi">5</span><span class="o">;</span> <span class="mi">1</span><span class="o">.;</span> <span class="mi">2</span><span class="o">.</span> <span class="o">])</span>
+<span class="o">]</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">combine</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[7]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="eee6348a-cf35-4c2f-ae43-3335e84afecc" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_eee6348acf354c2fae433335e84afecc = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"bar","name":"Control","showlegend":true,"x":["Trial 1","Trial 2","Trial 3"],"y":[3,6,4],"orientation":"v","marker":{"pattern":{}},"error_y":{"array":[1.0,0.5,1.5]}},{"type":"bar","name":"Experimental","showlegend":true,"x":["Trial 1","Trial 2","Trial 3"],"y":[4,7,3],"orientation":"v","marker":{"pattern":{}},"error_y":{"array":[0.5,1.0,2.0]}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('eee6348a-cf35-4c2f-ae43-3335e84afecc', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_eee6348acf354c2fae433335e84afecc();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_eee6348acf354c2fae433335e84afecc();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing text_cell rendered"><div class="prompt input_prompt">
+</div><div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<h1 id="Colored-and-Styled-Error-Bars">Colored and Styled Error Bars<a class="anchor-link" href="#Colored-and-Styled-Error-Bars">&#182;</a></h1>
+</div>
+</div>
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[8]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">Plotly.NET</span>
+<span class="k">open</span> <span class="nn">System</span>
+
+<span class="k">let</span> <span class="nv">x_theo</span> <span class="o">=</span> <span class="o">[-</span><span class="mi">4</span><span class="o">.</span> <span class="o">..</span> <span class="mi">0</span><span class="o">.</span><span class="mi">08</span> <span class="o">..</span><span class="mi">4</span><span class="o">.]</span>
+<span class="k">let</span> <span class="nv">sincx</span> <span class="o">=</span> <span class="o">[</span><span class="k">for</span> <span class="n">x</span> <span class="k">in</span> <span class="n">x_theo</span> <span class="o">-&gt;</span> <span class="nn">Math</span><span class="p">.</span><span class="n">Sin</span><span class="o">(</span><span class="nn">Math</span><span class="p">.</span><span class="n">PI</span><span class="o">*</span><span class="n">x</span><span class="o">)/(</span><span class="nn">Math</span><span class="p">.</span><span class="n">PI</span><span class="o">*</span><span class="n">x</span><span class="o">)]</span>
+
+<span class="k">let</span> <span class="nv">x</span> <span class="o">=</span> <span class="o">[-</span><span class="mi">3</span><span class="o">.</span><span class="mi">8</span><span class="o">;</span> <span class="o">-</span><span class="mi">3</span><span class="o">.</span><span class="mi">03</span><span class="o">;</span> <span class="o">-</span><span class="mi">1</span><span class="o">.</span><span class="mi">91</span><span class="o">;</span> <span class="o">-</span><span class="mi">1</span><span class="o">.</span><span class="mi">46</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">89</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">24</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">0</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">41</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">89</span><span class="o">;</span> <span class="mi">1</span><span class="o">.</span><span class="mi">01</span><span class="o">;</span> <span class="mi">1</span><span class="o">.</span><span class="mi">91</span><span class="o">;</span> <span class="mi">2</span><span class="o">.</span><span class="mi">28</span><span class="o">;</span> <span class="mi">2</span><span class="o">.</span><span class="mi">79</span><span class="o">;</span> <span class="mi">3</span><span class="o">.</span><span class="mi">56</span><span class="o">]</span>
+<span class="k">let</span> <span class="nv">y</span> <span class="o">=</span> <span class="o">[-</span><span class="mi">0</span><span class="o">.</span><span class="mi">02</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">04</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">01</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">27</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">36</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">75</span><span class="o">;</span> <span class="mi">1</span><span class="o">.</span><span class="mi">03</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">65</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">28</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">02</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">11</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">16</span><span class="o">;</span> <span class="mi">0</span><span class="o">.</span><span class="mi">04</span><span class="o">;</span> <span class="o">-</span><span class="mi">0</span><span class="o">.</span><span class="mi">15</span><span class="o">]</span>
+
+<span class="o">[</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="n">x_theo</span><span class="o">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">sincx</span><span class="o">,</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Lines</span><span class="o">,</span> <span class="n">Name</span> <span class="o">=</span> <span class="s">&quot;sinc(x)&quot;</span><span class="o">)</span>
+
+  <span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span> <span class="o">=</span> <span class="n">x</span><span class="o">,</span> <span class="n">y</span> <span class="o">=</span> <span class="n">y</span><span class="o">,</span> <span class="n">mode</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Markers</span><span class="o">,</span> <span class="n">Name</span> <span class="o">=</span> <span class="s">&quot;measured&quot;</span><span class="o">)</span>
+  <span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withYError</span> <span class="o">(</span>
+      <span class="nn">Error</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span>
+          <span class="n">Type</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">ErrorType</span><span class="p">.</span><span class="n">Constant</span><span class="o">,</span>
+          <span class="n">Value</span> <span class="o">=</span> <span class="mi">0</span><span class="o">.</span><span class="mi">1</span><span class="o">,</span>
+          <span class="n">Color</span> <span class="o">=</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;purple&quot;</span><span class="o">,</span>
+          <span class="n">Thickness</span> <span class="o">=</span> <span class="mi">1</span><span class="o">.</span><span class="mi">5</span><span class="o">,</span>
+          <span class="n">Width</span> <span class="o">=</span> <span class="mi">3</span><span class="o">.</span>
+      <span class="o">)</span>
+  <span class="o">)</span>
+  <span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withXError</span> <span class="o">(</span>
+      <span class="nn">Error</span><span class="p">.</span><span class="n">init</span> <span class="o">(</span>
+          <span class="n">Type</span> <span class="o">=</span> <span class="nn">StyleParam</span><span class="p">.</span><span class="nn">ErrorType</span><span class="p">.</span><span class="n">Constant</span><span class="o">,</span>
+          <span class="n">Value</span> <span class="o">=</span> <span class="mi">0</span><span class="o">.</span><span class="mi">2</span><span class="o">,</span>
+          <span class="n">Color</span> <span class="o">=</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;purple&quot;</span><span class="o">,</span>
+          <span class="n">Thickness</span> <span class="o">=</span> <span class="mi">1</span><span class="o">.</span><span class="mi">5</span><span class="o">,</span>
+          <span class="n">Width</span> <span class="o">=</span> <span class="mi">3</span><span class="o">.</span>
+      <span class="o">)</span>
+  <span class="o">)</span>
+  <span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">withMarkerStyle</span> <span class="o">(</span><span class="n">Size</span> <span class="o">=</span> <span class="mi">8</span><span class="o">,</span> <span class="n">Color</span> <span class="o">=</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;purple&quot;</span><span class="o">)</span> <span class="o">]</span>
+<span class="o">|&gt;</span> <span class="nn">Chart</span><span class="p">.</span><span class="n">combine</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[8]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="4dbc1baa-ab59-4633-bcd6-2b2192f079a0" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_4dbc1baaab594633bcd62b2192f079a0 = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"lines","x":[-4.0,-3.92,-3.84,-3.76,-3.68,-3.6,-3.52,-3.44,-3.36,-3.2800000000000002,-3.2,-3.12,-3.04,-2.96,-2.88,-2.8,-2.7199999999999998,-2.6399999999999997,-2.56,-2.48,-2.4,-2.3200000000000003,-2.24,-2.16,-2.08,-2.0,-1.92,-1.8399999999999999,-1.7599999999999998,-1.6800000000000002,-1.6,-1.52,-1.44,-1.3599999999999999,-1.2799999999999998,-1.1999999999999997,-1.12,-1.04,-0.96,-0.8799999999999999,-0.7999999999999998,-0.7199999999999998,-0.6400000000000001,-0.56,-0.48,-0.3999999999999999,-0.31999999999999984,-0.23999999999999977,-0.16000000000000014,-0.08000000000000007,0.0,0.08000000000000007,0.16000000000000014,0.2400000000000002,0.3200000000000003,0.40000000000000036,0.4800000000000004,0.5600000000000005,0.6399999999999997,0.7199999999999998,0.7999999999999998,0.8799999999999999,0.96,1.04,1.12,1.2000000000000002,1.2800000000000002,1.3600000000000003,1.4400000000000004,1.5200000000000005,1.6000000000000005,1.6799999999999997,1.7599999999999998,1.8399999999999999,1.92,2.0,2.08,2.16,2.24,2.3200000000000003,2.4000000000000004,2.4800000000000004,2.5600000000000005,2.6400000000000006,2.7199999999999998,2.8,2.88,2.96,3.04,3.12,3.2,3.2800000000000002,3.3600000000000003,3.4400000000000004,3.5200000000000005,3.6000000000000005,3.6799999999999997,3.76,3.84,3.92,4.0],"y":[-3.8981718325193755E-17,-0.02019399226492473,-0.03993410343019279,-0.057951625365852286,-0.07303204507291916,-0.0840918587378508,-0.09025050407226821,-0.09089294854047603,-0.08571886788287895,-0.07477499469849541,-0.05846808023678991,-0.037556950149525155,-0.013123291878585462,0.01347797544287163,0.040686695995318996,0.06682066312775996,0.0901698465481857,0.10909674094184608,0.12213739960126466,0.12809748965096132,0.12613778810677617,0.11584393356394075,0.09727594257839481,0.07099396165367597,0.038057908499281104,-3.8981718325193755E-17,-0.04122940087422128,-0.08334073759344579,-0.12380574509977531,-0.15997495587401336,-0.18920668216016426,-0.2090011673252527,-0.21713315484669274,-0.21177602653417163,-0.1916109239148944,-0.15591488063143966,-0.10462293255939178,-0.038360391645096296,0.04155709094885441,0.13315645962104422,0.23387232094715998,0.3406416425153684,0.4500240563851147,0.5583423981772098,0.6618370298633003,0.7568267286406571,0.8398685183385706,0.907908797398351,0.9584184823246248,0.9895056209813083,"NaN",0.9895056209813083,0.9584184823246248,0.9079087973983506,0.8398685183385701,0.7568267286406566,0.6618370298632997,0.5583423981772092,0.45002405638511533,0.3406416425153684,0.23387232094715998,0.13315645962104422,0.04155709094885441,-0.038360391645096296,-0.10462293255939178,-0.15591488063143988,-0.1916109239148945,-0.2117760265341717,-0.21713315484669274,-0.20900116732525262,-0.1892066821601641,-0.1599749558740135,-0.12380574509977531,-0.08334073759344579,-0.04122940087422128,-3.8981718325193755E-17,0.038057908499281104,0.07099396165367597,0.09727594257839481,0.11584393356394075,0.12613778810677617,0.12809748965096132,0.12213739960126466,0.10909674094184596,0.0901698465481857,0.06682066312775996,0.040686695995318996,0.01347797544287163,-0.013123291878585462,-0.037556950149525155,-0.05846808023678991,-0.07477499469849541,-0.08571886788287902,-0.09089294854047604,-0.09025050407226819,-0.08409185873785073,-0.07303204507291926,-0.057951625365852286,-0.03993410343019279,-0.02019399226492473,-3.8981718325193755E-17],"name":"sinc(x)","line":{},"marker":{}},{"type":"scatter","mode":"markers","x":[-3.8,-3.03,-1.91,-1.46,-0.89,-0.24,-0.0,0.41,0.89,1.01,1.91,2.28,2.79,3.56],"y":[-0.02,0.04,-0.01,-0.27,0.36,0.75,1.03,0.65,0.28,0.02,-0.11,0.16,0.04,-0.15],"name":"measured","line":{},"marker":{"color":"purple","size":8},"error_y":{"value":0.1,"color":"purple","thickness":1.5,"width":3.0},"error_x":{"value":0.2,"color":"purple","thickness":1.5,"width":3.0}}];
+            var layout = {};
+            var config = {};
+            Plotly.newPlot('4dbc1baa-ab59-4633-bcd6-2b2192f079a0', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_4dbc1baaab594633bcd62b2192f079a0();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_4dbc1baaab594633bcd62b2192f079a0();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+<div class="cell border-box-sizing code_cell rendered">
+<div class="input">
+<div class="prompt input_prompt">In&nbsp;[9]:</div>
+<div class="inner_cell">
+    <div class="input_area">
+<div class=" highlight hl-fsharp"><pre><span></span><span class="k">open</span> <span class="nn">FSharp.Data</span>
+
+<span class="k">let</span> <span class="nv">data</span><span class="o">=</span> <span class="nn">CsvFile</span><span class="p">.</span><span class="n">Load</span><span class="o">(</span><span class="s">&quot;https://raw.githubusercontent.com/plotly/datasets/master/iris.csv&quot;</span><span class="o">)</span>
+
+<span class="k">let</span> <span class="nv">sepalWidth</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Rows</span> <span class="o">|&gt;</span> <span class="nn">Seq</span><span class="p">.</span><span class="n">map</span> <span class="o">(</span><span class="k">fun</span> <span class="n">row</span> <span class="o">-&gt;</span> <span class="kt">float</span> <span class="o">&lt;|</span> <span class="n">row</span><span class="o">.</span><span class="n">GetColumn</span><span class="o">(</span><span class="s">&quot;SepalWidth&quot;</span><span class="o">))</span>
+<span class="k">let</span> <span class="nv">sepalLength</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Rows</span> <span class="o">|&gt;</span> <span class="nn">Seq</span><span class="p">.</span><span class="n">map</span> <span class="o">(</span><span class="k">fun</span> <span class="n">row</span> <span class="o">-&gt;</span> <span class="kt">float</span> <span class="o">&lt;|</span> <span class="n">row</span><span class="o">.</span><span class="n">GetColumn</span><span class="o">(</span><span class="s">&quot;SepalLength&quot;</span><span class="o">))</span>
+<span class="k">let</span> <span class="nv">color</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">Rows</span> 
+                <span class="o">|&gt;</span> <span class="nn">Seq</span><span class="p">.</span><span class="n">map</span> <span class="o">(</span><span class="k">fun</span> <span class="n">row</span> <span class="o">-&gt;</span> <span class="n">row</span><span class="o">.</span><span class="n">GetColumn</span><span class="o">(</span><span class="s">&quot;Name&quot;</span><span class="o">))</span>
+                <span class="o">|&gt;</span> <span class="nn">Seq</span><span class="p">.</span><span class="n">map</span> <span class="o">(</span><span class="k">function</span>
+                                    <span class="o">|</span><span class="s">&quot;Iris-setosa&quot;</span> <span class="o">-&gt;</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;red&quot;</span>
+                                    <span class="o">|</span><span class="s">&quot;Iris-versicolor&quot;</span> <span class="o">-&gt;</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;blue&quot;</span>
+                                    <span class="o">|_</span> <span class="o">-&gt;</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromString</span> <span class="s">&quot;yellow&quot;</span><span class="o">)</span>
+                <span class="o">|&gt;</span> <span class="nn">Color</span><span class="p">.</span><span class="n">fromColors</span>
+
+<span class="k">let</span> <span class="nv">error</span> <span class="o">=</span> <span class="n">sepalWidth</span> <span class="o">|&gt;</span> <span class="nn">Seq</span><span class="p">.</span><span class="n">map</span> <span class="o">(</span><span class="k">fun</span> <span class="n">w</span> <span class="o">-&gt;</span> <span class="kt">float</span> <span class="n">w</span><span class="o">/</span><span class="mi">100</span><span class="o">.)</span>
+<span class="nn">Chart</span><span class="p">.</span><span class="n">Scatter</span><span class="o">(</span><span class="n">x</span><span class="o">=</span><span class="n">sepalWidth</span><span class="o">,</span><span class="n">y</span><span class="o">=</span><span class="n">sepalLength</span><span class="o">,</span><span class="n">mode</span><span class="o">=</span><span class="nn">StyleParam</span><span class="p">.</span><span class="nn">Mode</span><span class="p">.</span><span class="n">Markers</span><span class="o">,</span><span class="n">Color</span><span class="o">=</span><span class="n">color</span><span class="o">)</span>
+<span class="o">|&gt;</span><span class="nn">Chart</span><span class="p">.</span><span class="n">withXErrorStyle</span><span class="o">(</span><span class="n">Array</span><span class="o">=</span><span class="n">error</span><span class="o">)</span>
+<span class="o">|&gt;</span><span class="nn">Chart</span><span class="p">.</span><span class="n">withYErrorStyle</span><span class="o">(</span><span class="n">Array</span><span class="o">=</span><span class="n">error</span><span class="o">)</span>
+<span class="o">|&gt;</span><span class="nn">Chart</span><span class="p">.</span><span class="n">withSize</span><span class="o">(</span><span class="n">Width</span><span class="o">=</span><span class="mi">800</span><span class="o">)</span>
+</pre></div>
+
+    </div>
+</div>
+</div>
+
+<div class="output_wrapper">
+<div class="output">
+
+
+<div class="output_area">
+
+    <div class="prompt output_prompt">Out[9]:</div>
+
+
+
+<div class="output_html rendered_html output_subarea output_execute_result">
+<div id="5d6664a5-5646-4da6-b749-25e1618a96ee" style="width: 600px; height: 600px;"><!-- Plotly chart will be drawn inside this DIV --></div>
+<script type="text/javascript">
+
+            var renderPlotly_5d6664a556464da6b74925e1618a96ee = function() {
+            var fsharpPlotlyRequire = requirejs.config({context:'fsharp-plotly',paths:{plotly:'https://cdn.plot.ly/plotly-2.4.2.min'}}) || require;
+            fsharpPlotlyRequire(['plotly'], function(Plotly) {
+
+            var data = [{"type":"scatter","mode":"markers","x":[3.5,3.0,3.2,3.1,3.6,3.9,3.4,3.4,2.9,3.1,3.7,3.4,3.0,3.0,4.0,4.4,3.9,3.5,3.8,3.8,3.4,3.7,3.6,3.3,3.4,3.0,3.4,3.5,3.4,3.2,3.1,3.4,4.1,4.2,3.1,3.2,3.5,3.1,3.0,3.4,3.5,2.3,3.2,3.5,3.8,3.0,3.8,3.2,3.7,3.3,3.2,3.2,3.1,2.3,2.8,2.8,3.3,2.4,2.9,2.7,2.0,3.0,2.2,2.9,2.9,3.1,3.0,2.7,2.2,2.5,3.2,2.8,2.5,2.8,2.9,3.0,2.8,3.0,2.9,2.6,2.4,2.4,2.7,2.7,3.0,3.4,3.1,2.3,3.0,2.5,2.6,3.0,2.6,2.3,2.7,3.0,2.9,2.9,2.5,2.8,3.3,2.7,3.0,2.9,3.0,3.0,2.5,2.9,2.5,3.6,3.2,2.7,3.0,2.5,2.8,3.2,3.0,3.8,2.6,2.2,3.2,2.8,2.8,2.7,3.3,3.2,2.8,3.0,2.8,3.0,2.8,3.8,2.8,2.8,2.6,3.0,3.4,3.1,3.0,3.1,3.1,3.1,2.7,3.2,3.3,3.0,2.5,3.0,3.4,3.0],"y":[5.1,4.9,4.7,4.6,5.0,5.4,4.6,5.0,4.4,4.9,5.4,4.8,4.8,4.3,5.8,5.7,5.4,5.1,5.7,5.1,5.4,5.1,4.6,5.1,4.8,5.0,5.0,5.2,5.2,4.7,4.8,5.4,5.2,5.5,4.9,5.0,5.5,4.9,4.4,5.1,5.0,4.5,4.4,5.0,5.1,4.8,5.1,4.6,5.3,5.0,7.0,6.4,6.9,5.5,6.5,5.7,6.3,4.9,6.6,5.2,5.0,5.9,6.0,6.1,5.6,6.7,5.6,5.8,6.2,5.6,5.9,6.1,6.3,6.1,6.4,6.6,6.8,6.7,6.0,5.7,5.5,5.5,5.8,6.0,5.4,6.0,6.7,6.3,5.6,5.5,5.5,6.1,5.8,5.0,5.6,5.7,5.7,6.2,5.1,5.7,6.3,5.8,7.1,6.3,6.5,7.6,4.9,7.3,6.7,7.2,6.5,6.4,6.8,5.7,5.8,6.4,6.5,7.7,7.7,6.0,6.9,5.6,7.7,6.3,6.7,7.2,6.2,6.1,6.4,7.2,7.4,7.9,6.4,6.3,6.1,7.7,6.3,6.4,6.0,6.9,6.7,6.9,5.8,6.8,6.7,6.7,6.3,6.5,6.2,5.9],"line":{"color":["red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow"]},"marker":{"color":["red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","red","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","blue","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow","yellow"]},"error_x":{"array":[0.035,0.03,0.032,0.031,0.036000000000000004,0.039,0.034,0.034,0.028999999999999998,0.031,0.037000000000000005,0.034,0.03,0.03,0.04,0.044000000000000004,0.039,0.035,0.038,0.038,0.034,0.037000000000000005,0.036000000000000004,0.033,0.034,0.03,0.034,0.035,0.034,0.032,0.031,0.034,0.040999999999999995,0.042,0.031,0.032,0.035,0.031,0.03,0.034,0.035,0.023,0.032,0.035,0.038,0.03,0.038,0.032,0.037000000000000005,0.033,0.032,0.032,0.031,0.023,0.027999999999999997,0.027999999999999997,0.033,0.024,0.028999999999999998,0.027000000000000003,0.02,0.03,0.022000000000000002,0.028999999999999998,0.028999999999999998,0.031,0.03,0.027000000000000003,0.022000000000000002,0.025,0.032,0.027999999999999997,0.025,0.027999999999999997,0.028999999999999998,0.03,0.027999999999999997,0.03,0.028999999999999998,0.026000000000000002,0.024,0.024,0.027000000000000003,0.027000000000000003,0.03,0.034,0.031,0.023,0.03,0.025,0.026000000000000002,0.03,0.026000000000000002,0.023,0.027000000000000003,0.03,0.028999999999999998,0.028999999999999998,0.025,0.027999999999999997,0.033,0.027000000000000003,0.03,0.028999999999999998,0.03,0.03,0.025,0.028999999999999998,0.025,0.036000000000000004,0.032,0.027000000000000003,0.03,0.025,0.027999999999999997,0.032,0.03,0.038,0.026000000000000002,0.022000000000000002,0.032,0.027999999999999997,0.027999999999999997,0.027000000000000003,0.033,0.032,0.027999999999999997,0.03,0.027999999999999997,0.03,0.027999999999999997,0.038,0.027999999999999997,0.027999999999999997,0.026000000000000002,0.03,0.034,0.031,0.03,0.031,0.031,0.031,0.027000000000000003,0.032,0.033,0.03,0.025,0.03,0.034,0.03]},"error_y":{"array":[0.035,0.03,0.032,0.031,0.036000000000000004,0.039,0.034,0.034,0.028999999999999998,0.031,0.037000000000000005,0.034,0.03,0.03,0.04,0.044000000000000004,0.039,0.035,0.038,0.038,0.034,0.037000000000000005,0.036000000000000004,0.033,0.034,0.03,0.034,0.035,0.034,0.032,0.031,0.034,0.040999999999999995,0.042,0.031,0.032,0.035,0.031,0.03,0.034,0.035,0.023,0.032,0.035,0.038,0.03,0.038,0.032,0.037000000000000005,0.033,0.032,0.032,0.031,0.023,0.027999999999999997,0.027999999999999997,0.033,0.024,0.028999999999999998,0.027000000000000003,0.02,0.03,0.022000000000000002,0.028999999999999998,0.028999999999999998,0.031,0.03,0.027000000000000003,0.022000000000000002,0.025,0.032,0.027999999999999997,0.025,0.027999999999999997,0.028999999999999998,0.03,0.027999999999999997,0.03,0.028999999999999998,0.026000000000000002,0.024,0.024,0.027000000000000003,0.027000000000000003,0.03,0.034,0.031,0.023,0.03,0.025,0.026000000000000002,0.03,0.026000000000000002,0.023,0.027000000000000003,0.03,0.028999999999999998,0.028999999999999998,0.025,0.027999999999999997,0.033,0.027000000000000003,0.03,0.028999999999999998,0.03,0.03,0.025,0.028999999999999998,0.025,0.036000000000000004,0.032,0.027000000000000003,0.03,0.025,0.027999999999999997,0.032,0.03,0.038,0.026000000000000002,0.022000000000000002,0.032,0.027999999999999997,0.027999999999999997,0.027000000000000003,0.033,0.032,0.027999999999999997,0.03,0.027999999999999997,0.03,0.027999999999999997,0.038,0.027999999999999997,0.027999999999999997,0.026000000000000002,0.03,0.034,0.031,0.03,0.031,0.031,0.031,0.027000000000000003,0.032,0.033,0.03,0.025,0.03,0.034,0.03]}}];
+            var layout = {"width":800};
+            var config = {};
+            Plotly.newPlot('5d6664a5-5646-4da6-b749-25e1618a96ee', data, layout, config);
+});
+            };
+            if ((typeof(requirejs) !==  typeof(Function)) || (typeof(requirejs.config) !== typeof(Function))) {
+                var script = document.createElement("script");
+                script.setAttribute("src", "https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js");
+                script.onload = function(){
+                    renderPlotly_5d6664a556464da6b74925e1618a96ee();
+                };
+                document.getElementsByTagName("head")[0].appendChild(script);
+            }
+            else {
+                renderPlotly_5d6664a556464da6b74925e1618a96ee();
+            }
+</script>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+ 
+
+

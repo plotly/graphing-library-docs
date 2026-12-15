@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:44c093a41424f9b806e6fbd451f67837b60ecb29e0115cbe1d5613cf11957a9b",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/text-and-annotations",
+      "permalink": "javascript/text-and-annotations/",
+      "name": "Text and Annotations"
+    },
+    "example": {
+      "slug": "custom-text-color-and-styling",
+      "index": 8,
+      "name": "Custom Text Color and Styling",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [1, 1, 1],
+      "mode": "lines+markers+text",
+      "name": "Lines, Markers and Text",
+      "text": ["Text A", "Text B", "Text C"],
+      "textposition": "top right",
+      "textfont": {
+        "family": "sans serif",
+        "size": 18,
+        "color": "#1f77b4"
+      },
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2],
+      "y": [2, 2, 2],
+      "mode": "lines+markers+text",
+      "name": "Lines and Text",
+      "text": ["Text G", "Text H", "Text I"],
+      "textposition": "bottom",
+      "textfont": {
+        "family": "sans serif",
+        "size": 18,
+        "color": "#ff7f0e"
+      },
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "showlegend": false
+  }
+}

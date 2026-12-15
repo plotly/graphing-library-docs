@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3b12c751dec15af6abc7d262deae68bfeb373d341f6aa47c35d828fce15d8869",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/choropleth-maps",
+      "permalink": "javascript/choropleth-maps/",
+      "name": "Choropleth Maps"
+    },
+    "example": {
+      "slug": "country-gdp-choropleth-map",
+      "index": 3,
+      "name": "Country GDP Choropleth Map",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "choropleth",
+      "locations": [
+        "AFG", "ALB", "DZA", "ASM", "AND", "AGO", "AIA", "ATG", "ARG", "ARM", "ABW", "AUS", "AUT", "AZE",
+        "BHM", "BHR", "BGD", "BRB", "BLR", "BEL", "BLZ", "BEN", "BMU", "BTN", "BOL", "BIH", "BWA", "BRA",
+        "VGB", "BRN", "BGR", "BFA", "MMR", "BDI", "CPV", "KHM", "CMR", "CAN", "CYM", "CAF", "TCD", "CHL",
+        "CHN", "COL", "COM", "COD", "COG", "COK", "CRI", "CIV", "HRV", "CUB", "CUW", "CYP", "CZE", "DNK",
+        "DJI", "DMA", "DOM", "ECU", "EGY", "SLV", "GNQ", "ERI", "EST", "ETH", "FLK", "FRO", "FJI", "FIN",
+        "FRA", "PYF", "GAB", "GMB", "GEO", "DEU", "GHA", "GIB", "GRC", "GRL", "GRD", "GUM", "GTM", "GGY",
+        "GNB", "GIN", "GUY", "HTI", "HND", "HKG", "HUN", "ISL", "IND", "IDN", "IRN", "IRQ", "IRL", "IMN",
+        "ISR", "ITA", "JAM", "JPN", "JEY", "JOR", "KAZ", "KEN", "KIR", "PRK", "KOR", "KSV", "KWT", "KGZ",
+        "LAO", "LVA", "LBN", "LSO", "LBR", "LBY", "LIE", "LTU", "LUX", "MAC", "MKD", "MDG", "MWI", "MYS",
+        "MDV", "MLI", "MLT", "MHL", "MRT", "MUS", "MEX", "FSM", "MDA", "MCO", "MNG", "MNE", "MAR", "MOZ",
+        "NAM", "NPL", "NLD", "NCL", "NZL", "NIC", "NGA", "NER", "NIU", "MNP", "NOR", "OMN", "PAK", "PLW",
+        "PAN", "PNG", "PRY", "PER", "PHL", "POL", "PRT", "PRI", "QAT", "ROU", "RUS", "RWA", "KNA", "LCA",
+        "MAF", "SPM", "VCT", "WSM", "SMR", "STP", "SAU", "SEN", "SRB", "SYC", "SLE", "SGP", "SXM", "SVK",
+        "SVN", "SLB", "SOM", "ZAF", "SSD", "ESP", "LKA", "SDN", "SUR", "SWZ", "SWE", "CHE", "SYR", "TWN",
+        "TJK", "TZA", "THA", "TLS", "TGO", "TON", "TTO", "TUN", "TUR", "TKM", "TUV", "UGA", "UKR", "ARE",
+        "GBR", "USA", "URY", "UZB", "VUT", "VEN", "VNM", "VGB", "WBG", "YEM", "ZMB", "ZWE"
+      ],
+      "z": [
+        "21.71", "13.40", "227.80", "0.75", "4.80", "131.40", "0.18", "1.24", "536.20", "10.88", "2.52",
+        "1483.00", "436.10", "77.91", "8.65", "34.05", "186.60", "4.28", "75.25", "527.80", "1.67", "9.24",
+        "5.20", "2.09", "34.08", "19.55", "16.30", "2244.00", "1.10", "17.43", "55.08", "13.38", "65.29",
+        "3.04", "1.98", "16.90", "32.16", "1794.00", "2.25", "1.73", "15.84", "264.10", "10360.00", "400.10",
+        "0.72", "32.67", "14.11", "0.18", "50.46", "33.96", "57.18", "77.15", "5.60", "21.34", "205.60",
+        "347.20", "1.58", "0.51", "64.05", "100.50", "284.90", "25.14", "15.40", "3.87", "26.36", "49.86",
+        "0.16", "2.32", "4.17", "276.30", "2902.00", "7.15", "20.68", "0.92", "16.13", "3820.00", "35.48",
+        "1.85", "246.40", "2.16", "0.84", "4.60", "58.30", "2.74", "1.04", "6.77", "3.14", "8.92", "19.37",
+        "292.70", "129.70", "16.20", "2048.00", "856.10", "402.70", "232.20", "245.80", "4.08", "305.00",
+        "2129.00", "13.92", "4770.00", "5.77", "36.55", "225.60", "62.72", "0.16", "28.00", "1410.00",
+        "5.99", "179.30", "7.65", "11.71", "32.82", "47.50", "2.46", "2.07", "49.34", "5.11", "48.72",
+        "63.93", "51.68", "10.92", "11.19", "4.41", "336.90", "2.41", "12.04", "10.57", "0.18", "4.29",
+        "12.72", "1296.00", "0.34", "7.74", "6.06", "11.73", "4.66", "112.60", "16.59", "13.11", "19.64",
+        "880.40", "11.10", "201.00", "11.85", "594.30", "8.29", "0.01", "1.23", "511.60", "80.54", "237.50",
+        "0.65", "44.69", "16.10", "31.30", "208.20", "284.60", "552.20", "228.20", "93.52", "212.00",
+        "199.00", "2057.00", "8.00", "0.81", "1.35", "0.56", "0.22", "0.75", "0.83", "1.86", "0.36",
+        "777.90", "15.88", "42.65", "1.47", "5.41", "307.90", "304.10", "99.75", "49.93", "1.16", "2.37",
+        "341.20", "11.89", "1400.00", "71.57", "70.03", "5.27", "3.84", "559.10", "679.00", "64.70",
+        "529.50", "9.16", "36.62", "373.80", "4.51", "4.84", "0.49", "29.63", "49.12", "813.30", "43.50",
+        "0.04", "26.09", "134.90", "416.40", "2848.00", "17420.00", "55.60", "63.08", "0.82", "209.20",
+        "187.80", "5.08", "6.64", "45.45", "25.61", "13.74"
+      ],
+      "text": [
+        "Afghanistan", "Albania", "Algeria", "American Samoa", "Andorra", "Angola", "Anguilla",
+        "Antigua and Barbuda", "Argentina", "Armenia", "Aruba", "Australia", "Austria", "Azerbaijan",
+        "Bahamas, The", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin",
+        "Bermuda", "Bhutan", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Brazil",
+        "British Virgin Islands", "Brunei", "Bulgaria", "Burkina Faso", "Burma", "Burundi", "Cabo Verde",
+        "Cambodia", "Cameroon", "Canada", "Cayman Islands", "Central African Republic", "Chad", "Chile",
+        "China", "Colombia", "Comoros", "Congo, Democratic Republic of the", "Congo, Republic of the",
+        "Cook Islands", "Costa Rica", "Cote d'Ivoire", "Croatia", "Cuba", "Curacao", "Cyprus",
+        "Czech Republic", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "Ecuador", "Egypt",
+        "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Ethiopia",
+        "Falkland Islands (Islas Malvinas)", "Faroe Islands", "Fiji", "Finland", "France",
+        "French Polynesia", "Gabon", "Gambia, The", "Georgia", "Germany", "Ghana", "Gibraltar", "Greece",
+        "Greenland", "Grenada", "Guam", "Guatemala", "Guernsey", "Guinea-Bissau", "Guinea", "Guyana",
+        "Haiti", "Honduras", "Hong Kong", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq",
+        "Ireland", "Isle of Man", "Israel", "Italy", "Jamaica", "Japan", "Jersey", "Jordan", "Kazakhstan",
+        "Kenya", "Kiribati", "Korea, North", "Korea, South", "Kosovo", "Kuwait", "Kyrgyzstan", "Laos",
+        "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg",
+        "Macau", "Macedonia", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta",
+        "Marshall Islands", "Mauritania", "Mauritius", "Mexico", "Micronesia, Federated States of",
+        "Moldova", "Monaco", "Mongolia", "Montenegro", "Morocco", "Mozambique", "Namibia", "Nepal",
+        "Netherlands", "New Caledonia", "New Zealand", "Nicaragua", "Nigeria", "Niger", "Niue",
+        "Northern Mariana Islands", "Norway", "Oman", "Pakistan", "Palau", "Panama", "Papua New Guinea",
+        "Paraguay", "Peru", "Philippines", "Poland", "Portugal", "Puerto Rico", "Qatar", "Romania", "Russia",
+        "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Martin", "Saint Pierre and Miquelon",
+        "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Sao Tome and Principe", "Saudi Arabia",
+        "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Sint Maarten", "Slovakia",
+        "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Sudan", "Spain", "Sri Lanka",
+        "Sudan", "Suriname", "Swaziland", "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan",
+        "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey",
+        "Turkmenistan", "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom",
+        "United States", "Uruguay", "Uzbekistan", "Vanuatu", "Venezuela", "Vietnam", "Virgin Islands",
+        "West Bank", "Yemen", "Zambia", "Zimbabwe"
+      ],
+      "colorscale": [
+        [0, "rgb(5, 10, 172)"],
+        [0.35, "rgb(40, 60, 190)"],
+        [0.5, "rgb(70, 100, 245)"],
+        [0.6, "rgb(90, 120, 245)"],
+        [0.7, "rgb(106, 137, 247)"],
+        [1, "rgb(220, 220, 220)"]
+      ],
+      "autocolorscale": false,
+      "reversescale": true,
+      "marker": {
+        "line": {
+          "color": "rgb(180,180,180)",
+          "width": 0.5
+        }
+      },
+      "zmin": 0,
+      "colorbar": {
+        "dtick": 1000,
+        "tick0": 0,
+        "tickmode": "linear",
+        "tickprefix": "$",
+        "title": {
+          "text": "GDP<br>Billions US$"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "2014 Global GDP<br>Source: <a href=\"https://www.cia.gov/library/publications/the-world-factbook/fields/2195.html\"> CIA World Factbook</a>"
+    },
+    "geo": {
+      "showframe": false,
+      "showcoastlines": false,
+      "projection": {
+        "type": "mercator"
+      }
+    }
+  }
+}

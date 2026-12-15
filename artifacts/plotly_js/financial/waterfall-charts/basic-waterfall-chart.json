@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:45e735485f9d11d129ea10c52232601432f995a28f4a92fe2ca03ac55c161523",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/waterfall-charts",
+      "permalink": "javascript/waterfall-charts/",
+      "name": "Waterfall Charts"
+    },
+    "example": {
+      "slug": "basic-waterfall-chart",
+      "index": 1,
+      "name": "Basic Waterfall Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "name": "2018",
+      "type": "waterfall",
+      "orientation": "v",
+      "measure": ["relative", "relative", "total", "relative", "relative", "total"],
+      "x": ["Sales", "Consulting", "Net revenue", "Purchases", "Other expenses", "Profit before tax"],
+      "textposition": "outside",
+      "text": ["+60", "+80", "", "-40", "-20", "Total"],
+      "y": [60, 80, 0, -40, -20, 0],
+      "connector": {
+        "line": {
+          "color": "rgb(63, 63, 63)"
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Profit and loss statement 2018"
+    },
+    "xaxis": {
+      "type": "category"
+    },
+    "yaxis": {
+      "type": "linear"
+    },
+    "autosize": true,
+    "showlegend": true
+  }
+}

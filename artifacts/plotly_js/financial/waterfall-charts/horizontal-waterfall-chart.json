@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:bd169a964968f346ab4fa7f0d603a1392d9372daaf729d2be22e1a20b77b8e64",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/waterfall-charts",
+      "permalink": "javascript/waterfall-charts/",
+      "name": "Waterfall Charts"
+    },
+    "example": {
+      "slug": "horizontal-waterfall-chart",
+      "index": 3,
+      "name": "Horizontal Waterfall Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "name": "2018",
+      "type": "waterfall",
+      "orientation": "h",
+      "measure": [
+        "relative", "relative", "relative", "relative", "total", "relative", "relative", "relative",
+        "relative", "total", "relative", "relative", "total", "relative", "total"
+      ],
+      "y": [
+        "Sales", "Consulting", "Maintenance", "Other revenue", "Net revenue", "Purchases",
+        "Material expenses", "Personnel expenses", "Other expenses", "Operating profit", "Investment income",
+        "Financial income", "Profit before tax", "Income tax (15%)", "Profit after tax"
+      ],
+      "x": [375, 128, 78, 27, null, -327, -12, -78, -12, null, 32, 89, null, -45, null],
+      "connector": {
+        "mode": "between",
+        "line": {
+          "width": 4,
+          "color": "rgb(0, 0, 0)",
+          "dash": 0
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Profit and loss statement 2018<br>waterfall chart displaying positive and negative"
+    },
+    "yaxis": {
+      "type": "category",
+      "autorange": "reversed"
+    },
+    "xaxis": {
+      "type": "linear"
+    },
+    "margin": {
+      "l": 150
+    },
+    "showlegend": true
+  }
+}

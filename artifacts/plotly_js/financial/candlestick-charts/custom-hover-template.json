@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:9c7b2229d0736acababf3b5de875e2b50b3667d8c724089b90a6dcb8b7f81d13",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/candlestick-charts",
+      "permalink": "javascript/candlestick-charts/",
+      "name": "Candlestick Charts"
+    },
+    "example": {
+      "slug": "custom-hover-template",
+      "index": 6,
+      "name": "Custom Hover Template",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "candlestick",
+      "x": ["2013-10-10", "2013-11-10", "2013-12-10", "2014-01-10", "2014-02-10"],
+      "open": [33, 33.3, 33.5, 33, 34.1],
+      "high": [33.1, 33.3, 33.6, 33.2, 34.8],
+      "low": [32.7, 32.7, 32.8, 32.6, 32.8],
+      "close": [33, 32.9, 33.3, 33.1, 33.1],
+      "hovertemplate": "<b>%{x|%b %Y}</b><br>Open: $%{open:.2f}<br>High: $%{high:.2f}<br>Low: $%{low:.2f}<br>Close: $%{close:.2f}<extra></extra>"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Candlestick with a Custom Hover Template"
+    },
+    "xaxis": {
+      "rangeslider": {
+        "visible": false
+      }
+    }
+  }
+}

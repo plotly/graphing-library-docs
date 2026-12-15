@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:7dc520948fd7307ebf651a3d14fceb6bd0d28c913cea2ed6f1be4c1d8f64f235",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "basic-bar-chart",
+      "index": 1,
+      "name": "Basic Bar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["giraffes", "orangutans", "monkeys"],
+      "y": [20, 14, 23],
+      "type": "bar"
+    }
+  ],
+  "layout": {}
+}

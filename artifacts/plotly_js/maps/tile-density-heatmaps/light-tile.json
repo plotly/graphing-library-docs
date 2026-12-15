@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:42fccd0930e4c335016c758896e137cb4e009c92e24b7d9ae19c69fa18e62fe1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/tile-density-heatmaps",
+      "permalink": "javascript/tile-density-heatmaps/",
+      "name": "Tile Density Heatmap"
+    },
+    "example": {
+      "slug": "light-tile",
+      "index": 1,
+      "name": "Light Tile",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "densitymap",
+      "lon": [10, 20, 30],
+      "lat": [15, 25, 35],
+      "z": [1, 3, 2],
+      "radius": 50,
+      "colorbar": {
+        "y": 1,
+        "yanchor": "top",
+        "len": 0.45
+      }
+    },
+    {
+      "type": "densitymap",
+      "lon": [-10, -20, -30],
+      "lat": [15, 25, 35],
+      "radius": [50, 100, 10],
+      "colorbar": {
+        "y": 0,
+        "yanchor": "bottom",
+        "len": 0.45
+      }
+    }
+  ],
+  "layout": {
+    "map": {
+      "style": "light",
+      "center": {
+        "lat": 20
+      }
+    },
+    "width": 600,
+    "height": 400
+  }
+}

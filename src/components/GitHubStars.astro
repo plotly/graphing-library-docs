@@ -1,0 +1,28 @@
+---
+/**
+ * GitHub link with a star count, such as "24.4k stars", shown in the sidebar
+ * footer on desktop and in the menu footer on phones. Without a count it reads
+ * "Star", as on the Dash docs.
+ *
+ * The repository comes from the registry entry for the library the page
+ * belongs to, so plotly.py pages would show plotly.py's count. The count is
+ * fetched at build time by `src/lib/github-stars.ts`.
+ */
+import githubIcon from "../assets/icons/ph-github-logo.svg?raw";
+import { formatStars, libraryForPage, starsFor } from "../lib/github-stars.ts";
+
+let pageId = "";
+try {
+  pageId = Astro.locals.starlightRoute.entry.id;
+} catch {
+  // Pages outside the docs collection, such as the libraries page, fall back to the first hosted library
+}
+const library = libraryForPage(pageId);
+const stars = library ? formatStars(await starsFor(library.repo)) : null;
+---
+{library && (
+  <a class="github-stars" href={library.repo} rel="me noopener" aria-label={`${library.name} on GitHub${stars ? `, ${stars} stars` : ""}`}>
+    <span class="icon" set:html={githubIcon} />
+    <span class="count">{stars ? `${stars} stars` : "Star"}</span>
+  </a>
+)}

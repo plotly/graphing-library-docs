@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b1ab8b85529704892adf204e8b4dc7416dea9c4cc3d2fcd65b5655aecda8cbae",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-and-scatter",
+      "permalink": "javascript/line-and-scatter/",
+      "name": "Scatter Plots"
+    },
+    "example": {
+      "slug": "grouped-scatter-plot-with-custom-scatter-gap",
+      "index": 6,
+      "name": "Grouped Scatter Plot with Custom Scatter Gap",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["South Korea", "China", "Canada"],
+      "y": [24, 10, 9],
+      "name": "Gold",
+      "type": "scatter",
+      "mode": "markers"
+    },
+    {
+      "x": ["South Korea", "China", "Canada"],
+      "y": [13, 15, 12],
+      "name": "Silver",
+      "type": "scatter",
+      "mode": "markers"
+    },
+    {
+      "x": ["South Korea", "China", "Canada"],
+      "y": [11, 8, 12],
+      "name": "Bronze",
+      "type": "scatter",
+      "mode": "markers"
+    }
+  ],
+  "layout": {
+    "scattermode": "group",
+    "title": {
+      "text": "Grouped by Country"
+    },
+    "xaxis": {
+      "title": {
+        "text": "Country"
+      }
+    },
+    "yaxis": {
+      "title": {
+        "text": "Medals"
+      }
+    },
+    "scattergap": 0.7
+  }
+}

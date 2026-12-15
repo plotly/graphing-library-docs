@@ -1,0 +1,39 @@
+<h3 id="setting-locale">Setting Locale</h3>
+<p>To change the localization, you can use the <code>locale</code> argument in the <code>config()</code> function.</p>
+<pre><code class="language-r">library(plotly)
+
+x &#x3C;- seq.Date(Sys.Date(), Sys.Date() + 360, by = "day")
+
+fig &#x3C;- plot_ly(x = x, y = rnorm(length(x))) 
+fig &#x3C;- fig %>%
+   add_lines() 
+fig &#x3C;- fig %>%
+  config(locale = 'zh-CN')
+</code></pre>
+<h3 id="reference">Reference</h3>
+<p>See <code>?plotly::config</code> for more information about config options or <a href="https://plotly.com/r/configuration-options/">click here</a>. For more information regarding localization, <a href="https://github.com/plotly/plotly.js/tree/master/dist#to-include-localization">click here</a>.</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d4855fcc54c46907d762af1290434c19d943f35367ea6b52d90a55ba6dce673d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/tick-formatting",
+      "permalink": "javascript/tick-formatting/",
+      "name": "Formatting Ticks"
+    },
+    "example": {
+      "slug": "tickmode-linear",
+      "index": 2,
+      "name": "Tickmode - Linear",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+      "y": [28.8, 28.5, 37, 56.8, 69.7, 79.7, 78.5, 77.8, 74.1, 62.6, 45.3, 39.9],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "tickmode": "linear",
+      "tick0": 0.5,
+      "dtick": 0.75
+    }
+  }
+}

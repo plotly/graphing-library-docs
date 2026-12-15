@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d154db3f0a9f68bf516f62ddd59e0e95af1966cb46cfddcefecac184f5c99e6c",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "hiding-the-legend",
+      "index": 1,
+      "name": "Hiding the Legend",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 3, 6, 4, 5, 2, 3, 5, 4],
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 4, 7, 8, 3, 6, 3, 3, 4],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "showlegend": false
+  }
+}

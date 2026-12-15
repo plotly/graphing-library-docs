@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:a55c3eb0c4b6b653877f50ac1e113fc9e77444efe71066b328fd4094ad8b2a3e",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-and-scatter",
+      "permalink": "javascript/line-and-scatter/",
+      "name": "Scatter Plots"
+    },
+    "example": {
+      "slug": "scatter-plot-with-a-color-dimension",
+      "index": 4,
+      "name": "Scatter Plot with a Color Dimension",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "y": [
+        5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5,
+        5, 5, 5, 5, 5, 5
+      ],
+      "mode": "markers",
+      "marker": {
+        "size": 40,
+        "color": [
+          0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
+          28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39
+        ]
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Scatter Plot with a Color Dimension"
+    }
+  }
+}

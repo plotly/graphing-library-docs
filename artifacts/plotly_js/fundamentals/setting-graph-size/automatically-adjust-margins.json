@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d4c71fd6668164de98c687a1af9b6d92074b894cfd52f26fd2cf2ec2c67f2b78",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/setting-graph-size",
+      "permalink": "javascript/setting-graph-size/",
+      "name": "Setting Graph Size"
+    },
+    "example": {
+      "slug": "automatically-adjust-margins",
+      "index": 2,
+      "name": "Automatically Adjust Margins",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["Apples", "Oranges", "Watermelon", "Pears"],
+      "y": [3, 2, 1, 4],
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "autosize": false,
+    "width": 500,
+    "height": 500,
+    "yaxis": {
+      "title": {
+        "text": "Y-axis Title",
+        "font": {
+          "size": 30
+        }
+      },
+      "ticktext": ["long label", "Very long label", "3", "label"],
+      "tickvals": [1, 2, 3, 4],
+      "tickmode": "array",
+      "automargin": true
+    },
+    "paper_bgcolor": "#7f7f7f",
+    "plot_bgcolor": "#c7c7c7"
+  }
+}

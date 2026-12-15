@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:9846430f339cc91bfd558bcdf7f29cf5f52ad989e166d714e5ccb09920131c95",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/treemaps",
+      "permalink": "javascript/treemaps/",
+      "name": "Treemaps"
+    },
+    "example": {
+      "slug": "example-2",
+      "index": 5,
+      "name": "Example",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "treemap",
+      "values": ["11", "12", "13", "14", "15", "20", "30"],
+      "labels": ["A1", "A2", "A3", "A4", "A5", "B1", "B2"],
+      "parents": ["", "A1", "A2", "A3", "A4", "", "B1"],
+      "marker": {
+        "colorscale": "Blues"
+      }
+    }
+  ],
+  "layout": {}
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:fa866323df38e927aa07ee6aac1489c10896e0e25c037c5d38351c73a033f8fb",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/texttemplate",
+      "permalink": "javascript/texttemplate/",
+      "name": "Text Template"
+    },
+    "example": {
+      "slug": "add-text-template-in-pie-chart",
+      "index": 1,
+      "name": "Add Text Template in Pie Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "pie",
+      "values": [2, 5, 3, 2.5],
+      "labels": ["R", "Python", "Java Script", "Matlab"],
+      "texttemplate": "%{label}: %{value} (%{percent})",
+      "textposition": "inside"
+    }
+  ],
+  "layout": {}
+}

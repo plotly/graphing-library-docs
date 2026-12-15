@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:0d6014b945e8ef6eca9759d8b6de6f82b7d203ef71f9aeb7623a7929d6cdd113",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/font",
+      "permalink": "javascript/font/",
+      "name": "Text and Font Styling"
+    },
+    "example": {
+      "slug": "global-font-properties",
+      "index": 1,
+      "name": "Global Font Properties",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Global Font"
+    },
+    "font": {
+      "family": "Courier New, monospace",
+      "size": 18,
+      "color": "#7f7f7f"
+    }
+  }
+}

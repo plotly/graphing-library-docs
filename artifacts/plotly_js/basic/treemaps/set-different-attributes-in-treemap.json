@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4517c39fbeecea21bda91a52c4f15f48ae1ea35ad3913752e24ac98514dd884a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/treemaps",
+      "permalink": "javascript/treemaps/",
+      "name": "Treemaps"
+    },
+    "example": {
+      "slug": "set-different-attributes-in-treemap",
+      "index": 2,
+      "name": "Set Different Attributes in Treemap",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "treemap",
+      "labels": ["Eve", "Cain", "Seth", "Enos", "Noam", "Abel", "Awan", "Enoch", "Azura"],
+      "parents": ["", "Eve", "Eve", "Seth", "Seth", "Eve", "Eve", "Awan", "Eve"],
+      "values": [10, 14, 12, 10, 2, 6, 6, 1, 4],
+      "textinfo": "label+value+percent parent+percent entry",
+      "domain": {
+        "x": [0, 0.48]
+      },
+      "outsidetextfont": {
+        "size": 20,
+        "color": "#377eb8"
+      },
+      "marker": {
+        "line": {
+          "width": 2
+        }
+      },
+      "pathbar": {
+        "visible": false
+      }
+    },
+    {
+      "type": "treemap",
+      "branchvalues": "total",
+      "labels": ["Eve", "Cain", "Seth", "Enos", "Noam", "Abel", "Awan", "Enoch", "Azura"],
+      "parents": ["", "Eve", "Eve", "Seth", "Seth", "Eve", "Eve", "Awan", "Eve"],
+      "domain": {
+        "x": [0.52, 1]
+      },
+      "values": [65, 14, 12, 10, 2, 6, 6, 1, 4],
+      "textinfo": "label+value+percent parent+percent entry",
+      "outsidetextfont": {
+        "size": 20,
+        "color": "#377eb8"
+      },
+      "marker": {
+        "line": {
+          "width": 2
+        }
+      },
+      "pathbar": {
+        "visible": false
+      }
+    }
+  ],
+  "layout": {
+    "annotations": [
+      {
+        "showarrow": false,
+        "text": "branchvalues: <b>remainder</b>",
+        "x": 0.25,
+        "xanchor": "center",
+        "y": 1.1,
+        "yanchor": "bottom"
+      },
+      {
+        "showarrow": false,
+        "text": "branchvalues: <b>total</b>",
+        "x": 0.75,
+        "xanchor": "center",
+        "y": 1.1,
+        "yanchor": "bottom"
+      }
+    ]
+  }
+}

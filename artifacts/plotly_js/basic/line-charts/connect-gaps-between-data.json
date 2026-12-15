@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8289dada1731e1ea09d4223b101627a84993d4eb45989ca8addb44cfabe11f21",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-charts",
+      "permalink": "javascript/line-charts/",
+      "name": "Line Charts"
+    },
+    "example": {
+      "slug": "connect-gaps-between-data",
+      "index": 10,
+      "name": "Connect Gaps Between Data",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [10, 15, null, 17, 14, 12, 10, null, 15],
+      "mode": "lines+markers",
+      "connectgaps": true
+    },
+    {
+      "x": [1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [16, null, 13, 10, 8, null, 11, 12],
+      "mode": "lines",
+      "connectgaps": true
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Connect the Gaps Between Data"
+    },
+    "showlegend": false
+  }
+}

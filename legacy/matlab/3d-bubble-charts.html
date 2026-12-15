@@ -1,0 +1,243 @@
+<h2 id="plot-random-bubbles">Plot Random Bubbles</h2>
+<p>Define a set of bubble coordinates as the vectors <code>x</code>, <code>y</code>, and <code>z</code>. Define <code>sz</code> as a vector that specifies the bubble sizes. Then create a bubble chart of <code>x</code>, <code>y</code>, and <code>z</code>.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+bubblechart3(x,y,z,sz);
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_293149857912" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_293149857912">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.0509136614519386, 1.05642688970879], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.135915399987183, 1.15419333989804], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<h2 id="specify-bubble-colors">Specify Bubble Colors</h2>
+<p>Define a set of bubble coordinates as the vectors <code>x</code>, <code>y</code>, and <code>z</code>. Define <code>sz</code> as a vector that specifies the bubble sizes. Then create a bubble chart of <code>x</code>, <code>y</code>, and <code>z</code>, and specify the color as red. By default, the bubbles are partially transparent.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+
+bubblechart3(x,y,z,sz,'red');
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_666763284905" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_666763284905">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.102381590886323, 1.11818688210115], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.119358060048019, 1.12051844414313], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<p>For a custom color, you can specify an RGB triplet or a hexadecimal color code. For example, the hexadecimal color code <code>'#7031BB'</code>, specifies a shade of purple.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+
+bubblechart3(x,y,z,sz,'#7031BB');
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_126397989742" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_126397989742">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.0768624567086452, 1.117096249812], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.0132283342810132, 1.10182646815768], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<p>You can also specify a different color for each bubble. For example, specify a vector to select colors from the figure's colormap.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+
+c = 1:20;
+bubblechart3(x,y,z,sz,c)
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_700140054700" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_700140054700">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.0917205545739704, 1.09424092695167], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.0638602016014643, 1.12860252140428], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<h2 id="specify-bubble-transparency-and-outline-color">Specify Bubble Transparency and Outline Color</h2>
+<p>Define a set of bubble coordinates as the vectors <code>x</code>, <code>y</code>, and <code>z</code>. Define <code>sz</code> as a vector that specifies the bubble sizes. Then create a bubble chart of <code>x</code>, <code>y</code>, and <code>z</code>. By default, the bubbles are 60% opaque, and the edges are completely opaque with the same color.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+
+bubblechart3(x,y,z,sz);
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_1579666745" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_1579666745">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.103423133201597, 1.06297320054238], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.0736694243065067, 1.08518338179062], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<p>You can customize the opacity and the outline color by setting the <code>MarkerFaceAlpha</code> and <code>MarkerEdgeColor</code> properties, respectively. One way to set a property is by specifying a name-value pair argument when you create the chart. For example, you can specify 20% opacity by setting the <code>MarkerFaceAlpha</code> value to <code>0.20</code>.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+
+bc = bubblechart3(x,y,z,sz,'MarkerFaceAlpha',0.20);
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_889303811890" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_889303811890">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0.2, 0.4, 0.6, 0.8, 1], "range": [0.0162381351002349, 1.03703658743044], "mirror": "ticks", "ticktext": ["0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.139928144964228, 1.05534837534805], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<p>If you create the chart by calling the <code>bubblechart3</code> function with a return argument, you can use the return argument to set properties on the chart after creating it. For example, you can change the outline color to purple.</p>
+<pre><code class="language-{matlab}">x = rand(1,20);
+y = rand(1,20);
+z = rand(1,20);
+sz = rand(1,20);
+
+bc = bubblechart3(x,y,z,sz,'MarkerFaceAlpha',0.20);
+bc.MarkerEdgeColor = [0.5 0 0.5];
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_159804062068" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_159804062068">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.101067446869192, 1.00057722133519], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 0.2, 0.4, 0.6, 0.8, 1], "range": [-0.140890815243555, 1.10654432933871], "mirror": "ticks", "ticktext": ["0", "0.2", "0.4", "0.6", "0.8", "1"], "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<h2 id="add-a-bubble-legend">Add a Bubble Legend</h2>
+<p>Define a data set that shows the contamination levels of a certain toxin across different towns in a metropolitan area.</p>
+<ul>
+<li>Define <code>towns</code> as the populations of the towns.</li>
+<li>Define <code>nsites</code> as the number of industrial sites in the corresponding towns.</li>
+<li>Define <code>nregulated</code> as the number of industrial sites that conform to the local environmental regulations.</li>
+<li>Define <code>levels</code> as the contamination levels in the towns.</li>
+</ul>
+<pre><code class="language-{matlab}">towns = randi([25000 500000],[1 30]);
+nsites = randi(10,1,30);
+nregulated = (-3 * nsites) + (5 * randn(1,30) + 20);
+levels = (3 * nsites) + (7 * randn(1,30) + 20);
+</code></pre>
+<p>Display the data in a bubble chart. Create axis labels using the <code>xlabel</code>, <code>ylabel</code>, and <code>zlabel</code> functions. Use the <code>bubblesize</code> function to make all the bubbles between 5 and 30 points in diameter. Then add a bubble legend that shows the relationship between bubble size and population.</p>
+<pre><code class="language-{matlab}">towns = randi([25000 500000],[1 30]);
+nsites = randi(10,1,30);
+nregulated = (-3 * nsites) + (5 * randn(1,30) + 20);
+levels = (3 * nsites) + (7 * randn(1,30) + 20);
+
+bubblechart3(nsites,nregulated,levels,towns)
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+bubblesize([5 30])
+bubblelegend('Town Population','Location','eastoutside')
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_326963288429" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_326963288429">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 5.1345, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [2, 4, 6, 8, 10], "range": [0.200089364604818, 10.7999106353952], "mirror": "ticks", "ticktext": ["2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.101214285714286, 0.704607142857143], "anchor": "y1"}, "scene1": {"domain": {"x": [0.101214285714286, 0.704607142857143], "y": [0.11, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 5.1345, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [-10, 0, 10, 20], "range": [-14.1479343012876, 24.4665953688087], "mirror": "ticks", "ticktext": ["-10", "0", "10", "20"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.925], "anchor": "x1"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b><b><\/b><\/b>", "x": 0.402910714285714, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}]}, "frames": []}</script>
+<h2 id="display-bubbles-in-different-axes-on-the-same-scale">Display Bubbles in Different Axes on the Same Scale</h2>
+<p>Define two sets of data that show the contamination levels of a certain toxin across different towns on the east and west sides of a certain metropolitan area.</p>
+<ul>
+<li>Define <code>towns1</code> <code>and</code> <code>towns2</code> as the populations of the towns.</li>
+<li>Define <code>nsites1</code> and <code>nsites2</code>  as the number of industrial sites in the corresponding towns.</li>
+<li>Define <code>nregulated1</code> and <code>nregulated2</code> as the number of industrial sites that conform to the local environmental regulations.</li>
+<li>Define <code>levels1</code> and <code>levels2</code> as the contamination levels in the towns.</li>
+</ul>
+<pre><code class="language-{matlab}">towns1 = randi([25000 500000],[1 30]);
+towns2 = towns1/3;
+nsites1 = randi(10,1,30);
+nsites2 = randi(10,1,30);
+nregulated1 = (-3 * nsites1) + (5 * randn(1,30) + 20);
+nregulated2 = (-2 * nsites2) + (5 * randn(1,30) + 20);
+levels1 = (3 * nsites1) + (7 * randn(1,30) + 20);
+levels2 = (5 * nsites2) + (7 * randn(1,30) + 20);
+</code></pre>
+<p>Create a tiled chart layout so you can visualize the data side-by-side. Then create an axes object in the first tile and plot the data for the east side of the city. Add a title and axis labels. Then repeat the process in the second tile to plot the west side data.</p>
+<pre><code class="language-{matlab}">towns1 = randi([25000 500000],[1 30]);
+towns2 = towns1/3;
+nsites1 = randi(10,1,30);
+nsites2 = randi(10,1,30);
+nregulated1 = (-3 * nsites1) + (5 * randn(1,30) + 20);
+nregulated2 = (-2 * nsites2) + (5 * randn(1,30) + 20);
+levels1 = (3 * nsites1) + (7 * randn(1,30) + 20);
+levels2 = (5 * nsites2) + (7 * randn(1,30) + 20);
+
+tiledlayout(2,1,'TileSpacing','compact')
+ax1 = nexttile;
+
+% East side
+bubblechart3(ax1,nsites1,nregulated1,levels1,towns1);
+title('East Side')
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+% West side
+ax2 = nexttile;
+bubblechart3(ax2,nsites2,nregulated2,levels2,towns2);
+title('West Side')
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_329862493426" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_329862493426">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 2, 4, 6, 8, 10], "range": [-0.158878201567007, 11.158878201567], "mirror": "ticks", "ticktext": ["0", "2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.571713866733369, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [-20, -10, 0, 10, 20, 30], "range": [-22.4260213093529, 30.6691626969354], "mirror": "ticks", "ticktext": ["-20", "-10", "0", "10", "20", "30"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.571713866733369, 0.925], "anchor": "x1"}, "xaxis2": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 2, 4, 6, 8, 10], "range": [-0.158195744933715, 11.1581957449337], "mirror": "ticks", "ticktext": ["0", "2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y2"}, "scene2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.463286133266631]}}, "yaxis2": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [-10, 0, 10, 20], "range": [-11.2114169660641, 28.0789122483443], "mirror": "ticks", "ticktext": ["-10", "0", "10", "20"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.463286133266631], "anchor": "x2"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>East Side<\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>West Side<\/b>", "x": 0.5175, "y": 0.473286133266631, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "paper", "yref": "paper", "align": "center", "xanchor": "center", "yanchor": "bottom", "text": "", "x": 0.5, "y": 0.95, "font": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 15.6, "family": "Arial, sans-serif"}, "textangle": 0}], "title": "<b>East Side<\/b>", "titlefont": {"color": "rgba(0,0,0,0)"}}, "frames": []}</script>
+<p>Reduce all the bubble sizes to make it easier to see all the bubbles. In this case, change the range of diameters to be between <code>5</code> and <code>20</code> points.</p>
+<pre><code class="language-{matlab}">towns1 = randi([25000 500000],[1 30]);
+towns2 = towns1/3;
+nsites1 = randi(10,1,30);
+nsites2 = randi(10,1,30);
+nregulated1 = (-3 * nsites1) + (5 * randn(1,30) + 20);
+nregulated2 = (-2 * nsites2) + (5 * randn(1,30) + 20);
+levels1 = (3 * nsites1) + (7 * randn(1,30) + 20);
+levels2 = (5 * nsites2) + (7 * randn(1,30) + 20);
+
+tiledlayout(2,1,'TileSpacing','compact')
+ax1 = nexttile;
+
+% East side
+bubblechart3(ax1,nsites1,nregulated1,levels1,towns1);
+title('East Side')
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+% West side
+ax2 = nexttile;
+bubblechart3(ax2,nsites2,nregulated2,levels2,towns2);
+title('West Side')
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+bubblesize(ax1,[5 20])
+bubblesize(ax2,[5 20])
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_611003779306" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_611003779306">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [2, 4, 6, 8, 10], "range": [0.591985325696529, 10.4080146743035], "mirror": "ticks", "ticktext": ["2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.571713866733369, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [-10, 0, 10, 20], "range": [-14.5451559113388, 25.009186724654], "mirror": "ticks", "ticktext": ["-10", "0", "10", "20"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.571713866733369, 0.925], "anchor": "x1"}, "xaxis2": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [2, 4, 6, 8, 10], "range": [0.592193737586011, 10.407806262414], "mirror": "ticks", "ticktext": ["2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y2"}, "scene2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.463286133266631]}}, "yaxis2": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [-10, 0, 10, 20], "range": [-12.5725503275017, 20.4408081135903], "mirror": "ticks", "ticktext": ["-10", "0", "10", "20"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.463286133266631], "anchor": "x2"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>East Side<\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>West Side<\/b>", "x": 0.5175, "y": 0.473286133266631, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "paper", "yref": "paper", "align": "center", "xanchor": "center", "yanchor": "bottom", "text": "", "x": 0.5, "y": 0.95, "font": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 15.6, "family": "Arial, sans-serif"}, "textangle": 0}], "title": "<b>East Side<\/b>", "titlefont": {"color": "rgba(0,0,0,0)"}}, "frames": []}</script>
+<p>The east side towns are three times the size of the west side towns, but the bubble sizes do not reflect this information in the preceding charts. This is because the smallest and largest bubbles map to the smallest and largest data points in each of the axes. To display the bubbles on the same scale, define a vector called <code>alltowns</code> that includes the populations from both sides of the city. The use the <code>bubblelim</code> function to reset the scaling for both charts.</p>
+<pre><code class="language-{matlab}">towns1 = randi([25000 500000],[1 30]);
+towns2 = towns1/3;
+nsites1 = randi(10,1,30);
+nsites2 = randi(10,1,30);
+nregulated1 = (-3 * nsites1) + (5 * randn(1,30) + 20);
+nregulated2 = (-2 * nsites2) + (5 * randn(1,30) + 20);
+levels1 = (3 * nsites1) + (7 * randn(1,30) + 20);
+levels2 = (5 * nsites2) + (7 * randn(1,30) + 20);
+
+tiledlayout(2,1,'TileSpacing','compact')
+ax1 = nexttile;
+
+% East side
+bubblechart3(ax1,nsites1,nregulated1,levels1,towns1);
+title('East Side')
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+% West side
+ax2 = nexttile;
+bubblechart3(ax2,nsites2,nregulated2,levels2,towns2);
+title('West Side')
+xlabel('Industrial Sites')
+ylabel('Regulated Sites')
+zlabel('Contamination Level')
+
+bubblesize(ax1,[5 20])
+bubblesize(ax2,[5 20])
+
+alltowns = [towns1 towns2];
+newlims = [min(alltowns) max(alltowns)];
+bubblelim(ax1,newlims)
+bubblelim(ax2,newlims)
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_359442127981" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_359442127981">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "xaxis1": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [2, 4, 6, 8, 10], "range": [0.591985325696529, 10.4080146743035], "mirror": "ticks", "ticktext": ["2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y1"}, "scene1": {"domain": {"x": [0.13, 0.905], "y": [0.571713866733369, 0.925]}}, "yaxis1": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [-10, 0, 10, 20], "range": [-16.147191527139, 23.30979321606], "mirror": "ticks", "ticktext": ["-10", "0", "10", "20"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.571713866733369, 0.925], "anchor": "x1"}, "xaxis2": {"side": "bottom", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [2, 4, 6, 8, 10], "range": [0.592193737586011, 10.407806262414], "mirror": "ticks", "ticktext": ["2", "4", "6", "8", "10"], "title": "Industrial Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.13, 0.905], "anchor": "y2"}, "scene2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.463286133266631]}}, "yaxis2": {"side": "left", "zeroline": false, "autorange": false, "linecolor": "rgb(38.250000,38.250000,38.250000)", "linewidth": 1, "exponentformat": "none", "tickfont": {"size": 10, "family": "Arial, sans-serif", "color": "rgb(38.250000,38.250000,38.250000)"}, "ticklen": 6.51, "tickcolor": "rgb(38.250000,38.250000,38.250000)", "tickwidth": 1, "tickangle": -0, "ticks": "outside", "showgrid": true, "gridwidth": 1, "gridcolor": "rgba(38.250000,,38.250000,38.250000,0.150000)", "type": "linear", "showticklabels": true, "tickmode": "array", "tickvals": [0, 5, 10, 15, 20, 25], "range": [-4.98880790911615, 26.4981274109333], "mirror": "ticks", "ticktext": ["0", "5", "10", "15", "20", "25"], "title": "Regulated Sites", "titlefont": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 11, "family": "Arial, sans-serif"}, "showline": true, "domain": [0.11, 0.463286133266631], "anchor": "x2"}, "annotations": [{"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>East Side<\/b>", "x": 0.5175, "y": 0.935, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "paper", "yref": "paper", "xanchor": "center", "align": "center", "yanchor": "bottom", "text": "<b>West Side<\/b>", "x": 0.5175, "y": 0.473286133266631, "font": {"color": "rgb(0,0,0)", "family": "Arial, sans-serif", "size": 11}, "bordercolor": "rgba(0,0,0,0)", "textangle": 0, "borderwidth": 0.5, "borderpad": 3}, {"showarrow": false, "xref": "paper", "yref": "paper", "align": "center", "xanchor": "center", "yanchor": "bottom", "text": "", "x": 0.5, "y": 0.95, "font": {"color": "rgb(38.250000,38.250000,38.250000)", "size": 15.6, "family": "Arial, sans-serif"}, "textangle": 0}], "title": "<b>East Side<\/b>", "titlefont": {"color": "rgba(0,0,0,0)"}}, "frames": []}</script>

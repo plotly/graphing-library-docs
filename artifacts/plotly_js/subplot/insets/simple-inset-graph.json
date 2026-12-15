@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:da635d063b201c2bc8ab1941aa981b4a47547df45f4d5ee4f6662de3a0ae5967",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/insets",
+      "permalink": "javascript/insets/",
+      "name": "Inset Plots"
+    },
+    "example": {
+      "slug": "simple-inset-graph",
+      "index": 1,
+      "name": "Simple Inset Graph",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [4, 3, 2],
+      "type": "scatter"
+    },
+    {
+      "x": [20, 30, 40],
+      "y": [30, 40, 50],
+      "xaxis": "x2",
+      "yaxis": "y2",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "yaxis2": {
+      "domain": [0.6, 0.95],
+      "anchor": "x2"
+    },
+    "xaxis2": {
+      "domain": [0.6, 0.95],
+      "anchor": "y2"
+    }
+  }
+}

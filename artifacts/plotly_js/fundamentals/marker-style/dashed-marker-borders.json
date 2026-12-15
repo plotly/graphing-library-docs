@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:040250b2f37c782cb3d24e196c4135f6a119b1f7ad56418929d141b829a022f1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/marker-style",
+      "permalink": "javascript/marker-style/",
+      "name": "Styling Markers"
+    },
+    "example": {
+      "slug": "dashed-marker-borders",
+      "index": 2,
+      "name": "Dashed Marker Borders",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [2, 4, 3, 5, 4],
+      "type": "scatter",
+      "mode": "markers",
+      "marker": {
+        "size": 25,
+        "color": "white",
+        "line": {
+          "color": "blue",
+          "width": 2,
+          "dash": "dot"
+        }
+      }
+    }
+  ],
+  "layout": {}
+}

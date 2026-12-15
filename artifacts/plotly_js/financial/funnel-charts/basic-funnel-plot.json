@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:129a62282f0bff943c8cdcb165d47d9932194c4bdb66cf51a85507bc9a6f8cbe",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/funnel-charts",
+      "permalink": "javascript/funnel-charts/",
+      "name": "Funnel and Funnelarea Charts"
+    },
+    "example": {
+      "slug": "basic-funnel-plot",
+      "index": 1,
+      "name": "Basic Funnel Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "funnel",
+      "y": ["Website visit", "Downloads", "Potential customers", "Invoice sent", "Closed delas"],
+      "x": [13873, 10533, 5443, 2703, 908],
+      "hoverinfo": "x+percent previous+percent initial"
+    }
+  ],
+  "layout": {
+    "margin": {
+      "l": 150
+    },
+    "width": 600,
+    "height": 500
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3997de23380d7d9eb162caaa36a3f0ebee39c772588309dbb34d1ee2c41772b1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "legend-order",
+      "index": 3,
+      "name": "Legend Order",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "name": "fourth",
+      "x": ["a", "b"],
+      "y": [2, 1],
+      "legendrank": 5
+    },
+    {
+      "type": "bar",
+      "name": "second",
+      "x": ["a", "b"],
+      "y": [2, 1],
+      "legendrank": 4
+    },
+    {
+      "type": "bar",
+      "name": "first",
+      "x": ["a", "b"],
+      "y": [1, 2],
+      "legendrank": 2
+    },
+    {
+      "type": "bar",
+      "name": "third",
+      "x": ["a", "b"],
+      "y": [1, 2],
+      "legendrank": 3
+    }
+  ],
+  "layout": {
+    "shapes": [
+      {
+        "type": "line",
+        "name": "line shape",
+        "legendrank": 1,
+        "showlegend": true,
+        "xref": "paper",
+        "x0": 0.05,
+        "x1": 0.45,
+        "y0": 1.5,
+        "y1": 1.5,
+        "line": {
+          "dash": "5px"
+        }
+      }
+    ]
+  }
+}

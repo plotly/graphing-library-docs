@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:64ddb5418b05188563395d60544497654e4588418a698c8a0fd3e195f81ca828",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/templates",
+      "permalink": "python/templates/",
+      "name": "Theming and templates"
+    },
+    "example": {
+      "slug": "the-template-data-property-2",
+      "index": 8,
+      "name": "The template data property",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "mode": "markers",
+      "name": "first",
+      "y": [1, 2, 3],
+      "type": "scatter"
+    },
+    {
+      "mode": "markers",
+      "name": "second",
+      "y": [2, 3, 4],
+      "type": "scatter"
+    },
+    {
+      "mode": "markers",
+      "name": "third",
+      "y": [3, 4, 5],
+      "type": "scatter"
+    },
+    {
+      "mode": "markers",
+      "name": "forth",
+      "y": [4, 5, 6],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "scatter": [
+          {
+            "marker": {
+              "size": 10,
+              "symbol": "diamond"
+            },
+            "type": "scatter"
+          },
+          {
+            "marker": {
+              "size": 10,
+              "symbol": "square"
+            },
+            "type": "scatter"
+          },
+          {
+            "marker": {
+              "size": 10,
+              "symbol": "circle"
+            },
+            "type": "scatter"
+          }
+        ]
+      }
+    }
+  }
+}

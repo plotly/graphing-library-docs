@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:c0168c345b0151cb6c0f2e2bbe2766a5569a5b98f8509acd118affaa2ec1fe30",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "styling-and-coloring-axes-and-the-zero-line",
+      "index": 2,
+      "name": "Styling and Coloring Axes and the Zero-Line",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [8, 7, 6, 5, 4, 3, 2, 1, 0],
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "showgrid": true,
+      "zeroline": true,
+      "showline": true,
+      "mirror": "ticks",
+      "gridcolor": "#bdbdbd",
+      "gridwidth": 2,
+      "zerolinecolor": "#969696",
+      "zerolinewidth": 4,
+      "linecolor": "#636363",
+      "linewidth": 6
+    },
+    "yaxis": {
+      "showgrid": true,
+      "zeroline": true,
+      "showline": true,
+      "mirror": "ticks",
+      "gridcolor": "#bdbdbd",
+      "gridwidth": 2,
+      "zerolinecolor": "#969696",
+      "zerolinewidth": 4,
+      "linecolor": "#636363",
+      "linewidth": 6
+    }
+  }
+}

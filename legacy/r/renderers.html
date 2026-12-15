@@ -1,0 +1,131 @@
+<p>Plotly's R graphing library, <code>plotly</code>, gives you a wide range of options for how and where to display your figures.</p>
+<p>In general, there are four different approaches you can take in order to display <code>plotly</code> figures:</p>
+<ol>
+<li>Using the <code>renderers</code> framework in the context of a script or notebook (the main topic of this page)</li>
+<li>Using <a href="https://dashr.plotly.com">Dash</a> in a web app context</li>
+<li>By exporting to an HTML file and loading that file in a browser immediately or later</li>
+<li>By <a href="https://plotly.com/r/static-image-export/">rendering the figure to a static image file using Kaleido</a> such as PNG, JPEG, SVG, PDF or EPS and loading the resulting file in any viewer</li>
+</ol>
+<p>Each of the first two approaches is discussed below.</p>
+<h3 id="displaying-figures-using-the-renderers-framework">Displaying Figures Using The <code>renderers</code> Framework</h3>
+<p>The renderers framework is a flexible approach for displaying <code>plotly</code> figures in a variety of contexts.  To display a figure using the renderers framework, you call the <code>print()</code> method on a graph object figure. It will display the figure using the current default renderer(s).</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;-  plot_ly(x = c(0,1, 2), y = c(2, 1, 3), type = 'bar') %>%
+  layout(title = 'A Figure Displayed with print(fig)',
+         plot_bgcolor='#e5ecf6', 
+         xaxis = list( 
+           zerolinecolor = '#ffff', 
+           zerolinewidth = 2, 
+           gridcolor = 'ffff'), 
+         yaxis = list( 
+           zerolinecolor = '#ffff', 
+           zerolinewidth = 2, 
+           gridcolor = 'ffff'))
+
+print(fig)
+</code></pre>
+<p>In most situations, you can omit the call to <code>print()</code> and allow the figure to display itself.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;-  plot_ly(x = c(0,1, 2), y = c(2, 1, 3), type = 'bar') %>%
+  layout(title = 'A Figure Displaying Itself',
+         plot_bgcolor='#e5ecf6', 
+         xaxis = list( 
+           zerolinecolor = '#ffff', 
+           zerolinewidth = 2, 
+           gridcolor = 'ffff'), 
+         yaxis = list( 
+           zerolinecolor = '#ffff', 
+           zerolinewidth = 2, 
+           gridcolor = 'ffff'))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-4128592dada5bf5c0d0e" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-4128592dada5bf5c0d0e">{"x":{"visdat":{"315c33c118b5":["function () ","plotlyVisDat"]},"cur_data":"315c33c118b5","attrs":{"315c33c118b5":{"x":[0,1,2],"y":[2,1,3],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"A Figure Displaying Itself","plot_bgcolor":"#e5ecf6","xaxis":{"domain":[0,1],"automargin":true,"zerolinecolor":"#ffff","zerolinewidth":2,"gridcolor":"ffff","title":[]},"yaxis":{"domain":[0,1],"automargin":true,"zerolinecolor":"#ffff","zerolinewidth":2,"gridcolor":"ffff","title":[]},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[0,1,2],"y":[2,1,3],"type":"bar","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<blockquote>
+<p>To be precise, figures will display themselves using the current default renderer when  the last expression in a cell must evaluate to a figure.</p>
+</blockquote>
+<p><strong>In many contexts, an appropriate renderer will be chosen automatically and you will not need to perform any additional configuration.</strong></p>
+<p>Next, we will show how to configure the default renderer.  After that, we will describe all of the built-in renderers and discuss why you might choose to use each one.</p>
+<h4 id="overriding-the-default-renderer">Overriding The Default Renderer</h4>
+<p>It is also possible to override the default renderer temporarily by passing 'toWebGL()' to the fig.  Here is an example of displaying a figure using the <code>webgl</code> renderer (described below) without changing the default renderer.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;-  plot_ly(x = c(0,1, 2), y = c(2, 1, 3), type = 'bar') %>%
+  layout(title = "A Figure Displayed with 'webgl' Renderer",
+         plot_bgcolor='#e5ecf6', 
+         xaxis = list( 
+           zerolinecolor = '#ffff', 
+           zerolinewidth = 2, 
+           gridcolor = 'ffff'), 
+         yaxis = list( 
+           zerolinecolor = '#ffff', 
+           zerolinewidth = 2, 
+           gridcolor = 'ffff'))
+
+fig &#x3C;- fig %>% toWebGL()
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-8b04aaffb062bc4dffe8" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-8b04aaffb062bc4dffe8">{"x":{"visdat":{"315c3e6d1a71":["function () ","plotlyVisDat"]},"cur_data":"315c3e6d1a71","attrs":{"315c3e6d1a71":{"x":[0,1,2],"y":[2,1,3],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"A Figure Displayed with 'webgl' Renderer","plot_bgcolor":"#e5ecf6","xaxis":{"domain":[0,1],"automargin":true,"zerolinecolor":"#ffff","zerolinewidth":2,"gridcolor":"ffff","title":[]},"yaxis":{"domain":[0,1],"automargin":true,"zerolinecolor":"#ffff","zerolinewidth":2,"gridcolor":"ffff","title":[]},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},".plotlyWebGl":true,"data":[{"x":[0,1,2],"y":[2,1,3],"type":"bar","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h5 id="other-miscellaneous-renderers">Other Miscellaneous Renderers</h5>
+<h6 id="json">JSON</h6>
+<p>In editors that support it , this renderer displays the JSON representation of a figure in a collapsible interactive tree structure.  This can be very useful for examining the structure of complex figures. We have to use the function toJSON() to the figure.</p>
+<h5 id="multiple-renderers">Multiple Renderers</h5>
+<p>You can specify the multiple renderers by adding their respective functions separately.  This is useful when writing code that needs to support multiple contexts.</p>
+<h3 id="displaying-figures-in-dash">Displaying figures in Dash</h3>
+<p><a href="https://dashr.plotly.com">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see fig, you can display the same figure in a Dash for R application by passing it to the figure argument.</p>
+<pre><code class="language-r">library(dash) 
+library(dashCoreComponents) 
+library(dashHtmlComponents) 
+library(plotly) 
+ 
+fig &#x3C;-  plot_ly(x = c(0,1, 2), y = c(2, 1, 3), type = 'bar') %>% 
+  layout(title = 'Native Plotly rendering in Dash') 
+ 
+app &#x3C;- Dash$new() 
+ 
+app$layout( 
+  htmlDiv( 
+    list( 
+      dccGraph(id = 'graph', figure = fig) 
+    ) 
+  ) 
+) 
+</code></pre>
+<p>After executing this code, give app$run_server() in the console to start the dash.</p>
+<h2 id="performance">Performance</h2>
+<p>No matter the approach chosen to display a figure, the figure data structure is first (automatically, internally) serialized into a JSON string before being transferred from the R context to the browser (or to an HTML file first) or <a href="https://plotly.com/r/static-image-export/">to Kaleido for static image export</a>.</p>
+<p>Once a figure is serialized to JSON, it must be rendered by a browser, either immediately in the user's browser, at some later point if the figure is exported to HTML, or immediately in Kaleido's internal headless browser for static image export. Rendering time is generally proportional to the total number of data points in the figure, the number of traces and the number of subplots. In situations where rendering performance is slow, we recommend considering <a href="https://plotly.com/r/webgl-vs-svg/">the use of <code>plotly</code> WebGL traces</a> to exploit GPU-accelerated rendering in the browser to render the figure.</p>
+<h5 id="partial-bundle">Partial Bundle</h5>
+<p>Run-time render performance of the graph on a web page can also be improved by involving the <code>partial_bundle()</code> function in a a similar fashion as <code>toWebGL()</code>. This function reduces the size of the <code>plotly.js</code> bundle downloaded on the initial load of the page by serving a partial bundle with subsets of the graphing library. This is not recommended for use when rendering multiple Plotly graphs on a single page.</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

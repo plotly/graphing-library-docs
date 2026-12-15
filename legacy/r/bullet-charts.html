@@ -1,0 +1,171 @@
+<h3 id="basic-bullet-charts">Basic Bullet Charts</h3>
+<p>Stephen Few's Bullet Chart was invented to replace dashboard <a href="https://plotly.com/r/gauge-charts/">gauges</a> and meters, combining both types of charts into simple bar charts with qualitative bars (steps), quantitative bar (bar) and performance line (threshold); all into one simple layout.
+Steps typically are broken into several values, which are defined with an array. The bar represent the actual value that a particular variable reached, and the threshold usually indicate a goal point relative to the value achieved by the bar. See <a href="https://plotly.com/r/gauge-charts/">indicator page</a> for more detail.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = "indicator",
+  mode = "number+gauge+delta",
+  gauge = list(shape = "bullet"),
+  delta = list(reference = 300),
+  value = 220,
+  domain = list(x = c(0, 1), y = c(0, 1)),
+  title= list(text = "Profit"),
+  height = 150)
+
+fig
+</code></pre>
+<div id="htmlwidget-bfd2d1c1ea68c34e6459" style="width:672px;height:150px;" class="plotly html-widget not-content"></div>
+<script type="application/json" data-for="htmlwidget-bfd2d1c1ea68c34e6459">{"x":{"visdat":{"2bba6d0a17f":["function () ","plotlyVisDat"]},"cur_data":"2bba6d0a17f","attrs":{"2bba6d0a17f":{"mode":"number+gauge+delta","gauge":{"shape":"bullet"},"delta":{"reference":300},"value":220,"domain":{"x":[0,1],"y":[0,1]},"title":{"text":"Profit"},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"layout":{"height":150,"margin":{"b":40,"l":60,"t":25,"r":10},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"number+gauge+delta","gauge":{"shape":"bullet"},"delta":{"reference":300},"value":220,"domain":{"x":[0,1],"y":[0,1]},"title":{"text":"Profit"},"type":"indicator","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="add-steps-and-threshold">Add Steps, and Threshold</h3>
+<p>Below is the same example using "steps" attribute, which is shown as shading, and "threshold" to determine boundaries that visually alert you if the value cross a defined threshold.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = "indicator",
+  mode = "number+gauge+delta",
+  value = 220,
+  domain = list(x = c(0, 1), y= c(0, 1)),
+  title = list(text = "&#x3C;b>Profit&#x3C;/b>"),
+  delta = list(reference = 200),
+  gauge = list(
+    shape = "bullet",
+    axis = list(range = list(NULL, 300)),
+    threshold = list(
+      line = list(color = "red", width = 2),
+      thickness = 0.75,
+      value = 280),
+    steps = list(
+      list(range = c(0, 150), color = "lightgray"),
+      list(range = c(150, 250), color = "gray"))),
+  height = 150, width = 600) 
+fig &#x3C;- fig %>%
+  layout(margin = list(l= 100, r= 10))
+
+fig
+</code></pre>
+<div id="htmlwidget-49f808150055326836a1" style="width:600px;height:150px;" class="plotly html-widget not-content"></div>
+<script type="application/json" data-for="htmlwidget-49f808150055326836a1">{"x":{"visdat":{"2bba637b6dae":["function () ","plotlyVisDat"]},"cur_data":"2bba637b6dae","attrs":{"2bba637b6dae":{"mode":"number+gauge+delta","value":220,"domain":{"x":[0,1],"y":[0,1]},"title":{"text":"<b>Profit<\/b>"},"delta":{"reference":200},"gauge":{"shape":"bullet","axis":{"range":[null,300]},"threshold":{"line":{"color":"red","width":2},"thickness":0.75,"value":280},"steps":[{"range":[0,150],"color":"lightgray"},{"range":[150,250],"color":"gray"}]},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"layout":{"width":600,"height":150,"margin":{"b":40,"l":100,"t":25,"r":10},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"number+gauge+delta","value":220,"domain":{"x":[0,1],"y":[0,1]},"title":{"text":"<b>Profit<\/b>"},"delta":{"reference":200},"gauge":{"shape":"bullet","axis":{"range":[[],300]},"threshold":{"line":{"color":"red","width":2},"thickness":0.75,"value":280},"steps":[{"range":[0,150],"color":"lightgray"},{"range":[150,250],"color":"gray"}]},"type":"indicator","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="custom-bullet-chart">Custom Bullet Chart</h3>
+<p>The following example shows how to customize your charts. For more information about all possible options check our <a href="https://plotly.com/r/reference/#indicator">reference page</a>.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = "indicator",
+  mode = "number+gauge+delta",
+  value = 220,
+  domain = list(x = c(0, 1), y = c(0, 1)),
+  delta = list(reference = 280, position = "top"),
+  title = list(
+    text = "&#x3C;b>Profit&#x3C;/b>&#x3C;br>&#x3C;span style='color: gray; font-size:0.8em'>U.S. $&#x3C;/span>",
+    font = list(size = 14)),
+  gauge = list(
+    shape = "bullet",
+    axis = list(range = c(NULL, 300)),
+    threshold = list(
+      line = list(color = "red", width = 2, gradient = list(yanchor = "vertical")),
+      thickness = 0.75,
+      value = 270),
+    bgcolor = "white",
+    steps = list(list(range = c(0, 150), color = "cyan")),
+    bar = list(color = "darkblue")),
+  height = 150)
+
+fig
+</code></pre>
+<div id="htmlwidget-20ed98b1df38780fc26f" style="width:672px;height:150px;" class="plotly html-widget not-content"></div>
+<script type="application/json" data-for="htmlwidget-20ed98b1df38780fc26f">{"x":{"visdat":{"2bba42b5e365":["function () ","plotlyVisDat"]},"cur_data":"2bba42b5e365","attrs":{"2bba42b5e365":{"mode":"number+gauge+delta","value":220,"domain":{"x":[0,1],"y":[0,1]},"delta":{"reference":280,"position":"top"},"title":{"text":"<b>Profit<\/b><br><span style='color: gray; font-size:0.8em'>U.S. $<\/span>","font":{"size":14}},"gauge":{"shape":"bullet","axis":{"range":300},"threshold":{"line":{"color":"red","width":2,"gradient":{"yanchor":"vertical"}},"thickness":0.75,"value":270},"bgcolor":"white","steps":[{"range":[0,150],"color":"cyan"}],"bar":{"color":"darkblue"}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"layout":{"height":150,"margin":{"b":40,"l":60,"t":25,"r":10},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"number+gauge+delta","value":220,"domain":{"x":[0,1],"y":[0,1]},"delta":{"reference":280,"position":"top"},"title":{"text":"<b>Profit<\/b><br><span style='color: gray; font-size:0.8em'>U.S. $<\/span>","font":{"size":14}},"gauge":{"shape":"bullet","axis":{"range":300},"threshold":{"line":{"color":"red","width":2,"gradient":{"yanchor":"vertical"}},"thickness":0.75,"value":270},"bgcolor":"white","steps":[{"range":[0,150],"color":"cyan"}],"bar":{"color":"darkblue"}},"type":"indicator","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+### Multi Bullet
+<p>Bullet charts can be stacked for comparing several values at once as illustrated below:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+fig &#x3C;- fig %>%
+  add_trace(
+    type = "indicator",
+    mode = "number+gauge+delta",
+    value = 180,
+    delta = list(reference = 200),
+    domain = list(x = c(0.25, 1), y = c(0.08, 0.25)),
+    title =list(text = "Revenue"),
+    gauge = list(
+      shape = "bullet",
+      axis = list(range = c(NULL, 300)),
+      threshold = list(
+        line= list(color = "black", width = 2),
+        thickness = 0.75,
+        value = 170),
+      steps = list(
+        list(range = c(0, 150), color = "gray"),
+        list(range = c(150, 250), color = "lightgray")),
+      bar = list(color = "black"))) 
+fig &#x3C;- fig %>%
+  add_trace(
+    type = "indicator",
+    mode = "number+gauge+delta",
+    value = 35,
+    delta = list(reference = 200),
+    domain = list(x = c(0.25, 1), y = c(0.4, 0.6)),
+    title = list(text = "Profit"),
+    gauge = list(
+      shape = "bullet",
+      axis = list(range = list(NULL, 100)),
+      threshold = list(
+        line = list(color = "black", width= 2),
+        thickness = 0.75,
+        value = 50),
+      steps = list(
+        list(range = c(0, 25), color = "gray"),
+        list(range = c(25, 75), color = "lightgray")),
+      bar = list(color = "black"))) 
+fig &#x3C;- fig %>%
+  add_trace(
+    type =  "indicator",
+    mode = "number+gauge+delta",
+    value = 220,
+    delta = list(reference = 300 ),
+    domain = list(x = c(0.25, 1), y = c(0.7, 0.9)),
+    title = list(text = "Satisfaction"),
+    gauge = list(
+      shape = "bullet",
+      axis = list(range = list(NULL, 300)),
+      threshold = list(
+        line = list(color = "black", width = 2),
+        thickness = 0.75,
+        value = 210),
+      steps = list(
+        list(range = c(0, 100), color = "gray"),
+        list(range = c(100, 250), color = "lightgray")),
+      bar = list(color = "black")))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-bb80108bbdb1a97b2b4c" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-bb80108bbdb1a97b2b4c">{"x":{"visdat":{"2bba2e3a6b1":["function () ","plotlyVisDat"]},"cur_data":"2bba2e3a6b1","attrs":{"2bba2e3a6b1":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator","mode":"number+gauge+delta","value":180,"delta":{"reference":200},"domain":{"x":[0.25,1],"y":[0.080000000000000002,0.25]},"title":{"text":"Revenue"},"gauge":{"shape":"bullet","axis":{"range":300},"threshold":{"line":{"color":"black","width":2},"thickness":0.75,"value":170},"steps":[{"range":[0,150],"color":"gray"},{"range":[150,250],"color":"lightgray"}],"bar":{"color":"black"}},"inherit":true},"2bba2e3a6b1.1":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator","mode":"number+gauge+delta","value":35,"delta":{"reference":200},"domain":{"x":[0.25,1],"y":[0.40000000000000002,0.59999999999999998]},"title":{"text":"Profit"},"gauge":{"shape":"bullet","axis":{"range":[null,100]},"threshold":{"line":{"color":"black","width":2},"thickness":0.75,"value":50},"steps":[{"range":[0,25],"color":"gray"},{"range":[25,75],"color":"lightgray"}],"bar":{"color":"black"}},"inherit":true},"2bba2e3a6b1.2":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator","mode":"number+gauge+delta","value":220,"delta":{"reference":300},"domain":{"x":[0.25,1],"y":[0.69999999999999996,0.90000000000000002]},"title":{"text":"Satisfaction"},"gauge":{"shape":"bullet","axis":{"range":[null,300]},"threshold":{"line":{"color":"black","width":2},"thickness":0.75,"value":210},"steps":[{"range":[0,100],"color":"gray"},{"range":[100,250],"color":"lightgray"}],"bar":{"color":"black"}},"inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"type":"indicator","mode":"number+gauge+delta","value":180,"delta":{"reference":200},"domain":{"x":[0.25,1],"y":[0.080000000000000002,0.25]},"title":{"text":"Revenue"},"gauge":{"shape":"bullet","axis":{"range":300},"threshold":{"line":{"color":"black","width":2},"thickness":0.75,"value":170},"steps":[{"range":[0,150],"color":"gray"},{"range":[150,250],"color":"lightgray"}],"bar":{"color":"black"}},"frame":null},{"type":"indicator","mode":"number+gauge+delta","value":35,"delta":{"reference":200},"domain":{"x":[0.25,1],"y":[0.40000000000000002,0.59999999999999998]},"title":{"text":"Profit"},"gauge":{"shape":"bullet","axis":{"range":[[],100]},"threshold":{"line":{"color":"black","width":2},"thickness":0.75,"value":50},"steps":[{"range":[0,25],"color":"gray"},{"range":[25,75],"color":"lightgray"}],"bar":{"color":"black"}},"frame":null},{"type":"indicator","mode":"number+gauge+delta","value":220,"delta":{"reference":300},"domain":{"x":[0.25,1],"y":[0.69999999999999996,0.90000000000000002]},"title":{"text":"Satisfaction"},"gauge":{"shape":"bullet","axis":{"range":[[],300]},"threshold":{"line":{"color":"black","width":2},"thickness":0.75,"value":210},"steps":[{"range":[0,100],"color":"gray"},{"range":[100,250],"color":"lightgray"}],"bar":{"color":"black"}},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>#Reference</p>
+<p>See <a href="https://plotly.com/r/reference/#indicator">https://plotly.com/r/reference/#indicator</a> for more information and chart attribute options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

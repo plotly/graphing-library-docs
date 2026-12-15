@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:ae48cf4d35474e8649ee4de5d02858b690753c9cb23f48e653778c70e55475e8",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/tile-density-heatmaps",
+      "permalink": "javascript/tile-density-heatmaps/",
+      "name": "Tile Density Heatmap"
+    },
+    "example": {
+      "slug": "custom-tile-style-2",
+      "index": 4,
+      "name": "Custom Tile Style",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "densitymap",
+      "lon": [10, 20, 30],
+      "lat": [15, 25, 35],
+      "z": [1, 3, 2]
+    }
+  ],
+  "layout": {
+    "width": 600,
+    "height": 400,
+    "map": {
+      "style": "https://basemaps.cartocdn.com/gl/positron-gl-style/style.json"
+    }
+  }
+}

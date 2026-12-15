@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:5e52d36eced11aec1b6d5e8eebcec435724997ccf5990b855b5ba9f410a92c5a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/controls/sliders",
+      "permalink": "javascript/sliders/",
+      "name": "Slider Events"
+    },
+    "example": {
+      "slug": "basic-slider",
+      "index": 2,
+      "name": "Basic Slider",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [2, 1, 3]
+    }
+  ],
+  "layout": {
+    "sliders": [
+      {
+        "pad": {
+          "t": 30
+        },
+        "currentvalue": {
+          "xanchor": "right",
+          "prefix": "color: ",
+          "font": {
+            "color": "#888",
+            "size": 20
+          }
+        },
+        "steps": [
+          {
+            "label": "red",
+            "method": "restyle",
+            "args": ["line.color", "red"]
+          },
+          {
+            "label": "green",
+            "method": "restyle",
+            "args": ["line.color", "green"]
+          },
+          {
+            "label": "blue",
+            "method": "restyle",
+            "args": ["line.color", "blue"]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:82ddad2543187991120ee9905a5724db11b744414b38b3a129437a6552bb1519",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/table",
+      "permalink": "javascript/table/",
+      "name": "Tables"
+    },
+    "example": {
+      "slug": "changing-size-of-rows-and-columns",
+      "index": 4,
+      "name": "Changing Size of Rows and Columns",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "table",
+      "columnorder": [1, 2],
+      "columnwidth": [80, 400],
+      "header": {
+        "values": [
+          ["<b>EXPENSES</b><br>as of July 2017"],
+          ["<b>DESCRIPTION</b>"]
+        ],
+        "align": ["left", "center"],
+        "height": 40,
+        "line": {
+          "width": 1,
+          "color": "#506784"
+        },
+        "fill": {
+          "color": "#119DFF"
+        },
+        "font": {
+          "family": "Arial",
+          "size": 12,
+          "color": "white"
+        }
+      },
+      "cells": {
+        "values": [
+          ["Salaries", "Office", "Merchandise", "Legal", "<b>TOTAL<br>EXPENSES</b>"],
+          [
+            "Lorem ipsum dolor sit amet, tollit discere inermis pri ut. Eos ea iusto timeam, an prima laboramus vim. Id usu aeterno adversarium, summo mollis timeam vel ad",
+            "Lorem ipsum dolor sit amet, tollit discere inermis pri ut. Eos ea iusto timeam, an prima laboramus vim. Id usu aeterno adversarium, summo mollis timeam vel ad",
+            "Lorem ipsum dolor sit amet, tollit discere inermis pri ut. Eos ea iusto timeam, an prima laboramus vim. Id usu aeterno adversarium, summo mollis timeam vel ad",
+            "Lorem ipsum dolor sit amet, tollit discere inermis pri ut. Eos ea iusto timeam, an prima laboramus vim. Id usu aeterno adversarium, summo mollis timeam vel ad",
+            "Lorem ipsum dolor sit amet, tollit discere inermis pri ut. Eos ea iusto timeam, an prima laboramus vim. Id usu aeterno adversarium, summo mollis timeam vel ad"
+          ]
+        ],
+        "align": ["left", "center"],
+        "height": 30,
+        "line": {
+          "color": "#506784",
+          "width": 1
+        },
+        "fill": {
+          "color": ["#25FEFD", "white"]
+        },
+        "font": {
+          "family": "Arial",
+          "size": 11,
+          "color": ["#506784"]
+        }
+      }
+    }
+  ],
+  "layout": {}
+}

@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:01823788800eea80d20d4cf53d6cde12b8fcbb49e68f88376849f4a53b73c400",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/scatter-tile-maps",
+      "permalink": "javascript/scatter-tile-maps/",
+      "name": "Scatter Plots on Tile Maps"
+    },
+    "example": {
+      "slug": "basic-example",
+      "index": 1,
+      "name": "Basic Example",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattermap",
+      "lat": ["45.5017"],
+      "lon": ["-73.5673"],
+      "mode": "markers",
+      "marker": {
+        "size": 14
+      },
+      "text": ["Montreal"]
+    }
+  ],
+  "layout": {
+    "autosize": true,
+    "hovermode": "closest",
+    "map": {
+      "bearing": 0,
+      "center": {
+        "lat": 45,
+        "lon": -73
+      },
+      "pitch": 0,
+      "zoom": 5
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e015b880f8df9f3942dcb05bc403286800c22b2f433543eba8aa6b0ba1f54e84",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "positioning-the-legend-outside-the-plot",
+      "index": 6,
+      "name": "Positioning the Legend Outside the Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 3, 6, 4, 5, 2, 3, 5, 4],
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 4, 7, 8, 3, 6, 3, 3, 4],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "showlegend": true,
+    "legend": {
+      "x": 1,
+      "y": 0.5
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:54a9bdff81b898bc29d92207cc6c0287edd28b30ce1a818d98bc08c114bbce5f",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/box-plots",
+      "permalink": "javascript/box-plots/",
+      "name": "Box Plots"
+    },
+    "example": {
+      "slug": "colored-box-plot",
+      "index": 8,
+      "name": "Colored Box Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "y": [1, 2, 3, 4, 4, 4, 8, 9, 10],
+      "type": "box",
+      "name": "Sample A",
+      "marker": {
+        "color": "rgb(214,12,140)"
+      }
+    },
+    {
+      "y": [2, 3, 3, 3, 3, 5, 6, 6, 7],
+      "type": "box",
+      "name": "Sample B",
+      "marker": {
+        "color": "rgb(0,128,128)"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Colored Box Plot"
+    }
+  }
+}

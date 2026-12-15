@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:af5550262cea6458798c93ef653563a3b2c1e1e4745469c8935b52752fa8f26c",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/figure-labels",
+      "permalink": "javascript/figure-labels/",
+      "name": "Setting the Title, Legend Entries, and Axis Titles"
+    },
+    "example": {
+      "slug": "setting-title-automargin",
+      "index": 2,
+      "name": "Setting Title Automargin",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1952, 1957, 1962, 1967, 1972, 1977, 1982, 1987, 1992, 1997, 2002, 2007],
+      "y": [69.39, 70.26, 71.24, 71.52, 71.89, 72.22, 73.84, 74.32, 76.33, 77.55, 79.11, 80.204],
+      "type": "scatter"
+    },
+    {
+      "x": [1952, 1957, 1962, 1967, 1972, 1977, 1982, 1987, 1992, 1997, 2002, 2007],
+      "y": [69.12, 70.33, 70.93, 71.1, 71.93, 73.49, 74.74, 76.32, 77.56, 78.83, 80.37, 81.235],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Population",
+      "font": {
+        "family": "Courier New, monospace",
+        "size": 70
+      },
+      "yref": "paper",
+      "automargin": true
+    },
+    "showlegend": false
+  }
+}

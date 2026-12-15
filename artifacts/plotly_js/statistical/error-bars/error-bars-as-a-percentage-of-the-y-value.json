@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:2888003f618387f441a7b5564c5f9a5ef1e1b3fc3259b2eb4cd772f49a99bd93",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/error-bars",
+      "permalink": "javascript/error-bars/",
+      "name": "Error Bars"
+    },
+    "example": {
+      "slug": "error-bars-as-a-percentage-of-the-y-value",
+      "index": 6,
+      "name": "Error Bars as a Percentage of the y-Value",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [6, 10, 2],
+      "error_y": {
+        "type": "percent",
+        "value": 50,
+        "visible": true
+      },
+      "type": "scatter"
+    }
+  ],
+  "layout": {}
+}

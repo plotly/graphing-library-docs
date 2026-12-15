@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:23c2283e5547384b79b1a6a6aa5d1ea3beb14ce7cfdac414bedd82c08c67b888",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/shapes",
+      "permalink": "javascript/shapes/",
+      "name": "Shapes"
+    },
+    "example": {
+      "slug": "path-shapes-spanning-subplots",
+      "index": 13,
+      "name": "Path Shapes Spanning Subplots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [1, 2, 3],
+      "mode": "markers",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [3, 2, 1],
+      "mode": "markers",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    }
+  ],
+  "layout": {
+    "grid": {
+      "rows": 1,
+      "columns": 2,
+      "pattern": "independent"
+    },
+    "shapes": [
+      {
+        "type": "path",
+        "path": "M 2.5 1.5 L 1.5 2 L 2.5 2.5",
+        "xref": ["x", "x2", "x"],
+        "yref": ["y", "y2", "y"],
+        "line": {
+          "color": "purple",
+          "width": 3
+        }
+      }
+    ],
+    "showlegend": false
+  }
+}

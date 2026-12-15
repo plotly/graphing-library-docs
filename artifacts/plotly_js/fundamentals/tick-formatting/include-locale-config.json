@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1f441de66968d5959bb1a19e27d3ee4cf967a55241738772981ed0c3ea845c9a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/tick-formatting",
+      "permalink": "javascript/tick-formatting/",
+      "name": "Formatting Ticks"
+    },
+    "example": {
+      "slug": "include-locale-config",
+      "index": 9,
+      "name": "Include Locale Config",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["2013-02-04", "2013-04-05", "2013-06-06", "2013-08-07", "2013-10-02"],
+      "y": [1, 4, 3, 6, 2],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "tickformat": "%a %e %b \n %Y"
+    }
+  },
+  "config": {
+    "locale": "fr"
+  }
+}

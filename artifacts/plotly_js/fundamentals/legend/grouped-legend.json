@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:2fd8fcb0e9b1785d4d351cd11ac94e339142c902561e1d37aacd7943bd2350cc",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "grouped-legend",
+      "index": 10,
+      "name": "Grouped Legend",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [2, 1, 3],
+      "legendgroup": "group",
+      "marker": {
+        "color": "rgb(164, 194, 244)"
+      },
+      "mode": "markers",
+      "name": "first legend group",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [2, 2, 2],
+      "legendgroup": "group",
+      "line": {
+        "color": "rgb(164, 194, 244)"
+      },
+      "mode": "lines",
+      "name": "first legend group - average",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [4, 9, 2],
+      "legendgroup": "group2",
+      "marker": {
+        "color": "rgb(142, 124, 195)"
+      },
+      "mode": "markers",
+      "name": "second legend group",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [5, 5, 5],
+      "legendgroup": "group2",
+      "line": {
+        "color": "rgb(142, 124, 195)"
+      },
+      "mode": "lines",
+      "name": "second legend group - average",
+      "type": "scatter"
+    }
+  ],
+  "layout": {}
+}

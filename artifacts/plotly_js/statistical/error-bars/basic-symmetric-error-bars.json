@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:316752031d6e5b28a3401b5a9f972b30a2c465b74bf8083c01636eab752d305e",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/error-bars",
+      "permalink": "javascript/error-bars/",
+      "name": "Error Bars"
+    },
+    "example": {
+      "slug": "basic-symmetric-error-bars",
+      "index": 1,
+      "name": "Basic Symmetric Error Bars",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [6, 10, 2],
+      "error_y": {
+        "type": "data",
+        "array": [1, 2, 3],
+        "visible": true
+      },
+      "type": "scatter"
+    }
+  ],
+  "layout": {}
+}

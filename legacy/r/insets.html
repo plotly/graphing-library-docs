@@ -1,0 +1,38 @@
+<h4 id="basic-inset">Basic Inset</h4>
+<p>See also the <a href="https://cpsievert.github.io/plotly_book/subplot.html">chapter on subplots in the plotly book</a></p>
+<pre><code class="language-r">library(plotly)
+fig &#x3C;- plotly::plot_ly()
+fig &#x3C;- plotly::add_trace(fig, x = c(1, 2, 3), y = c(4, 3, 2), mode='lines')
+fig &#x3C;- plotly::add_trace(fig, x = c(20, 30, 40), y = c(30, 40, 50), xaxis='x2', yaxis='y2', mode='lines')
+fig &#x3C;- plotly::layout(fig, xaxis2 = list(domain = c(0.6, 0.95), anchor='y2'),
+         yaxis2 = list(domain = c(0.6, 0.95), anchor='x2'))
+         
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-922184bbff06c96c3dba" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-922184bbff06c96c3dba">{"x":{"visdat":{"17f838fff7dc":["function () ","plotlyVisDat"]},"cur_data":"17f838fff7dc","attrs":{"17f838fff7dc":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":[1,2,3],"y":[4,3,2],"mode":"lines","inherit":true},"17f838fff7dc.1":{"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"x":[20,30,40],"y":[30,40,50],"xaxis":"x2","yaxis":"y2","mode":"lines","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"xaxis2":{"domain":[0.59999999999999998,0.94999999999999996],"anchor":"y2"},"yaxis2":{"domain":[0.59999999999999998,0.94999999999999996],"anchor":"x2"},"xaxis":{"domain":[0,1],"automargin":true,"title":[]},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[1,2,3],"y":[4,3,2],"mode":"lines","type":"scatter","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":[20,30,40],"y":[30,40,50],"xaxis":"x2","yaxis":"y2","mode":"lines","type":"scatter","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

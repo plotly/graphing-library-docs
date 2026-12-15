@@ -1,0 +1,1035 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:16098640821a9ef4b5b4576fa93c47cb8b17733736d0814c7a5e6eb50088efed",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/statistical/ecdf-plots",
+      "permalink": "python/ecdf-plots/",
+      "name": "Empirical Cumulative Distribution Plots"
+    },
+    "example": {
+      "slug": "facets",
+      "index": 14,
+      "name": "Facets",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "hovertemplate": "sex=Female<br>time=Dinner<br>day=Sun<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Female",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Female",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "MzMzMzMzI0AUrkfhepQkQClcj8L1qCRASOF6FK7HKkApXI/C9agtQPYoXI/CNTBAuB6F61H4MEA9CtejcP0wQI/C9ShcTzFAw/UoXI+CMUBmZmZmZiYyQGZmZmZm5jRA16NwPQqXOEAAAAAAAAA5QPYoXI/CtTlAmpmZmZnZPUBI4XoUrmdBQOF6FK5HoUFA"
+      },
+      "xaxis": "x5",
+      "y": {
+        "dtype": "f8",
+        "bdata": "HMdxHMdxrD8cx3Ecx3G8P1VVVVVVVcU/HMdxHMdxzD9yHMdxHMfRP1VVVVVVVdU/OY7jOI7j2D8cx3Ecx3HcPwAAAAAAAOA/chzHcRzH4T/kOI7jOI7jP1VVVVVVVeU/x3Ecx3Ec5z85juM4juPoP6uqqqqqquo/HMdxHMdx7D+O4ziO4zjuPwAAAAAAAPA/"
+      },
+      "yaxis": "y5",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Female<br>time=Dinner<br>day=Sat<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Female",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Female",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "j8L1KFyPCEAAAAAAAAAdQK5H4XoULiVAw/UoXI9CJUCF61G4HoUpQM3MzMzMzClACtejcD2KKkAfhetRuJ4sQPYoXI/CdS1AH4XrUbgeLkAK16NwPYovQDMzMzMzczBArkfhehTuMEBSuB6F6xExQGZmZmZmpjNACtejcD1KNEBxPQrXo7A0QOxRuB6F6zRAH4XrUbgeNkDsUbgehWs2QEjhehSuRzlAKVyPwvVoOkBcj8L1KNw6QK5H4XoULjtA7FG4HoUrPECkcD0K1yM+QArXo3A96kFAZmZmZmYmRkA="
+      },
+      "xaxis": "x6",
+      "y": {
+        "dtype": "f8",
+        "bdata": "kiRJkiRJoj+SJEmSJEmyP9u2bdu2bbs/kiRJkiRJwj+3bdu2bdvGP9u2bdu2bcs/AAAAAAAA0D+SJEmSJEnSPyVJkiRJktQ/t23btm3b1j9JkiRJkiTZP9u2bdu2bds/btu2bdu23T8AAAAAAADgP0mSJEmSJOE/kiRJkiRJ4j/btm3btm3jPyVJkiRJkuQ/btu2bdu25T+3bdu2bdvmPwAAAAAAAOg/SZIkSZIk6T+SJEmSJEnqP9u2bdu2bes/JUmSJEmS7D9u27Zt27btP7dt27Zt2+4/AAAAAAAA8D8="
+      },
+      "yaxis": "y6",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Female<br>time=Dinner<br>day=Thur<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Female",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Female",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "SOF6FK7HMkA="
+      },
+      "xaxis": "x7",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAA8D8="
+      },
+      "yaxis": "y7",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Female<br>time=Dinner<br>day=Fri<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Female",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Female",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAF0AzMzMzM7MmQMP1KFyPwi5AUrgehetRMEAAAAAAAMA2QA=="
+      },
+      "xaxis": "x8",
+      "y": {
+        "dtype": "f8",
+        "bdata": "mpmZmZmZyT+amZmZmZnZPzMzMzMzM+M/mpmZmZmZ6T8AAAAAAADwPw=="
+      },
+      "yaxis": "y8",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Female<br>time=Lunch<br>day=Thur<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Female",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Female",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "MzMzMzOzIECF61G4HgUhQKRwPQrXIyRAKVyPwvWoJEDNzMzMzEwlQNejcD0KVyZAw/UoXI/CJkA9CtejcL0nQIXrUbgehShAXI/C9SjcKED2KFyPwvUoQHsUrkfheilAAAAAAAAAKkAAAAAAAAAqQFK4HoXrUSpA16NwPQrXKkDNzMzMzEwsQArXo3A9Ci1AZmZmZmZmMECuR+F6FG4wQLgehetReDBAuB6F61F4MUDD9Shcj0IyQKRwPQrXozJAj8L1KFzPM0CF61G4HkU0QBSuR+F6FDhAzczMzMwMO0DNzMzMzMw9QArXo3A9akFArkfhehSORUA="
+      },
+      "xaxis": "x3",
+      "y": {
+        "dtype": "f8",
+        "bdata": "hBBCCCGEoD+EEEIIIYSwP8YYY4wxxrg/hBBCCCGEwD+llFJKKaXEP8YYY4wxxsg/55xzzjnnzD+EEEIIIYTQP5VSSimllNI/pZRSSiml1D+21lprrbXWP8YYY4wxxtg/11prrbXW2j/nnHPOOefcP/jee++9994/hBBCCCGE4D+MMcYYY4zhP5VSSimllOI/nXPOOeec4z+llFJKKaXkP6211lprreU/ttZaa6215j++9957773nP8YYY4wxxug/zjnnnHPO6T/XWmuttdbqP99777333us/55xzzjnn7D/vvffee+/tP/jee++99+4/AAAAAAAA8D8="
+      },
+      "yaxis": "y3",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Female<br>time=Lunch<br>day=Fri<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Female",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Female",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "rkfhehQuJEDXo3A9CtcqQPYoXI/C9S9AhetRuB5FMEA="
+      },
+      "xaxis": "x4",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAA0D8AAAAAAADgPwAAAAAAAOg/AAAAAAAA8D8="
+      },
+      "yaxis": "y4",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Male<br>time=Dinner<br>day=Sun<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Male",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Male",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAHUAK16NwPYohQFyPwvUoXCNA4XoUrkfhI0AK16NwPYokQK5H4XoUriRAFK5H4XoUKUBSuB6F61EpQMP1KFyPQipAH4XrUbieK0DhehSuR+ErQKRwPQrXIyxA9ihcj8L1LECPwvUoXI8tQBSuR+F6FC5A16NwPQrXLkDhehSuR2EvQArXo3A9SjBAPQrXo3B9MEBSuB6F69EwQMP1KFyPQjFA9ihcj8J1MUCkcD0K1+MxQArXo3A9CjJACtejcD1KMkCuR+F6FG4yQD0K16NwfTNAhetRuB7FM0BxPQrXo7A0QMP1KFyPwjRAw/UoXI8CNUAAAAAAAIA1QBSuR+F6lDVAexSuR+E6NkCamZmZmRk3QOxRuB6FKzdAFK5H4XpUN0CuR+F6FK43QDMzMzMz8zdAhetRuB6FOEDNzMzMzIw4QArXo3A9SjlAj8L1KFyPOUDhehSuR+E6QM3MzMzMjDxArkfhehTuPUBmZmZmZmY+QPYoXI/CdT5A9ihcj8K1P0CamZmZmdk/QDMzMzMzM0BAMzMzMzNzQEBxPQrXo1BBQDMzMzMzU0FAKVyPwvUIQ0BmZmZmZkZEQM3MzMzMrEZA9ihcj8IVSEA="
+      },
+      "xaxis": "x5",
+      "y": {
+        "dtype": "f8",
+        "bdata": "lnsaYbmnkT+WexphuaehP2G5pxGWe6o/lnsaYbmnsT98GmG5pxG2P2G5pxGWe7o/R1juaYTlvj+WexphuafBPwnLPY2w3MM/fBphuacRxj/uaYTlnkbIP2G5pxGWe8o/1AjLPY2wzD9HWO5phOXOP93TCMs9jdA/lnsaYbmn0T9PIyz3NMLSPwnLPY2w3NM/wnJPIyz31D98GmG5pxHWPzXCck8jLNc/7mmE5Z5G2D+oEZZ7GmHZP2G5pxGWe9o/GmG5pxGW2z/UCMs9jbDcP42w3NMIy90/R1juaYTl3j8AAAAAAADgP93TCMs9jeA/uacRlnsa4T+WexphuafhP3NPIyz3NOI/TyMs9zTC4j8s9zTCck/jPwnLPY2w3OM/5p5GWO5p5D/Cck8jLPfkP59GWO5phOU/fBphuacR5j9Y7mmE5Z7mPzXCck8jLOc/EpZ7GmG55z/uaYTlnkboP8s9jbDc0+g/qBGWexph6T+E5Z5GWO7pP2G5pxGWe+o/Po2w3NMI6z8aYbmnEZbrP/c0wnJPI+w/1AjLPY2w7D+x3NMIyz3tP42w3NMIy+0/aoTlnkZY7j9HWO5phOXuPyMs9zTCcu8/AAAAAAAA8D8="
+      },
+      "yaxis": "y5",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Male<br>time=Dinner<br>day=Sat<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Male",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Male",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "9ihcj8L1HkCamZmZmRkjQKRwPQrXIyRAhetRuB4FJUAK16NwPYolQArXo3A9CiZAexSuR+F6JkCuR+F6FC4nQLgehetROCdACtejcD0KKEAzMzMzMzMpQOF6FK5HYSlAj8L1KFyPKkA9CtejcL0qQB+F61G4nitAAAAAAAAALECF61G4HgUuQLgehetRuC5Aj8L1KFwPL0DhehSuR2EvQB+F61G4ni9ACtejcD0KMECPwvUoXE8wQNejcD0KlzFASOF6FK7HMUCPwvUoXM8xQFK4HoXr0TFA7FG4HoXrMUDsUbgehesxQD0K16NwPTJACtejcD1KMkCamZmZmVkyQHE9CtejsDJAUrgehevRM0AUrkfhehQ0QHsUrkfhOjRACtejcD1KNEAzMzMzM3M0QD0K16NwfTRAZmZmZmamNEAzMzMzM7M1QOxRuB6FqzZAw/UoXI8COECPwvUoXA84QIXrUbgeRThA9ihcj8I1OUCkcD0K1+M5QNejcD0KlzpAZmZmZmYmPEBI4XoUrgc9QI/C9ShcDz5AhetRuB5FP0AK16NwPWpAQOF6FK5HAUNAPQrXo3BdQ0D2KFyPwrVDQMP1KFyPIkhACtejcD0qSEBI4XoUrmdJQA=="
+      },
+      "xaxis": "x6",
+      "y": {
+        "dtype": "f8",
+        "bdata": "DSd1Xx5bkT8NJ3VfHluhP5S6L4+tCKo/DSd1Xx5bsT/QcFL35bG1P5S6L4+tCLo/VwQNJ3Vfvj8NJ3VfHlvBP+/LYyuChsM/0HBS9+WxxT+yFUHDSd3HP5S6L4+tCMo/dV8eWxE0zD9XBA0ndV/OP5zUfXlsRdA/DSd1Xx5b0T9+eWxF0HDSP+/LYyuChtM/Xx5bETSc1D/QcFL35bHVP0HDSd2Xx9Y/shVBw0nd1z8jaDip+/LYP5S6L4+tCNo/BA0ndV8e2z91Xx5bETTcP+axFUHDSd0/VwQNJ3Vf3j/IVgQNJ3XfP5zUfXlsReA/1X15bEXQ4D8NJ3VfHlvhP0XQcFL35eE/fnlsRdBw4j+2Img4qfviP+/LYyuChuM/J3VfHlsR5D9fHlsRNJzkP5jHVgQNJ+U/0HBS9+Wx5T8JGk7qvjzmP0HDSd2Xx+Y/eWxF0HBS5z+yFUHDSd3nP+q+PLYiaOg/I2g4qfvy6D9bETSc1H3pP5S6L4+tCOo/zGMrgoaT6j8EDSd1Xx7rPz22Img4qes/dV8eWxE07D+uCBpO6r7sP+axFUHDSe0/HlsRNJzU7T9XBA0ndV/uP4+tCBpO6u4/yFYEDSd17z8AAAAAAADwPw=="
+      },
+      "yaxis": "y6",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Male<br>time=Dinner<br>day=Fri<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Male",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Male",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "j8L1KFwPKEDsUbgehesoQMP1KFyPAjVAPQrXo3B9NkBI4XoUrkc7QLgehetR+DxA9ihcj8IVREA="
+      },
+      "xaxis": "x8",
+      "y": {
+        "dtype": "f8",
+        "bdata": "kiRJkiRJwj+SJEmSJEnSP9u2bdu2bds/kiRJkiRJ4j+3bdu2bdvmP9u2bdu2bes/AAAAAAAA8D8="
+      },
+      "yaxis": "y8",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Male<br>time=Lunch<br>day=Thur<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Male",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Male",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "CtejcD0KHkA9CtejcD0eQArXo3A9CiFAj8L1KFyPI0CuR+F6FK4kQOF6FK5HYSdAj8L1KFwPKkCF61G4HgUrQIXrUbgehSxA9ihcj8L1LkBmZmZmZuYvQPYoXI/C9S9AAAAAAAAAMEAUrkfhepQwQClcj8L1qDBACtejcD1KMUBI4XoUrkcyQPYoXI/CtTJAFK5H4XoUM0BxPQrXo3AzQEjhehSuhzRAKVyPwvUoNUDD9Shcj8I2QFK4HoXr0TZA9ihcj8K1OEAzMzMzMzM7QHE9CtejcDxA16NwPQpXQEBmZmZmZiZBQLgehetRmERA"
+      },
+      "xaxis": "x3",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ERERERERoT8RERERERGxP5qZmZmZmbk/ERERERERwT9VVVVVVVXFP5qZmZmZmck/3t3d3d3dzT8RERERERHRPzMzMzMzM9M/VVVVVVVV1T93d3d3d3fXP5qZmZmZmdk/vLu7u7u72z/e3d3d3d3dPwAAAAAAAOA/ERERERER4T8iIiIiIiLiPzMzMzMzM+M/RERERERE5D9VVVVVVVXlP2ZmZmZmZuY/d3d3d3d35z+JiIiIiIjoP5qZmZmZmek/q6qqqqqq6j+8u7u7u7vrP83MzMzMzOw/3t3d3d3d7T/v7u7u7u7uPwAAAAAAAPA/"
+      },
+      "yaxis": "y3",
+      "type": "scatter"
+    },
+    {
+      "hovertemplate": "sex=Male<br>time=Lunch<br>day=Fri<br>total_bill=%{x}<br>probability=%{y}<extra></extra>",
+      "legendgroup": "Male",
+      "line": {
+        "dash": "solid",
+        "shape": "hv"
+      },
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "mode": "lines",
+      "name": "Male",
+      "orientation": "v",
+      "showlegend": false,
+      "x": {
+        "dtype": "f8",
+        "bdata": "KVyPwvUoIUBSuB6F61EoQNejcD0K1ypA"
+      },
+      "xaxis": "x4",
+      "y": {
+        "dtype": "f8",
+        "bdata": "VVVVVVVV1T9VVVVVVVXlPwAAAAAAAPA/"
+      },
+      "yaxis": "y4",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "xaxis": {
+      "anchor": "y",
+      "domain": [0, 0.22999999999999998],
+      "title": {
+        "text": "total_bill"
+      }
+    },
+    "yaxis": {
+      "anchor": "x",
+      "domain": [0, 0.485],
+      "title": {
+        "text": "probability"
+      },
+      "rangemode": "tozero"
+    },
+    "xaxis2": {
+      "anchor": "y2",
+      "domain": [0.24999999999999997, 0.48],
+      "matches": "x",
+      "title": {
+        "text": "total_bill"
+      }
+    },
+    "yaxis2": {
+      "anchor": "x2",
+      "domain": [0, 0.485],
+      "matches": "y",
+      "showticklabels": false,
+      "rangemode": "tozero"
+    },
+    "xaxis3": {
+      "anchor": "y3",
+      "domain": [0.49999999999999994, 0.73],
+      "matches": "x",
+      "title": {
+        "text": "total_bill"
+      }
+    },
+    "yaxis3": {
+      "anchor": "x3",
+      "domain": [0, 0.485],
+      "matches": "y",
+      "showticklabels": false,
+      "rangemode": "tozero"
+    },
+    "xaxis4": {
+      "anchor": "y4",
+      "domain": [0.75, 0.98],
+      "matches": "x",
+      "title": {
+        "text": "total_bill"
+      }
+    },
+    "yaxis4": {
+      "anchor": "x4",
+      "domain": [0, 0.485],
+      "matches": "y",
+      "showticklabels": false,
+      "rangemode": "tozero"
+    },
+    "xaxis5": {
+      "anchor": "y5",
+      "domain": [0, 0.22999999999999998],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis5": {
+      "anchor": "x5",
+      "domain": [0.515, 1],
+      "matches": "y",
+      "title": {
+        "text": "probability"
+      },
+      "rangemode": "tozero"
+    },
+    "xaxis6": {
+      "anchor": "y6",
+      "domain": [0.24999999999999997, 0.48],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis6": {
+      "anchor": "x6",
+      "domain": [0.515, 1],
+      "matches": "y",
+      "showticklabels": false,
+      "rangemode": "tozero"
+    },
+    "xaxis7": {
+      "anchor": "y7",
+      "domain": [0.49999999999999994, 0.73],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis7": {
+      "anchor": "x7",
+      "domain": [0.515, 1],
+      "matches": "y",
+      "showticklabels": false,
+      "rangemode": "tozero"
+    },
+    "xaxis8": {
+      "anchor": "y8",
+      "domain": [0.75, 0.98],
+      "matches": "x",
+      "showticklabels": false
+    },
+    "yaxis8": {
+      "anchor": "x8",
+      "domain": [0.515, 1],
+      "matches": "y",
+      "showticklabels": false,
+      "rangemode": "tozero"
+    },
+    "annotations": [
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "day=Sun",
+        "x": 0.11499999999999999,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "day=Sat",
+        "x": 0.365,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "day=Thur",
+        "x": 0.615,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "day=Fri",
+        "x": 0.865,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "time=Lunch",
+        "textangle": 90,
+        "x": 0.98,
+        "xanchor": "left",
+        "xref": "paper",
+        "y": 0.2425,
+        "yanchor": "middle",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "time=Dinner",
+        "textangle": 90,
+        "x": 0.98,
+        "xanchor": "left",
+        "xref": "paper",
+        "y": 0.7575000000000001,
+        "yanchor": "middle",
+        "yref": "paper"
+      }
+    ],
+    "legend": {
+      "title": {
+        "text": "sex"
+      },
+      "tracegroupgap": 0
+    },
+    "margin": {
+      "t": 60
+    }
+  }
+}

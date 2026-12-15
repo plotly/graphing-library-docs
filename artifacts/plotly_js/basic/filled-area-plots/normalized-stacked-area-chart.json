@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3d068add97dd400d366f809ddf690135b9f9b5c1e5237e93172b992341bc2268",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/filled-area-plots",
+      "permalink": "javascript/filled-area-plots/",
+      "name": "Filled Area Plots"
+    },
+    "example": {
+      "slug": "normalized-stacked-area-chart",
+      "index": 4,
+      "name": "Normalized Stacked Area Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [2, 1, 4],
+      "stackgroup": "one",
+      "groupnorm": "percent"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [1, 1, 2],
+      "stackgroup": "one"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [3, 0, 2],
+      "stackgroup": "one"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Normalized stacked and filled line chart"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:5c89fe42c0e05a2c802b07cec3f460f7fcf43f11f9439f483734f561d9cd37c4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/subplots",
+      "permalink": "javascript/subplots/",
+      "name": "Subplots"
+    },
+    "example": {
+      "slug": "stacked-subplots",
+      "index": 5,
+      "name": "Stacked Subplots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [10, 11, 12],
+      "type": "scatter"
+    },
+    {
+      "x": [2, 3, 4],
+      "y": [100, 110, 120],
+      "xaxis": "x2",
+      "yaxis": "y2",
+      "type": "scatter"
+    },
+    {
+      "x": [3, 4, 5],
+      "y": [1000, 1100, 1200],
+      "xaxis": "x3",
+      "yaxis": "y3",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "grid": {
+      "rows": 3,
+      "columns": 1,
+      "pattern": "independent",
+      "roworder": "bottom to top"
+    }
+  }
+}

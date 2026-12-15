@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:85f595eb95cc06a6d4bc03765054d3ad4146eeca5874a35148df7a55c94ee4f6",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "bar-chart-with-direct-labels",
+      "index": 5,
+      "name": "Bar Chart with Direct Labels",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["Product A", "Product B", "Product C"],
+      "y": [20, 14, 23],
+      "type": "bar",
+      "text": ["20", "14", "23"],
+      "textposition": "auto",
+      "hoverinfo": "none",
+      "marker": {
+        "color": "rgb(158,202,225)",
+        "opacity": 0.6,
+        "line": {
+          "color": "rgb(8,48,107)",
+          "width": 1.5
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "January 2013 Sales Report"
+    },
+    "barmode": "stack"
+  }
+}

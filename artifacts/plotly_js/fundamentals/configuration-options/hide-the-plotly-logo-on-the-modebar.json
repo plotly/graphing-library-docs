@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1bb649758314928cec1192f53aab72d892b61022c2603849fb5a510b4d55f2d1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "hide-the-plotly-logo-on-the-modebar",
+      "index": 13,
+      "name": "Hide the Plotly Logo on the Modebar",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["trees", "flowers", "hedges"],
+      "y": [90, 130, 40],
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Hide the Plotly Logo on the Modebar"
+    },
+    "showlegend": false
+  },
+  "config": {
+    "displaylogo": false
+  }
+}

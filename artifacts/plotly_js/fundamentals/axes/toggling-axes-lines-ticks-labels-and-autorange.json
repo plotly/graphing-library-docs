@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:7dd67d2aac6285ccfe915ea37e10e1ba8795ec65240eb19bac93853c267a6c31",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "toggling-axes-lines-ticks-labels-and-autorange",
+      "index": 4,
+      "name": "Toggling Axes Lines, Ticks, Labels, and Autorange",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [8, 7, 6, 5, 4, 3, 2, 1, 0],
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "autorange": true,
+      "showgrid": false,
+      "zeroline": false,
+      "showline": false,
+      "autotick": true,
+      "ticks": "",
+      "showticklabels": false
+    },
+    "yaxis": {
+      "autorange": true,
+      "showgrid": false,
+      "zeroline": false,
+      "showline": false,
+      "autotick": true,
+      "ticks": "",
+      "showticklabels": false
+    }
+  }
+}

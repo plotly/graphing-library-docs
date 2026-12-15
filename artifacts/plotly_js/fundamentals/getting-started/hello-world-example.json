@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:6339ad744d1433cdc2a987ab847e4b0412994b5540ca404cf1d9a82c2db469ca",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/getting-started",
+      "permalink": "javascript/getting-started/",
+      "name": "Getting Started"
+    },
+    "example": {
+      "slug": "hello-world-example",
+      "index": 5,
+      "name": "Hello World Example",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [1, 2, 4, 8, 16]
+    }
+  ],
+  "layout": {
+    "margin": {
+      "t": 0
+    }
+  }
+}

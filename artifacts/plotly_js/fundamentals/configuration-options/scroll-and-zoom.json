@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3a20afb7e6b3f0e57637804ff1b9e4c5fa87508792a63a4d2c42535e1180ff19",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "scroll-and-zoom",
+      "index": 1,
+      "name": "Scroll and Zoom",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["2020-10-04", "2021-11-04", "2023-12-04"],
+      "y": [90, 40, 60],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Scroll and Zoom"
+    },
+    "showlegend": false
+  },
+  "config": {
+    "scrollZoom": true
+  }
+}

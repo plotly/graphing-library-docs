@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:6bcee301fddf9756c57104fc5041c8ce60f4718d45e8a94c755364d8795cf7ef",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/parallel-categories-diagram",
+      "permalink": "javascript/parallel-categories-diagram/",
+      "name": "Parallel Categories Diagram"
+    },
+    "example": {
+      "slug": "basic-parallel-categories-diagram-with-counts",
+      "index": 2,
+      "name": "Basic Parallel Categories Diagram with Counts",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "parcats",
+      "dimensions": [
+        {
+          "label": "Hair",
+          "values": ["Black", "Brown", "Brown", "Brown", "Red"]
+        },
+        {
+          "label": "Eye",
+          "values": ["Brown", "Brown", "Brown", "Blue", "Blue"]
+        },
+        {
+          "label": "Sex",
+          "values": ["Female", "Male", "Female", "Male", "Male"]
+        }
+      ],
+      "counts": [6, 10, 40, 23, 7]
+    }
+  ],
+  "layout": {
+    "width": 600
+  }
+}

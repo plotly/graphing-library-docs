@@ -1,0 +1,45 @@
+{
+  "name": "graphing-library-docs",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Plotly graphing libraries documentation",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "examples:check": "node bin/examples.ts check",
+    "examples:accept": "node bin/examples.ts accept",
+    "dev": "astro dev",
+    "build": "astro build",
+    "check:redirects": "node bin/check-redirects.ts dist",
+    "ci": "npm run typecheck && npm run format:check && npm run examples:check && npm run build && npm run check:redirects && npm run check:links",
+    "format": "node bin/format-examples.ts",
+    "format:check": "node bin/format-examples.ts --check",
+    "typecheck": "astro check",
+    "check:links": "node bin/check-links.ts dist"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.0",
+    "@astrojs/starlight": "^0.43.3",
+    "@expressive-code/plugin-line-numbers": "^0.44.2",
+    "astro": "^7.4.1",
+    "d3-dsv": "^3.0.1",
+    "starlight-llms-txt": "^0.12.0",
+    "starlight-sidebar-topics": "^0.9.0",
+    "unist-util-visit": "^5.0.0",
+    "yaml": "^2.8.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@biomejs/biome": "2.5.15",
+    "@types/d3-dsv": "^3.0.7",
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^22.20.5",
+    "@types/unist": "^3.0.3",
+    "lebab": "^3.2.9",
+    "plotly.js-dist-min": "4.3.1",
+    "typescript": "^6.0.3",
+    "vfile": "^6.0.3"
+  }
+}

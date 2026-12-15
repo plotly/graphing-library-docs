@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:9c990423fa8a9fe4cfce627d1a3ec3e8a414217a7322f7c6c41ec46d37472e21",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-charts",
+      "permalink": "javascript/line-charts/",
+      "name": "Line Charts"
+    },
+    "example": {
+      "slug": "line-and-scatter-plot",
+      "index": 2,
+      "name": "Line and Scatter Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4],
+      "y": [10, 15, 13, 17],
+      "mode": "markers"
+    },
+    {
+      "x": [2, 3, 4, 5],
+      "y": [16, 5, 11, 9],
+      "mode": "lines"
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [12, 9, 15, 12],
+      "mode": "lines+markers"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Line and Scatter Plot"
+    }
+  }
+}

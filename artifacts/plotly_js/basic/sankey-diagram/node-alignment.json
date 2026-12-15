@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:eea7d506512e56f5f41bd0b11511e460a2dbad93a1052bbabee56b8be88584ef",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sankey-diagram",
+      "permalink": "javascript/sankey-diagram/",
+      "name": "Sankey Diagrams"
+    },
+    "example": {
+      "slug": "node-alignment",
+      "index": 5,
+      "name": "Node Alignment",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sankey",
+      "orientation": "h",
+      "node": {
+        "label": ["0", "1", "2", "3", "4", "5"],
+        "align": "right"
+      },
+      "link": {
+        "source": [0, 1, 4, 2, 1],
+        "target": [1, 4, 5, 4, 3],
+        "value": [4, 2, 3, 1, 2]
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Align Nodes (Right)"
+    },
+    "font": {
+      "size": 10
+    }
+  }
+}

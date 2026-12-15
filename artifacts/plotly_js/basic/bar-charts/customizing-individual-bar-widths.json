@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:49f7ca9d7fe38a98fd2c3fd93e64feb68625d2bf398fb930a4aaec31eaa53c49",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "customizing-individual-bar-widths",
+      "index": 9,
+      "name": "Customizing Individual Bar Widths",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "x": [1, 2, 3, 5.5, 10],
+      "y": [10, 8, 6, 4, 2],
+      "width": [0.8, 0.8, 0.8, 3.5, 4]
+    }
+  ],
+  "layout": {}
+}

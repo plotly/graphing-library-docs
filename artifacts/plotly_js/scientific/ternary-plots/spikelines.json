@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8efba66b640fa868d018f486879685df9798978057a3de2f95ffb2fabfab3cb7",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/ternary-plots",
+      "permalink": "javascript/ternary-plots/",
+      "name": "Ternary Plots"
+    },
+    "example": {
+      "slug": "spikelines",
+      "index": 3,
+      "name": "Spikelines",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterternary",
+      "mode": "markers",
+      "a": [75, 70, 75, 5, 10, 10, 20, 10, 15, 10, 20],
+      "b": [25, 10, 20, 60, 80, 90, 70, 20, 5, 10, 10],
+      "c": [0, 20, 5, 35, 10, 0, 10, 70, 80, 80, 70],
+      "marker": {
+        "size": 12,
+        "color": "#DB7365"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Hover a point to show its spikelines"
+    },
+    "ternary": {
+      "sum": 100,
+      "aaxis": {
+        "title": {
+          "text": "Journalist"
+        },
+        "showspikes": true,
+        "spikethickness": 1,
+        "hoverformat": ".0f"
+      },
+      "baxis": {
+        "title": {
+          "text": "Developer"
+        },
+        "showspikes": true,
+        "spikethickness": 1,
+        "hoverformat": ".0f"
+      },
+      "caxis": {
+        "title": {
+          "text": "Designer"
+        },
+        "showspikes": true,
+        "spikethickness": 1,
+        "hoverformat": ".0f"
+      }
+    }
+  }
+}

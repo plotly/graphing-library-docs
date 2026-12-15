@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:53f93ce3a51ef8c34bb65b6aa7304bda5473e41442d01233c13c81e8c935be89",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "stacked-bar-chart",
+      "index": 3,
+      "name": "Stacked Bar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["giraffes", "orangutans", "monkeys"],
+      "y": [20, 14, 23],
+      "name": "SF Zoo",
+      "type": "bar"
+    },
+    {
+      "x": ["giraffes", "orangutans", "monkeys"],
+      "y": [12, 18, 29],
+      "name": "LA Zoo",
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "barmode": "stack"
+  }
+}

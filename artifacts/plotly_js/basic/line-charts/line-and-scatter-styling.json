@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8664f93d8713368831d3ab44016ce959e6cb97956ddee033e00417d41ef43887",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-charts",
+      "permalink": "javascript/line-charts/",
+      "name": "Line Charts"
+    },
+    "example": {
+      "slug": "line-and-scatter-styling",
+      "index": 4,
+      "name": "Line and Scatter Styling",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4],
+      "y": [10, 15, 13, 17],
+      "mode": "markers",
+      "marker": {
+        "color": "rgb(219, 64, 82)",
+        "size": 12
+      }
+    },
+    {
+      "x": [2, 3, 4, 5],
+      "y": [16, 5, 11, 9],
+      "mode": "lines",
+      "line": {
+        "color": "rgb(55, 128, 191)",
+        "width": 3
+      }
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [12, 9, 15, 12],
+      "mode": "lines+markers",
+      "marker": {
+        "color": "rgb(128, 0, 128)",
+        "size": 8
+      },
+      "line": {
+        "color": "rgb(128, 0, 128)",
+        "width": 1
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Line and Scatter Styling"
+    }
+  }
+}

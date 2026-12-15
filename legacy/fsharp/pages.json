@@ -1,0 +1,688 @@
+[
+  {
+    "slug": "contour-plots",
+    "name": "Contour Plots",
+    "description": "How to make Contour plots in F# with Plotly.",
+    "permalink": "/fsharp/contour-plots/",
+    "section": "scientific",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "error-bars",
+    "name": "Error Bars",
+    "description": "How to add error-bars to charts in F# with Plotly.",
+    "permalink": "/fsharp/error-bars/",
+    "section": "statistical",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "mapbox-county-choropleth",
+    "name": "Mapbox Choropleth Maps",
+    "description": "How to make a Mapbox Choropleth Map of US Counties in F# with Plotly.",
+    "permalink": "/fsharp/mapbox-county-choropleth/",
+    "section": "maps",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "GeoJSON-with-feature.id",
+        "text": "GeoJSON with feature.id&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Data-indexed-by-id",
+        "text": "Data indexed by id&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "ml-regression",
+    "name": "ML Regression",
+    "description": "Visualize regression in scikit-learn with Plotly.",
+    "permalink": "/fsharp/ml-regression/",
+    "section": "ai_ml",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "plot-data-from-csv",
+    "name": "Plot CSV Data",
+    "description": "How to create charts from csv files with Plotly and F#",
+    "permalink": "/fsharp/plot-data-from-csv/",
+    "section": "advanced_opt",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "line-and-scatter",
+    "name": "Scatter Plots",
+    "description": "How to make scatter plots in F# with Plotly.",
+    "permalink": "/fsharp/line-and-scatter/",
+    "section": "basic",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "figure-structure",
+    "name": "The Figure Data Structure",
+    "description": "The structure of a figure - data, traces and layout explained.",
+    "permalink": "/fsharp/figure-structure/",
+    "section": "file_settings",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "time-series",
+    "name": "Time Series and Date Axes",
+    "description": "How to plot date and time in F#.",
+    "permalink": "/fsharp/time-series/",
+    "section": "financial",
+    "order": 1,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-scatter-plots",
+    "name": "3D Scatter Plots",
+    "description": "How to make 3D scatter plots in F# with Plotly.",
+    "permalink": "/fsharp/3d-scatter-plots/",
+    "section": "3d_charts",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "Basic-3D-Scatter-Plot",
+        "text": "Basic 3D Scatter Plot&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "box-plots",
+    "name": "Box Plots",
+    "description": "How to make Box Plots in F# with Plotly.",
+    "permalink": "/fsharp/box-plots/",
+    "section": "statistical",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "candlestick-charts",
+    "name": "Candlestick Charts",
+    "description": "How to make interactive candlestick charts in F# with Plotly.",
+    "permalink": "/fsharp/candlestick-charts/",
+    "section": "financial",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "creating-and-updating-figures",
+    "name": "Creating and Updating Figures",
+    "description": "Creating and Updating Figures in F# with Plotly.",
+    "permalink": "/fsharp/creating-and-updating-figures/",
+    "section": "file_settings",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "Scatter-Plot",
+        "text": "Scatter Plot&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Make-Subplots",
+        "text": "Make Subplots&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Adding-Traces",
+        "text": "Adding Traces&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Updating-Figure-Layouts",
+        "text": "Updating Figure Layouts&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "heatmaps",
+    "name": "Heatmaps",
+    "description": "How to make Heatmaps in F# with Plotly.",
+    "permalink": "/fsharp/heatmaps/",
+    "section": "scientific",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "knn-classification",
+    "name": "kNN Classification",
+    "description": "Visualize scikit-learn's k-Nearest Neighbors (kNN) classification in F# with Plotly.",
+    "permalink": "/fsharp/knn-classification/",
+    "section": "ai_ml",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "line-charts",
+    "name": "Line Charts",
+    "description": "How to make line charts in F# with Plotly.",
+    "permalink": "/fsharp/line-charts/",
+    "section": "basic",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "lines-on-mapbox",
+    "name": "Lines on Mapbox",
+    "description": "How to draw a line on Map in F# with Plotly.",
+    "permalink": "/fsharp/lines-on-mapbox/",
+    "section": "maps",
+    "order": 2,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "bar-charts",
+    "name": "Bar Charts",
+    "description": "How to make Bar Charts in F# with Plotly.",
+    "permalink": "/fsharp/bar-charts/",
+    "section": "basic",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "renderers",
+    "name": "Displaying Figures",
+    "description": "Displaying Figures using Plotly's F# graphing library",
+    "permalink": "/fsharp/renderers/",
+    "section": "file_settings",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "filled-area-on-mapbox",
+    "name": "Filled Area on Maps",
+    "description": "How to make an area on Map F# with Plotly.",
+    "permalink": "/fsharp/filled-area-on-mapbox/",
+    "section": "maps",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "histograms",
+    "name": "Histograms",
+    "description": "How to make Histograms in F# with Plotly.",
+    "permalink": "/fsharp/histograms/",
+    "section": "statistical",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "animations",
+    "name": "Intro to Animations",
+    "description": "An introduction to creating animations with Plotly in F#.",
+    "permalink": "/fsharp/animations/",
+    "section": "animations",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "roc-and-pr-curves",
+    "name": "ROC and PR Curves",
+    "description": "Interpret the results of your classification using Receiver Operating Characteristics (ROC) and Precision-Recall (PR) Curves in F# with Plotly.",
+    "permalink": "/fsharp/roc-and-pr-curves/",
+    "section": "ai_ml",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "waterfall-charts",
+    "name": "Waterfall Charts",
+    "description": "How to make waterfall plots in F# with Plotly.",
+    "permalink": "/fsharp/waterfall-charts/",
+    "section": "financial",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "funnel-charts",
+    "name": "Funnel Chart",
+    "description": "How to make funnel-chart plots in F# with Plotly.",
+    "permalink": "/fsharp/funnel-charts/",
+    "section": "financial",
+    "order": 4,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "pie-charts",
+    "name": "Pie Charts",
+    "description": "How to make Pie charts in F# with Plotly.",
+    "permalink": "/fsharp/pie-charts/",
+    "section": "basic",
+    "order": 4,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "ternary-plots",
+    "name": "Ternary Plots",
+    "description": "How to make Ternary plots in F# with Plotly.",
+    "permalink": "/fsharp/ternary-plots/",
+    "section": "scientific",
+    "order": 4,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "2D-Histogram",
+    "name": "2D Histograms",
+    "description": "How to make 2D Histograms in F# with Plotly.",
+    "permalink": "/fsharp/2D-Histogram/",
+    "section": "statistical",
+    "order": 5,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "bubble-charts",
+    "name": "Bubble Charts",
+    "description": "How to make bubble charts in F# with Plotly.",
+    "permalink": "/fsharp/bubble-charts/",
+    "section": "basic",
+    "order": 5,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "log-plot",
+    "name": "Log Plots",
+    "description": "How to make Log plots in F# with Plotly.",
+    "permalink": "/fsharp/log-plot/",
+    "section": "scientific",
+    "order": 5,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "mapbox-density-heatmaps",
+    "name": "Mapbox Density Heatmap",
+    "description": "How to make a Mapbox Density Heatmap in F# with Plotly.",
+    "permalink": "/fsharp/mapbox-density-heatmaps/",
+    "section": "maps",
+    "order": 5,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "ohlc-charts",
+    "name": "OHLC Charts",
+    "description": "How to make interactive OHLC charts in F# with Plotly.",
+    "permalink": "/fsharp/ohlc-charts/",
+    "section": "financial",
+    "order": 5,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "splom",
+    "name": "Scatterplot Matrix",
+    "description": "How to make scatterplot matrices or sploms natively in F# with Plotly.",
+    "permalink": "/fsharp/splom/",
+    "section": "statistical",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "Basic-a-scatterplot-matrix-(splom)",
+        "text": "Basic a scatterplot matrix (splom)&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Splom-of-the-Iris-data-set",
+        "text": "Splom of the Iris data set&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Splom-for-the-diabetes-dataset",
+        "text": "Splom for the diabetes dataset&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "static-image-export",
+    "name": "Static Image Export",
+    "description": "Plotly allows you to save static images of your plots. Save the image to your local computer, or embed it inside your Jupyter notebooks as a static image.",
+    "permalink": "/fsharp/static-image-export/",
+    "section": "file_settings",
+    "order": 6,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "choropleth-maps",
+    "name": "Choropleth Maps",
+    "description": "How to make choropleth maps in F# with Plotly.",
+    "permalink": "/fsharp/choropleth-maps/",
+    "section": "maps",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "Natural-Earth-Vector-draws-boundaries-of-countries-according-to-defacto-status.-We-show-who-actually-controls-the-situation-on-the-ground.",
+        "text": "Natural Earth Vector draws boundaries of countries according to defacto status. We show who actually controls the situation on the ground.&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "filled-area-plots",
+    "name": "Filled Area",
+    "description": "How to make filled area charts in F# with Plotly.",
+    "permalink": "/fsharp/filled-area-plots/",
+    "section": "basic",
+    "order": 7,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "horizontal-bar-charts",
+    "name": "Horizontal Bar",
+    "description": "How to make horizontal bar charts in F# with Plotly.",
+    "permalink": "/fsharp/horizontal-bar-charts/",
+    "section": "basic",
+    "order": 8,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-axes",
+    "name": "3D Axes",
+    "description": "How to format axes of 3d plots in F# with Plotly.",
+    "permalink": "/fsharp/3d-axes/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-bubble-charts",
+    "name": "3D Bubble Charts",
+    "description": "How to format axes of 3D Bubble Charts in F# with Plotly.",
+    "permalink": "/fsharp/3d-bubble-charts/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-cone",
+    "name": "3D Cone Plots",
+    "description": "How to format axes of 3D Cone plots in F# with Plotly.",
+    "permalink": "/fsharp/3d-cone/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-isosurface-plots",
+    "name": "3D Isosurface Plots",
+    "description": "How to format axes of 3D Isosurface plots in F# with Plotly.",
+    "permalink": "/fsharp/3d-isosurface-plots/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-mesh",
+    "name": "3D Mesh Plots",
+    "description": "How to format axes of 3D Mesh plots in F# with Plotly.",
+    "permalink": "/fsharp/3d-mesh/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "streamtube-plot",
+    "name": "3D Streamtube Plots",
+    "description": "How to make 3D streamtube plots in F# with Plotly.",
+    "permalink": "/fsharp/streamtube-plot/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "sunburst-charts",
+    "name": "Sunburst Charts",
+    "description": "How to make Sunburst Charts in F# with Plotly.",
+    "permalink": "/fsharp/sunburst-charts/",
+    "section": "basic",
+    "order": 10,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "3d-volume-plots",
+    "name": "3D Volume Plots",
+    "description": "How to make 3D Volume plots in F# with Plotly.",
+    "permalink": "/fsharp/3d-volume-plots/",
+    "section": "3d_charts",
+    "order": 11,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "setting-graph-size",
+    "name": "Setting Graph Size",
+    "description": "How to manipulate the graph size, margins and background color.",
+    "permalink": "/fsharp/setting-graph-size/",
+    "section": "file_settings",
+    "order": 11,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "table",
+    "name": "Tables",
+    "description": "How to make tables in F# with Plotly.",
+    "permalink": "/fsharp/table/",
+    "section": "basic",
+    "order": 11,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "network-graphs",
+    "name": "Network Graphs",
+    "description": "How to make Network Graphs in Python with Plotly. One examples of a network graph with NetworkX",
+    "permalink": "/fsharp/network-graphs/",
+    "section": "scientific",
+    "order": 12,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "sankey-diagram",
+    "name": "Sankey Diagram",
+    "description": "How to make sankey charts in F# with Plotly.",
+    "permalink": "/fsharp/sankey-diagram/",
+    "section": "basic",
+    "order": 12,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "streamtube-plot",
+    "name": "3D Streamtube Plots",
+    "description": "How to make 3D streamtube plots in F# with Plotly.",
+    "permalink": "/fsharp/streamtube-plot/",
+    "section": "3d_charts",
+    "order": 13,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "treemaps",
+    "name": "Treemap Charts",
+    "description": "How to make Treemap Charts in F# with Plotly.",
+    "permalink": "/fsharp/treemaps/",
+    "section": "basic",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "Marker-Colors-(Not-Working)",
+        "text": "Marker Colors (Not Working)&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "TreemapColorWay",
+        "text": "TreemapColorWay&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Colorscale-(Not-Working)",
+        "text": "Colorscale (Not Working)&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "webgl-vs-svg",
+    "name": "WebGL vs SVG",
+    "description": "How to make WebGL Charts in F# with Plotly.",
+    "permalink": "/fsharp/webgl-vs-svg/",
+    "section": "basic",
+    "order": 14,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "categorical-axes",
+    "name": "Categorical Axes",
+    "description": "How to make categorical charts in F# with Plotly.",
+    "permalink": "/fsharp/categorical-axes/",
+    "section": "basic",
+    "order": 16,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "multiple-axes",
+    "name": "Multiple Axes",
+    "description": "How to make a graph with multiple axes (dual y-axis plots, plots with secondary axes) in F#.",
+    "permalink": "/fsharp/multiple-axes/",
+    "section": "file_settings",
+    "order": 16,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "colorscales",
+    "name": "Continuous Color Scales and Color Bars",
+    "description": "How to set, create and control continuous color scales and color bars in scatter, bar, map and heatmap figures.",
+    "permalink": "/fsharp/colorscales/",
+    "section": "file_settings",
+    "order": 20,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "marker-style",
+    "name": "Styling Markers",
+    "description": "How to style markers in F# with Plotly.",
+    "permalink": "/fsharp/marker-style/",
+    "section": "file_settings",
+    "order": 20,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "hover-text-and-formatting",
+    "name": "Hover Text and Formatting",
+    "description": "How to use hover text and formatting in F# with Plotly.",
+    "permalink": "/fsharp/hover-text-and-formatting/",
+    "section": "file_settings",
+    "order": 22,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "text-and-annotations",
+    "name": "Text and Annotations",
+    "description": "How to add text labels and annotations to plots in F#.",
+    "permalink": "/fsharp/text-and-annotations/",
+    "section": "file_settings",
+    "order": 22,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "shapes",
+    "name": "Shapes",
+    "description": "How to make SVG shapes in python. Examples of lines, circle, rectangle, and path.",
+    "permalink": "/fsharp/shapes/",
+    "section": "file_settings",
+    "order": 25,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "builtin-colorscales",
+    "name": "Built-in Continuous Color Scales",
+    "description": "A reference for the built-in named continuous (sequential, diverging and cyclical) color scales in Plotly.",
+    "permalink": "/fsharp/builtin-colorscales/",
+    "section": "file_settings",
+    "order": 27,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "discrete-color",
+    "name": "Discrete Colors",
+    "description": "How to use and configure discrete color sequences, also known as categorical or qualitative color scales.",
+    "permalink": "/fsharp/discrete-color/",
+    "section": "file_settings",
+    "order": 28,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "interactive-html-export",
+    "name": "Interactive HTML Export",
+    "description": "Plotly allows you to save interactive HTML versions of your figures to your local disk.",
+    "permalink": "/fsharp/interactive-html-export/",
+    "section": "file_settings",
+    "order": 31,
+    "redirect_from": [],
+    "headings": []
+  }
+]

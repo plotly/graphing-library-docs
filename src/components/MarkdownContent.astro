@@ -1,0 +1,40 @@
+---
+/**
+ * Starlight's page body, extended for this site.
+ *
+ * Adds the child-page cards that section pages declare through `children`,
+ * a deprecation notice from `status`, and the client script that draws
+ * committed figures after plotly.js has loaded from the page head.
+ * A legacy page has its body in a file. The component reads the file here.
+ */
+import { readFileSync } from "node:fs";
+import Default from "@astrojs/starlight/components/MarkdownContent.astro";
+import { withBase } from "../lib/with-base.ts";
+const { entry } = Astro.locals.starlightRoute;
+const { childPages = [], hasFigures = false, status, superseded_by, added_in, legacyFile } = entry.data;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+// Legacy pages link to the site by absolute path, so a preview under a subpath needs the base added
+const legacyHtml = legacyFile ? readFileSync(legacyFile, "utf8") : "";
+const legacyBody = base ? legacyHtml.replace(/(href|src)="\/(?!\/)/g, `$1="${base}/`) : legacyHtml;
+---
+<Default>
+  {status === "deprecated" && (
+    <div class="notice">This page is deprecated.{superseded_by && <> See <a href={withBase(superseded_by)}>{superseded_by}</a>.</>}</div>
+  )}
+  {added_in && <p class="badge">Added in plotly.js {added_in}</p>}
+  {legacyFile ? <Fragment set:html={legacyBody} /> : <slot />}
+  {childPages.length > 0 && (
+    <ul class="cards">
+      {childPages.map((c) => (
+        <li>
+          <a href={withBase(c.link)}>
+            {c.thumbnail && <img src={`https://images.plot.ly/plotly-documentation/${c.thumbnail}`} alt="" loading="lazy" />}
+            <strong>{c.title}</strong>
+            {c.description && <span>{c.description}</span>}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )}
+</Default>
+{hasFigures && <script is:inline src={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/example-runtime.js`}></script>}

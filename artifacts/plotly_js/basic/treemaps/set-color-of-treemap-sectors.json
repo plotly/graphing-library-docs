@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:953ade677447eb4422637167619c6a4a4f1ce74d034a6ee7cf3d7b8f5054032e",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/treemaps",
+      "permalink": "javascript/treemaps/",
+      "name": "Treemaps"
+    },
+    "example": {
+      "slug": "set-color-of-treemap-sectors",
+      "index": 3,
+      "name": "Set Color of Treemap Sectors",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "treemap",
+      "labels": ["A1", "A2", "A3", "A4", "A5", "B1", "B2"],
+      "parents": ["", "A1", "A2", "A3", "A4", "", "B1"],
+      "marker": {
+        "colors": ["pink", "royalblue", "lightgray", "purple", "cyan", "lightgray", "lightblue"]
+      }
+    }
+  ],
+  "layout": {}
+}

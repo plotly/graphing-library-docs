@@ -1,0 +1,42 @@
+<h3 id="supported-file-formats">Supported File Formats</h3>
+<p>With the <code>plotly</code> R package, you can export graphs you create as static images in the <code>.png</code>, <code>.jpg</code>/<code>.jpeg</code>, <code>.eps</code>, <code>.svg</code>, and/or <code>.pdf</code> formats using<a href="https://github.com/plotly/orca">Orca</a>, an open source command line tool for generating static images of graphs created with <a href="https://plotly.com/graphing-libraries">Plotly's graphing libraries</a>.</p>
+<p><strong>Note:</strong> It is important to be aware that R graphs containing WebGL-based traces (i.e. of type <code>scattergl</code>, <code>heatmapgl</code>, <code>contourgl</code>, <code>scatter3d</code>, <code>surface</code>, <code>mesh3d</code>, <code>scatterpolargl</code>, <code>cone</code>, <code>streamtube</code>, <code>splom</code>, and/or <code>parcoords</code>) will include encapsulated rasters instead of vectors for some parts of the image if they are exported as static images in a vector format like <code>.eps</code>, <code>.svg</code>, and/or <code>.pdf</code>.</p>
+<p><strong>Note</strong> Orca runs entirely locally and does not require internet access. No network requests are made to the Chart Studio or any other web service when you invoke the <code>orca()</code> function to export static images in your R session.</p>
+<h3 id="install-orca">Install Orca</h3>
+<p>Please follow the installation instructions which can be found on <a href="https://github.com/plotly/orca#installation">Orca's GitHub Page</a>.</p>
+<h3 id="export-r-graphs-as-static-images-using-orca">Export R Graphs As Static Images Using <code>orca()</code></h3>
+<p>To use Orca to export static images of the graphs you create with the <code>plotly</code> R package, you can use the built-in <code>orca()</code> function in versions <code>4.7.900</code> and above.</p>
+<p>You need to have the <a href="https://github.com/r-lib/processx"><code>processx</code></a> R package installed as well.</p>
+<p>The <code>orca()</code> function accepts two parameters. The first is the plot to be exported and second is the filename.</p>
+<p>For example, running the following commands in an R session would export the graph stored in <code>fig</code> in a file called <code>surface-plot.svg</code>:</p>
+<pre><code class="language-r">library(plotly)
+
+if (!require("processx")) install.packages("processx")
+fig &#x3C;- plot_ly(z = ~volcano) %>% add_surface()
+orca(fig, "surface-plot.svg")
+</code></pre>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

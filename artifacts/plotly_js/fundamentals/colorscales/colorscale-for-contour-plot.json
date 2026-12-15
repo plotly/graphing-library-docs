@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e721a68a01bca9d34be6a8af8ad0190cbbb96930aba689afcd69ef08c02ed6e3",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/colorscales",
+      "permalink": "javascript/colorscales/",
+      "name": "Colorscales"
+    },
+    "example": {
+      "slug": "colorscale-for-contour-plot",
+      "index": 15,
+      "name": "Colorscale for Contour Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [10, 10.625, 12.5, 15.625, 20],
+        [5.625, 6.25, 8.125, 11.25, 15.625],
+        [2.5, 3.125, 5, 8.125, 12.5],
+        [0.625, 1.25, 3.125, 6.25, 10.625],
+        [0, 0.625, 2.5, 5.625, 10]
+      ],
+      "type": "contour",
+      "colorscale": "Jet"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Colorscale for Contour Plot"
+    }
+  }
+}

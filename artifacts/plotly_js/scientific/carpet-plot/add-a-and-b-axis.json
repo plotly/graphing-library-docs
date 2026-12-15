@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:41680d3f7e6c743bd4b7c07a29f964b5f69acde4bb76422d6c4e73bbafb17277",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/carpet-plot",
+      "permalink": "javascript/carpet-plot/",
+      "name": "Carpet Plot"
+    },
+    "example": {
+      "slug": "add-a-and-b-axis",
+      "index": 3,
+      "name": "Add A and B axis",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "carpet",
+      "a": [4, 4, 4, 4.5, 4.5, 4.5, 5, 5, 5, 6, 6, 6],
+      "b": [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3],
+      "y": [2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10],
+      "aaxis": {
+        "tickprefix": "a = ",
+        "ticksuffix": "m",
+        "smoothing": 1,
+        "minorgridcount": 9
+      },
+      "baxis": {
+        "tickprefix": "b = ",
+        "ticksuffix": "Pa",
+        "smoothing": 1,
+        "minorgridcount": 9
+      }
+    }
+  ],
+  "layout": {}
+}

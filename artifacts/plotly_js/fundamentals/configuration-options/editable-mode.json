@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b2fb06fe10e1b889fcb29812b2ef026208db818d8a999915e7475adcea10fa03",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "editable-mode",
+      "index": 2,
+      "name": "Editable Mode",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4],
+      "y": [1, 5, 3, 7, 5],
+      "mode": "lines+markers",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [4, 0, 4, 6, 8],
+      "mode": "lines+markers",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Click Here<br>to Edit Chart Title"
+    }
+  },
+  "config": {
+    "editable": true
+  }
+}

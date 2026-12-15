@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d5d9c26306cb1a766992133b5ac6258a680fe6da05bb39740befa748bc07a99a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/waterfall-charts",
+      "permalink": "javascript/waterfall-charts/",
+      "name": "Waterfall Charts"
+    },
+    "example": {
+      "slug": "style-waterfall-chart",
+      "index": 4,
+      "name": "Style Waterfall Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "waterfall",
+      "x": [
+        ["2016", "2017", "2017", "2017", "2017", "2018", "2018", "2018", "2018"],
+        ["initial", "q1", "q2", "q3", "total", "q1", "q2", "q3", "total"]
+      ],
+      "measure": [
+        "absolute", "relative", "relative", "relative", "total", "relative", "relative", "relative", "total"
+      ],
+      "y": [10, 20, 30, -10, null, 10, 20, -40, null],
+      "base": 300,
+      "decreasing": {
+        "marker": {
+          "color": "Maroon",
+          "line": {
+            "color": "red",
+            "width": 2
+          }
+        }
+      },
+      "increasing": {
+        "marker": {
+          "color": "Teal"
+        }
+      },
+      "totals": {
+        "marker": {
+          "color": "deep sky blue",
+          "line": {
+            "color": "blue",
+            "width": 3
+          }
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Profit and loss statement"
+    },
+    "waterfallgap": 0.3,
+    "xaxis": {
+      "title": {
+        "text": ""
+      },
+      "tickfont": {
+        "size": 15
+      },
+      "ticks": "outside"
+    }
+  }
+}

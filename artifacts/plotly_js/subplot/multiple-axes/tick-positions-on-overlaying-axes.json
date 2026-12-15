@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4b1b2bc3cd9340ca9039ebc6e728049d9adadb86c6b26eaa944e63e40c1ee604",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/multiple-axes",
+      "permalink": "javascript/multiple-axes/",
+      "name": "Multiple Axes"
+    },
+    "example": {
+      "slug": "tick-positions-on-overlaying-axes",
+      "index": 3,
+      "name": "Tick Positions on Overlaying Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [40, 50, 60],
+      "name": "yaxis data",
+      "type": "scatter"
+    },
+    {
+      "x": [2, 3, 4],
+      "y": [4, 5, 6],
+      "name": "yaxis2 data",
+      "yaxis": "y2",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Independent Ticks on an Overlaying Axis"
+    },
+    "yaxis": {
+      "title": {
+        "text": "yaxis title"
+      }
+    },
+    "yaxis2": {
+      "title": {
+        "text": "yaxis2 title",
+        "font": {
+          "color": "rgb(148, 103, 189)"
+        }
+      },
+      "tickfont": {
+        "color": "rgb(148, 103, 189)"
+      },
+      "overlaying": "y",
+      "side": "right",
+      "tickmode": "auto"
+    }
+  }
+}

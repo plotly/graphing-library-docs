@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:6b4b970a62998b3d5c81adbee890811f245443b3534908bddbd09906e2f61a3a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/contour-plots",
+      "permalink": "javascript/contour-plots/",
+      "name": "Contour Plots"
+    },
+    "example": {
+      "slug": "setting-x-and-y-coordinates-in-a-contour-plot",
+      "index": 3,
+      "name": "Setting X and Y Coordinates in a Contour Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [10, 10.625, 12.5, 15.625, 20],
+        [5.625, 6.25, 8.125, 11.25, 15.625],
+        [2.5, 3.125, 5, 8.125, 12.5],
+        [0.625, 1.25, 3.125, 6.25, 10.625],
+        [0, 0.625, 2.5, 5.625, 10]
+      ],
+      "x": [-9, -6, -5, -3, -1],
+      "y": [0, 1, 4, 5, 7],
+      "type": "contour"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Setting the X and Y Coordinates in a Contour Plot"
+    }
+  }
+}

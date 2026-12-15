@@ -1,0 +1,117 @@
+<h3 id="set-the-coordinates">Set the Coordinates</h3>
+<p>To set the <code>x</code> and <code>y</code> coordinates use <code>x</code> and <code>y</code> attributes. If <code>x</code> coorindate values are ommitted a cheater plot will be created.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+    type = 'carpet',
+    y = c(2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10))
+</code></pre>
+<h3 id="add-parameter-values">Add Parameter Values</h3>
+<p>To save parameter values use <code>a</code> and <code>b</code> attributes.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+    type = 'carpet',
+    a = c(4, 4, 4, 4.5, 4.5, 4.5, 5, 5, 5, 6, 6, 6),
+    b = c(1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3),
+    y = c(2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-6dea6040cccab344adfe" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-6dea6040cccab344adfe">{"x":{"visdat":{"22267483a47b":["function () ","plotlyVisDat"]},"cur_data":"22267483a47b","attrs":{"22267483a47b":{"a":[4,4,4,4.5,4.5,4.5,5,5,5,6,6,6],"b":[1,2,3,1,2,3,1,2,3,1,2,3],"y":[2,3.5,4,3,4.5,5,5.5,6.5,7.5,8,8.5,10],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"carpet"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"aaxis":{"domain":[0,1],"automargin":true},"baxis":{"domain":[0,1],"automargin":true},"xaxis":{"domain":[0,1],"automargin":true},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"a":[4,4,4,4.5,4.5,4.5,5,5,5,6,6,6],"b":[1,2,3,1,2,3,1,2,3,1,2,3],"y":[2,3.5,4,3,4.5,5,5.5,6.5,7.5,8,8.5,10],"type":"carpet","xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="add-carpet-axes">Add Carpet Axes</h3>
+<p>Use <code>aaxis</code> or <code>baxis</code> lists to make changes to the axes. For a more detailed list of attributes refer to <a href="https://plotly.com/r/reference/#carpet-aaxis">R reference</a>.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+    type = 'carpet',
+    a = c(4, 4, 4, 4.5, 4.5, 4.5, 5, 5, 5, 6, 6, 6),
+    b = c(1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3),
+    y = c(2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10),
+    aaxis = list(
+      tickprefix = 'a = ',
+      ticksuffix = 'm',
+      smoothing = 1,
+      minorgridcount = 9
+      ),
+    baxis = list(
+      tickprefix = 'b = ',
+      ticksuffix = 'Pa',
+      smoothing = 1,
+      minorgridcount = 9
+      )
+    )
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-99c32f64f3078d9415f5" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-99c32f64f3078d9415f5">{"x":{"visdat":{"222635c3550c":["function () ","plotlyVisDat"]},"cur_data":"222635c3550c","attrs":{"222635c3550c":{"a":[4,4,4,4.5,4.5,4.5,5,5,5,6,6,6],"b":[1,2,3,1,2,3,1,2,3,1,2,3],"y":[2,3.5,4,3,4.5,5,5.5,6.5,7.5,8,8.5,10],"aaxis":{"tickprefix":"a = ","ticksuffix":"m","smoothing":1,"minorgridcount":9},"baxis":{"tickprefix":"b = ","ticksuffix":"Pa","smoothing":1,"minorgridcount":9},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"carpet"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"yaxis":{"domain":[0,1],"automargin":true,"title":[]},"aaxis":{"domain":[0,1],"automargin":true},"baxis":{"domain":[0,1],"automargin":true},"xaxis":{"domain":[0,1],"automargin":true},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"a":[4,4,4,4.5,4.5,4.5,5,5,5,6,6,6],"b":[1,2,3,1,2,3,1,2,3,1,2,3],"y":[2,3.5,4,3,4.5,5,5.5,6.5,7.5,8,8.5,10],"aaxis":{"tickprefix":"a = ","ticksuffix":"m","smoothing":1,"minorgridcount":9},"baxis":{"tickprefix":"b = ","ticksuffix":"Pa","smoothing":1,"minorgridcount":9},"type":"carpet","xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="style-carpet-axes">Style Carpet Axes</h3>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = 'carpet',
+  a = c(4, 4, 4, 4.5, 4.5, 4.5, 5, 5, 5, 6, 6, 6),
+  b = c(1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3),
+  y = c(2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10),
+  aaxis = list(
+    tickprefix = 'a = ',
+    ticksuffix = 'm',
+    smoothing = 1,
+    minorgridcount = 9,
+    minorgridwidth = 0.6,
+    minorgridcolor = 'white',
+    gridcolor = 'white',
+    color = 'white'
+  ),
+  baxis = list(
+    tickprefix = 'b = ',
+    ticksuffix = 'Pa',
+    smoothing = 1,
+    minorgridcount = 9,
+    minorgridwidth = 0.6,
+    gridcolor = 'white',
+    minorgridcolor = 'white',
+    color = 'white'
+  )
+) 
+fig &#x3C;- fig %>% layout(
+    plot_bgcolor = 'black', paper_bgcolor = 'black',
+    xaxis = list(showgrid = F, showticklabels = F),
+    yaxis = list(showgrid = F, showticklabels = F)
+  )
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-c16c0cbae0c367acf505" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-c16c0cbae0c367acf505">{"x":{"visdat":{"222621d3875d":["function () ","plotlyVisDat"]},"cur_data":"222621d3875d","attrs":{"222621d3875d":{"a":[4,4,4,4.5,4.5,4.5,5,5,5,6,6,6],"b":[1,2,3,1,2,3,1,2,3,1,2,3],"y":[2,3.5,4,3,4.5,5,5.5,6.5,7.5,8,8.5,10],"aaxis":{"tickprefix":"a = ","ticksuffix":"m","smoothing":1,"minorgridcount":9,"minorgridwidth":0.59999999999999998,"minorgridcolor":"white","gridcolor":"white","color":"white"},"baxis":{"tickprefix":"b = ","ticksuffix":"Pa","smoothing":1,"minorgridcount":9,"minorgridwidth":0.59999999999999998,"gridcolor":"white","minorgridcolor":"white","color":"white"},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"carpet"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"plot_bgcolor":"black","paper_bgcolor":"black","xaxis":{"domain":[0,1],"automargin":true,"showgrid":false,"showticklabels":false},"yaxis":{"domain":[0,1],"automargin":true,"showgrid":false,"showticklabels":false,"title":[]},"aaxis":{"domain":[0,1],"automargin":true},"baxis":{"domain":[0,1],"automargin":true},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"a":[4,4,4,4.5,4.5,4.5,5,5,5,6,6,6],"b":[1,2,3,1,2,3,1,2,3,1,2,3],"y":[2,3.5,4,3,4.5,5,5.5,6.5,7.5,8,8.5,10],"aaxis":{"tickprefix":"a = ","ticksuffix":"m","smoothing":1,"minorgridcount":9,"minorgridwidth":0.59999999999999998,"minorgridcolor":"white","gridcolor":"white","color":"white"},"baxis":{"tickprefix":"b = ","ticksuffix":"Pa","smoothing":1,"minorgridcount":9,"minorgridwidth":0.59999999999999998,"gridcolor":"white","minorgridcolor":"white","color":"white"},"type":"carpet","xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="add-points-and-contours">Add Points and Contours</h3>
+<p>To add points and lines to see <a href="https://plotly.com/r/carpet-scatter">Carpet Scatter Plots</a> or to add contours see <a href="https://plotly.com/r/carpet-contour">Carpet Contour Plots</a></p>
+<h3 id="reference">Reference</h3>
+<p>See <a href="https://plotly.com/r/reference/#carpet">https://plotly.com/r/reference/#carpet</a> for more information and options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

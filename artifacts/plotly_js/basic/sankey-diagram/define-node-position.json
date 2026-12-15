@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:146808cde9c8b1fb6ba1e5a691066cf107f31a10d272282e333669b6d2099884",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sankey-diagram",
+      "permalink": "javascript/sankey-diagram/",
+      "name": "Sankey Diagrams"
+    },
+    "example": {
+      "slug": "define-node-position",
+      "index": 4,
+      "name": "Define Node Position",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sankey",
+      "arrangement": "snap",
+      "node": {
+        "label": ["A", "B", "C", "D", "E", "F"],
+        "x": [0.2, 0.1, 0.5, 0.7, 0.3, 0.5],
+        "y": [0.7, 0.5, 0.2, 0.4, 0.2, 0.3],
+        "pad": 10
+      },
+      "link": {
+        "source": [0, 0, 1, 2, 5, 4, 3, 5],
+        "target": [5, 3, 4, 3, 0, 2, 2, 3],
+        "value": [1, 2, 1, 1, 1, 1, 1, 2]
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Sankey with manually positioned node"
+    }
+  }
+}

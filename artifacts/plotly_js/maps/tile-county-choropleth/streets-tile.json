@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:453fc1b707b10de951712e4d02544d7de2af3cd7d9b4992c902426a33721a5ce",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/tile-county-choropleth",
+      "permalink": "javascript/tile-county-choropleth/",
+      "name": "Choropleth Tile Map"
+    },
+    "example": {
+      "slug": "streets-tile",
+      "index": 2,
+      "name": "Streets Tile",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattermap",
+      "lon": [-86],
+      "lat": [34],
+      "marker": {
+        "size": 20,
+        "color": "purple"
+      }
+    },
+    {
+      "type": "choroplethmap",
+      "locations": ["AL"],
+      "z": [10],
+      "coloraxis": "coloraxis",
+      "geojson": {
+        "type": "Feature",
+        "id": "AL",
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-86, 35],
+              [-85, 34],
+              [-85, 32],
+              [-85, 32],
+              [-85, 32],
+              [-85, 32],
+              [-85, 31],
+              [-86, 31],
+              [-87, 31],
+              [-87, 31],
+              [-88, 30],
+              [-88, 30],
+              [-88, 30],
+              [-88, 30],
+              [-88, 34],
+              [-88, 35]
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "layout": {
+    "width": 600,
+    "height": 400,
+    "map": {
+      "style": "streets",
+      "center": {
+        "lon": -86,
+        "lat": 33
+      },
+      "zoom": 5
+    },
+    "marker": {
+      "line": {
+        "color": "blue"
+      }
+    },
+    "coloraxis": {
+      "showscale": false,
+      "colorscale": "Viridis"
+    }
+  }
+}

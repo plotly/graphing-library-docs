@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:cdce4b87597d9458258389292d9e579848189f8c97f186e295740ca75815c0a1",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/subplots",
+      "permalink": "javascript/subplots/",
+      "name": "Subplots"
+    },
+    "example": {
+      "slug": "multiple-custom-sized-subplots",
+      "index": 7,
+      "name": "Multiple Custom Sized Subplots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2],
+      "y": [1, 2],
+      "type": "scatter",
+      "name": "(1,1)"
+    },
+    {
+      "x": [1, 2],
+      "y": [1, 2],
+      "type": "scatter",
+      "name": "(1,2)",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "x": [1, 2],
+      "y": [1, 2],
+      "type": "scatter",
+      "name": "(1,2)",
+      "xaxis": "x3",
+      "yaxis": "y3"
+    },
+    {
+      "x": [1, 2],
+      "y": [1, 2],
+      "type": "scatter",
+      "name": "(1,2)",
+      "xaxis": "x4",
+      "yaxis": "y4"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Multiple Custom Sized Subplots"
+    },
+    "xaxis": {
+      "domain": [0, 0.45],
+      "anchor": "y1"
+    },
+    "yaxis": {
+      "domain": [0.5, 1],
+      "anchor": "x1"
+    },
+    "xaxis2": {
+      "domain": [0.55, 1],
+      "anchor": "y2"
+    },
+    "yaxis2": {
+      "domain": [0.8, 1],
+      "anchor": "x2"
+    },
+    "xaxis3": {
+      "domain": [0.55, 1],
+      "anchor": "y3"
+    },
+    "yaxis3": {
+      "domain": [0.5, 0.75],
+      "anchor": "x3"
+    },
+    "xaxis4": {
+      "domain": [0, 1],
+      "anchor": "y4"
+    },
+    "yaxis4": {
+      "domain": [0, 0.45],
+      "anchor": "x4"
+    }
+  }
+}

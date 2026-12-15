@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:07e246b1cc810888d41c8a96aac0a5b0577b98f0074b570576b6f57cd5190203",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/bullet-charts",
+      "permalink": "javascript/bullet-charts/",
+      "name": "Bullet Charts"
+    },
+    "example": {
+      "slug": "basic-bullet-charts",
+      "index": 1,
+      "name": "Basic Bullet Charts",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "indicator",
+      "mode": "number+gauge+delta",
+      "gauge": {
+        "shape": "bullet"
+      },
+      "delta": {
+        "reference": 300
+      },
+      "value": 220,
+      "domain": {
+        "x": [0, 1],
+        "y": [0, 1]
+      },
+      "title": {
+        "text": "Profit"
+      }
+    }
+  ],
+  "layout": {
+    "width": 600,
+    "height": 250
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:6e202b1bd74d80457985264ad3a7210266d4eb67d1daf33f460cacfaac302a60",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "categorical-axes",
+      "index": 12,
+      "name": "Categorical Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["A12", "BC2", 109, "12F", 215, 304],
+      "y": [1, 6, 3, 5, 1, 4],
+      "mode": "markers",
+      "type": "bar",
+      "name": "Team A",
+      "text": ["Apples", "Pears", "Peaches", "Bananas", "Pineapples", "Cherries"]
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "type": "category",
+      "title": {
+        "text": "Product Code"
+      }
+    },
+    "yaxis": {
+      "range": [0, 7],
+      "title": {
+        "text": "Number of Items in Stock"
+      }
+    },
+    "title": {
+      "text": "Inventory"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:ffe31ca777ac6d82441a772607aad43305f93fc5f5c7dbcacfa25d24ccc67e0a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/ohlc-charts",
+      "permalink": "javascript/ohlc-charts/",
+      "name": "OHLC Charts"
+    },
+    "example": {
+      "slug": "custom-hover-template",
+      "index": 6,
+      "name": "Custom Hover Template",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "ohlc",
+      "x": ["2013-10-10", "2013-11-10", "2013-12-10", "2014-01-10", "2014-02-10"],
+      "open": [33, 33.3, 33.5, 33, 34.1],
+      "high": [33.1, 33.3, 33.6, 33.2, 34.8],
+      "low": [32.7, 32.7, 32.8, 32.6, 32.8],
+      "close": [33, 32.9, 33.3, 33.1, 33.1],
+      "hovertemplate": "<b>%{x|%b %Y}</b><br>Open: $%{open:.2f}<br>High: $%{high:.2f}<br>Low: $%{low:.2f}<br>Close: $%{close:.2f}<extra></extra>"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "OHLC with a Custom Hover Template"
+    },
+    "xaxis": {
+      "rangeslider": {
+        "visible": false
+      }
+    }
+  }
+}

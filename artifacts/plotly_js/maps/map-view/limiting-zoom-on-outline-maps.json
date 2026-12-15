@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d6b2c1f1d5a303214946331aa79033dd98490edb0a0bbe6c419cb7a149fee67a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/map-view",
+      "permalink": "javascript/map-view/",
+      "name": "Map View and Zoom"
+    },
+    "example": {
+      "slug": "limiting-zoom-on-outline-maps",
+      "index": 4,
+      "name": "Limiting Zoom on Outline Maps",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattergeo",
+      "mode": "markers+text",
+      "lon": [2.35, 13.4, 12.5, -3.7],
+      "lat": [48.86, 52.52, 41.9, 40.42],
+      "text": ["Paris", "Berlin", "Rome", "Madrid"],
+      "textposition": "top center",
+      "marker": {
+        "size": 10,
+        "color": "#636efa"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Zoom Limited to 0.5x - 4x"
+    },
+    "geo": {
+      "scope": "europe",
+      "resolution": 50,
+      "showland": true,
+      "landcolor": "rgb(235, 235, 235)",
+      "projection": {
+        "scale": 1,
+        "minscale": 0.5,
+        "maxscale": 4
+      }
+    },
+    "showlegend": false,
+    "width": 700,
+    "height": 500
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:f9c422a88ca6d133bc8bba9f77a1a7b1cdc89eccbfc10cdddd0f63208985ded0",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/texttemplate",
+      "permalink": "javascript/texttemplate/",
+      "name": "Text Template"
+    },
+    "example": {
+      "slug": "customize-text-template",
+      "index": 2,
+      "name": "Customize Text Template",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterternary",
+      "a": [3, 2, 5],
+      "b": [2, 5, 2],
+      "c": [5, 2, 2],
+      "mode": "markers+text",
+      "text": ["A", "B", "C"],
+      "texttemplate": "%{text}<br>(%{a:.2f}, %{b:.2f}, %{c:.2f})",
+      "textposition": "bottom center",
+      "textfont": {
+        "family": "Times",
+        "size": [18, 21, 20],
+        "color": ["IndianRed", "MediumPurple", "DarkOrange"]
+      }
+    }
+  ],
+  "layout": {}
+}

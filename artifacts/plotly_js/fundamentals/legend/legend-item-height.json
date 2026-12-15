@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:ce2167cd7770a956bcbe3b5f33135674876159af4be1c3366f313a9d06eac287",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "legend-item-height",
+      "index": 14,
+      "name": "Legend Item Height",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [3, 4, 3, 5, 4],
+      "name": "Hatched",
+      "fill": "tozeroy",
+      "fillpattern": {
+        "shape": "/",
+        "size": 8
+      },
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [1, 2, 1.5, 2.5, 2],
+      "name": "Dotted",
+      "fill": "tozeroy",
+      "fillpattern": {
+        "shape": ".",
+        "size": 8
+      },
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "legend.itemheight: 24"
+    },
+    "legend": {
+      "itemheight": 24
+    }
+  }
+}

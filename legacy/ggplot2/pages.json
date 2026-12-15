@@ -1,0 +1,2235 @@
+[
+  {
+    "slug": "contour-plots",
+    "name": "Contour Plots",
+    "description": "How to make Contour Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/contour-plots/",
+    "section": "scientific",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-geom_contour-plot",
+        "text": "Basic geom_contour plot"
+      },
+      {
+        "depth": 3,
+        "slug": "coloured-plot",
+        "text": "Coloured Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "filled-plot",
+        "text": "Filled Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "error-bars",
+    "name": "Error Bars",
+    "description": "How to make Error Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/error-bars/",
+    "section": "statistical",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-error-bar",
+        "text": "Basic Error Bar"
+      },
+      {
+        "depth": 3,
+        "slug": "margin-error-bar",
+        "text": "Margin Error Bar"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "animations",
+    "name": "Intro to Animations",
+    "description": "How to create animations in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/animations/",
+    "section": "animations",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "frames",
+        "text": "Frames"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-example",
+        "text": "Basic Example"
+      },
+      {
+        "depth": 3,
+        "slug": "mulitple-trace-animations",
+        "text": "Mulitple Trace Animations"
+      },
+      {
+        "depth": 3,
+        "slug": "add-animation-options",
+        "text": "Add Animation Options"
+      },
+      {
+        "depth": 3,
+        "slug": "add-button-options",
+        "text": "Add Button Options"
+      },
+      {
+        "depth": 3,
+        "slug": "add-slider-options",
+        "text": "Add Slider Options"
+      },
+      {
+        "depth": 3,
+        "slug": "create-the-plot-in-one-function",
+        "text": "Create the plot in one function"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "ml-regression",
+    "name": "ML Regression",
+    "description": "How to make ML Regression Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/ml-regression/",
+    "section": "ai_ml",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "linear-regerssion-plot",
+        "text": "Linear regerssion plot"
+      },
+      {
+        "depth": 2,
+        "slug": "disaplay-additional-statistics",
+        "text": "Disaplay additional statistics"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "plot-data-from-csv",
+    "name": "Plot CSV Data",
+    "description": "How to Plot CSV Data in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/plot-data-from-csv/",
+    "section": "advanced_opt",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-from-csv",
+        "text": "Plot from CSV"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "line-and-scatter",
+    "name": "Scatter Plots",
+    "description": "How to make Scatter Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/line-and-scatter/",
+    "section": "basic",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-point-plot",
+        "text": "Default point plot"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-shapes-of-data-points",
+        "text": "Changing shapes of data points"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-size-of-data-points",
+        "text": "Changing size of data points"
+      },
+      {
+        "depth": 2,
+        "slug": "manually-setting-aesthetics",
+        "text": "Manually setting aesthetics"
+      },
+      {
+        "depth": 2,
+        "slug": "optional-shape-arguments",
+        "text": "Optional shape arguments"
+      },
+      {
+        "depth": 2,
+        "slug": "mix-multiples-shapes",
+        "text": "Mix multiples shapes"
+      },
+      {
+        "depth": 3,
+        "slug": "liner-regression",
+        "text": "Liner Regression"
+      },
+      {
+        "depth": 3,
+        "slug": "constrained-slope",
+        "text": "Constrained slope"
+      },
+      {
+        "depth": 3,
+        "slug": "stat-summary",
+        "text": "Stat Summary"
+      },
+      {
+        "depth": 3,
+        "slug": "line-order",
+        "text": "Line order"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-horizontal-line",
+        "text": "Adding horizontal line"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-points-to-line",
+        "text": "Adding points to line"
+      }
+    ]
+  },
+  {
+    "slug": "time-series",
+    "name": "Time Series and Date Axes",
+    "description": "How to make Time Series and Date Axes in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/time-series/",
+    "section": "financial",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "continuous-scale",
+        "text": "Continuous Scale"
+      },
+      {
+        "depth": 2,
+        "slug": "log-scale",
+        "text": "Log Scale"
+      },
+      {
+        "depth": 2,
+        "slug": "regression-trendlines",
+        "text": "Regression trendlines"
+      },
+      {
+        "depth": 2,
+        "slug": "charting-volume",
+        "text": "Charting volume"
+      },
+      {
+        "depth": 2,
+        "slug": "themes",
+        "text": "Themes"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "box-plots",
+    "name": "Box Plots",
+    "description": "How to make Box Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/box-plots/",
+    "section": "statistical",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-boxplot",
+        "text": "Basic Boxplot"
+      },
+      {
+        "depth": 3,
+        "slug": "colored-boxplot",
+        "text": "Colored Boxplot"
+      },
+      {
+        "depth": 3,
+        "slug": "flipped-boxplot",
+        "text": "Flipped Boxplot"
+      },
+      {
+        "depth": 3,
+        "slug": "boxplot-w-stats",
+        "text": "Boxplot w/ Stats"
+      },
+      {
+        "depth": 3,
+        "slug": "boxplot-facets",
+        "text": "Boxplot Facets"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-facets",
+        "text": "Time Series Facets"
+      },
+      {
+        "depth": 3,
+        "slug": "outliers",
+        "text": "Outliers"
+      },
+      {
+        "depth": 3,
+        "slug": "linewidth",
+        "text": "Linewidth"
+      },
+      {
+        "depth": 3,
+        "slug": "whiskers",
+        "text": "Whiskers"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "cumulative-animations",
+    "name": "Cumulative Animations",
+    "description": "How to create cumulative animations in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/cumulative-animations/",
+    "section": "animations",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "frames",
+        "text": "Frames"
+      },
+      {
+        "depth": 3,
+        "slug": "cumulative-lines-animation",
+        "text": "Cumulative Lines Animation"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "heatmaps",
+    "name": "Heatmaps",
+    "description": "How to make Heatmaps plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/heatmaps/",
+    "section": "statistical",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-2d-heatmap",
+        "text": "Basic 2d Heatmap"
+      },
+      {
+        "depth": 3,
+        "slug": "customized-colours",
+        "text": "Customized Colours"
+      },
+      {
+        "depth": 3,
+        "slug": "weighted-data",
+        "text": "Weighted Data"
+      },
+      {
+        "depth": 3,
+        "slug": "with-facets",
+        "text": "With Facets"
+      },
+      {
+        "depth": 3,
+        "slug": "customized-appearance",
+        "text": "Customized Appearance"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-geom_tile-graph",
+        "text": "Basic geom_tile graph"
+      },
+      {
+        "depth": 3,
+        "slug": "adjusting-appearance",
+        "text": "Adjusting appearance"
+      },
+      {
+        "depth": 3,
+        "slug": "geom_tile-with-viridis-colour-scheme",
+        "text": "geom_tile with viridis colour scheme"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "knn-classification",
+    "name": "kNN Classification",
+    "description": "How to do kNN Classification in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/knn-classification/",
+    "section": "ai_ml",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-clustered-scatterplot",
+        "text": "Default clustered scatterplot"
+      },
+      {
+        "depth": 2,
+        "slug": "using-cluster-package",
+        "text": "Using cluster package"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-cluster-converx",
+        "text": "Plotting cluster converx"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-cluster-probability-ellipse",
+        "text": "Plotting cluster probability ellipse"
+      },
+      {
+        "depth": 2,
+        "slug": "silhouette-plot",
+        "text": "Silhouette plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "random-walk",
+    "name": "Random Walk",
+    "description": "How to make Random Walk in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/random-walk/",
+    "section": "advanced_opt",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "random-walk-in-1d",
+        "text": "Random Walk in 1D"
+      },
+      {
+        "depth": 2,
+        "slug": "random-walk-in-2d",
+        "text": "Random Walk in 2D"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bar-charts",
+    "name": "Bar Plots",
+    "description": "How to make Bar Plots plots ggplot2 with Plotly.",
+    "permalink": "/ggplot2/bar-charts/",
+    "section": "basic",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-bar-plot",
+        "text": "Default bar plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-colour",
+        "text": "Add colour"
+      },
+      {
+        "depth": 2,
+        "slug": "stacking-bar-plots",
+        "text": "Stacking bar plots"
+      },
+      {
+        "depth": 2,
+        "slug": "showing-mean",
+        "text": "Showing mean"
+      },
+      {
+        "depth": 2,
+        "slug": "using-binwidth",
+        "text": "Using binwidth"
+      },
+      {
+        "depth": 2,
+        "slug": "error-bars",
+        "text": "Error Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "ordered-bar-chart",
+        "text": "Ordered Bar Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "precentages",
+        "text": "Precentages"
+      },
+      {
+        "depth": 2,
+        "slug": "reordered-bar-chart",
+        "text": "Reordered Bar Chart"
+      }
+    ]
+  },
+  {
+    "slug": "histograms",
+    "name": "Histograms",
+    "description": "How to make Histogram Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/histograms/",
+    "section": "statistical",
+    "order": 3,
+    "redirect_from": [
+      "/ggplot2/histograms/"
+    ],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-histogram",
+        "text": "Basic Histogram"
+      },
+      {
+        "depth": 3,
+        "slug": "add-lines",
+        "text": "Add Lines"
+      },
+      {
+        "depth": 3,
+        "slug": "add-facet",
+        "text": "Add Facet"
+      },
+      {
+        "depth": 3,
+        "slug": "probability-x26-density",
+        "text": "Probability &#x26; Density"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "roc-and-pr-curves",
+    "name": "ROC and PR Curves",
+    "description": "How to make ROC and PR Curves in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/roc-and-pr-curves/",
+    "section": "ai_ml",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "roc-curve",
+        "text": "Roc curve"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-legend",
+        "text": "Modify legend"
+      },
+      {
+        "depth": 2,
+        "slug": "confidence-regions",
+        "text": "Confidence regions"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-roc-curves",
+        "text": "Multiple ROC curves"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "waterfall-charts",
+    "name": "Waterfall Charts",
+    "description": "How to make Waterfall Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/waterfall-charts/",
+    "section": "financial",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-waterfall-plot",
+        "text": "Default waterfall plot"
+      },
+      {
+        "depth": 2,
+        "slug": "adjusting-colours-and-labels",
+        "text": "Adjusting colours and labels"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-maps",
+    "name": "Bubble Maps",
+    "description": "How to make Bubble Maps in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/bubble-maps/",
+    "section": "maps",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-scatterplot-map",
+        "text": "Basic scatterplot map"
+      },
+      {
+        "depth": 2,
+        "slug": "basic-bubble-map",
+        "text": "Basic bubble map"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "distplot",
+    "name": "Distplots",
+    "description": "How to make Distplots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/distplot/",
+    "section": "statistical",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-density-plot",
+        "text": "Basic Density Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "density-x26-facet",
+        "text": "Density &#x26; Facet"
+      },
+      {
+        "depth": 3,
+        "slug": "multiple-density-plot",
+        "text": "Multiple Density Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "stacked-density-plot",
+        "text": "Stacked Density Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "overlay-histogram",
+        "text": "Overlay Histogram"
+      },
+      {
+        "depth": 3,
+        "slug": "overlay-scatterplot",
+        "text": "Overlay Scatterplot"
+      },
+      {
+        "depth": 3,
+        "slug": "kernel-density-estimate",
+        "text": "Kernel Density Estimate"
+      },
+      {
+        "depth": 3,
+        "slug": "kernel-density-plot",
+        "text": "Kernel Density Plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "funnel-charts",
+    "name": "Funnel Chart",
+    "description": "How to make Funnel Chart in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/funnel-charts/",
+    "section": "financial",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "funnel-plot-example",
+        "text": "Funnel plot example"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "pca-visualization",
+    "name": "PCA Visualization",
+    "description": "How to do PCA Visualization in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/pca-visualization/",
+    "section": "ai_ml",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "default-plot",
+        "text": "Default plot"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-data-labels",
+        "text": "Adding data labels"
+      },
+      {
+        "depth": 2,
+        "slug": "displaying-eigenvectors",
+        "text": "Displaying eigenvectors."
+      }
+    ]
+  },
+  {
+    "slug": "smoothing",
+    "name": "Smoothing",
+    "description": "How to use Smoothing in ggplot2 online to add a line with specified slope and intercept to the plot.",
+    "permalink": "/ggplot2/smoothing/",
+    "section": "advanced_opt",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "gaussian",
+        "text": "Gaussian"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-line-x26-fit",
+        "text": "Horizontal Line &#x26; Fit"
+      },
+      {
+        "depth": 3,
+        "slug": "facets",
+        "text": "Facets"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "2D-Histogram",
+    "name": "2D-Histogram",
+    "description": "How to make 2D-Histogram Plots plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/2D-Histogram/",
+    "section": "statistical",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-2d-graph",
+        "text": "Basic 2D Graph"
+      },
+      {
+        "depth": 3,
+        "slug": "filled",
+        "text": "Filled"
+      },
+      {
+        "depth": 3,
+        "slug": "preset-colourscale",
+        "text": "Preset Colourscale"
+      },
+      {
+        "depth": 3,
+        "slug": "customized-colourscale",
+        "text": "Customized Colourscale"
+      },
+      {
+        "depth": 3,
+        "slug": "overlaid-points",
+        "text": "Overlaid Points"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-charts",
+    "name": "Bubble Charts",
+    "description": "How to make Bubble Charts plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/bubble-charts/",
+    "section": "basic",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-bubble-chart",
+        "text": "Default bubble chart"
+      },
+      {
+        "depth": 2,
+        "slug": "controlling-size",
+        "text": "Controlling size"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-colour",
+        "text": "Adding colour"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "log-plot",
+    "name": "Log Plots",
+    "description": "How to make Log Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/log-plot/",
+    "section": "scientific",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "setting-axis-to-log2-scale",
+        "text": "Setting axis to log2 scale"
+      },
+      {
+        "depth": 2,
+        "slug": "setting-axis-to-log10-scale",
+        "text": "Setting axis to log10 scale"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "ohlc-charts",
+    "name": "OHLC Charts",
+    "description": "How to make OHLC Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/ohlc-charts/",
+    "section": "financial",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-plot",
+        "text": "Default plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "dendrogram",
+    "name": "Dendrograms",
+    "description": "How to make Dendrograms in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/dendrogram/",
+    "section": "scientific",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-dentogram",
+        "text": "Default dentogram"
+      },
+      {
+        "depth": 2,
+        "slug": "triangular-segments",
+        "text": "Triangular segments"
+      },
+      {
+        "depth": 2,
+        "slug": "regression-tree-diagrams",
+        "text": "Regression tree diagrams"
+      },
+      {
+        "depth": 2,
+        "slug": "classification-tree-diagrams",
+        "text": "Classification tree diagrams"
+      },
+      {
+        "depth": 2,
+        "slug": "twins-diagrams-agnes-and-diana",
+        "text": "Twins diagrams: agnes and diana"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "dot-plots",
+    "name": "Dot Plots",
+    "description": "How to make Dot Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/dot-plots/",
+    "section": "basic",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-dotplot",
+        "text": "Default dotplot"
+      },
+      {
+        "depth": 2,
+        "slug": "increase-dot-size",
+        "text": "Increase dot size"
+      },
+      {
+        "depth": 2,
+        "slug": "various-stack-methods",
+        "text": "Various stack methods"
+      },
+      {
+        "depth": 2,
+        "slug": "hiding-y-axis",
+        "text": "Hiding y axis"
+      },
+      {
+        "depth": 2,
+        "slug": "overlapping-dots-vertically",
+        "text": "Overlapping dots vertically"
+      },
+      {
+        "depth": 2,
+        "slug": "expanding-dot-diameter",
+        "text": "Expanding dot diameter"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-fill-colour-and-stroke-witdth",
+        "text": "Changing fill colour and stroke witdth"
+      },
+      {
+        "depth": 2,
+        "slug": "stacking-along-y-axis",
+        "text": "Stacking along y axis"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-colour-with-dodge-position",
+        "text": "Changing colour with dodge position"
+      },
+      {
+        "depth": 2,
+        "slug": "aligning-bins-between-groups",
+        "text": "Aligning bins between groups"
+      },
+      {
+        "depth": 2,
+        "slug": "stacking-groups-with-different-fill",
+        "text": "Stacking groups with different fill"
+      },
+      {
+        "depth": 2,
+        "slug": "flip-plot-orientation",
+        "text": "Flip plot orientation"
+      }
+    ]
+  },
+  {
+    "slug": "splom",
+    "name": "Scatterplot Matrix",
+    "description": "How to make Scatterplot Matrix using `ggpairs()` in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/splom/",
+    "section": "statistical",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-splot-plot",
+        "text": "Default splot plot"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-correlation",
+        "text": "Visualize correlation"
+      },
+      {
+        "depth": 2,
+        "slug": "split-by-group",
+        "text": "Split by group"
+      },
+      {
+        "depth": 2,
+        "slug": "change-plot-types",
+        "text": "Change plot types"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "choropleth-maps",
+    "name": "Choropleth Maps",
+    "description": "How to make Choropleth Maps in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/choropleth-maps/",
+    "section": "maps",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "county-level-boundaries",
+        "text": "County-Level Boundaries"
+      },
+      {
+        "depth": 2,
+        "slug": "county-level-choropleths",
+        "text": "County-Level Choropleths"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "facet-plots",
+    "name": "Facet Plots",
+    "description": "How to make Facet Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/facet-plots/",
+    "section": "statistical",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic",
+        "text": "Basic"
+      },
+      {
+        "depth": 3,
+        "slug": "horizontal-grid",
+        "text": "Horizontal Grid"
+      },
+      {
+        "depth": 3,
+        "slug": "free-scale",
+        "text": "Free Scale"
+      },
+      {
+        "depth": 3,
+        "slug": "free-y-axis",
+        "text": "Free Y Axis"
+      },
+      {
+        "depth": 3,
+        "slug": "varied-range",
+        "text": "Varied Range"
+      },
+      {
+        "depth": 3,
+        "slug": "time-series-data",
+        "text": "Time Series Data"
+      },
+      {
+        "depth": 3,
+        "slug": "geom-line",
+        "text": "Geom Line"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "filled-area-plots",
+    "name": "Filled Area",
+    "description": "How to make Filled Area Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/filled-area-plots/",
+    "section": "basic",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-stacked-area-plot",
+        "text": "Basic stacked area plot"
+      },
+      {
+        "depth": 2,
+        "slug": "control-stacking-order",
+        "text": "Control stacking order"
+      },
+      {
+        "depth": 2,
+        "slug": "proportional-stack",
+        "text": "Proportional stack"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bullet-charts",
+    "name": "Bullet Charts",
+    "description": "How to make Bullet Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/bullet-charts/",
+    "section": "financial",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-plot",
+        "text": "Default plot"
+      },
+      {
+        "depth": 2,
+        "slug": "size-of-the-plot",
+        "text": "Size of the plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "horizontal-bar-charts",
+    "name": "Horizontal Bar",
+    "description": "How to make Horizontal Bar plots ggplot2 with Plotly.",
+    "permalink": "/ggplot2/horizontal-bar-charts/",
+    "section": "basic",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "changing-bar-plot-orientation",
+        "text": "Changing bar plot orientation"
+      },
+      {
+        "depth": 2,
+        "slug": "stacking-bar-plots",
+        "text": "Stacking bar plots"
+      }
+    ]
+  },
+  {
+    "slug": "configuration-options",
+    "name": "Configuration Options For Embedded Chart Studio Graphs",
+    "description": "How to set configuration options of embedded Chart Studio graphs in ggplot2. Examples of both online and offline configurations.",
+    "permalink": "/ggplot2/configuration-options/",
+    "section": "file_settings",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "gantt",
+    "name": "Gantt Charts",
+    "description": "How to make Gantt Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/gantt/",
+    "section": "basic",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "gantt-chart",
+        "text": "Gantt chart"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "parallel-coordinates-plot",
+    "name": "Parallel Coordinates Plot",
+    "description": "How to make Parallel Coordinates Plot in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/parallel-coordinates-plot/",
+    "section": "scientific",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-parallel-coordinates-plot",
+        "text": "Default parallel coordinates plot"
+      },
+      {
+        "depth": 2,
+        "slug": "custom-colour-theme-and-style",
+        "text": "Custom colour, theme and style"
+      },
+      {
+        "depth": 2,
+        "slug": "scaling",
+        "text": "Scaling"
+      },
+      {
+        "depth": 2,
+        "slug": "highlight-a-group",
+        "text": "Highlight a group"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "pareto-plots",
+    "name": "Pareto Plots",
+    "description": "How to make Pareto Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/pareto-plots/",
+    "section": "financial",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-pareto-plot",
+        "text": "Default pareto plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "maps-sf",
+    "name": "Simple Features in Maps",
+    "description": "How to use Simple Features in Maps with Plotly.",
+    "permalink": "/ggplot2/maps-sf/",
+    "section": "maps",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "introduction",
+        "text": "Introduction"
+      },
+      {
+        "depth": 3,
+        "slug": "basic-sf",
+        "text": "Basic sf"
+      },
+      {
+        "depth": 3,
+        "slug": "using-native-plotly",
+        "text": "Using Native Plotly"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "quiver-plots",
+    "name": "Quiver Plots",
+    "description": "How to use make Quiver Plots with `geom_spoke` in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/quiver-plots/",
+    "section": "scientific",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-example",
+        "text": "Basic Example"
+      },
+      {
+        "depth": 3,
+        "slug": "reference",
+        "text": "Reference"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "setting-graph-size",
+    "name": "Setting Graph Size",
+    "description": "How to Set Graph Size in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/setting-graph-size/",
+    "section": "file_settings",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-plot",
+        "text": "Default plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-margin",
+        "text": "Add margin"
+      },
+      {
+        "depth": 2,
+        "slug": "change-background-colour",
+        "text": "Change background colour"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "violin",
+    "name": "Violin Plots",
+    "description": "How to make Violin Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/violin/",
+    "section": "statistical",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-violin-plot",
+        "text": "Default violin plot"
+      },
+      {
+        "depth": 2,
+        "slug": "flip-plot-orientation",
+        "text": "Flip plot orientation"
+      },
+      {
+        "depth": 2,
+        "slug": "add-data-points-with-jitter",
+        "text": "Add data points with jitter"
+      },
+      {
+        "depth": 2,
+        "slug": "scaling-maximum-width",
+        "text": "Scaling maximum width"
+      },
+      {
+        "depth": 2,
+        "slug": "disabling-default-trim",
+        "text": "Disabling default trim"
+      },
+      {
+        "depth": 2,
+        "slug": "closer-density-fit",
+        "text": "Closer density fit"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-fill",
+        "text": "Adding fill"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-border-colour",
+        "text": "Changing border colour"
+      },
+      {
+        "depth": 2,
+        "slug": "enabling-quartiles",
+        "text": "Enabling quartiles"
+      }
+    ]
+  },
+  {
+    "slug": "tick-formatting",
+    "name": "Formatting Ticks",
+    "description": "How to modify axis ticks in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/tick-formatting/",
+    "section": "file_settings",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "axis-labels",
+        "text": "Axis Labels"
+      }
+    ]
+  },
+  {
+    "slug": "scatter-plots-on-maps",
+    "name": "Scatter Plots on Maps",
+    "description": "How to make Scatter Plots on Maps plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/scatter-plots-on-maps/",
+    "section": "maps",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-map-plot",
+        "text": "Default map plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-capital-cities-data",
+        "text": "Add capital cities data"
+      },
+      {
+        "depth": 2,
+        "slug": "add-more-map-data-to-the-plot",
+        "text": "Add more map data to the plot"
+      }
+    ]
+  },
+  {
+    "slug": "figure-labels",
+    "name": "Setting the Font, Title, Legend Entries, and Axis Titles",
+    "description": "How to Set the Font, Title, Legend Entries, and Axis Titles in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/figure-labels/",
+    "section": "file_settings",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "automatic-labelling-with-ggplot2",
+        "text": "Automatic Labelling with ggplot2"
+      },
+      {
+        "depth": 2,
+        "slug": "manually-specified-labels",
+        "text": "Manually specified labels"
+      },
+      {
+        "depth": 2,
+        "slug": "change-color-size-style-of-text",
+        "text": "Change color, size, style of text"
+      },
+      {
+        "depth": 2,
+        "slug": "align-title",
+        "text": "Align title"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "axes",
+    "name": "Axes",
+    "description": "How to work with Axes in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/axes/",
+    "section": "file_settings",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-plot",
+        "text": "Default plot"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-axis-limits",
+        "text": "Changing axis limits"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-axis-ticks",
+        "text": "Changing axis ticks"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-tick-labels",
+        "text": "Changing tick labels"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-position-of-labels",
+        "text": "Changing position of labels"
+      },
+      {
+        "depth": 2,
+        "slug": "y-axis-example",
+        "text": "Y-axis example"
+      },
+      {
+        "depth": 2,
+        "slug": "discrete-axis-labels",
+        "text": "Discrete axis labels"
+      },
+      {
+        "depth": 2,
+        "slug": "remove-axis-labels",
+        "text": "Remove Axis Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "vertical-text-orientation",
+        "text": "Vertical Text Orientation"
+      },
+      {
+        "depth": 2,
+        "slug": "angled-text-orientation",
+        "text": "Angled Text Orientation"
+      }
+    ]
+  },
+  {
+    "slug": "treemaps",
+    "name": "Treemap Charts",
+    "description": "How to make Treemap Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/treemaps/",
+    "section": "basic",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-tree-map",
+        "text": "Basic tree map"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-legend",
+        "text": "Adding legend"
+      },
+      {
+        "depth": 2,
+        "slug": "subgrouping-tiles",
+        "text": "Subgrouping tiles"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "legend",
+    "name": "Legends",
+    "description": "How to work with Legends in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/legend/",
+    "section": "file_settings",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-box-plot",
+        "text": "Default box plot"
+      },
+      {
+        "depth": 2,
+        "slug": "change-the-legend-position",
+        "text": "Change the legend position"
+      },
+      {
+        "depth": 2,
+        "slug": "change-the-legend-title-and-text-font-styles",
+        "text": "Change the legend title and text font styles"
+      },
+      {
+        "depth": 2,
+        "slug": "change-the-background-color-of-the-legend-box",
+        "text": "Change the background color of the legend box"
+      },
+      {
+        "depth": 2,
+        "slug": "change-the-order-of-legend-items",
+        "text": "Change the order of legend items"
+      },
+      {
+        "depth": 2,
+        "slug": "remove-the-plot-legend",
+        "text": "Remove the plot legend"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "strip-charts",
+    "name": "Strip Charts",
+    "description": "How to make Strip Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/strip-charts/",
+    "section": "statistical",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-stripchart",
+        "text": "Basic stripchart"
+      },
+      {
+        "depth": 2,
+        "slug": "change-point-size",
+        "text": "Change point size"
+      },
+      {
+        "depth": 2,
+        "slug": "change-shape",
+        "text": "Change shape"
+      },
+      {
+        "depth": 2,
+        "slug": "add-summary-statistics",
+        "text": "Add summary statistics"
+      },
+      {
+        "depth": 2,
+        "slug": "add-box-plot",
+        "text": "Add box plot"
+      },
+      {
+        "depth": 2,
+        "slug": "colour-data-by-groups",
+        "text": "Colour data by groups"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "continuous-error-bars",
+    "name": "Continuous Error Bands",
+    "description": "How to make Continuous Error Bands in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/continuous-error-bars/",
+    "section": "statistical",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-error-bar-plot",
+        "text": "Default error bar plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-jitter",
+        "text": "Add jitter"
+      },
+      {
+        "depth": 2,
+        "slug": "create-groups",
+        "text": "Create groups"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "radar-chart",
+    "name": "Radar Charts",
+    "description": "How to make Radar Charts in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/radar-chart/",
+    "section": "scientific",
+    "order": 17,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-radar-plot",
+        "text": "Default radar plot"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-style",
+        "text": "Adding style"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-multiple-groups",
+        "text": "Plotting multiple groups"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "stem-plots",
+    "name": "Stem Plots",
+    "description": "How to make Stem Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/stem-plots/",
+    "section": "statistical",
+    "order": 17,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "stem-plot",
+        "text": "Stem plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "marker-style",
+    "name": "Styling Markers",
+    "description": "How to Style Markers in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/marker-style/",
+    "section": "file_settings",
+    "order": 19,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-point-plot",
+        "text": "Default point plot"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-shapes-of-data-points",
+        "text": "Changing shapes of data points"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-size-of-data-points",
+        "text": "Changing size of data points"
+      },
+      {
+        "depth": 2,
+        "slug": "manually-setting-aesthetics",
+        "text": "Manually setting aesthetics"
+      },
+      {
+        "depth": 2,
+        "slug": "optional-shape-arguments",
+        "text": "Optional shape arguments"
+      },
+      {
+        "depth": 2,
+        "slug": "mix-multiples-shapes",
+        "text": "Mix multiples shapes"
+      }
+    ]
+  },
+  {
+    "slug": "colorscales",
+    "name": "Continuous Color Scales and Color Bars",
+    "description": "How to make Continuous Color Scales and Color Bars in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/colorscales/",
+    "section": "file_settings",
+    "order": 20,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-colour-scale",
+        "text": "Default colour scale"
+      },
+      {
+        "depth": 2,
+        "slug": "diverging-colour-scales",
+        "text": "Diverging colour scales"
+      },
+      {
+        "depth": 2,
+        "slug": "custom-colour-gradient",
+        "text": "Custom colour gradient"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-colour-choices-with-low-and-high",
+        "text": "Adjust colour choices with low and high"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "stair-plots",
+    "name": "Stair Plots",
+    "description": "How to make Stair Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/stair-plots/",
+    "section": "basic",
+    "order": 20,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-stair-plot",
+        "text": "Default stair plot"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "bubblecloud",
+    "name": "Bubblecloud Plots",
+    "description": "How to make a Bubblecloud Plots using ggplotly with Plotly.",
+    "permalink": "/ggplot2/bubblecloud/",
+    "section": "basic",
+    "order": 21,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-text-graph",
+        "text": "Basic Text Graph"
+      },
+      {
+        "depth": 3,
+        "slug": "overlaid-points",
+        "text": "Overlaid Points"
+      },
+      {
+        "depth": 3,
+        "slug": "customed-colour-and-size-scale",
+        "text": "Customed Colour and Size Scale"
+      },
+      {
+        "depth": 3,
+        "slug": "adding-a-regression",
+        "text": "Adding a regression"
+      },
+      {
+        "depth": 3,
+        "slug": "customized-formatting",
+        "text": "Customized Formatting"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "text-and-annotations",
+    "name": "Text and Annotations",
+    "description": "Adding annotations in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/text-and-annotations/",
+    "section": "file_settings",
+    "order": 21,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-annotate",
+        "text": "Default annotate"
+      },
+      {
+        "depth": 2,
+        "slug": "usin-range",
+        "text": "Usin range"
+      },
+      {
+        "depth": 2,
+        "slug": "creating-rectangle",
+        "text": "Creating rectangle"
+      },
+      {
+        "depth": 2,
+        "slug": "creating-segment",
+        "text": "Creating segment"
+      },
+      {
+        "depth": 2,
+        "slug": "creating-pointrange",
+        "text": "Creating pointrange"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-multiple-labels-manually",
+        "text": "Adding multiple labels manually"
+      },
+      {
+        "depth": 2,
+        "slug": "stlying-label-text",
+        "text": "Stlying label text"
+      },
+      {
+        "depth": 2,
+        "slug": "default-raster-plot",
+        "text": "Default raster plot"
+      },
+      {
+        "depth": 2,
+        "slug": "fill-the-whole-raster-plot",
+        "text": "Fill the whole raster plot"
+      },
+      {
+        "depth": 2,
+        "slug": "sequential-raster",
+        "text": "Sequential raster"
+      },
+      {
+        "depth": 2,
+        "slug": "interploate-raster-colours",
+        "text": "Interploate raster colours"
+      }
+    ]
+  },
+  {
+    "slug": "line-charts",
+    "name": "Line Charts",
+    "description": "How to make Line Charts in ggplot2 with geom_line in Plotly.",
+    "permalink": "/ggplot2/line-charts/",
+    "section": "file_settings",
+    "order": 22,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "vertical-plot-orientation",
+        "text": "Vertical plot orientation"
+      },
+      {
+        "depth": 2,
+        "slug": "step-plot",
+        "text": "Step plot"
+      },
+      {
+        "depth": 2,
+        "slug": "path-plot",
+        "text": "Path plot"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-colour",
+        "text": "Adding colour"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-symbols",
+        "text": "Adding symbols"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-breaks-to-the-line",
+        "text": "Adding breaks to the line"
+      },
+      {
+        "depth": 2,
+        "slug": "setting-line-type-colour-size",
+        "text": "Setting line type, colour, size"
+      }
+    ]
+  },
+  {
+    "slug": "hover-text-and-formatting",
+    "name": "Hover Text and Formatting",
+    "description": "How to use hover text and formatting in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/hover-text-and-formatting/",
+    "section": "base",
+    "order": 23,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "maps",
+        "text": "Maps"
+      },
+      {
+        "depth": 3,
+        "slug": "custom-tooltip",
+        "text": "Custom Tooltip"
+      },
+      {
+        "depth": 3,
+        "slug": "control-events",
+        "text": "Control Events"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "shapes",
+    "name": "Shapes",
+    "description": "How to make Shapes in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/shapes/",
+    "section": "file_settings",
+    "order": 24,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "basic-ploygon",
+        "text": "Basic Ploygon"
+      },
+      {
+        "depth": 3,
+        "slug": "ellipses",
+        "text": "Ellipses"
+      },
+      {
+        "depth": 3,
+        "slug": "highlighting",
+        "text": "Highlighting"
+      },
+      {
+        "depth": 3,
+        "slug": "vertical-conversion",
+        "text": "Vertical Conversion"
+      },
+      {
+        "depth": 3,
+        "slug": "distributions",
+        "text": "Distributions"
+      },
+      {
+        "depth": 3,
+        "slug": "convex-hull",
+        "text": "Convex Hull"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "horizontal-vertical-shapes",
+    "name": "Horizontal and Vertical Lines",
+    "description": "How to add Horizontal and Vertical Lines in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/horizontal-vertical-shapes/",
+    "section": "file_settings",
+    "order": 36,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "add-horizontal-line",
+        "text": "Add horizontal line"
+      },
+      {
+        "depth": 2,
+        "slug": "add-vertical-line",
+        "text": "Add vertical line"
+      },
+      {
+        "depth": 2,
+        "slug": "change-line-type",
+        "text": "Change line type"
+      },
+      {
+        "depth": 2,
+        "slug": "add-a-segment-line",
+        "text": "Add a segment line"
+      },
+      {
+        "depth": 2,
+        "slug": "adding-regression-line",
+        "text": "Adding regression line"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "dumbbell-plots",
+    "name": "Dumbbell Plots",
+    "description": "How to make Dumbbell Plots in ggplot2 with Plotly.",
+    "permalink": "/ggplot2/dumbbell-plots/",
+    "section": "basic",
+    "order": 9999,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-dumbell-plot",
+        "text": "Default dumbell plot"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-order",
+        "text": "Changing order"
+      },
+      {
+        "depth": 2,
+        "slug": "improving-readability",
+        "text": "Improving readability"
+      },
+      {
+        "depth": 3,
+        "slug": "what-about-dash",
+        "text": "What About Dash?"
+      }
+    ]
+  },
+  {
+    "slug": "getting-started",
+    "name": "Getting Started with Plotly",
+    "description": "Get started with Plotly's R graphing library with ggplot2 to make interactive, publication-quality graphs online.",
+    "permalink": "/ggplot2/getting-started/",
+    "section": "base",
+    "order": 9999,
+    "redirect_from": [
+      "/ggplot2/user-guide/",
+      "/ggplot2/ggdendro-dendrograms/",
+      "/ggplot2/theme/"
+    ],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plotly-for-r",
+        "text": "Plotly for R"
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:13fa0407d1a9833d66616cbe54f5568a39d8e4d7ac96c3ac040e99d1dd12d69a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "disabling-buttons-for-specific-axes",
+      "index": 10,
+      "name": "Disabling Buttons for Specific Axes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatter",
+      "mode": "lines+markers",
+      "x": ["2023-01-01", "2023-02-01", "2023-03-01", "2023-04-01", "2023-05-01", "2023-06-01"],
+      "y": [150, 160, 155, 170, 165, 180],
+      "name": "Google Stock Price"
+    }
+  ],
+  "layout": {
+    "title": "Google Stock Price Over Time with Mode Bar Disabled",
+    "xaxis": {
+      "title": "Date",
+      "type": "date",
+      "modebardisable": "zoominout"
+    },
+    "yaxis": {
+      "title": "Stock Price (USD)"
+    }
+  }
+}

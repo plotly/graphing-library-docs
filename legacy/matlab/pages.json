@@ -1,0 +1,3713 @@
+[
+  {
+    "slug": "3d-bubble-charts",
+    "name": "3D Bubble Charts",
+    "description": "How to make 3D Bubble Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-bubble-charts/",
+    "section": "3d_charts",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-random-bubbles",
+        "text": "Plot Random Bubbles"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bubble-colors",
+        "text": "Specify Bubble Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bubble-transparency-and-outline-color",
+        "text": "Specify Bubble Transparency and Outline Color"
+      },
+      {
+        "depth": 2,
+        "slug": "add-a-bubble-legend",
+        "text": "Add a Bubble Legend"
+      },
+      {
+        "depth": 2,
+        "slug": "display-bubbles-in-different-axes-on-the-same-scale",
+        "text": "Display Bubbles in Different Axes on the Same Scale"
+      }
+    ]
+  },
+  {
+    "slug": "axes",
+    "name": "Axes",
+    "description": "How to adjust axes properties in MATLAB®, axes titles, styling and coloring axes and grid lines, ticks, tick labels and more.",
+    "permalink": "/matlab/axes/",
+    "section": "file_settings",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "position-multiple-axes-in-figure",
+        "text": "Position Multiple Axes in Figure"
+      },
+      {
+        "depth": 2,
+        "slug": "make-axes-the-current-axes",
+        "text": "Make Axes the Current Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "tick-placement-color-and-style",
+        "text": "Tick Placement, Color, and Style"
+      },
+      {
+        "depth": 2,
+        "slug": "reversed-axes",
+        "text": "Reversed Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "logarithmic-axes",
+        "text": "Logarithmic Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "nonnegative-tozero-and-normal-rangemode",
+        "text": "Nonnegative, tozero, and normal Rangemode"
+      },
+      {
+        "depth": 2,
+        "slug": "manually-scaling-axes",
+        "text": "Manually Scaling Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "styling-and-coloring-axes-and-the-zero-line",
+        "text": "Styling and Coloring Axes and the Zero-Line"
+      },
+      {
+        "depth": 2,
+        "slug": "set-and-style-axes-title-labels-and-ticks",
+        "text": "Set and Style Axes Title Labels and Ticks"
+      },
+      {
+        "depth": 2,
+        "slug": "axes-equal",
+        "text": "Axes Equal"
+      },
+      {
+        "depth": 2,
+        "slug": "toggling-axes-lines-ticks-labels-and-autorange",
+        "text": "Toggling Axes Lines, Ticks, Labels, and Autorange"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-secondary-y-axis",
+        "text": "Plotting Secondary Y Axis"
+      },
+      {
+        "depth": 2,
+        "slug": "axis-limits-with-xlim-and-ylim-functions",
+        "text": "Axis Limits with xlim and ylim functions"
+      },
+      {
+        "depth": 2,
+        "slug": "maintaining-aspect-ratio",
+        "text": "Maintaining Aspect Ratio"
+      }
+    ]
+  },
+  {
+    "slug": "choropleth-maps",
+    "name": "Choropleth Maps",
+    "description": "How to make Choropleth Maps plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/choropleth-maps/",
+    "section": "maps",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "world-choropleth-map",
+        "text": "World Choropleth Map"
+      }
+    ]
+  },
+  {
+    "slug": "contour-plots",
+    "name": "Contour Plots",
+    "description": "How to make Contour Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/contour-plots/",
+    "section": "scientific",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "contours-of-a-function",
+        "text": "Contours of a Function"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-twenty-levels",
+        "text": "Contours at Twenty Levels"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-one-level",
+        "text": "Contours at One Level"
+      },
+      {
+        "depth": 2,
+        "slug": "dashed-contour-lines",
+        "text": "Dashed Contour Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-with-labels",
+        "text": "Contours with Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "custom-line-width",
+        "text": "Custom Line Width"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-over-discontinuous-surface",
+        "text": "Contours Over Discontinuous Surface"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-of-peaks-function",
+        "text": "Contours of Peaks Function"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-ten-levels",
+        "text": "Contours at Ten Levels"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-specific-levels-with-labels",
+        "text": "Contours at Specific Levels with Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-one-level-1",
+        "text": "Contours at One Level"
+      },
+      {
+        "depth": 2,
+        "slug": "dashed-contour-lines-1",
+        "text": "Dashed Contour Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "custom-line-width-1",
+        "text": "Custom Line Width"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-over-discontinuous-surface-1",
+        "text": "Contours Over Discontinuous Surface"
+      },
+      {
+        "depth": 2,
+        "slug": "contour-plot-with-histogram-subplots",
+        "text": "Contour Plot with Histogram Subplots"
+      }
+    ]
+  },
+  {
+    "slug": "error-bars",
+    "name": "Error Bars",
+    "description": "How to make Error Bar plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/error-bars/",
+    "section": "statistical",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-vertical-error-bars-of-equal-length",
+        "text": "Plot Vertical Error Bars of Equal Length"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-vertical-error-bars-that-vary-in-length",
+        "text": "Plot Vertical Error Bars that Vary in Length"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-horizontal-error-bars",
+        "text": "Plot Horizontal Error Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-vertical-and-horizontal-error-bars",
+        "text": "Plot Vertical and Horizontal Error Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-error-bars-with-no-line",
+        "text": "Plot Error Bars with No Line"
+      },
+      {
+        "depth": 2,
+        "slug": "control-error-bars-lengths-in-all-directions",
+        "text": "Control Error Bars Lengths in All Directions"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-datetime-values-with-error-bars",
+        "text": "Plot Datetime Values with Error Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "add-colored-markers-to-each-data-point",
+        "text": "Add Colored Markers to Each Data Point"
+      },
+      {
+        "depth": 2,
+        "slug": "control-error-bar-cap-size",
+        "text": "Control Error Bar Cap Size"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-error-bars-after-creation",
+        "text": "Modify Error Bars After Creation"
+      }
+    ]
+  },
+  {
+    "slug": "filter",
+    "name": "Filter",
+    "description": "How to use Filters in MATLAB® with Plotly.",
+    "permalink": "/matlab/filter/",
+    "section": "transforms",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "moving-average-filter",
+        "text": "Moving-Average Filter"
+      },
+      {
+        "depth": 2,
+        "slug": "filter-matrix-rows",
+        "text": "Filter Matrix Rows"
+      },
+      {
+        "depth": 2,
+        "slug": "filter-data-in-sections",
+        "text": "Filter Data in Sections"
+      }
+    ]
+  },
+  {
+    "slug": "getting-started-with-chart-studio",
+    "name": "Getting Started with Plotly and Chart Studio",
+    "description": "Get started with Plotly's MATLAB® graphing library to make interactive, publication-quality graphs online.",
+    "permalink": "/matlab/getting-started-with-chart-studio/",
+    "section": "chart_studio",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "installation",
+        "text": "Installation"
+      },
+      {
+        "depth": 2,
+        "slug": "initialization",
+        "text": "Initialization"
+      },
+      {
+        "depth": 2,
+        "slug": "special-instructions-for-chart-studio-enterprise-users",
+        "text": "Special Instructions for Chart Studio Enterprise Users"
+      },
+      {
+        "depth": 2,
+        "slug": "start-plotting-online",
+        "text": "Start Plotting Online!"
+      },
+      {
+        "depth": 2,
+        "slug": "response",
+        "text": "Response"
+      },
+      {
+        "depth": 2,
+        "slug": "credentials",
+        "text": "Credentials"
+      }
+    ]
+  },
+  {
+    "slug": "ml-regression",
+    "name": "ML Regression",
+    "description": "How to make ML Regression plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/ml-regression/",
+    "section": "ai_ml",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "simple-linear-regression",
+        "text": "Simple Linear Regression"
+      }
+    ]
+  },
+  {
+    "slug": "line-and-scatter",
+    "name": "Scatter Plots",
+    "description": "How to make Scatter Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/line-and-scatter/",
+    "section": "basic",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-scatter-plot",
+        "text": "Create Scatter Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "vary-circle-size",
+        "text": "Vary Circle Size"
+      },
+      {
+        "depth": 2,
+        "slug": "vary-circle-color",
+        "text": "Vary Circle Color"
+      },
+      {
+        "depth": 2,
+        "slug": "fill-the-markers",
+        "text": "Fill the Markers"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-marker-symbol",
+        "text": "Specify Marker Symbol"
+      },
+      {
+        "depth": 2,
+        "slug": "change-marker-color-and-line-width",
+        "text": "Change Marker Color and Line Width"
+      },
+      {
+        "depth": 2,
+        "slug": "vary-transparency-across-data-points",
+        "text": "Vary Transparency Across Data Points"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-target-axes-and-marker-type",
+        "text": "Specify Target Axes and Marker Type"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-scatter-series-after-creation",
+        "text": "Modify Scatter Series After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "simple-scatter-plot",
+        "text": "Simple Scatter Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-complex-data-real-and-imaginary-parts",
+        "text": "Plotting Complex Data (Real and Imaginary Parts)"
+      },
+      {
+        "depth": 2,
+        "slug": "thick-line-on-top-of-points",
+        "text": "Thick line on top of points"
+      }
+    ]
+  },
+  {
+    "slug": "sending-data-to-charts",
+    "name": "Sending Data to Chart Studio Graphs",
+    "description": "How to send data to charts in MATLAB®. Examples of overwriting charts with new data, extending traces, and adding new traces.",
+    "permalink": "/matlab/sending-data-to-charts/",
+    "section": "chart_studio",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "overwrite-chart-data-with-new-data",
+        "text": "Overwrite chart data with new data"
+      },
+      {
+        "depth": 2,
+        "slug": "add-data-to-an-existing-trace",
+        "text": "Add data to an existing trace"
+      },
+      {
+        "depth": 2,
+        "slug": "add-new-traces-to-a-chart",
+        "text": "Add new traces to a chart"
+      }
+    ]
+  },
+  {
+    "slug": "subplots",
+    "name": "Subplots",
+    "description": "How to make Subplots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/subplots/",
+    "section": "multiple_axes",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "upper-and-lower-subplots",
+        "text": "Upper and Lower Subplots"
+      },
+      {
+        "depth": 2,
+        "slug": "quadrant-of-subplots",
+        "text": "Quadrant of Subplots"
+      },
+      {
+        "depth": 2,
+        "slug": "subplots-with-different-sizes",
+        "text": "Subplots with Different Sizes"
+      },
+      {
+        "depth": 2,
+        "slug": "replace-subplot-with-empty-axes",
+        "text": "Replace Subplot with Empty Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "subplots-at-custom-positions",
+        "text": "Subplots at Custom Positions"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-axes-properties-after-creation",
+        "text": "Modify Axes Properties After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "convert-existing-axes-to-subplot",
+        "text": "Convert Existing Axes to Subplot"
+      },
+      {
+        "depth": 2,
+        "slug": "convert-axes-in-separate-figures-to-subplots",
+        "text": "Convert Axes in Separate Figures to Subplots"
+      },
+      {
+        "depth": 2,
+        "slug": "subplot",
+        "text": "Subplot"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-graphs-on-separate-axes",
+        "text": "Multiple Graphs on Separate Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "custom-sized-subplot",
+        "text": "Custom Sized Subplot"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-graphs-on-same-figure",
+        "text": "Multiple Graphs on Same Figure"
+      },
+      {
+        "depth": 2,
+        "slug": "stacked-subplots",
+        "text": "Stacked Subplots"
+      },
+      {
+        "depth": 2,
+        "slug": "stacked-subplots-with-a-shared-x-axis",
+        "text": "Stacked Subplots with a Shared X-Axis"
+      },
+      {
+        "depth": 2,
+        "slug": "subplots-with-shared-axes",
+        "text": "Subplots with Shared Axes"
+      }
+    ]
+  },
+  {
+    "slug": "time-series",
+    "name": "Time Series and Date Axes",
+    "description": "How to make Time Series plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/time-series/",
+    "section": "financial",
+    "order": 1,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-timetable-variables",
+        "text": "Plot Timetable Variables"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-variables",
+        "text": "Specify Variables"
+      },
+      {
+        "depth": 2,
+        "slug": "reorder-variables",
+        "text": "Reorder Variables"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-variables-using-one-y-axis",
+        "text": "Plot Multiple Variables Using One Y-Axis"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-columns-of-matrix",
+        "text": "Plot Columns of Matrix"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-title-and-labels-using-name-value-pairs",
+        "text": "Specify Title and Labels Using Name-Value Pairs"
+      },
+      {
+        "depth": 2,
+        "slug": "change-individual-plots-to-scatter-and-stair-plots",
+        "text": "Change Individual Plots to Scatter and Stair Plots"
+      },
+      {
+        "depth": 2,
+        "slug": "date-strings",
+        "text": "Date Strings"
+      }
+    ]
+  },
+  {
+    "slug": "3d-line-plots",
+    "name": "3D Line Plots",
+    "description": "How to make 3D Line Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-line-plots/",
+    "section": "3d_charts",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-3-d-helix",
+        "text": "Plot 3-D Helix"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-lines",
+        "text": "Plot Multiple Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-lines-using-matrices",
+        "text": "Plot Multiple Lines Using Matrices"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-equally-spaced-tick-units-and-axis-labels",
+        "text": "Specify Equally-Spaced Tick Units and Axis Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-points-as-markers-without-lines",
+        "text": "Plot Points as Markers Without Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-color-and-marker",
+        "text": "Customize Color and Marker"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-style",
+        "text": "Specify Line Style"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-line-after-plotting",
+        "text": "Modify Line After Plotting"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-target-axes",
+        "text": "Specify Target Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-duration-data-with-custom-tick-format",
+        "text": "Plot Duration Data with Custom Tick Format"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-line-with-marker-at-one-data-point",
+        "text": "Plot Line With Marker at One Data Point"
+      }
+    ]
+  },
+  {
+    "slug": "box-plots",
+    "name": "Box Plots",
+    "description": "How to make Box Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/box-plots/",
+    "section": "financial",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-boxplot",
+        "text": "Default Boxplot"
+      },
+      {
+        "depth": 2,
+        "slug": "boxplot-with-jitter",
+        "text": "Boxplot with Jitter"
+      },
+      {
+        "depth": 2,
+        "slug": "grouped-box-plot",
+        "text": "Grouped Box Plot"
+      }
+    ]
+  },
+  {
+    "slug": "candlestick-charts",
+    "name": "Candlestick Plots",
+    "description": "How to make Candlestick Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/candlestick-charts/",
+    "section": "statistical",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "generate-a-candlestick-chart-for-a-data-series-for-a-stock",
+        "text": "Generate a Candlestick Chart for a Data Series for a Stock"
+      }
+    ]
+  },
+  {
+    "slug": "group-by",
+    "name": "Group By",
+    "description": "How to use Group By in MATLAB® with Plotly.",
+    "permalink": "/matlab/group-by/",
+    "section": "transforms",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "dataset-array-summary-statistics-organized-by-group",
+        "text": "Dataset Array Summary Statistics Organized by Group"
+      },
+      {
+        "depth": 2,
+        "slug": "summary-statistics-for-a-dataset-array-without-grouping",
+        "text": "Summary Statistics for a Dataset Array Without Grouping"
+      },
+      {
+        "depth": 2,
+        "slug": "group-means-for-a-matrix-using-one-or-more-grouping-variables",
+        "text": "Group Means for a Matrix Using One or More Grouping Variables"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-summary-statistics-for-a-matrix-organized-by-group",
+        "text": "Multiple Summary Statistics for a Matrix Organized by Group"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-prediction-intervals-for-a-new-observation-in-each-group",
+        "text": "Plot Prediction Intervals for a New Observation in Each Group"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-group-means-and-confidence-intervals",
+        "text": "Plot Group Means and Confidence Intervals"
+      }
+    ]
+  },
+  {
+    "slug": "heatmaps",
+    "name": "Heatmaps",
+    "description": "How to make Heatmap plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/heatmaps/",
+    "section": "scientific",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "simple-heatmap-with-imagesc",
+        "text": "Simple Heatmap with imagesc"
+      },
+      {
+        "depth": 2,
+        "slug": "heatmap-with-categorical-axis-labels",
+        "text": "Heatmap with Categorical Axis Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "setting-custom-colourscale",
+        "text": "Setting Custom Colourscale"
+      }
+    ]
+  },
+  {
+    "slug": "legend",
+    "name": "Legends",
+    "description": "How to configure and style the legend in Plotly with MATLAB®.",
+    "permalink": "/matlab/legend/",
+    "section": "file_settings",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "positioning-legends-inside-the-plot",
+        "text": "Positioning Legends Inside the Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "positioning-legends-outside-the-plot",
+        "text": "Positioning Legends Outside the Plot"
+      }
+    ]
+  },
+  {
+    "slug": "line-charts",
+    "name": "Line Charts",
+    "description": "How to make Line Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/line-charts/",
+    "section": "basic",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-line-plot",
+        "text": "Create Line Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-lines",
+        "text": "Plot Multiple Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "create-line-plot-from-matrix",
+        "text": "Create Line Plot From Matrix"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-style",
+        "text": "Specify Line Style"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-style-color-and-marker",
+        "text": "Specify Line Style, Color, and Marker"
+      },
+      {
+        "depth": 2,
+        "slug": "display-markers-at-specific-data-points",
+        "text": "Display Markers at Specific Data Points"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-width-marker-size-and-marker-color",
+        "text": "Specify Line Width, Marker Size, and Marker Color"
+      },
+      {
+        "depth": 2,
+        "slug": "add-title-and-axis-labels",
+        "text": "Add Title and Axis Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-durations-and-specify-tick-format",
+        "text": "Plot Durations and Specify Tick Format"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-line-plot",
+        "text": "Specify Axes for Line Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-lines-after-creation",
+        "text": "Modify Lines After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-circle",
+        "text": "Plot Circle"
+      }
+    ]
+  },
+  {
+    "slug": "lines-on-maps",
+    "name": "Lines on Maps",
+    "description": "How to make Lines on Maps plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/lines-on-maps/",
+    "section": "maps",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-geographic-plot",
+        "text": "Create Geographic Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-text-to-geographic-plot",
+        "text": "Add Text to Geographic Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-individual-lines-on-map",
+        "text": "Customize Individual Lines on Map"
+      },
+      {
+        "depth": 2,
+        "slug": "use-chart-line-properties-to-customize-appearance-of-the-line",
+        "text": "Use Chart Line Properties to Customize Appearance of the Line"
+      },
+      {
+        "depth": 2,
+        "slug": "change-basemap-used-in-geographic-plot",
+        "text": "Change Basemap Used in Geographic Plot"
+      }
+    ]
+  },
+  {
+    "slug": "mixed-subplots",
+    "name": "Mixed Subplots",
+    "description": "How to make Mixed Subplots in MATLAB® with Plotly.",
+    "permalink": "/matlab/mixed-subplots/",
+    "section": "multiple_axes",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "combine-plots-in-same-axes",
+        "text": "Combine Plots in Same Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "display-multiple-axes-in-a-figure",
+        "text": "Display Multiple Axes in a Figure"
+      },
+      {
+        "depth": 2,
+        "slug": "create-plot-spanning-multiple-rows-or-columns",
+        "text": "Create Plot Spanning Multiple Rows or Columns"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-axes-appearance",
+        "text": "Modify Axes Appearance"
+      },
+      {
+        "depth": 2,
+        "slug": "control-spacing-around-the-tiles",
+        "text": "Control Spacing Around the Tiles"
+      },
+      {
+        "depth": 2,
+        "slug": "display-shared-title-and-axis-labels",
+        "text": "Display Shared Title and Axis Labels"
+      }
+    ]
+  },
+  {
+    "slug": "pca-visualization",
+    "name": "PCA Visualization",
+    "description": "How to do PCA Visualization in MATLAB® with Plotly.",
+    "permalink": "/matlab/pca-visualization/",
+    "section": "ai_ml",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "principal-components-of-a-data-set",
+        "text": "Principal Components of a Data Set"
+      },
+      {
+        "depth": 2,
+        "slug": "pca-in-the-presence-of-missing-data",
+        "text": "PCA in the Presence of Missing Data"
+      },
+      {
+        "depth": 2,
+        "slug": "weighted-pca",
+        "text": "Weighted PCA"
+      },
+      {
+        "depth": 2,
+        "slug": "pca-using-als-for-missing-data",
+        "text": "PCA Using ALS for Missing Data"
+      },
+      {
+        "depth": 2,
+        "slug": "principal-component-coefficients-scores-and-variances",
+        "text": "Principal Component Coefficients, Scores, and Variances"
+      },
+      {
+        "depth": 2,
+        "slug": "t-squared-statistic",
+        "text": "T-Squared Statistic"
+      },
+      {
+        "depth": 2,
+        "slug": "percent-variability-explained-by-principal-components",
+        "text": "Percent Variability Explained by Principal Components"
+      }
+    ]
+  },
+  {
+    "slug": "random-walk",
+    "name": "Random Walk",
+    "description": "How to make Random Walk Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/random-walk/",
+    "section": "advanced",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "random-walk-in-1d",
+        "text": "Random Walk in 1D"
+      },
+      {
+        "depth": 2,
+        "slug": "random-walk-in-2d",
+        "text": "Random Walk in 2D"
+      }
+    ]
+  },
+  {
+    "slug": "3d-scatter-plots",
+    "name": "3D Scatter Plots",
+    "description": "How to make 3D Scatter Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-scatter-plots/",
+    "section": "3d_charts",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-3-d-scatter-plot",
+        "text": "Create 3-D Scatter Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "vary-marker-size",
+        "text": "Vary Marker Size"
+      },
+      {
+        "depth": 2,
+        "slug": "vary-marker-color",
+        "text": "Vary Marker Color"
+      },
+      {
+        "depth": 2,
+        "slug": "fill-in-markers",
+        "text": "Fill in Markers"
+      },
+      {
+        "depth": 2,
+        "slug": "set-marker-type",
+        "text": "Set Marker Type"
+      },
+      {
+        "depth": 2,
+        "slug": "set-marker-properties",
+        "text": "Set Marker Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-3-d-scatter-plot",
+        "text": "Specify Axes for 3-D Scatter Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "set-scatter-series-properties-using-handle",
+        "text": "Set Scatter Series Properties Using Handle"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-spherical-points",
+        "text": "Plotting Spherical Points"
+      }
+    ]
+  },
+  {
+    "slug": "3d-subplots",
+    "name": "3D Subplots",
+    "description": "How to make 3D Subplots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-subplots/",
+    "section": "multiple_axes",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "default-3d-plot",
+        "text": "Default 3D plot"
+      },
+      {
+        "depth": 2,
+        "slug": "subplots",
+        "text": "Subplots"
+      }
+    ]
+  },
+  {
+    "slug": "bar-charts",
+    "name": "Bar Charts",
+    "description": "How to make Bar Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/bar-charts/",
+    "section": "basic",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-bar-graph",
+        "text": "Create Bar Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-locations",
+        "text": "Specify Bar Locations"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-width",
+        "text": "Specify Bar Width"
+      },
+      {
+        "depth": 2,
+        "slug": "display-groups-of-bars",
+        "text": "Display Groups of Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "display-stacked-bars",
+        "text": "Display Stacked Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "display-stacked-bars-with-negative-data",
+        "text": "Display Stacked Bars with Negative Data"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-categorical-data",
+        "text": "Specify Categorical Data"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-labels-at-the-ends-of-bars",
+        "text": "Specify Labels at the Ends of Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-bar-graph",
+        "text": "Specify Axes for Bar Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-color",
+        "text": "Specify Bar Color"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-and-outline-colors",
+        "text": "Specify Bar and Outline Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "control-individual-bar-colors",
+        "text": "Control Individual Bar Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "bar-chart-with-colormap-colors",
+        "text": "Bar Chart with Colormap Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-one-series-in-grouped-or-stacked-bars",
+        "text": "Customize One Series in Grouped or Stacked Bars"
+      }
+    ]
+  },
+  {
+    "slug": "histograms",
+    "name": "Histograms",
+    "description": "How to make Histogram plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/histograms/",
+    "section": "statistical",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "histogram-of-vector",
+        "text": "Histogram of Vector"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-number-of-histogram-bins",
+        "text": "Specify Number of Histogram Bins"
+      },
+      {
+        "depth": 2,
+        "slug": "change-number-of-histogram-bins",
+        "text": "Change Number of Histogram Bins"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bin-edges-of-histogram",
+        "text": "Specify Bin Edges of Histogram"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-categorical-histogram",
+        "text": "Plot Categorical Histogram"
+      },
+      {
+        "depth": 2,
+        "slug": "histogram-with-specified-normalization",
+        "text": "Histogram with Specified Normalization"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-histograms",
+        "text": "Plot Multiple Histograms"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-histogram-properties",
+        "text": "Adjust Histogram Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "determine-underlying-probability-distribution",
+        "text": "Determine Underlying Probability Distribution"
+      },
+      {
+        "depth": 2,
+        "slug": "saving-and-loading-histogram-objects",
+        "text": "Saving and Loading Histogram Objects"
+      }
+    ]
+  },
+  {
+    "slug": "imshow",
+    "name": "Imshow",
+    "description": "How to make Imshow plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/imshow/",
+    "section": "scientific",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "display-image-of-matrix-data",
+        "text": "Display Image of Matrix Data"
+      },
+      {
+        "depth": 3,
+        "slug": "control-image-placement",
+        "text": "Control Image Placement"
+      },
+      {
+        "depth": 3,
+        "slug": "display-image-of-3-d-array-of-true-colors",
+        "text": "Display Image of 3-D Array of True Colors"
+      },
+      {
+        "depth": 3,
+        "slug": "modify-image-after-creation",
+        "text": "Modify Image After Creation"
+      },
+      {
+        "depth": 3,
+        "slug": "read-and-display-jpeg-image-file",
+        "text": "Read and Display JPEG Image File"
+      },
+      {
+        "depth": 3,
+        "slug": "add-image-to-axes-in-3-d-view",
+        "text": "Add Image to Axes in 3-D View"
+      }
+    ]
+  },
+  {
+    "slug": "privacy",
+    "name": "Privacy",
+    "description": "How to set the privacy settings of Plotly graphs in MATLAB®.",
+    "permalink": "/matlab/privacy/",
+    "section": "chart_studio",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "public-graphs",
+        "text": "Public Graphs"
+      },
+      {
+        "depth": 2,
+        "slug": "private-graphs",
+        "text": "Private Graphs"
+      }
+    ]
+  },
+  {
+    "slug": "scatter-plots-on-maps",
+    "name": "Scatter Plots on Maps",
+    "description": "How to make Scatter Plots on Maps plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/scatter-plots-on-maps/",
+    "section": "maps",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-geographic-scatter-plot-controlling-color-size-and-shape-of-markers",
+        "text": "Create Geographic Scatter Plot Controlling Color, Size, and Shape of Markers"
+      },
+      {
+        "depth": 2,
+        "slug": "create-geographic-scatter-plot-specifying-basemap",
+        "text": "Create Geographic Scatter Plot Specifying Basemap"
+      }
+    ]
+  },
+  {
+    "slug": "static-image-export",
+    "name": "Static Image Export",
+    "description": "How to export plotly graphs as static images in MATLAB®. Plotly supports png, jpg, and more image export.",
+    "permalink": "/matlab/static-image-export/",
+    "section": "file_settings",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  },
+  {
+    "slug": "t-sne-and-umap-projections",
+    "name": "t-SNE projections",
+    "description": "How to make t-SNE projections in MATLAB® with Plotly.",
+    "permalink": "/matlab/t-sne-and-umap-projections/",
+    "section": "ai_ml",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "visualize-fisher-iris-data",
+        "text": "Visualize Fisher Iris Data"
+      },
+      {
+        "depth": 2,
+        "slug": "compare-distance-metrics",
+        "text": "Compare Distance Metrics"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-results-with-nan-input-data",
+        "text": "Plot Results with NaN Input Data"
+      },
+      {
+        "depth": 2,
+        "slug": "compare-t-sne-loss",
+        "text": "Compare t-SNE Loss"
+      }
+    ]
+  },
+  {
+    "slug": "waterfall-charts",
+    "name": "Waterfall Plots",
+    "description": "How to make Waterfall Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/waterfall-charts/",
+    "section": "financial",
+    "order": 3,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-cash-flows",
+        "text": "Plot Cash Flows"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-cash-flows-using-datetime-input-for-cflowdates",
+        "text": "Plot Cash Flows Using datetime Input for CFlowDates"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-cash-flows-for-swap",
+        "text": "Plot Cash Flows for Swap"
+      }
+    ]
+  },
+  {
+    "slug": "3d-surface-plots",
+    "name": "3D Surface Plots",
+    "description": "How to make 3D Surface Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-surface-plots/",
+    "section": "3d_charts",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-surface-plot",
+        "text": "Create Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-colormap",
+        "text": "Add Colormap"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-true-colors-for-surface-plot",
+        "text": "Specify True Colors for Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-surface-plot-appearance",
+        "text": "Modify Surface Plot Appearance"
+      },
+      {
+        "depth": 2,
+        "slug": "create-surface-plot-with-light-object",
+        "text": "Create Surface Plot With Light Object"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-light-direction-and-reflectance-for-surface-plot",
+        "text": "Specify Light Direction and Reflectance for Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "plotting-implicit-function",
+        "text": "Plotting Implicit Function"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-maps",
+    "name": "Bubble Maps",
+    "description": "How to make Bubble Maps plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/bubble-maps/",
+    "section": "maps",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "display-data-from-tsunamis-table-on-geographic-bubble-chart",
+        "text": "Display Data from Tsunamis Table on Geographic Bubble Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "display-tsunami-data-using-bubble-size-to-indicate-tsunami-size",
+        "text": "Display Tsunami Data Using Bubble Size to Indicate Tsunami Size"
+      },
+      {
+        "depth": 2,
+        "slug": "display-tsunami-data-using-bubble-color-to-indicate-tsunami-cause",
+        "text": "Display Tsunami Data Using Bubble Color to Indicate Tsunami Cause"
+      },
+      {
+        "depth": 2,
+        "slug": "add-legend-titles-using-geographic-bubble-chart-properties",
+        "text": "Add Legend Titles Using Geographic Bubble Chart Properties"
+      }
+    ]
+  },
+  {
+    "slug": "distplot",
+    "name": "Distplots",
+    "description": "How to make Distplots in MATLAB® with Plotly.",
+    "permalink": "/matlab/distplot/",
+    "section": "statistical",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "histogram-with-a-normal-distribution-fit",
+        "text": "Histogram with a Normal Distribution Fit"
+      },
+      {
+        "depth": 2,
+        "slug": "histogram-for-a-given-number-of-bins",
+        "text": "Histogram for a Given Number of Bins"
+      },
+      {
+        "depth": 2,
+        "slug": "histogram-with-a-specified-distribution-fit",
+        "text": "Histogram with a Specified Distribution Fit"
+      },
+      {
+        "depth": 2,
+        "slug": "histogram-with-a-kernel-smoothing-function-fit",
+        "text": "Histogram with a Kernel Smoothing Function Fit"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-histogram-with-distribution-fit",
+        "text": "Specify Axes for Histogram with Distribution Fit"
+      },
+      {
+        "depth": 2,
+        "slug": "handle-for-a-histogram-with-a-distribution-fit",
+        "text": "Handle for a Histogram with a Distribution Fit"
+      }
+    ]
+  },
+  {
+    "slug": "ohlc-charts",
+    "name": "OHLC Plots",
+    "description": "How to make OHLC Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/ohlc-charts/",
+    "section": "financial",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "generate-a-line-break-chart-for-a-data-series-for-a-stock",
+        "text": "Generate a Line Break Chart for a Data Series for a Stock"
+      },
+      {
+        "depth": 2,
+        "slug": "generate-a-highlow-chart-for-a-data-series-for-a-stock",
+        "text": "Generate a Highlow Chart for a Data Series for a Stock"
+      }
+    ]
+  },
+  {
+    "slug": "pie-charts",
+    "name": "Pie Charts",
+    "description": "How to make Pie Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/pie-charts/",
+    "section": "basic",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-pie-chart-with-offset-slices",
+        "text": "Create Pie Chart with Offset Slices"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-text-labels-for-pie-chart",
+        "text": "Specify Text Labels for Pie Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-text-label-for-pie-chart",
+        "text": "Modify Text Label for Pie Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-format-for-percentage-labels",
+        "text": "Specify Format for Percentage Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-partial-pie-chart",
+        "text": "Plot Partial Pie Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "compare-two-pie-charts",
+        "text": "Compare Two Pie Charts"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-categorical-pie-chart-with-offsets",
+        "text": "Plot Categorical Pie Chart with Offsets"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-categorical-pie-chart-with-labels",
+        "text": "Plot Categorical Pie Chart with Labels"
+      }
+    ]
+  },
+  {
+    "slug": "setting-graph-size",
+    "name": "Setting Graph Size",
+    "description": "How to manipulate MATLAB® graph size, margins and background color.",
+    "permalink": "/matlab/setting-graph-size/",
+    "section": "file_settings",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "adjusting-height-width-and-margins",
+        "text": "Adjusting Height, Width, and Margins"
+      }
+    ]
+  },
+  {
+    "slug": "ternary-plots",
+    "name": "Ternary Plots",
+    "description": "How to make Ternary Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/ternary-plots/",
+    "section": "scientific",
+    "order": 4,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "ternary-contour-plot",
+        "text": "Ternary Contour Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "ternary-scatter-plot",
+        "text": "Ternary Scatter Plot"
+      }
+    ]
+  },
+  {
+    "slug": "2D-Histogram",
+    "name": "2D Histograms",
+    "description": "How to make 2D Histogram plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/2D-Histogram/",
+    "section": "statistical",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "scatter-histogram-chart-with-tabular-data",
+        "text": "Scatter Histogram Chart with Tabular Data"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-table-variable-for-grouping-data",
+        "text": "Specify Table Variable for Grouping Data"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-categorical-and-numeric-data",
+        "text": "Visualize Categorical and Numeric Data"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-group-data-and-customize-chart-properties",
+        "text": "Specify Group Data and Customize Chart Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-scatter-histogram-chart-appearance",
+        "text": "Specify Scatter Histogram Chart Appearance"
+      },
+      {
+        "depth": 2,
+        "slug": "group-data-using-two-variables",
+        "text": "Group Data Using Two Variables"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-kernel-density-histograms",
+        "text": "Specify Kernel Density Histograms"
+      },
+      {
+        "depth": 2,
+        "slug": "2d-histogram-of-a-bivariate-normal-distribution",
+        "text": "2D Histogram of a Bivariate Normal Distribution"
+      },
+      {
+        "depth": 2,
+        "slug": "2d-histogram-binning-and-styling-options",
+        "text": "2D Histogram Binning and Styling Options"
+      },
+      {
+        "depth": 2,
+        "slug": "2d-histogram-overlaid-with-a-scatter-chart",
+        "text": "2D Histogram Overlaid with a Scatter Chart"
+      }
+    ]
+  },
+  {
+    "slug": "bubble-charts",
+    "name": "Bubble Charts",
+    "description": "How to make Bubble Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/bubble-charts/",
+    "section": "basic",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-random-bubbles",
+        "text": "Plot Random Bubbles"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bubble-colors",
+        "text": "Specify Bubble Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bubble-transparency-and-outline-color",
+        "text": "Specify Bubble Transparency and Outline Color"
+      },
+      {
+        "depth": 2,
+        "slug": "add-a-bubble-legend",
+        "text": "Add a Bubble Legend"
+      },
+      {
+        "depth": 2,
+        "slug": "add-two-legends",
+        "text": "Add Two Legends"
+      },
+      {
+        "depth": 2,
+        "slug": "display-bubbles-in-different-axes-on-the-same-scale",
+        "text": "Display Bubbles in Different Axes on the Same Scale"
+      }
+    ]
+  },
+  {
+    "slug": "tick-formatting",
+    "name": "Formatting Ticks",
+    "description": "How to Format Plot's Ticks in MATLAB® with Plotly.",
+    "permalink": "/matlab/tick-formatting/",
+    "section": "file_settings",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "display-tick-labels-in-dollars",
+        "text": "Display Tick Labels in Dollars"
+      },
+      {
+        "depth": 2,
+        "slug": "display-text-after-each-tick-label",
+        "text": "Display Text After Each Tick Label"
+      },
+      {
+        "depth": 2,
+        "slug": "control-number-of-decimals-displayed",
+        "text": "Control Number of Decimals Displayed"
+      },
+      {
+        "depth": 2,
+        "slug": "format-for-date-tick-labels",
+        "text": "Format for Date Tick Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "query-current-tick-label-format",
+        "text": "Query Current Tick Label Format"
+      },
+      {
+        "depth": 2,
+        "slug": "tick-label-format-for-specific-axes",
+        "text": "Tick Label Format for Specific Axes"
+      }
+    ]
+  },
+  {
+    "slug": "LaTeX",
+    "name": "LaTeX",
+    "description": "How to add LaTeX to MATLAB® plots with Plotly.",
+    "permalink": "/matlab/LaTeX/",
+    "section": "advanced_opt",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-example",
+        "text": "Basic example"
+      },
+      {
+        "depth": 2,
+        "slug": "latex-typesetting",
+        "text": "LaTeX Typesetting"
+      }
+    ]
+  },
+  {
+    "slug": "log-plot",
+    "name": "Log Plots",
+    "description": "How to make Log Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/log-plot/",
+    "section": "scientific",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-one-line",
+        "text": "Plot One Line"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-lines",
+        "text": "Plot Multiple Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axis-labels-and-tick-values",
+        "text": "Specify Axis Labels and Tick Values"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-points-as-markers-without-lines",
+        "text": "Plot Points as Markers Without Lines"
+      },
+      {
+        "depth": 2,
+        "slug": "add-a-legend",
+        "text": "Add a Legend"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-y-coordinates-only",
+        "text": "Specify y-Coordinates Only"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-target-axes",
+        "text": "Specify Target Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "change-line-characteristics-after-plotting",
+        "text": "Change Line Characteristics After Plotting"
+      },
+      {
+        "depth": 2,
+        "slug": "log-log-plot",
+        "text": "Log-log Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "semilog-plot",
+        "text": "Semilog Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "change-line-appearance-after-plotting",
+        "text": "Change Line Appearance After Plotting"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-discontinuous-function",
+        "text": "Plot Discontinuous Function"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-tick-locations-tick-labels-and-axis-labels",
+        "text": "Specify Tick Locations, Tick Labels, and Axis Labels"
+      }
+    ]
+  },
+  {
+    "slug": "pareto-plots",
+    "name": "Pareto Plots",
+    "description": "How to make Pareto Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/pareto-plots/",
+    "section": "financial",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-pareto-chart",
+        "text": "Create Pareto Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "label-bars-in-pareto-chart",
+        "text": "Label Bars in Pareto Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "display-all-the-values-in-the-cumulative-distribution",
+        "text": "Display All the Values in the Cumulative Distribution"
+      }
+    ]
+  },
+  {
+    "slug": "trisurf",
+    "name": "Trisurf Plots",
+    "description": "How to make Trisurf Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/trisurf/",
+    "section": "3d_charts",
+    "order": 5,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "3-d-surface-plot",
+        "text": "3-D Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "3-d-surface-plot-of-expression",
+        "text": "3-D Surface Plot of Expression"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-interval-of-surface-plot-and-plot-piecewise-expression",
+        "text": "Specify Interval of Surface Plot and Plot Piecewise Expression"
+      },
+      {
+        "depth": 2,
+        "slug": "parameterized-surface-plot",
+        "text": "Parameterized Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "add-title-and-axis-labels-and-format-ticks",
+        "text": "Add Title and Axis Labels and Format Ticks"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-surface-properties",
+        "text": "Specify Surface Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-surface-after-creation",
+        "text": "Modify Surface After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "show-contours-below-surface-plot",
+        "text": "Show Contours Below Surface Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "control-resolution-of-surface-plot",
+        "text": "Control Resolution of Surface Plot"
+      }
+    ]
+  },
+  {
+    "slug": "3d-mesh",
+    "name": "3D Mesh Plots",
+    "description": "How to make 3D Mesh Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-mesh/",
+    "section": "3d_charts",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-mesh-plot",
+        "text": "Create Mesh Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-colormap-colors-for-mesh-plot",
+        "text": "Specify Colormap Colors for Mesh Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-true-colors-for-mesh-plot",
+        "text": "Specify True Colors for Mesh Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-mesh-plot-appearance",
+        "text": "Modify Mesh Plot Appearance"
+      }
+    ]
+  },
+  {
+    "slug": "dendrogram",
+    "name": "Dendrograms",
+    "description": "How to make Dendrograms in MATLAB® with Plotly.",
+    "permalink": "/matlab/dendrogram/",
+    "section": "scientific",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-dendrogram",
+        "text": "Plot Dendrogram"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-dendrogram-leaf-node-order",
+        "text": "Specify Dendrogram Leaf Node Order"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-number-of-nodes-in-dendrogram-plot",
+        "text": "Specify Number of Nodes in Dendrogram Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "change-dendrogram-orientation-and-line-width",
+        "text": "Change Dendrogram Orientation and Line Width"
+      }
+    ]
+  },
+  {
+    "slug": "filled-area-plots",
+    "name": "Filled Area",
+    "description": "How to make Filled Area plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/filled-area-plots/",
+    "section": "basic",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-area-plot-with-one-curve",
+        "text": "Create Area Plot with One Curve"
+      },
+      {
+        "depth": 2,
+        "slug": "create-area-plot-with-multiple-curves",
+        "text": "Create Area Plot with Multiple Curves"
+      },
+      {
+        "depth": 2,
+        "slug": "create-area-plot-using-horizontal-axis-values",
+        "text": "Create Area Plot Using Horizontal Axis Values"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-baseline-value-of-area-plot",
+        "text": "Adjust Baseline Value of Area Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-style-of-area-plot",
+        "text": "Specify Line Style of Area Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-filled-area-into-target-axes",
+        "text": "Plot Filled Area into Target Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "change-area-characteristics-after-plotting",
+        "text": "Change Area Characteristics After Plotting"
+      },
+      {
+        "depth": 2,
+        "slug": "set-colors-in-area-plot",
+        "text": "Set Colors in Area Plot"
+      }
+    ]
+  },
+  {
+    "slug": "gauge-charts",
+    "name": "Gauge Plots",
+    "description": "How to make Gauge Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/gauge-charts/",
+    "section": "financial",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-circular-gauge",
+        "text": "Create Circular Gauge"
+      },
+      {
+        "depth": 2,
+        "slug": "create-linear-gauge",
+        "text": "Create Linear Gauge"
+      },
+      {
+        "depth": 2,
+        "slug": "create-linear-gauge-in-panel",
+        "text": "Create Linear Gauge in Panel"
+      },
+      {
+        "depth": 2,
+        "slug": "set-and-access-gauge-property-values",
+        "text": "Set and Access Gauge Property Values"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-scale-colors-and-color-limits",
+        "text": "Specify Scale Colors and Color Limits"
+      }
+    ]
+  },
+  {
+    "slug": "splom",
+    "name": "Scatterplot Matrix",
+    "description": "How to make Scatterplot Matrix plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/splom/",
+    "section": "statistical",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-scatter-plot-matrix-with-two-matrix-inputs",
+        "text": "Create Scatter Plot Matrix with Two Matrix Inputs"
+      },
+      {
+        "depth": 2,
+        "slug": "create-scatter-plot-matrix-with-one-matrix-input",
+        "text": "Create Scatter Plot Matrix with One Matrix Input"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-marker-type-and-color",
+        "text": "Specify Marker Type and Color"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-scatter-plot-matrix-after-creation",
+        "text": "Modify Scatter Plot Matrix After Creation"
+      }
+    ]
+  },
+  {
+    "slug": "figure-labels",
+    "name": "Setting the Font, Title, Legend Entries, and Axis Titles",
+    "description": "How to set the title, legend-entries, and axis-titles in MATLAB®.",
+    "permalink": "/matlab/figure-labels/",
+    "section": "file_settings",
+    "order": 6,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "setting-title-font-size-and-font-family",
+        "text": "Setting Title Font Size and Font Family"
+      },
+      {
+        "depth": 2,
+        "slug": "changing-axis-label-size-font-and-position",
+        "text": "Changing Axis Label Size, Font and Position"
+      }
+    ]
+  },
+  {
+    "slug": "3d-isosurface-plots",
+    "name": "3D Isosurface Plots",
+    "description": "How to make 3D Isosurface Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-isosurface-plots/",
+    "section": "3d_charts",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "basic-isosurface-plot",
+        "text": "Basic Isosurface plot"
+      },
+      {
+        "depth": 2,
+        "slug": "draw-isosurface-with-lighting",
+        "text": "Draw Isosurface with Lighting"
+      },
+      {
+        "depth": 2,
+        "slug": "set-isosurface-colors",
+        "text": "Set Isosurface Colors"
+      }
+    ]
+  },
+  {
+    "slug": "annotated-heatmap",
+    "name": "Annotated Heatmaps",
+    "description": "How to make Annotated Heatmap plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/annotated-heatmap/",
+    "section": "scientific",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-heatmap-from-tabular-data",
+        "text": "Create Heatmap from Tabular Data"
+      },
+      {
+        "depth": 2,
+        "slug": "reorder-heatmap-labels",
+        "text": "Reorder Heatmap Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-table-variable-for-heatmap-colors",
+        "text": "Specify Table Variable for Heatmap Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-calculation-method-for-color-data",
+        "text": "Specify Calculation Method for Color Data"
+      },
+      {
+        "depth": 2,
+        "slug": "create-heatmap-from-matrix-data",
+        "text": "Create Heatmap from Matrix Data"
+      },
+      {
+        "depth": 2,
+        "slug": "create-heatmap-from-matrix-data-using-custom-axis-labels",
+        "text": "Create Heatmap from Matrix Data Using Custom Axis Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "normalize-colors-along-each-row-or-column",
+        "text": "Normalize Colors Along Each Row or Column"
+      },
+      {
+        "depth": 2,
+        "slug": "compute-color-data-using-custom-aggregation-method",
+        "text": "Compute Color Data Using Custom Aggregation Method"
+      }
+    ]
+  },
+  {
+    "slug": "horizontal-bar-charts",
+    "name": "Horizontal Bar",
+    "description": "How to make Horizontal Bar plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/horizontal-bar-charts/",
+    "section": "basic",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "display-one-series-of-bars",
+        "text": "Display One Series of Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "display-four-series-of-bars-with-axis-labels-and-legend",
+        "text": "Display Four Series of Bars with Axis Labels and Legend"
+      },
+      {
+        "depth": 2,
+        "slug": "change-baseline-value",
+        "text": "Change Baseline Value"
+      },
+      {
+        "depth": 2,
+        "slug": "display-stacked-bars-with-negative-data",
+        "text": "Display Stacked Bars with Negative Data"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-vertical-axis-tick-labels",
+        "text": "Customize Vertical Axis Tick Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-categorical-data",
+        "text": "Specify Categorical Data"
+      },
+      {
+        "depth": 2,
+        "slug": "add-labels-to-the-ends-of-bars",
+        "text": "Add Labels to the Ends of Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-thickness-and-color",
+        "text": "Specify Bar Thickness and Color"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-one-series-of-bars",
+        "text": "Customize One Series of Bars"
+      },
+      {
+        "depth": 2,
+        "slug": "compare-different-bar-styles",
+        "text": "Compare Different Bar Styles"
+      }
+    ]
+  },
+  {
+    "slug": "multiple-axes",
+    "name": "Multiple Axes",
+    "description": "How to make Multiple Axes plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/multiple-axes/",
+    "section": "file_settings",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "multiple-y-axes",
+        "text": "Multiple Y-Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "bar-plot-overlayed-with-a-line-plot",
+        "text": "Bar Plot Overlayed With a Line plot"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-colored-linear-and-log-y-axes",
+        "text": "Multiple Colored Linear and Log Y-Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "two-y-axes",
+        "text": "Two Y-Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-y-axes-1",
+        "text": "Multiple Y-Axes"
+      }
+    ]
+  },
+  {
+    "slug": "violin",
+    "name": "Violin Plots",
+    "description": "How to make Violin plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/violin/",
+    "section": "statistical",
+    "order": 7,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-swarm-chart",
+        "text": "Create Swarm Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-sets-with-custom-marker-size",
+        "text": "Plot Multiple Data Sets with Custom Marker Size"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-marker-type",
+        "text": "Specify Marker Type"
+      },
+      {
+        "depth": 2,
+        "slug": "display-filled-markers-with-varied-color",
+        "text": "Display Filled Markers with Varied Color"
+      },
+      {
+        "depth": 2,
+        "slug": "change-jitter-type-and-jitter-width",
+        "text": "Change Jitter Type and Jitter Width"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-filled-markers-with-transparency",
+        "text": "Specify Filled Markers with Transparency"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-the-target-axes",
+        "text": "Specify the Target Axes"
+      }
+    ]
+  },
+  {
+    "slug": "cone-plot",
+    "name": "3D Cone Plots",
+    "description": "How to make 3D Cone Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/cone-plot/",
+    "section": "3d_charts",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "3-d-cone-plot",
+        "text": "3-D Cone Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "seting-cone-colors",
+        "text": "Seting cone colors"
+      },
+      {
+        "depth": 2,
+        "slug": "add-vector-field-to-background",
+        "text": "Add vector field to background"
+      },
+      {
+        "depth": 2,
+        "slug": "add-light-source",
+        "text": "Add light source"
+      },
+      {
+        "depth": 2,
+        "slug": "change-the-plot-aspect-ratio-and-the-initial-view-angle",
+        "text": "Change the plot aspect ratio and the initial view angle"
+      }
+    ]
+  },
+  {
+    "slug": "marginal-plots",
+    "name": "Marginal Distribution Plots",
+    "description": "How to make Marginal Distribution Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/marginal-plots/",
+    "section": "statistical",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-a-scatterhist-plot",
+        "text": "Create a scatterhist Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-grouped-data",
+        "text": "Plot Grouped Data"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-the-plot-display",
+        "text": "Customize the Plot Display"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-plots-using-axes-handles",
+        "text": "Customize Plots Using Axes Handles"
+      },
+      {
+        "depth": 2,
+        "slug": "create-a-scatterhist-plot-in-a-specified-parent-container",
+        "text": "Create a scatterhist Plot in a Specified Parent Container"
+      }
+    ]
+  },
+  {
+    "slug": "graphing-multiple-chart-types",
+    "name": "Multiple Chart Types",
+    "description": "How to make Multiple Chart Types plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/graphing-multiple-chart-types/",
+    "section": "file_settings",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "line-and-bar-plots",
+        "text": "Line and Bar Plots"
+      },
+      {
+        "depth": 2,
+        "slug": "gradient-descent",
+        "text": "Gradient Descent"
+      }
+    ]
+  },
+  {
+    "slug": "parallel-coordinates-plot",
+    "name": "Parallel Coordinates Plot",
+    "description": "How to make Parallel Coordinates Plot in MATLAB® with Plotly.",
+    "permalink": "/matlab/parallel-coordinates-plot/",
+    "section": "scientific",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "parallel-coordinates-plot-with-tabular-data",
+        "text": "Parallel Coordinates Plot with Tabular Data"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-coordinate-and-group-variables",
+        "text": "Specify Coordinate and Group Variables"
+      },
+      {
+        "depth": 2,
+        "slug": "parallel-coordinates-plot-with-binned-data",
+        "text": "Parallel Coordinates Plot with Binned Data"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-coordinate-and-group-data",
+        "text": "Specify Coordinate and Group Data"
+      },
+      {
+        "depth": 2,
+        "slug": "change-data-normalization-in-plot",
+        "text": "Change Data Normalization in Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "reorder-categories-of-coordinate-variable-in-plot",
+        "text": "Reorder Categories of Coordinate Variable in Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "parallel-coordinates-plot-for-grouped-data",
+        "text": "Parallel Coordinates Plot for Grouped Data"
+      },
+      {
+        "depth": 2,
+        "slug": "parallel-coordinates-plot-with-quantile-values",
+        "text": "Parallel Coordinates Plot with Quantile Values"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-line-properties-in-parallel-coordinates-plot",
+        "text": "Adjust Line Properties in Parallel Coordinates Plot"
+      }
+    ]
+  },
+  {
+    "slug": "wordcloud",
+    "name": "Wordcloud Plot",
+    "description": "How to make Wordcloud Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/wordcloud/",
+    "section": "basic",
+    "order": 8,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-word-cloud-from-table",
+        "text": "Create Word Cloud from Table"
+      },
+      {
+        "depth": 2,
+        "slug": "prepare-text-data-for-word-clouds",
+        "text": "Prepare Text Data for Word Clouds"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-word-sizes",
+        "text": "Specify Word Sizes"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-word-colors",
+        "text": "Specify Word Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "create-word-cloud-using-text-analytics-toolbox",
+        "text": "Create Word Cloud Using Text Analytics Toolbox"
+      }
+    ]
+  },
+  {
+    "slug": "streamtube-plot",
+    "name": "3D Streamtube Plots",
+    "description": "How to make 3D Streamtube Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/streamtube-plot/",
+    "section": "3d_charts",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "visualize-flow",
+        "text": "Visualize flow"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-flow-using-vertex-data-and-divergence",
+        "text": "Visualize Flow Using Vertex Data and Divergence"
+      }
+    ]
+  },
+  {
+    "slug": "quiver-plots",
+    "name": "Quiver Plots",
+    "description": "How to make Quiver Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/quiver-plots/",
+    "section": "scientific",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-quiver-plot",
+        "text": "Create Quiver Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "disable-automatic-scaling",
+        "text": "Disable Automatic Scaling"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-gradient-and-contours",
+        "text": "Plot Gradient and Contours"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-arrow-color",
+        "text": "Specify Arrow Color"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-quiver-plot",
+        "text": "Specify Axes for Quiver Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-quiver-plot-after-creation",
+        "text": "Modify Quiver Plot After Creation"
+      }
+    ]
+  },
+  {
+    "slug": "stair-plots",
+    "name": "Stair Plots",
+    "description": "How to make Stair Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/stair-plots/",
+    "section": "basic",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-single-data-series",
+        "text": "Plot Single Data Series"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-series",
+        "text": "Plot Multiple Data Series"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-single-data-series-at-specified-x-values",
+        "text": "Plot Single Data Series at Specified x-Values"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-series-at-specified-x-values",
+        "text": "Plot Multiple Data Series at Specified x-Values"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-series-at-unique-sets-of-x-values",
+        "text": "Plot Multiple Data Series at Unique Sets of x-Values"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-style-marker-symbol-and-color",
+        "text": "Specify Line Style, Marker Symbol and Color"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-additional-style-options",
+        "text": "Specify Additional Style Options"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-stairstep-plots",
+        "text": "Specify Axes for Stairstep Plots"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-stairstep-plot-after-creation",
+        "text": "Modify Stairstep Plot After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "create-a-stairstep-plot-using-plot-function",
+        "text": "Create a Stairstep Plot using plot Function"
+      }
+    ]
+  },
+  {
+    "slug": "strip-charts",
+    "name": "Strip Plots",
+    "description": "How to make Strip Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/strip-charts/",
+    "section": "statistical",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "strip-plot-of-frequency-modulated-sinusoid",
+        "text": "Strip Plot of Frequency-Modulated Sinusoid"
+      },
+      {
+        "depth": 2,
+        "slug": "strip-plot-of-speech-signal",
+        "text": "Strip Plot of Speech Signal"
+      }
+    ]
+  },
+  {
+    "slug": "marker-style",
+    "name": "Styling Markers",
+    "description": "How to Style Plot Markers in MATLAB® with Plotly.",
+    "permalink": "/matlab/marker-style/",
+    "section": "file_settings",
+    "order": 9,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "modify-line-appearance",
+        "text": "Modify Line Appearance"
+      },
+      {
+        "depth": 2,
+        "slug": "set-line-properties",
+        "text": "Set Line Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "marker-types-and-colors",
+        "text": "Marker Types and Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "coolors-symbols-and-width",
+        "text": "Coolors, symbols and width"
+      }
+    ]
+  },
+  {
+    "slug": "3D-histogram",
+    "name": "3D Histograms",
+    "description": "How to make 3D Histogram plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3D-histogram/",
+    "section": "3d_charts",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "histogram-of-vectors",
+        "text": "Histogram of Vectors"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-number-of-histogram-bins",
+        "text": "Specify Number of Histogram Bins"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-number-of-histogram-bins",
+        "text": "Adjust Number of Histogram Bins"
+      },
+      {
+        "depth": 2,
+        "slug": "color-histogram-bars-by-height",
+        "text": "Color Histogram Bars by Height"
+      },
+      {
+        "depth": 2,
+        "slug": "tiled-histogram-view",
+        "text": "Tiled Histogram View"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bin-edges-of-histogram",
+        "text": "Specify Bin Edges of Histogram"
+      },
+      {
+        "depth": 2,
+        "slug": "normalized-histogram",
+        "text": "Normalized Histogram"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-histogram-properties",
+        "text": "Adjust Histogram Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "saving-and-loading-histogram2-objects",
+        "text": "Saving and Loading Histogram2 Objects"
+      }
+    ]
+  },
+  {
+    "slug": "bubblecloud",
+    "name": "Bubblecloud Plots",
+    "description": "How to make Bubblecloud Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/bubblecloud/",
+    "section": "basic",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-bubble-cloud-with-table-data",
+        "text": "Create Bubble Cloud with Table Data"
+      },
+      {
+        "depth": 2,
+        "slug": "create-bubble-cloud-with-vector-data",
+        "text": "Create Bubble Cloud with Vector Data"
+      },
+      {
+        "depth": 2,
+        "slug": "customize-bubble-color",
+        "text": "Customize Bubble Color"
+      },
+      {
+        "depth": 2,
+        "slug": "visualize-categorical-data-with-bubble-cloud",
+        "text": "Visualize Categorical Data with Bubble Cloud"
+      }
+    ]
+  },
+  {
+    "slug": "colorscales",
+    "name": "Continuous Color Scales and Color Bars",
+    "description": "How to make Continuous Color Scales and Color Bars in MATLAB® with Plotly.",
+    "permalink": "/matlab/colorscales/",
+    "section": "file_settings",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "add-colorbar-to-graph",
+        "text": "Add Colorbar to Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "reverse-colorbar-direction",
+        "text": "Reverse Colorbar Direction"
+      },
+      {
+        "depth": 2,
+        "slug": "display-colorbar-ticks-on-opposite-side",
+        "text": "Display Colorbar Ticks on Opposite Side"
+      },
+      {
+        "depth": 2,
+        "slug": "add-colorbars-to-tiled-chart-layout",
+        "text": "Add Colorbars to Tiled Chart Layout"
+      },
+      {
+        "depth": 2,
+        "slug": "display-shared-colorbar-in-tiled-chart-layout",
+        "text": "Display Shared Colorbar in Tiled Chart Layout"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-colorbar-ticks-and-tick-labels",
+        "text": "Specify Colorbar Ticks and Tick Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "label-colorbar",
+        "text": "Label Colorbar"
+      },
+      {
+        "depth": 2,
+        "slug": "delete-colorbar",
+        "text": "Delete Colorbar"
+      },
+      {
+        "depth": 2,
+        "slug": "hold-color-limits-for-multiple-surface-plots",
+        "text": "Hold Color Limits for Multiple Surface Plots"
+      }
+    ]
+  },
+  {
+    "slug": "continuous-error-bars",
+    "name": "Continuous Error Bands",
+    "description": "How to make Continuous Error Band plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/continuous-error-bars/",
+    "section": "statistical",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plotting-lines-using-various-syntax-options",
+        "text": "Plotting lines using various syntax options"
+      },
+      {
+        "depth": 2,
+        "slug": "filling-gaps",
+        "text": "Filling gaps"
+      }
+    ]
+  },
+  {
+    "slug": "streamline-plots",
+    "name": "Streamline Plots",
+    "description": "How to make Streamline Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/streamline-plots/",
+    "section": "scientific",
+    "order": 10,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "draw-streamlines",
+        "text": "Draw Streamlines"
+      },
+      {
+        "depth": 2,
+        "slug": "streamline-plot-styling",
+        "text": "Streamline Plot Styling"
+      }
+    ]
+  },
+  {
+    "slug": "3d-bar-plots",
+    "name": "3D Bar Plots",
+    "description": "How to make 3D Bar Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-bar-plots/",
+    "section": "3d_charts",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-3-d-bar-graph",
+        "text": "Create 3-D Bar Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-width-for-3-d-bar-graph",
+        "text": "Specify Bar Width for 3-D Bar Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "3-d-bar-graph-with-grouped-style",
+        "text": "3-D Bar Graph with Grouped Style"
+      },
+      {
+        "depth": 2,
+        "slug": "3-d-bar-graph-with-stacked-style",
+        "text": "3-D Bar Graph with Stacked Style"
+      }
+    ]
+  },
+  {
+    "slug": "ecdf-plots",
+    "name": "Empirical Cumulative Distribution Plots",
+    "description": "How to make Empirical Cumulative Distribution Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/ecdf-plots/",
+    "section": "statistical",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "compute-empirical-cumulative-distribution-function",
+        "text": "Compute Empirical Cumulative Distribution Function"
+      },
+      {
+        "depth": 2,
+        "slug": "empirical-hazard-function-of-right-censored-data",
+        "text": "Empirical Hazard Function of Right-Censored Data"
+      },
+      {
+        "depth": 2,
+        "slug": "compare-empirical-cumulative-distribution-function-cdf-with-known-cdf",
+        "text": "Compare Empirical Cumulative Distribution Function (CDF) with Known CDF"
+      },
+      {
+        "depth": 2,
+        "slug": "empirical-survivor-function-with-confidence-bounds",
+        "text": "Empirical Survivor Function with Confidence Bounds"
+      }
+    ]
+  },
+  {
+    "slug": "network-graphs",
+    "name": "Network Graphs",
+    "description": "How to make Network Graphs plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/network-graphs/",
+    "section": "scientific",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "graphing-network-graphs-with-adjacency-matrices",
+        "text": "Graphing Network Graphs with Adjacency Matrices"
+      }
+    ]
+  },
+  {
+    "slug": "text-and-annotations",
+    "name": "Text and Annotations",
+    "description": "How to make Text and Annotations plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/text-and-annotations/",
+    "section": "file_settings",
+    "order": 11,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "adding-text-to-plots-with-the-text-function",
+        "text": "Adding Text to Plots with the text Function"
+      },
+      {
+        "depth": 2,
+        "slug": "enable-hover",
+        "text": "Enable Hover"
+      },
+      {
+        "depth": 2,
+        "slug": "styling-and-coloring-annotations",
+        "text": "Styling and Coloring Annotations"
+      },
+      {
+        "depth": 2,
+        "slug": "single-annotation",
+        "text": "Single Annotation"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-annotations",
+        "text": "Multiple Annotations"
+      }
+    ]
+  },
+  {
+    "slug": "images",
+    "name": "Images",
+    "description": "How to make Image plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/images/",
+    "section": "file_settings",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "display-image-of-matrix-data",
+        "text": "Display Image of Matrix Data"
+      },
+      {
+        "depth": 2,
+        "slug": "control-image-placement",
+        "text": "Control Image Placement"
+      },
+      {
+        "depth": 2,
+        "slug": "display-image-of-3-d-array-of-true-colors",
+        "text": "Display Image of 3-D Array of True Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-image-after-creation",
+        "text": "Modify Image After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "read-and-display-jpeg-image-file",
+        "text": "Read and Display JPEG Image File"
+      },
+      {
+        "depth": 2,
+        "slug": "add-image-to-axes-in-3-d-view",
+        "text": "Add Image to Axes in 3-D View"
+      }
+    ]
+  },
+  {
+    "slug": "polar-chart",
+    "name": "Polar Charts",
+    "description": "How to make Polar Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/polar-chart/",
+    "section": "scientific",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-polar-plot",
+        "text": "Create Polar Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "convert-from-degrees-to-radians-before-plotting",
+        "text": "Convert from Degrees to Radians Before Plotting"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-lines-in-polar-coordinates",
+        "text": "Plot Multiple Lines in Polar Coordinates"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-radius-values-at-equally-spaced-angles",
+        "text": "Plot Radius Values at Equally Spaced Angles"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-negative-radius-values",
+        "text": "Plot Negative Radius Values"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-color-for-polar-plot",
+        "text": "Specify Line Color for Polar Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-color-after-creation",
+        "text": "Specify Line Color After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "create-polar-plot-with-complex-values",
+        "text": "Create Polar Plot with Complex Values"
+      },
+      {
+        "depth": 2,
+        "slug": "ezopolar-plot-of-mathematical-function",
+        "text": "Ezopolar Plot of Mathematical Function"
+      },
+      {
+        "depth": 2,
+        "slug": "create-scatter-chart",
+        "text": "Create Scatter Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "use-filled-markers-and-set-marker-size",
+        "text": "Use Filled Markers and Set Marker Size"
+      },
+      {
+        "depth": 2,
+        "slug": "use-markers-with-varying-sizes-and-colors",
+        "text": "Use Markers with Varying Sizes and Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "convert-from-degrees-to-radians-before-plotting-1",
+        "text": "Convert from Degrees to Radians Before Plotting"
+      },
+      {
+        "depth": 2,
+        "slug": "combine-two-scatter-charts",
+        "text": "Combine Two Scatter Charts"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-scatter-chart-after-creation",
+        "text": "Modify Scatter Chart After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-random-bubbles",
+        "text": "Plot Random Bubbles"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bubble-colors",
+        "text": "Specify Bubble Colors"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bubble-transparency-and-outline-color",
+        "text": "Specify Bubble Transparency and Outline Color"
+      },
+      {
+        "depth": 2,
+        "slug": "add-a-bubble-legend",
+        "text": "Add a Bubble Legend"
+      },
+      {
+        "depth": 2,
+        "slug": "display-bubbles-in-different-axes-on-the-same-scale",
+        "text": "Display Bubbles in Different Axes on the Same Scale"
+      }
+    ]
+  },
+  {
+    "slug": "ribbon-plots",
+    "name": "Ribbon Plots",
+    "description": "How to make Ribbon Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/ribbon-plots/",
+    "section": "3d_charts",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "ribbon-plot",
+        "text": "Ribbon Plot"
+      }
+    ]
+  },
+  {
+    "slug": "stem-plots",
+    "name": "Stem Plots",
+    "description": "How plot discrete sequence data with Stem plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/stem-plots/",
+    "section": "statistical",
+    "order": 12,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "plot-single-data-series",
+        "text": "Plot Single Data Series"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-series",
+        "text": "Plot Multiple Data Series"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-single-data-series-at-specified-x-values",
+        "text": "Plot Single Data Series at Specified x values"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-series-at-specified-x-values",
+        "text": "Plot Multiple Data Series at Specified x values"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-multiple-data-series-at-unique-sets-of-x-values",
+        "text": "Plot Multiple Data Series at Unique Sets of x values"
+      },
+      {
+        "depth": 2,
+        "slug": "fill-in-plot-markers",
+        "text": "Fill in Plot Markers"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-stem-and-marker-options",
+        "text": "Specify Stem and Marker Options"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-additional-stem-and-marker-options",
+        "text": "Specify Additional Stem and Marker Options"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-stem-plot",
+        "text": "Specify Axes for Stem Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-stem-series-after-creation",
+        "text": "Modify Stem Series After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "adjust-baseline-properties",
+        "text": "Adjust Baseline Properties"
+      },
+      {
+        "depth": 2,
+        "slug": "change-baseline-level",
+        "text": "Change Baseline Level"
+      }
+    ]
+  },
+  {
+    "slug": "3d-horizontal-bar-plots",
+    "name": "3D Horizontal Bar Plots",
+    "description": "How to make 3D Horizontal Bar Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-horizontal-bar-plots/",
+    "section": "3d_charts",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-3-d-horizontal-bar-graph",
+        "text": "Create 3-D Horizontal Bar Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-bar-width-for-3-d-horizontal-bar-graph",
+        "text": "Specify Bar Width for 3-D Horizontal Bar Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "3-d-horizontal-bar-graph-with-grouped-style",
+        "text": "3-D Horizontal Bar Graph with Grouped Style"
+      },
+      {
+        "depth": 2,
+        "slug": "3-d-horizontal-bar-graph-with-stacked-option",
+        "text": "3-D Horizontal Bar Graph with Stacked Option"
+      }
+    ]
+  },
+  {
+    "slug": "shapes",
+    "name": "Shapes",
+    "description": "How to plot bais Shapes in MATLAB® with Plotly.",
+    "permalink": "/matlab/shapes/",
+    "section": "file_settings",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "circle",
+        "text": "Circle"
+      },
+      {
+        "depth": 2,
+        "slug": "ellipse",
+        "text": "Ellipse"
+      },
+      {
+        "depth": 2,
+        "slug": "covariance-ellipse",
+        "text": "Covariance Ellipse"
+      }
+    ]
+  },
+  {
+    "slug": "wind-rose-charts",
+    "name": "Wind Rose and Polar Bar Charts",
+    "description": "How to make Wind Rose and Polar Bar Charts plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/wind-rose-charts/",
+    "section": "scientific",
+    "order": 13,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-histogram-chart-in-polar-coordinates",
+        "text": "Create Histogram Chart in Polar Coordinates"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-number-of-bins-for-polar-histogram-chart",
+        "text": "Specify Number of Bins for Polar Histogram Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-appearance-of-histogram-chart",
+        "text": "Modify Appearance of Histogram Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-appearance-of-histogram-chart-after-creation",
+        "text": "Modify Appearance of Histogram Chart After Creation"
+      }
+    ]
+  },
+  {
+    "slug": "3d-pie-plots",
+    "name": "3D Pie Plots",
+    "description": "How to make 3D Pie Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-pie-plots/",
+    "section": "3d_charts",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-3-d-pie-chart",
+        "text": "Create 3-D Pie Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-text-labels-for-3-d-pie-chart",
+        "text": "Specify Text Labels for 3-D Pie Chart"
+      },
+      {
+        "depth": 2,
+        "slug": "compare-two-pie-charts",
+        "text": "Compare Two Pie Charts"
+      }
+    ]
+  },
+  {
+    "slug": "builtin-colorscales",
+    "name": "Built-in Continuous Color Scales",
+    "description": "How to use Built-in Continuous Color Scales in MATLAB® with Plotly.",
+    "permalink": "/matlab/builtin-colorscales/",
+    "section": "file_settings",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "change-colormap-for-figure",
+        "text": "Change Colormap for Figure"
+      },
+      {
+        "depth": 2,
+        "slug": "set-colormap-back-to-default",
+        "text": "Set Colormap Back to Default"
+      },
+      {
+        "depth": 2,
+        "slug": "use-different-colormaps-for-each-axes-in-figure",
+        "text": "Use Different Colormaps for Each Axes in Figure"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-number-of-colors-for-colormap",
+        "text": "Specify Number of Colors for Colormap"
+      },
+      {
+        "depth": 2,
+        "slug": "create-custom-colormap",
+        "text": "Create Custom Colormap"
+      },
+      {
+        "depth": 2,
+        "slug": "return-colormap-values-used-in-plot",
+        "text": "Return Colormap Values Used in Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "return-colormap-values-for-specific-axes",
+        "text": "Return Colormap Values for Specific Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "change-colormap-for-figure-with-image",
+        "text": "Change Colormap for Figure with Image"
+      }
+    ]
+  },
+  {
+    "slug": "feather-plot",
+    "name": "Feather Plot",
+    "description": "How to make Feather Plot in MATLAB® with Plotly.",
+    "permalink": "/matlab/feather-plot/",
+    "section": "scientific",
+    "order": 14,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-compass-plot-using-cartesian-coordinates",
+        "text": "Create Compass Plot Using Cartesian Coordinates"
+      },
+      {
+        "depth": 2,
+        "slug": "create-compass-plot-using-polar-coordinates",
+        "text": "Create Compass Plot Using Polar Coordinates"
+      },
+      {
+        "depth": 2,
+        "slug": "create-compass-plot-using-complex-values",
+        "text": "Create Compass Plot Using Complex Values"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-appearance-of-whole-plot",
+        "text": "Specify Appearance of Whole Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-appearance-of-one-arrow",
+        "text": "Specify Appearance of One Arrow"
+      },
+      {
+        "depth": 2,
+        "slug": "rotate-compass-plot",
+        "text": "Rotate Compass Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-compass-plot",
+        "text": "Specify Axes for Compass Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "create-feather-plot-using-cartesian-values",
+        "text": "Create Feather Plot Using Cartesian Values"
+      },
+      {
+        "depth": 2,
+        "slug": "create-feather-plot-using-polar-values",
+        "text": "Create Feather Plot Using Polar Values"
+      },
+      {
+        "depth": 2,
+        "slug": "create-feather-plot-using-complex-values",
+        "text": "Create Feather Plot Using Complex Values"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-color-of-feather-plot",
+        "text": "Specify Color of Feather Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-line-width-and-color-of-one-arrow",
+        "text": "Specify Line Width and Color of One Arrow"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-feather-plot",
+        "text": "Specify Axes for Feather Plot"
+      }
+    ]
+  },
+  {
+    "slug": "3d-streamline-plots",
+    "name": "3D Streamline Plots",
+    "description": "How to make 3D Streamline Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-streamline-plots/",
+    "section": "3d_charts",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "create-3-d-quiver-plot",
+        "text": "Create 3-D Quiver Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "disable-automatic-scaling",
+        "text": "Disable Automatic Scaling"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-vectors-normal-to-surface",
+        "text": "Plot Vectors Normal to Surface"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-arrow-color",
+        "text": "Specify Arrow Color"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-axes-for-3-d-quiver-plot",
+        "text": "Specify Axes for 3-D Quiver Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "layered-quiver-plot",
+        "text": "Layered Quiver Plot"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-3-d-quiver-plot-after-creation",
+        "text": "Modify 3-D Quiver Plot After Creation"
+      },
+      {
+        "depth": 2,
+        "slug": "use-stream-ribbons-to-indicate-flow",
+        "text": "Use Stream Ribbons to Indicate Flow"
+      },
+      {
+        "depth": 2,
+        "slug": "stream-ribbon-with-twist-angle",
+        "text": "Stream Ribbon With Twist Angle"
+      },
+      {
+        "depth": 2,
+        "slug": "plot-streamlines-in-slice-plane",
+        "text": "Plot Streamlines in Slice Plane"
+      }
+    ]
+  },
+  {
+    "slug": "insets",
+    "name": "Inset Plots",
+    "description": "How to make Inset Plots plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/insets/",
+    "section": "file_settings",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "simple-inset-graph",
+        "text": "Simple Inset Graph"
+      },
+      {
+        "depth": 2,
+        "slug": "multiple-inset-graphs",
+        "text": "Multiple Inset Graphs"
+      }
+    ]
+  },
+  {
+    "slug": "sparse-adjacency-matrix",
+    "name": "Sparse Adjacency Matrix",
+    "description": "How to make Sparse Adjacency Matrixes in MATLAB® with Plotly.",
+    "permalink": "/matlab/sparse-adjacency-matrix/",
+    "section": "scientific",
+    "order": 15,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 3,
+        "slug": "plot-sparsity-pattern",
+        "text": "Plot Sparsity Pattern"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-color-and-marker",
+        "text": "Specify Color and Marker"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-marker-size",
+        "text": "Specify Marker Size"
+      }
+    ]
+  },
+  {
+    "slug": "3d-stem-plots",
+    "name": "3D Stem Plots",
+    "description": "How to make 3D Stem Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-stem-plots/",
+    "section": "3d_charts",
+    "order": 16,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "row-vector-input",
+        "text": "Row Vector Input"
+      },
+      {
+        "depth": 2,
+        "slug": "column-vector-input",
+        "text": "Column Vector Input"
+      },
+      {
+        "depth": 2,
+        "slug": "matrix-input",
+        "text": "Matrix Input"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-stem-locations-with-vector-inputs",
+        "text": "Specify Stem Locations with Vector Inputs"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-stem-locations-with-matrix-inputs",
+        "text": "Specify Stem Locations with Matrix Inputs"
+      },
+      {
+        "depth": 2,
+        "slug": "fill-in-markers",
+        "text": "Fill in Markers"
+      },
+      {
+        "depth": 2,
+        "slug": "line-style-marker-symbol-and-color-options",
+        "text": "Line Style, Marker Symbol, and Color Options"
+      },
+      {
+        "depth": 2,
+        "slug": "additional-style-options",
+        "text": "Additional Style Options"
+      },
+      {
+        "depth": 2,
+        "slug": "stem-plot-in-specific-axes",
+        "text": "Stem Plot in Specific Axes"
+      },
+      {
+        "depth": 2,
+        "slug": "modify-stem-series-after-creation",
+        "text": "Modify Stem Series After Creation"
+      }
+    ]
+  },
+  {
+    "slug": "3d-contour-plots",
+    "name": "3D Contour Plots",
+    "description": "How to make 3D Contour Plots in MATLAB® with Plotly.",
+    "permalink": "/matlab/3d-contour-plots/",
+    "section": "3d_charts",
+    "order": 17,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "contours-of-sphere",
+        "text": "Contours of Sphere"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-fifty-levels",
+        "text": "Contours at Fifty Levels"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-specific-levels-with-labels",
+        "text": "Contours at Specific Levels with Labels"
+      },
+      {
+        "depth": 2,
+        "slug": "contours-at-one-level",
+        "text": "Contours at One Level"
+      },
+      {
+        "depth": 2,
+        "slug": "custom-line-width",
+        "text": "Custom Line Width"
+      },
+      {
+        "depth": 2,
+        "slug": "draw-contours-for-single-slice",
+        "text": "Draw Contours for Single Slice"
+      },
+      {
+        "depth": 2,
+        "slug": "draw-contours-in-slice-planes",
+        "text": "Draw Contours in Slice Planes"
+      },
+      {
+        "depth": 2,
+        "slug": "specify-contour-levels-and-add-colorbar",
+        "text": "Specify Contour Levels and Add Colorbar"
+      },
+      {
+        "depth": 2,
+        "slug": "draw-contours-along-surface-slice",
+        "text": "Draw Contours Along Surface Slice"
+      }
+    ]
+  }
+]

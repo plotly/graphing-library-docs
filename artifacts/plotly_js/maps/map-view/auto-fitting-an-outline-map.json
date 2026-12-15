@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:63ee3048c8beb79be99cdcb93fb8b968e545f3391d8ad9d96ed2b54a3ae65b63",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/map-view",
+      "permalink": "javascript/map-view/",
+      "name": "Map View and Zoom"
+    },
+    "example": {
+      "slug": "auto-fitting-an-outline-map",
+      "index": 3,
+      "name": "Auto-Fitting an Outline Map",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "choropleth",
+      "locations": ["BRA", "ARG", "CHL", "PER", "COL", "BOL"],
+      "locationmode": "ISO-3",
+      "z": [6, 5, 4, 3, 2, 1],
+      "colorscale": "Blues",
+      "showscale": false
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Fitted to the Plotted Locations"
+    },
+    "geo": {
+      "projection": {
+        "type": "equirectangular"
+      },
+      "showcountries": true,
+      "countrycolor": "rgb(255, 255, 255)"
+    },
+    "width": 700,
+    "height": 450
+  }
+}

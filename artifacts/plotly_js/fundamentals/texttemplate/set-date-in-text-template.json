@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:735502584c34e6b86dfda7d14e3700968ee3d0b4767dc63880e9d2e3a0b20de4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/texttemplate",
+      "permalink": "javascript/texttemplate/",
+      "name": "Text Template"
+    },
+    "example": {
+      "slug": "set-date-in-text-template",
+      "index": 3,
+      "name": "Set Date in Text Template",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "funnel",
+      "name": "Montreal",
+      "orientation": "h",
+      "y": ["2018-01-01", "2018-07-01", "2019-01-01", "2020-01-01"],
+      "x": [100, 60, 40, 20],
+      "textposition": "inside",
+      "texttemplate": "%{label}"
+    },
+    {
+      "type": "funnel",
+      "name": "Vancouver",
+      "orientation": "h",
+      "y": ["2018-01-01", "2018-07-01", "2019-01-01", "2020-01-01"],
+      "x": [90, 70, 50, 10],
+      "textposition": "inside",
+      "textinfo": "label"
+    }
+  ],
+  "layout": {
+    "yaxis": {
+      "type": "date"
+    }
+  }
+}

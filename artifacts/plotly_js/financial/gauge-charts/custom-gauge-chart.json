@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:82a6e3cea7a3c0cd98c7e0b6f20a99abaf5bb05dcc6297a080245b3a1138cb66",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/gauge-charts",
+      "permalink": "javascript/gauge-charts/",
+      "name": "Gauge Charts"
+    },
+    "example": {
+      "slug": "custom-gauge-chart",
+      "index": 3,
+      "name": "Custom Gauge Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "indicator",
+      "mode": "gauge+number+delta",
+      "value": 420,
+      "title": {
+        "text": "Speed",
+        "font": {
+          "size": 24
+        }
+      },
+      "delta": {
+        "reference": 400,
+        "increasing": {
+          "color": "RebeccaPurple"
+        }
+      },
+      "gauge": {
+        "axis": {
+          "range": [null, 500],
+          "tickwidth": 1,
+          "tickcolor": "darkblue"
+        },
+        "bar": {
+          "color": "darkblue"
+        },
+        "bgcolor": "white",
+        "borderwidth": 2,
+        "bordercolor": "gray",
+        "steps": [
+          {
+            "range": [0, 250],
+            "color": "cyan"
+          },
+          {
+            "range": [250, 400],
+            "color": "royalblue"
+          }
+        ],
+        "threshold": {
+          "line": {
+            "color": "red",
+            "width": 4
+          },
+          "thickness": 0.75,
+          "value": 490
+        }
+      }
+    }
+  ],
+  "layout": {
+    "width": 500,
+    "height": 400,
+    "margin": {
+      "t": 25,
+      "r": 25,
+      "l": 25,
+      "b": 25
+    },
+    "paper_bgcolor": "lavender",
+    "font": {
+      "color": "darkblue",
+      "family": "Arial"
+    }
+  }
+}

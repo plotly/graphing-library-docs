@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:ab09205bea6d94a073c1f4b18f9a3ae0ce3d33faa111b894119db49da04988d9",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/waterfall-charts",
+      "permalink": "javascript/waterfall-charts/",
+      "name": "Waterfall Charts"
+    },
+    "example": {
+      "slug": "multi-category-waterfall-chart",
+      "index": 2,
+      "name": "Multi Category Waterfall Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "waterfall",
+      "x": [
+        ["2016", "2017", "2017", "2017", "2017", "2018", "2018", "2018", "2018"],
+        ["initial", "q1", "q2", "q3", "total", "q1", "q2", "q3", "total"]
+      ],
+      "measure": [
+        "absolute", "relative", "relative", "relative", "total", "relative", "relative", "relative", "total"
+      ],
+      "y": [1, 2, 3, -1, null, 1, 2, -4, null],
+      "base": 1000
+    },
+    {
+      "type": "waterfall",
+      "x": [
+        ["2016", "2017", "2017", "2017", "2017", "2018", "2018", "2018", "2018"],
+        ["initial", "q1", "q2", "q3", "total", "q1", "q2", "q3", "total"]
+      ],
+      "measure": [
+        "absolute", "relative", "relative", "relative", "total", "relative", "relative", "relative", "total"
+      ],
+      "y": [1.1, 2.2, 3.3, -1.1, null, 1.1, 2.2, -4.4, null],
+      "base": 1000
+    }
+  ],
+  "layout": {
+    "waterfallgroupgap": 0.5,
+    "xaxis": {
+      "title": {
+        "text": "MULTI-CATEGORY"
+      },
+      "tickfont": {
+        "size": 16
+      },
+      "ticks": "outside"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:cb7c69f92f87e20faca8ff15a2e39db5525fe71e456f5d9aaee576b2647aa4e7",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/3d-hover",
+      "permalink": "javascript/3d-hover/",
+      "name": "3D Hover Options"
+    },
+    "example": {
+      "slug": "customize-hover-for-surface-contours",
+      "index": 2,
+      "name": "Customize Hover for Surface Contours",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "opacity": 0.9,
+      "type": "surface",
+      "x": [10, 20, 30, 40],
+      "y": [0, 1, 2, 3],
+      "z": [
+        [2, 2, 2, 3],
+        [1, 1, 1, 1],
+        [1, 1, 0, 0],
+        [0, 0, 0, 0]
+      ],
+      "contours": {
+        "x": {
+          "highlight": true,
+          "highlightcolor": "#41a7b3"
+        },
+        "y": {
+          "highlight": false
+        },
+        "z": {
+          "highlight": false
+        }
+      }
+    }
+  ],
+  "layout": {
+    "scene": {
+      "xaxis": {
+        "showspikes": false
+      },
+      "yaxis": {
+        "showspikes": false
+      },
+      "zaxis": {
+        "showspikes": false
+      }
+    }
+  }
+}

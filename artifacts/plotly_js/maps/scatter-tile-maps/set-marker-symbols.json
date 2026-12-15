@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:c05d827fc063d34da5ccb6f767d04310a9a88b1864249314e9b3b51feba4bf49",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/scatter-tile-maps",
+      "permalink": "javascript/scatter-tile-maps/",
+      "name": "Scatter Plots on Tile Maps"
+    },
+    "example": {
+      "slug": "set-marker-symbols",
+      "index": 5,
+      "name": "Set Marker Symbols",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattermap",
+      "mode": "markers+text+lines",
+      "lon": [-75, -80, -50],
+      "lat": [45, 20, -20],
+      "marker": {
+        "size": 20,
+        "color": "black",
+        "symbol": ["bus", "harbor", "airport"]
+      },
+      "text": ["Bus", "Harbor", "Airport"],
+      "textposition": "bottom right"
+    }
+  ],
+  "layout": {
+    "map": {
+      "style": "outdoors",
+      "zoom": 0.7
+    },
+    "showlegend": false,
+    "height": 500,
+    "width": 700
+  }
+}

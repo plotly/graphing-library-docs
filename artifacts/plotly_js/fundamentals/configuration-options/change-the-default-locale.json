@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:28be2b3151977e4c46cdb04902b31667e346dc254e055b89fcd78c3b05a2b5bb",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "change-the-default-locale",
+      "index": 12,
+      "name": "Change the Default Locale",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatter",
+      "mode": "lines",
+      "x": ["2018-01-01", "2018-08-31"],
+      "y": [10, 5],
+      "line": {
+        "color": "#17BECF"
+      }
+    },
+    {
+      "type": "scatter",
+      "mode": "lines",
+      "x": ["2018-01-01", "2018-08-31"],
+      "y": [3, 7],
+      "line": {
+        "color": "#7F7F7F"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Custom Locale"
+    }
+  },
+  "config": {
+    "locale": "fr"
+  }
+}

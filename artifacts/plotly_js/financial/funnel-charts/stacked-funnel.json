@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:12c64925ad0abd2f30bcfef7894630aa7a2d0f9cd191e836e1490c92b541523e",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/funnel-charts",
+      "permalink": "javascript/funnel-charts/",
+      "name": "Funnel and Funnelarea Charts"
+    },
+    "example": {
+      "slug": "stacked-funnel",
+      "index": 3,
+      "name": "Stacked Funnel",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "funnel",
+      "name": "Montreal",
+      "y": ["Website visit", "Downloads", "Potential customers", "Requested price"],
+      "x": [120, 60, 30, 20],
+      "textinfo": "value+percent initial"
+    },
+    {
+      "type": "funnel",
+      "name": "Toronto",
+      "y": ["Website visit", "Downloads", "Potential customers", "Requested price", "invoice sent"],
+      "x": [100, 60, 40, 30, 20],
+      "textposition": "inside",
+      "textinfo": "value+percent previous"
+    },
+    {
+      "type": "funnel",
+      "name": "Vancouver",
+      "y": [
+        "Website visit", "Downloads", "Potential customers", "Requested price", "invoice sent",
+        "closed deals"
+      ],
+      "x": [90, 70, 50, 30, 10, 5],
+      "textposition": "outside",
+      "textinfo": "value+percent total"
+    }
+  ],
+  "layout": {
+    "margin": {
+      "l": 130,
+      "r": 0
+    },
+    "width": 600,
+    "funnelmode": "stack",
+    "showlegend": "true"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:31745e92449d7546768ce5baec39f5a558f501b07552299b8f7d4f6433ceb69d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/tick-formatting",
+      "permalink": "javascript/tick-formatting/",
+      "name": "Formatting Ticks"
+    },
+    "example": {
+      "slug": "tickmode-linear-date",
+      "index": 3,
+      "name": "Tickmode - Linear (Date)",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [
+        "2000-01", "2000-02", "2000-03", "2000-04", "2000-05", "2000-06", "2000-07", "2000-08", "2000-09",
+        "2000-10", "2000-11", "2000-12", "2001-01"
+      ],
+      "y": [-36.5, -26.6, -43.6, -52.3, -71.5, -81.4, -80.5, -82.2, -76, -67.3, -46.1, -35, -40],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "tickmode": "linear",
+      "tick0": "1999-12-15",
+      "dtick": 2592000000
+    }
+  }
+}

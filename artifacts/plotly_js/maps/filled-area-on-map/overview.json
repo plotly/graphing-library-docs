@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b8c42d10d6c75959745257d7759ca01dd2493f34d0d5c049649d8720ab865e89",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/filled-area-on-map",
+      "permalink": "javascript/filled-area-on-map/",
+      "name": "Filled Area on Tile Maps"
+    },
+    "example": {
+      "slug": "overview",
+      "index": 1,
+      "name": "Overview",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattermap",
+      "fill": "toself",
+      "lon": [-74, -70, -70, -74],
+      "lat": [47, 47, 45, 45],
+      "marker": {
+        "size": 10,
+        "color": "orange"
+      }
+    }
+  ],
+  "layout": {
+    "map": {
+      "style": "open-street-map",
+      "center": {
+        "lon": -73,
+        "lat": 46
+      },
+      "zoom": 5
+    },
+    "showlegend": false,
+    "height": 450,
+    "width": 600
+  }
+}

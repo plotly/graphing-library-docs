@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:c809ecaf1f7796c8420ff65b94a0c73ab05de0677186c58cae7d17cd028ef0ac",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/3d/trisurf",
+      "permalink": "javascript/trisurf/",
+      "name": "Tri-Surf Plots"
+    },
+    "example": {
+      "slug": "trisurf-cube",
+      "index": 2,
+      "name": "Trisurf Cube",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 0, 1, 1, 0, 0, 1, 1],
+      "y": [0, 1, 1, 0, 0, 1, 1, 0],
+      "z": [0, 0, 0, 0, 1, 1, 1, 1],
+      "i": [7, 0, 0, 0, 4, 4, 2, 6, 4, 0, 3, 7],
+      "j": [3, 4, 1, 2, 5, 6, 5, 5, 0, 1, 2, 2],
+      "k": [0, 7, 2, 3, 6, 7, 1, 2, 5, 5, 7, 6],
+      "facecolor": [
+        "rgb(50, 200, 200)", "rgb(50, 200, 200)", "rgb(100, 200, 255)", "rgb(100, 200, 255)",
+        "rgb(150, 200, 115)", "rgb(150, 200, 115)", "rgb(200, 200, 50)", "rgb(200, 200, 50)",
+        "rgb(230, 200, 10)", "rgb(230, 200, 10)", "rgb(255, 140, 0)", "rgb(255, 140, 0)"
+      ],
+      "type": "mesh3d"
+    }
+  ],
+  "layout": {}
+}

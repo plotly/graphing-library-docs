@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "creating-and-updating-figures",
+    "name": "Creating and Updating Figures",
+    "description": "Creating and Updating Figures in C# with Plotly.",
+    "permalink": "/csharp/creating-and-updating-figures/",
+    "section": "file_settings",
+    "order": 2,
+    "redirect_from": [],
+    "headings": [
+      {
+        "depth": 2,
+        "slug": "Scatter-Plot",
+        "text": "Scatter Plot&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Make-Subplots",
+        "text": "Make Subplots&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Adding-Traces",
+        "text": "Adding Traces&#182;"
+      },
+      {
+        "depth": 2,
+        "slug": "Updating-Figure-Layouts",
+        "text": "Updating Figure Layouts&#182;"
+      }
+    ]
+  },
+  {
+    "slug": "bar-charts",
+    "name": "Bar Charts",
+    "description": "How to make Bar Charts in C# with Plotly.",
+    "permalink": "/csharp/bar-charts/",
+    "section": "basic",
+    "order": 3,
+    "redirect_from": [],
+    "headings": []
+  }
+]

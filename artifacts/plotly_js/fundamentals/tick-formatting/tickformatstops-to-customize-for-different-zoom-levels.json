@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:6c09e4c47d091615591aa5a481eea462cc21512c500bb2849ef469070ab9e001",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/tick-formatting",
+      "permalink": "javascript/tick-formatting/",
+      "name": "Formatting Ticks"
+    },
+    "example": {
+      "slug": "tickformatstops-to-customize-for-different-zoom-levels",
+      "index": 7,
+      "name": "Tickformatstops to customize for different zoom levels",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["2005-01", "2005-02", "2005-03", "2005-04", "2005-05", "2005-06", "2005-07"],
+      "y": [-20, 10, -5, 0, 5, -10, 20],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "tickformatstops": [
+        {
+          "dtickrange": [null, 1000],
+          "value": "%H:%M:%S.%L ms"
+        },
+        {
+          "dtickrange": [1000, 60000],
+          "value": "%H:%M:%S s"
+        },
+        {
+          "dtickrange": [60000, 3600000],
+          "value": "%H:%M m"
+        },
+        {
+          "dtickrange": [3600000, 86400000],
+          "value": "%H:%M h"
+        },
+        {
+          "dtickrange": [86400000, 604800000],
+          "value": "%e. %b d"
+        },
+        {
+          "dtickrange": [604800000, "M1"],
+          "value": "%e. %b w"
+        },
+        {
+          "dtickrange": ["M1", "M12"],
+          "value": "%b '%y M"
+        },
+        {
+          "dtickrange": ["M12", null],
+          "value": "%Y Y"
+        }
+      ]
+    }
+  }
+}

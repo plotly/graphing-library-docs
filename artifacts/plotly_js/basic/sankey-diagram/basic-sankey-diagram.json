@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:a7e6148eda57da93c7e70fbc5ea68c169ed9af48efe109e042471e99b05ef509",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sankey-diagram",
+      "permalink": "javascript/sankey-diagram/",
+      "name": "Sankey Diagrams"
+    },
+    "example": {
+      "slug": "basic-sankey-diagram",
+      "index": 1,
+      "name": "Basic Sankey Diagram",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sankey",
+      "orientation": "h",
+      "node": {
+        "pad": 15,
+        "thickness": 30,
+        "line": {
+          "color": "black",
+          "width": 0.5
+        },
+        "label": ["A1", "A2", "B1", "B2", "C1", "C2"],
+        "color": ["blue", "blue", "blue", "blue", "blue", "blue"]
+      },
+      "link": {
+        "source": [0, 1, 0, 2, 3, 3],
+        "target": [2, 3, 3, 4, 4, 5],
+        "value": [8, 4, 2, 8, 4, 2]
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Basic Sankey"
+    },
+    "font": {
+      "size": 10
+    }
+  }
+}

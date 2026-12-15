@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:f5b0eb6deabe4199d4e81577af726cd0fb051ed4ff3204df1f3a849ce279ebd4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sunburst-charts",
+      "permalink": "javascript/sunburst-charts/",
+      "name": "Sunburst Charts"
+    },
+    "example": {
+      "slug": "sunburst-with-repeated-labels",
+      "index": 3,
+      "name": "Sunburst with Repeated Labels",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sunburst",
+      "ids": [
+        "North America", "Europe", "Australia", "North America - Football", "Soccer",
+        "North America - Rugby", "Europe - Football", "Rugby", "Europe - American Football",
+        "Australia - Football", "Association", "Australian Rules", "Autstralia - American Football",
+        "Australia - Rugby", "Rugby League", "Rugby Union"
+      ],
+      "labels": [
+        "North<br>America", "Europe", "Australia", "Football", "Soccer", "Rugby", "Football", "Rugby",
+        "American<br>Football", "Football", "Association", "Australian<br>Rules", "American<br>Football",
+        "Rugby", "Rugby<br>League", "Rugby<br>Union"
+      ],
+      "parents": [
+        "", "", "", "North America", "North America", "North America", "Europe", "Europe", "Europe",
+        "Australia", "Australia - Football", "Australia - Football", "Australia - Football",
+        "Australia - Football", "Australia - Rugby", "Australia - Rugby"
+      ],
+      "outsidetextfont": {
+        "size": 20,
+        "color": "#377eb8"
+      },
+      "marker": {
+        "line": {
+          "width": 2
+        }
+      }
+    }
+  ],
+  "layout": {
+    "margin": {
+      "l": 0,
+      "r": 0,
+      "b": 0,
+      "t": 0
+    },
+    "sunburstcolorway": ["#636efa", "#ef553b", "#00cc96"]
+  }
+}

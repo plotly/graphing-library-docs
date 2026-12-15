@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4d977efa495ffc4b945415691a86ec841b7215ec65e3e437b65de3c7c45026f7",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "tick-placement-color-and-style",
+      "index": 3,
+      "name": "Tick Placement, Color, and Style",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [8, 7, 6, 5, 4, 3, 2, 1, 0],
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "tickmode": "linear",
+      "ticks": "outside",
+      "tick0": 0,
+      "dtick": 0.25,
+      "ticklen": 8,
+      "tickwidth": 4,
+      "tickcolor": "#000"
+    },
+    "yaxis": {
+      "tickmode": "linear",
+      "ticks": "outside",
+      "tick0": 0,
+      "dtick": 0.25,
+      "ticklen": 8,
+      "tickwidth": 4,
+      "tickcolor": "#000"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:59e137ae89970397406649d29b90e61be7f46cf65897ca00d53b9a1148388c3c",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "zero-line-layer",
+      "index": 18,
+      "name": "Zero Line Layer",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["A", "B", "C", "D", "A"],
+      "y": [2, 0, 4, -3, 2],
+      "fill": "toself",
+      "mode": "none",
+      "fillcolor": "lightpink",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "yaxis": {
+      "zerolinelayer": "above traces"
+    }
+  }
+}

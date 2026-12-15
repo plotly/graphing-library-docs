@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:77b7146cab76185ee6665c2943d3ecfd683118e20b585a4a15ccab70ac9381b3",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/treemaps",
+      "permalink": "javascript/treemaps/",
+      "name": "Treemaps"
+    },
+    "example": {
+      "slug": "example",
+      "index": 4,
+      "name": "Example",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "treemap",
+      "labels": ["A1", "A2", "A3", "A4", "A5", "B1", "B2"],
+      "parents": ["", "A1", "A2", "A3", "A4", "", "B1"]
+    }
+  ],
+  "layout": {
+    "treemapcolorway": ["pink", "lightgray"]
+  }
+}

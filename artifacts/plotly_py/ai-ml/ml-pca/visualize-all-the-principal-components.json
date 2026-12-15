@@ -1,0 +1,723 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:2e832efc9255e2ff042c67039c94c52d73ae60ad34b73ff0a93c7f93c845c461",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/ai-ml/ml-pca",
+      "permalink": "python/pca-visualization/",
+      "name": "PCA Visualization"
+    },
+    "example": {
+      "slug": "visualize-all-the-principal-components",
+      "index": 2,
+      "name": "Visualize all the principal components",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "dimensions": [
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 1 (92.5%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "1xfQlUF5BcB4HBC3HrkFwH4B8LRZHgfA3Ku3ELT4BcAnfKiOKNQFwPUu3tM6PQLAnHRMIi+RBsCb3sb9CAMFwJqOMgWKGgfA/1XgrghkBcBbEdbqXQ0EwK8Jll635wTAk1U1L6pMBsB8XT7kNc0JwFGZcvz5JQXAZT99FCoSA8CSoJoE7/oEwHoCKtTDLwXAiJitL7aXAcDJpwaP4rIEwNYWbAv4ewLA2VEHi4tYBMC7fGGZE7oJwGUBnqfObALAerQIOnDZAsDrvzLoNhAEwHmXS26gwAPAstch08Z/BMCHs/ecWh4FwEisYpASEAXA+UeKlyu1BMDpJH6g1kcDwHtw3yJcLgXA30xEjPvGBMD/VeCuCGQFwK2yoZ2d7wbASKUCyHcABcD/VeCuCGQFwJPrulPQ2gfA3rpHR/u4BMCeQtiWPikGwHnuJAtU0QbAt2xt2IL8B8BQrVgtfj4DwM4gpJywqwHA2Crpq665BcC/oH1E80wEwNUIQF/6uAbAGTVVoWtXBMBxupzHnKEFwA=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 2 (5.3%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "4AjjXSLn1D/gc4jtCbTFv0BbwHqKlMG/kEpJ9nXp078A4/YhBV/VP7AdOgPW7ec/AH20Hc0Etb9AiGys18/FP6Dl9jj6Q+K/gGBfwiVQu79w6VrRptzkPwCX1SmBCZY/4NiXK5cmzb/gKP933hrgv4yauoCn+vI//J2wIR2E9T8ozrJlyi3qPxByvDO8bNQ/OMVxf8Qi7D/YQSNVuKfgP3C4dpiqdtk/sMnd8nop3D8gPl6EdSDCP8DU18SIA7s/APV6EWj1n7+AQh0gmczBv6B8WaFKpsE/4PnU9dT61z/QLs+ZP2/UP6BsKqJnVMi/wCBSKi1Eyb9gO6Km0sHaPygyxDdMPeo/MMnal7CZ8T+AYF/CJVC7vwAZnD3twrM/8ELs2edq4z+AYF/CJVC7v8BPb7NqvN6/oBrJPjE3zj8QgcqbCVnRPzhKm3gI2u2/MAnrmEtl1b8AaEMT0RPJP/CLLrshVdw/ADQy1C8Qz78gYZhR7lTgPwCelW/YO8y/0MTDbNDC4j+A5MHoWXG9Pw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 3 (1.7%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "gPqZ8TIHlr8Qhzd0/QzKv2CG/xdhTZk/YPWmu71Joz8AjW91gqK4P3LfQ0hNUMY/1eU0Yn3p0D+ANUBnRS6Qv4CZIw3Q/Zs/gNM6xSmEyL8wlXORAbyxv7BvnDr5jrs/bMIsSVekyb+wWeU7joOxPwBKZ7Qpf8K/HZWfqKQo0j8qkMndtpnCP8BFNzoNGaE/iMP/WUdRvb+y9oks8BrMP3Q02ta86c2/BtcrGMJ/yz9QZrYX9SzTP8A1tdZfY6c/TPMpbW2QwD+4NMYWgqHPv1BdcY5g7Lk/wAHBNiGGsr80RR73DdPBvwCxbstzyqc/ELMeTBU/sr+QOpWytLbBvy6RmT7Ug80/mL53ikDwxD+A0zrFKYTIvwwjAv9oE8S/RJQArOW20L+A0zrFKYTIv7AfSlDYaLQ/ALhnCTHrsr/gJXYX25C1PwIEYCVQ0tW/znBjqht5yT9WAO2wbVPRP1+r4iFYbNM/2EFV3wcst7/EeWcabAHGPwC01CpDDrc/AFPfDg/jhr/wlUsRjCu1vw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 4 (0.5%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "gAqdHCF8UD+yMcFhi3+5P63whPCRxJM/XkNBCs5xs79uPHViNCmwv0I9SyhfzJu/q7xfdqimqb/dPoEzPrKnv7acZDgSQZu/rYkwnr2drL967v+kwAGRv+Oxbc+pL8S/4A7Izomifb9Ma6qyL3mWv9J157/zF8Q/YMK93P2OXz/yb1XrORbFP4J6qrR7fLM/QM4gJk7vmT9u/tp8W6+xv8AvRoINYo+/Yxiel1euoz9gbnAcAW1eP0QmuMbw2MI/y2naFb9N07+SDLC/3B2iP9ICAL0oqKw/tFo6qkw2j7/qJFprFa2wPz4HbTyE5r+/T60Kq772rr8lD0NATYzNP/7aClZPOtK/hvnU7FBVub+tiTCevZ2sv17W2OdAy8Q/gkg8UzuDxj+tiTCevZ2sv2j+3fLtooa/tJlXWrLPjb8TOmTONaW3P2AE3LpOptQ/lMg/71Vss7/NBD9Tlz7GP6lTsPYtyse/3cXB4XZNwj9LOKHK5JjIv9u3B3XO666/3U9r7zG/qL+EocHNf3WhPw=="
+          }
+        }
+      ],
+      "hovertemplate": "color=setosa<br>%{xaxis.title.text}=%{x}<br>%{yaxis.title.text}=%{y}<extra></extra>",
+      "legendgroup": "setosa",
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "name": "setosa",
+      "showlegend": true,
+      "type": "splom",
+      "diagonal": {
+        "visible": false
+      }
+    },
+    {
+      "dimensions": [
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 1 (92.5%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "SPUNxYSO9D8AA1ATT9btP0jLypDLbPc/oLd09O4pxz9Yhs4h52TxP3h4yzV1fuQ/ONX/SwmG8T/YSSPRBAzovzj3gQNZsfA/ABIpJIjehL+Izhlw0Vrgv+jn9VHqWuA/MPVP6RvK0D+46mn8Sn3vPyBd2JDxYca/GOtVc62u7T/YjzVWYhvlP4ALyQltBc4/4PtIvdMn7j8AvClmZCSmP7DGrzsf3PE/gPgeVJfV1j88JQQfVr70PxhCnvjBdO0/sHvVwCfZ5j9oXr6i28nsP6yjORbyS/U/uEt3Whjr+D8AzozHov/pPwDnH2Vfq9O/QBSL1/0Bsr9gphjJq4/Iv0AqqLiDR8E/2Oisgk4P9j/wcTyi9MriPwgYLJ+g1Ok/tMoRhuCG8z8QbPNPAwPqP+B5TBiOYs8/YKVMqcYOxT8QMI+6TKLdP9B2SMIxfOw/4PktoehLzT+YuMHtaKDmv+At/aUNwdY/MJNnFC8x1T+wQmI05wPYP8hd3Ay6iOQ/mC0ssiES7b8AZLPlSA/TPw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 2 (5.3%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "OM76KB7v5T8A/zHTvW3UP2j0crdSIuA/WHUj9lhr6r9Ai23YyEyzPwBhzY1ttdq/wJGmCkYr0j8kFMBPiQTwv6D5scF1Ts0/2LvZBfMO579A0VTDKjP0v0CzEoZKL7q/yO2WhleI4b8AgcWhFda/v9Bsmg6/HdC/UKbd/JT33T9AkcSQx4bWv8AVfA41PtW/KPrfoZtW4b+QaoXBj5viv0DweLMMj7W/QAyay10bsb8woryXxPbUv+CrzEKRWMe/YOZixJ8/wz/QOW2mWBjVP2BJqLJUUc8/QK29yfUc0T9gH5vyR8fEv+Bwgj2UXde/sHQf1DB75r8o/W2mAK7lv+CSUAAN89O/gH5iZQb12r+gIyEjIe7ev+ATrT2H98g/0AYCP0Ad2j8AAsZnNLnXv7AChncSEtG/EFLhaMm/5b94paXvwmzlv4All0/dT6G/cA7Pvpa+2b+sCsUAgiLwv2hiRKhdGuC/wPXaavMHy78ANdZs76nSvwAMTv1kh5M/gJTp2tkM6L8AANzIhDXWvw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 3 (1.7%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "jOcZzwb+2b/AL0e/gIqRv+54xFIQptW/wB5yqqaqxr+ydMmsbJ7Tv0AwrMKxFqU/PlgAY0zDxT/gpdYmXwyQP+DX4GRSjNq/FVDI+dUj0j9kTRjhKw7Rv1Qo+Mwe8MA/DOszqmIk5r/AgZstGdOvvwi/BTQD+rc/iJ3lU/ML1L/xsRuSPwTVP6i9fkxHTNG//I/E+Y7U379sSCD0v9HNvz6ZmHoWbt0/aCyd884dzb9Oir4OqD3Wv2gyCGZxpc2/SuAC9fqA1L8YS49INyXUv6KUHtYJruC/XMLvwt8Sxb8AeKMPoJuiP6wmBBF8LtS/bDcSeO3xzr8C7rhfXnPTv2yBuHSGZca/QEww4jy0jz9Bh+dpD3TcP43wIjvk7Ng/0G4uK8xHzr+MnpW/o5zjvxbzOmCVQ8g/EPfOoNyXrb9AdtpKlaGYv4A8ZE5CAYS/GB45mzgazb8YYiBoNyG6v0Cs37udUZI/iEGZ7IJ0tT8gAt3DJj60P9wVbjpWIsq/gAIKl2Wwf79AzAtjYPGIPw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 4 (0.5%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "IcIe1MnAkz8AoL3eSFjcvoBMZJFwGky/jqw4YVSFuD8I1+rmxAa9P+uVgYLaD8+/+Pwx6NDAtb+0Bl4VJ+iQv28bA4dJNqO/IHqPOIVaeL8DyQ41kwqpP9jnBADHpqk/e/ad4vV6rz9MqOJBJKLFv6Dtvz0g/L8/i/Om2ly2uT8ravbR3zDIv3nvAgdTIsu/ElaZfUWu0D+joezyXEGkv7oIVpFExLO/LqDAvVzEvz/gBOlY25dqPzbW8LJYW9K/VrpCsGT8pT+rS6MkMOO5P877aaPcM6M/JoSkEqkCsj9ae5BGgWSev/L/Eq1+l7M/dpmrxT2ggj/AnUw9gnqSv3wKkkVsgKE/TkvSMPe6xr8yCzZQBCjQv3YuppuB2r2/EG2hpH4yoD+1LxSahy/EP9qYzzGl28K/No9SwXC1nz+OxUSuLS7Rv4z0A9owpMO/NncuTD0Rkz/mXSBDNmKoP3SQeAI5G7m/yXvI1keNzr9ydnMyBMrAv1TtJxN9AJW/Ew700z/lzT8n+YrIUgCqvw=="
+          }
+        }
+      ],
+      "hovertemplate": "color=versicolor<br>%{xaxis.title.text}=%{x}<br>%{yaxis.title.text}=%{y}<extra></extra>",
+      "legendgroup": "versicolor",
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "name": "versicolor",
+      "showlegend": true,
+      "type": "splom",
+      "diagonal": {
+        "visible": false
+      }
+    },
+    {
+      "dimensions": [
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 1 (92.5%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "Ihw7E/pABEAQ2pQyCqD2P+qJeHuP7gRAfC6yQHWI/z9urPTpTcwCQG4DPmHPLAtAcF13nMme4D96Q5oWv3QHQEzhGJywjgJAfrjWwlZYB0B4c1gZSZf6P5T4RvFi1vw/Eq0+J7JSAUDMhuk5dYP1P5QuXz5BXfk/yB37ZtR5/j+EA559HzD/P2JUyNL96AtAZqn7yIRbDkAEC39+9cX0PzaztfTibANAGIN1Jmgr8z9er/jmfv4LQCSjg5/jM/Y/bgASwvI0AkDSCIJ03ukEQLShdJU7H/Q/wJBvN5Wm9D+ouyPemvsAQGwmil27GQNAWoS6uEm6BkDuG+2X1tsJQAbRyZ8YRQFAbBOpwfIW9z8IeJznZ3n8P+LDHV63nAhAlFR/3u4oAUDkOu2LUXr+P3QQE7Kfs/I/2HM1j3ncAEBCpYd/sYMCQLiS6Ntbwv4/ENqUMgqg9j9GyJRWr4EEQORVqsjpWgNAtL38nrEa/z/0CJNEHmn4P5CuGzuIOfw/XMX3mxJt/j9ocy+OEjz2Pw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 2 (5.3%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "AM6mGL5AiL+oahk7yWXiv8BcvYpE4tU/QIaccyAvx78AyBQqoXGlv5Aw/49mguE/7BvoycYP879AL1pJWI3WP8C3LFkfbs+/CLcyzOD46D+giWpEHfvOPwCdK0P0qsu/QMRH6E2Oyz/I0WcpZdjov/jR2N0AQuG/QBtq4Otqvj8AV2a4mNqkP2S19n2lvvI/4OYhzIA10D/wHyXmOVrov9CTECEyHdg/WJV9Iedg479QopLHxjvdPwBAWPevHcq/QFJDcDRW1T9YrNNdJN7hP0Dbtwz27ca/ACIJmQvOvb8Aw6v4Sv3KvzDw6Ffqmd0/4G6YvQPb1z+YZ46cqu31P6Dw+EwX8su/oNHdpBRowr8gcqvl/wvgv/iahkXI8eU/IMkpF7HHwT8AKAXZrpmoP+ByaPxqDsW/4KbQe13G1z8gPw8Rul/HPwCCOLt/Mdo/qGoZO8ll4r8wmmn1kKnRPxD3qMebbNM/IOi61Dj9xz+gVZNxVwDYvwCY0lnVGbQ/wIoXPBmqvT9gixfb0BrSvw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 3 (1.7%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "Ltz1E0tF6D/d8P5BMPjSP4BED/9Ltby/iNQxTyZGuz9e7bCQ3i7SPyJhFv4Whda/GRqsp3J+4T80sAMGwh3bv6oCawMgZda/9IrUS8X92j9uD8gPkhTPP8DaL1bNTKO/4DmGdcz4oD+G6dZ1ghrSP32ZOCmiLeQ/Ux+KEZW63j/gcAd6luClP8iQYHyPjcA/JN/FKwaL4L8WSWwfoRLWvz5jk1ax/Ms/gSkOm41n4D9gXRZaDHbiv6gC9ylHQrC/bw7ktio40j8gtbnAna3Kv1DCQ6V5Dag/trr5XYOlzT+8FvGUaKbDP6Cv2+j17dy/SJ9bS3MI4L/Q7Sm5qFK+v4AnskGSrco/lFvipP24w794PzEf+4DGv6Csxz/zh9W/SdBu/nB+5z8K4mw3TYrEPxp+k83WE9I/IK6yYKsYnD8wLZervqnUP6B3eevvkL0/3fD+QTD40j8hMM4x5qPSP/gXMwg/I+A/1MnTfmXzxj+Ie7SfB+K+v0hCKCiIvcA/hjfiu8ch5z99RmchNzDXPw=="
+          }
+        },
+        {
+          "axis": {
+            "matches": true
+          },
+          "label": "PC 4 (0.5%)",
+          "values": {
+            "dtype": "f8",
+            "bdata": "BXtEAeSwoL9wcJ+3eRKQvx+EsON+4rA/f1TSJ2JRzr9AyISq9oFVvwgRT23peLy/dmd6btpKub9C+BUmmFjQvwK+ZIT2hbO/3Ff7DyaUuz8Eyk3tHZS+P8NVe5iQJrQ/UZeGDEjSxD9D+XaGT/vBP8mPr1oH9dQ/kqyQb2jKyz+P9H3xRTTEv1o7mEa+8dO/ruug1TrnrD91NuZeVNmlv5ADWKOIiMc/jkmjusl2rj8UZy5DG6LBvySpRR009sQ/v8Q6nqXcr7+Rq8p76sbOv9OG6R2T5MI/4JQ9iUpEaT+ANdZPBPCqP6FBYauWbc2/kEllw6qzlL+S11VJhUnQv4CQEaxGWcA/Ps52n31PyL+0QYPM6Rzgv6/woBKx4NM/AM7iriSBqj/fzPFk2GnMvxuxDrhxy5M/IiGg28/fyj9Qiad2SqjRP03SB9qLIeA/cHCft3kSkL9+BrdPRcSsP3Bb4fjsfc4/mXTlmIk02z9p/d0swl3QP3IzAZsZcsE/BhhFUkjtpD+uIYCM+gHEvw=="
+          }
+        }
+      ],
+      "hovertemplate": "color=virginica<br>%{xaxis.title.text}=%{x}<br>%{yaxis.title.text}=%{y}<extra></extra>",
+      "legendgroup": "virginica",
+      "marker": {
+        "color": "#00cc96",
+        "symbol": "circle"
+      },
+      "name": "virginica",
+      "showlegend": true,
+      "type": "splom",
+      "diagonal": {
+        "visible": false
+      }
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "legend": {
+      "title": {
+        "text": "color"
+      },
+      "tracegroupgap": 0
+    },
+    "margin": {
+      "t": 60
+    },
+    "dragmode": "select"
+  }
+}

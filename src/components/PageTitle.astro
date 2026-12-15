@@ -1,0 +1,103 @@
+---
+/**
+ * Starlight's page title with the breadcrumb row from the Dash redesign.
+ *
+ * The row holds the breadcrumb trail on the left and a "Page options"
+ * dropdown on the right: copy the page as markdown, open the markdown mirror
+ * that the build writes next to every page, or edit the source on GitHub. The trail comes
+ * from the loader. Pages made with `StarlightPage` have no trail and show the
+ * default title only.
+ */
+import Default from "@astrojs/starlight/components/PageTitle.astro";
+import { withBase } from "../lib/with-base.ts";
+import copyIcon from "../assets/icons/ph-copy-duotone.svg?raw";
+import markdownIcon from "../assets/icons/ph-markdown-logo-duotone.svg?raw";
+import caretIcon from "../assets/icons/ph-caret-down.svg?raw";
+import menuIcon from "../assets/icons/ph-dots-three-outline-duotone.svg?raw";
+import editIcon from "../assets/icons/ph-pencil-simple-duotone.svg?raw";
+const { entry } = Astro.locals.starlightRoute;
+const trail = entry.data.trail ?? [];
+const sourceUrl = entry.data.sourceUrl ?? null;
+const markdownUrl = entry.data.permalink ? withBase("/" + String(entry.data.permalink).replace(/^\/+|\/+$/g, "") + ".md") : null;
+---
+{trail.length > 0 && (
+  <div class="page-tools">
+    {trail.length > 1 && (
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          {trail.map((crumb, i) => (
+            <li>
+              {crumb.link ? <a href={withBase(crumb.link)}>{crumb.label}</a> : <span aria-current="page">{crumb.label}</span>}
+              {i < trail.length - 1 && <span class="sep" aria-hidden="true">›</span>}
+            </li>
+          ))}
+        </ol>
+      </nav>
+    )}
+    {markdownUrl && (
+      <details class="copy-page">
+        <summary><span set:html={menuIcon} /> Page options <span class="caret" set:html={caretIcon} /></summary>
+        <ul>
+          <li><button type="button" data-copy-markdown={markdownUrl}><span set:html={copyIcon} /> Copy as Markdown</button></li>
+          <li><a href={markdownUrl}><span set:html={markdownIcon} /> View as Markdown</a></li>
+          {sourceUrl && <li><a href={sourceUrl} rel="noopener"><span set:html={editIcon} /> Edit page</a></li>}
+        </ul>
+      </details>
+    )}
+  </div>
+)}
+<Default><slot /></Default>
+
+<script is:inline>
+  // Copy the markdown mirror to the clipboard, then close the menu.
+  // The text is fetched when the menu opens so the copy itself runs inside
+  // the click, which browsers require for clipboard access. If the fetch has
+  // not finished, a ClipboardItem backed by a promise keeps the gesture.
+  document.querySelectorAll("details.copy-page").forEach((menu) => {
+    const button = menu.querySelector("[data-copy-markdown]");
+    if (!button) return;
+    const label = button.innerHTML;
+    let text = null;
+    const load = () => fetch(button.dataset.copyMarkdown).then((r) => r.text());
+    menu.addEventListener("toggle", () => {
+      if (menu.open && text === null) load().then((t) => (text = t)).catch(() => {});
+    });
+    const done = (ok) => {
+      button.innerHTML = label.replace("Copy as Markdown", ok ? "Copied" : "Copy failed");
+      setTimeout(() => {
+        button.innerHTML = label;
+        menu.removeAttribute("open");
+      }, 1500);
+    };
+    button.addEventListener("click", () => {
+      let write;
+      if (typeof text === "string") {
+        write = navigator.clipboard.writeText(text);
+      } else if (typeof ClipboardItem !== "undefined") {
+        write = navigator.clipboard.write([new ClipboardItem({ "text/plain": load().then((t) => new Blob([t], { type: "text/plain" })) })]);
+      } else {
+        write = load().then((t) => navigator.clipboard.writeText(t));
+      }
+      write.then(() => done(true)).catch((error) => {
+        // Last resort for browsers that deny the async clipboard API
+        const area = document.createElement("textarea");
+        area.value = text ?? "";
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        const ok = text !== null && document.execCommand("copy");
+        area.remove();
+        if (!ok) console.error(error);
+        done(ok);
+      });
+    });
+  });
+  // Close the menu when clicking elsewhere
+  document.addEventListener("click", (event) => {
+    document.querySelectorAll("details.copy-page[open]").forEach((menu) => {
+      if (!menu.contains(event.target)) menu.removeAttribute("open");
+    });
+  });
+</script>

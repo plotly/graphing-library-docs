@@ -1,0 +1,79 @@
+name: CI
+
+# Type-checks the scripts, checks the examples against their committed figures,
+# builds the site and checks every redirect and link. It does not deploy.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Set up Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      # The plotly.py examples run in an environment that the lock file defines
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+
+      - name: Create the Python environment
+        run: uv sync --frozen --project executors/python
+
+      - name: Type-check
+        run: npm run typecheck
+
+      - name: Check the example formatting
+        run: npm run format:check
+
+      # A push to the default branch and a manual run check every example. Other runs check only
+      # the examples whose code differs from their artifact. A change to the version pins, the
+      # dependencies, the executors or the fence parser can change every figure, so it also checks every example.
+      - name: Choose the examples to check
+        id: scope
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || { [ "$GITHUB_EVENT_NAME" = push ] && [ "$GITHUB_REF_NAME" = "$DEFAULT_BRANCH" ]; }; then
+            echo "Checking every example: $GITHUB_EVENT_NAME on $GITHUB_REF_NAME"
+            echo "flags=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git fetch --depth=1 origin "$DEFAULT_BRANCH"
+          full=$(git diff --name-only FETCH_HEAD HEAD | grep -E '^(registry\.json|package\.json|package-lock\.json|executors/|bin/examples\.ts|lib/markdown\.ts|lib/types\.ts)' || true)
+          if [ -n "$full" ]; then
+            echo "Checking every example, because these files differ from $DEFAULT_BRANCH:"
+            echo "$full"
+            echo "flags=" >> "$GITHUB_OUTPUT"
+          else
+            echo "Checking only the examples whose code changed"
+            echo "flags=--changed" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check the examples
+        run: npm run examples:check -- ${{ steps.scope.outputs.flags }}
+
+      - name: Build the site
+        run: npm run build
+        env:
+          # Raises the GitHub API rate limit for the star counts
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check the redirects
+        run: npm run check:redirects
+
+      - name: Check the links
+        run: npm run check:links

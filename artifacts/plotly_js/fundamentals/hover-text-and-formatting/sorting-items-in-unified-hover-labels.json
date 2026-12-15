@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1525fd24b7e32a281c0da2da352af2f9d76671a188c0c861f0f497f9dd311656",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/hover-text-and-formatting",
+      "permalink": "javascript/hover-text-and-formatting/",
+      "name": "Hover Text and Formatting"
+    },
+    "example": {
+      "slug": "sorting-items-in-unified-hover-labels",
+      "index": 4,
+      "name": "Sorting Items in Unified Hover Labels",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["2020-01-01", "2020-02-01", "2020-03-01", "2020-04-01", "2020-05-01", "2020-06-01"],
+      "y": [10, 14, 18, 15, 12, 20],
+      "mode": "lines+markers",
+      "name": "Series A",
+      "type": "scatter"
+    },
+    {
+      "x": ["2020-01-01", "2020-02-01", "2020-03-01", "2020-04-01", "2020-05-01", "2020-06-01"],
+      "y": [16, 12, 11, 17, 19, 14],
+      "mode": "lines+markers",
+      "name": "Series B",
+      "type": "scatter"
+    },
+    {
+      "x": ["2020-01-01", "2020-02-01", "2020-03-01", "2020-04-01", "2020-05-01", "2020-06-01"],
+      "y": [12, 18, 15, 11, 16, 17],
+      "mode": "lines+markers",
+      "name": "Series C",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "layout.hoversort='value descending'"
+    },
+    "hovermode": "x unified",
+    "hoversort": "value descending"
+  }
+}

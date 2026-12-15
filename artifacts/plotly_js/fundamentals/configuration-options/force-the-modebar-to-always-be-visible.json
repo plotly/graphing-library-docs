@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:5ccf77f5ae87c2856ec88c59c78b31cf3295974083d9ddb4694ebbf305550ec4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "force-the-modebar-to-always-be-visible",
+      "index": 5,
+      "name": "Force The Modebar to Always Be Visible",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "y": ["Marc", "Henrietta", "Jean", "Claude", "Jeffrey", "Jonathan", "Jennifer", "Zacharias"],
+      "x": [90, 40, 60, 80, 75, 92, 87, 73],
+      "type": "bar",
+      "orientation": "h"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Always Display the Modebar"
+    },
+    "showlegend": false
+  },
+  "config": {
+    "displayModeBar": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8d83b648fb8de73cd318a42ed395163d5eedd7de4dec0718c5f7c66850c00c78",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/sankey-diagram",
+      "permalink": "javascript/sankey-diagram/",
+      "name": "Sankey Diagrams"
+    },
+    "example": {
+      "slug": "node-and-link-ordering",
+      "index": 6,
+      "name": "Node and Link Ordering",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "sankey",
+      "node": {
+        "label": ["A", "B", "C", "D", "Z", "Y", "X", "W"],
+        "pad": 15,
+        "thickness": 20,
+        "sort": "input"
+      },
+      "link": {
+        "source": [0, 1, 2, 3],
+        "target": [4, 5, 6, 7],
+        "value": [4, 3, 2, 1],
+        "sort": "input"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Input Order Preserved (sort: 'input')"
+    },
+    "width": 700,
+    "height": 450
+  }
+}

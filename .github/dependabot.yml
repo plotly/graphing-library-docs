@@ -1,0 +1,12 @@
+# Opens one pull request each week that moves the pinned GitHub Actions to their latest releases.
+# Dependabot keeps each pin as a commit hash and updates the version comment next to it.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        patterns:
+          - "*"

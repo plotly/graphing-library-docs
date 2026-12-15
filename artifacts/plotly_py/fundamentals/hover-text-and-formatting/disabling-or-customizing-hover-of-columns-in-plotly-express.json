@@ -1,0 +1,857 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:0b2ccf4270ffca7137bc7748a63987f4f6e49fc5275fe0201f9889f1ab15e144",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/hover-text-and-formatting",
+      "permalink": "python/hover-text-and-formatting/",
+      "name": "Hover Text and Formatting"
+    },
+    "example": {
+      "slug": "disabling-or-customizing-hover-of-columns-in-plotly-express",
+      "index": 11,
+      "name": "Disabling or customizing hover of columns in plotly express",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "customdata": [
+        ["setosa", 0.2, 3.5, 0.7553706392242198, 0.7675764918837015],
+        ["setosa", 0.2, 3, 0.7166708314488064, 0.5486196883761191],
+        ["setosa", 0.2, 3.2, 0.8527201809520639, 0.3159564723406889],
+        ["setosa", 0.2, 3.1, 0.2444967393602645, 0.2921667216839122],
+        ["setosa", 0.2, 3.6, 0.9194170874383014, 0.4760677096871877],
+        ["setosa", 0.4, 3.9, 0.2312010355947378, 0.021493986924773778],
+        ["setosa", 0.3, 3.4, 0.8272767442530201, 0.6410321785907431],
+        ["setosa", 0.2, 3.4, 0.7133902065416664, 0.9096597918521718],
+        ["setosa", 0.2, 2.9, 0.5565947046497565, 0.14028909051561533],
+        ["setosa", 0.1, 3.1, 0.558380823179471, 0.543607731549733],
+        ["setosa", 0.2, 3.7, 0.21029437642769633, 0.8532244148127203],
+        ["setosa", 0.2, 3.4, 0.36012858962508243, 0.7369958711114527],
+        ["setosa", 0.1, 3, 0.2821045332316481, 0.04189402023513],
+        ["setosa", 0.1, 3, 0.8291994281944204, 0.1631165642443807],
+        ["setosa", 0.2, 4, 0.2983405742954618, 0.5798843078044803],
+        ["setosa", 0.4, 4.4, 0.04678403098574424, 0.9693002732624653],
+        ["setosa", 0.4, 3.9, 0.2741853548303095, 0.07777370384161397],
+        ["setosa", 0.3, 3.5, 0.3699680514857876, 0.48995197033103555],
+        ["setosa", 0.3, 3.8, 0.47728707357462263, 0.6070022750009718],
+        ["setosa", 0.3, 3.8, 0.17221454595198749, 0.677093457189403],
+        ["setosa", 0.2, 3.4, 0.3924009206208512, 0.0536409164343693],
+        ["setosa", 0.4, 3.7, 0.39738037999591846, 0.6868418576525902],
+        ["setosa", 0.2, 3.6, 0.2531280680765774, 0.7220437329579643],
+        ["setosa", 0.5, 3.3, 0.5534586318779714, 0.962513165792329],
+        ["setosa", 0.2, 3.4, 0.32413217221524826, 0.8564947739846709],
+        ["setosa", 0.2, 3, 0.12114381287720899, 0.14507710715558297],
+        ["setosa", 0.4, 3.4, 0.7249541020050091, 0.6607010592193076],
+        ["setosa", 0.2, 3.5, 0.27055263394171214, 0.5204969919822403],
+        ["setosa", 0.2, 3.4, 0.3151566328833375, 0.6430330917584601],
+        ["setosa", 0.2, 3.2, 0.739745622749181, 0.4258493264781372],
+        ["setosa", 0.2, 3.1, 0.3729230332926886, 0.00032283831647961225],
+        ["setosa", 0.4, 3.4, 0.7577530171056104, 0.48107779449799537],
+        ["setosa", 0.1, 4.1, 0.46842762953854566, 0.3759053230758276],
+        ["setosa", 0.2, 4.2, 0.21554137453761846, 0.20552848496210296],
+        ["setosa", 0.1, 3.1, 0.9973057586319956, 0.25993220006142037],
+        ["setosa", 0.2, 3.2, 0.8052241025113542, 0.6790254259877497],
+        ["setosa", 0.2, 3.5, 0.5206575154867369, 0.8188408670531064],
+        ["setosa", 0.1, 3.1, 0.027454876917636928, 0.054143901413433615],
+        ["setosa", 0.2, 3, 0.0006206398777007793, 0.019163968926691255],
+        ["setosa", 0.2, 3.4, 0.39472447731388405, 0.9873768762478357],
+        ["setosa", 0.3, 3.5, 0.2289854361715904, 0.9036747304698761],
+        ["setosa", 0.3, 2.3, 0.6438929838715242, 0.910415039296404],
+        ["setosa", 0.2, 3.2, 0.09582765133454818, 0.543883355986682],
+        ["setosa", 0.6, 3.5, 0.41022635827757803, 0.2851347104461005],
+        ["setosa", 0.4, 3.8, 0.7042686609981286, 0.8134300388653456],
+        ["setosa", 0.3, 3, 0.20113289289938252, 0.5641824888354234],
+        ["setosa", 0.2, 3.8, 0.20450721545311557, 0.05075291945884919],
+        ["setosa", 0.2, 3.2, 0.32714822539202437, 0.4960724662144954],
+        ["setosa", 0.2, 3.7, 0.8137846573662081, 0.15545311119345417],
+        ["setosa", 0.2, 3.3, 0.7290172285759454, 0.4346668213030298]
+      ],
+      "hovertemplate": "petal_length=%{x}<br>sepal_length=%{y:.2f}<br>petal_width=%{customdata[1]}<br>sepal_width=%{customdata[2]:.2f}<br>suppl_1=%{customdata[3]}<br>suppl_2=%{customdata[4]:.3f}<extra></extra>",
+      "legendgroup": "setosa",
+      "marker": {
+        "color": "#636efa",
+        "symbol": "circle"
+      },
+      "mode": "markers",
+      "name": "setosa",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "ZmZmZmZm9j9mZmZmZmb2P83MzMzMzPQ/AAAAAAAA+D9mZmZmZmb2PzMzMzMzM/s/ZmZmZmZm9j8AAAAAAAD4P2ZmZmZmZvY/AAAAAAAA+D8AAAAAAAD4P5qZmZmZmfk/ZmZmZmZm9j+amZmZmZnxPzMzMzMzM/M/AAAAAAAA+D/NzMzMzMz0P2ZmZmZmZvY/MzMzMzMz+z8AAAAAAAD4PzMzMzMzM/s/AAAAAAAA+D8AAAAAAADwPzMzMzMzM/s/ZmZmZmZm/j+amZmZmZn5P5qZmZmZmfk/AAAAAAAA+D9mZmZmZmb2P5qZmZmZmfk/mpmZmZmZ+T8AAAAAAAD4PwAAAAAAAPg/ZmZmZmZm9j8AAAAAAAD4PzMzMzMzM/M/zczMzMzM9D8AAAAAAAD4P83MzMzMzPQ/AAAAAAAA+D/NzMzMzMz0P83MzMzMzPQ/zczMzMzM9D+amZmZmZn5P2ZmZmZmZv4/ZmZmZmZm9j+amZmZmZn5P2ZmZmZmZvY/AAAAAAAA+D9mZmZmZmb2Pw=="
+      },
+      "xaxis": "x",
+      "y": {
+        "dtype": "f8",
+        "bdata": "ZmZmZmZmFECamZmZmZkTQM3MzMzMzBJAZmZmZmZmEkAAAAAAAAAUQJqZmZmZmRVAZmZmZmZmEkAAAAAAAAAUQJqZmZmZmRFAmpmZmZmZE0CamZmZmZkVQDMzMzMzMxNAMzMzMzMzE0AzMzMzMzMRQDMzMzMzMxdAzczMzMzMFkCamZmZmZkVQGZmZmZmZhRAzczMzMzMFkBmZmZmZmYUQJqZmZmZmRVAZmZmZmZmFEBmZmZmZmYSQGZmZmZmZhRAMzMzMzMzE0AAAAAAAAAUQAAAAAAAABRAzczMzMzMFEDNzMzMzMwUQM3MzMzMzBJAMzMzMzMzE0CamZmZmZkVQM3MzMzMzBRAAAAAAAAAFkCamZmZmZkTQAAAAAAAABRAAAAAAAAAFkCamZmZmZkTQJqZmZmZmRFAZmZmZmZmFEAAAAAAAAAUQAAAAAAAABJAmpmZmZmZEUAAAAAAAAAUQGZmZmZmZhRAMzMzMzMzE0BmZmZmZmYUQGZmZmZmZhJAMzMzMzMzFUAAAAAAAAAUQA=="
+      },
+      "yaxis": "y",
+      "type": "scatter"
+    },
+    {
+      "customdata": [
+        ["versicolor", 1.4, 3.2, 0.9808317607467216, 0.4693733174397968],
+        ["versicolor", 1.5, 3.2, 0.8917617307736121, 0.10052967567836435],
+        ["versicolor", 1.5, 3.1, 0.8690011278096325, 0.3926006587072337],
+        ["versicolor", 1.3, 2.3, 0.9176294830324866, 0.4762017032802768],
+        ["versicolor", 1.5, 2.8, 0.4759385605135854, 0.5159266611011407],
+        ["versicolor", 1.3, 2.8, 0.11514983787219035, 0.16328821868441323],
+        ["versicolor", 1.6, 3.3, 0.8417061305417135, 0.5345591810178699],
+        ["versicolor", 1, 2.4, 0.3940005560594967, 0.9841801670338285],
+        ["versicolor", 1.3, 2.9, 0.06244955082914261, 0.955030221838769],
+        ["versicolor", 1.4, 2.7, 0.8548506067215172, 0.5930006549021912],
+        ["versicolor", 1, 2, 0.2559812250616498, 0.0835672036338887],
+        ["versicolor", 1.5, 3, 0.5388797543776411, 0.4140908386588056],
+        ["versicolor", 1, 2.2, 0.08066686307797144, 0.24309334650316905],
+        ["versicolor", 1.4, 2.9, 0.5892918022846855, 0.9636491607579395],
+        ["versicolor", 1.3, 2.9, 0.23286245433106567, 0.16787441442613726],
+        ["versicolor", 1.4, 3.1, 0.4739959783263322, 0.6295945401583092],
+        ["versicolor", 1.5, 3, 0.48247066572167374, 0.40086770003745376],
+        ["versicolor", 1, 2.7, 0.08712542301628501, 0.3973833703157388],
+        ["versicolor", 1.5, 2.2, 0.39431536858581817, 0.7522928096390634],
+        ["versicolor", 1.1, 2.5, 0.8088998666124741, 0.21894265774557697],
+        ["versicolor", 1.8, 3.2, 0.8455515055882116, 0.48879546170128585],
+        ["versicolor", 1.3, 2.8, 0.9632423442305487, 0.8196945313479093],
+        ["versicolor", 1.5, 2.5, 0.6632197216727117, 0.05718919112650234],
+        ["versicolor", 1.2, 2.8, 0.32026865854413655, 0.5881362491293489],
+        ["versicolor", 1.3, 2.9, 0.7643853940019703, 0.42074266980080166],
+        ["versicolor", 1.4, 3, 0.3594845827408091, 0.7390030546224968],
+        ["versicolor", 1.4, 2.8, 0.1329791156083635, 0.41884668899537303],
+        ["versicolor", 1.7, 3, 0.23408585049420905, 0.42740035336921933],
+        ["versicolor", 1.5, 2.9, 0.6597287848898271, 0.6472173429930828],
+        ["versicolor", 1, 2.6, 0.9635736375527033, 0.0366951358619545],
+        ["versicolor", 1.1, 2.4, 0.11642273210454634, 0.4450270352409381],
+        ["versicolor", 1, 2.4, 0.32679281195649335, 0.2654249510182166],
+        ["versicolor", 1.2, 2.7, 0.650223642164217, 0.2173409837570911],
+        ["versicolor", 1.6, 2.7, 0.1704797142314548, 0.020502289962870734],
+        ["versicolor", 1.5, 3, 0.22541767092167841, 0.23198664985997042],
+        ["versicolor", 1.6, 3.4, 0.0979365388322434, 0.3467655902260718],
+        ["versicolor", 1.5, 3.1, 0.2616826354726919, 0.28363912560643156],
+        ["versicolor", 1.3, 2.3, 0.5227722201957287, 0.8864336618076145],
+        ["versicolor", 1.3, 3, 0.38872873377912476, 0.4004639596258197],
+        ["versicolor", 1.3, 2.5, 0.9071895183316401, 0.9181508745126571],
+        ["versicolor", 1.2, 2.6, 0.4087435265701167, 0.4901856244208994],
+        ["versicolor", 1.4, 3, 0.19235761450227395, 0.6197960035018923],
+        ["versicolor", 1.2, 2.6, 0.7696718283856141, 0.5895330347562163],
+        ["versicolor", 1, 2.3, 0.9725540275409643, 0.3148652382324225],
+        ["versicolor", 1.3, 2.7, 0.518054669222564, 0.9101358402459253],
+        ["versicolor", 1.2, 3, 0.25673363004440863, 0.7482833403838279],
+        ["versicolor", 1.3, 2.9, 0.12079120451918823, 0.5409751013487465],
+        ["versicolor", 1.3, 2.9, 0.7074483930952964, 0.6273122880885622],
+        ["versicolor", 1.1, 2.5, 0.4605071375507056, 0.3272007604362124],
+        ["versicolor", 1.3, 2.8, 0.07922664984034866, 0.9488712218149201]
+      ],
+      "hovertemplate": "petal_length=%{x}<br>sepal_length=%{y:.2f}<br>petal_width=%{customdata[1]}<br>sepal_width=%{customdata[2]:.2f}<br>suppl_1=%{customdata[3]}<br>suppl_2=%{customdata[4]:.3f}<extra></extra>",
+      "legendgroup": "versicolor",
+      "marker": {
+        "color": "#EF553B",
+        "symbol": "circle"
+      },
+      "mode": "markers",
+      "name": "versicolor",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "zczMzMzMEkAAAAAAAAASQJqZmZmZmRNAAAAAAAAAEEBmZmZmZmYSQAAAAAAAABJAzczMzMzMEkBmZmZmZmYKQGZmZmZmZhJAMzMzMzMzD0AAAAAAAAAMQM3MzMzMzBBAAAAAAAAAEEDNzMzMzMwSQM3MzMzMzAxAmpmZmZmZEUAAAAAAAAASQGZmZmZmZhBAAAAAAAAAEkAzMzMzMzMPQDMzMzMzMxNAAAAAAAAAEECamZmZmZkTQM3MzMzMzBJAMzMzMzMzEUCamZmZmZkRQDMzMzMzMxNAAAAAAAAAFEAAAAAAAAASQAAAAAAAAAxAZmZmZmZmDkCamZmZmZkNQDMzMzMzMw9AZmZmZmZmFEAAAAAAAAASQAAAAAAAABJAzczMzMzMEkCamZmZmZkRQGZmZmZmZhBAAAAAAAAAEECamZmZmZkRQGZmZmZmZhJAAAAAAAAAEEBmZmZmZmYKQM3MzMzMzBBAzczMzMzMEEDNzMzMzMwQQDMzMzMzMxFAAAAAAAAACEBmZmZmZmYQQA=="
+      },
+      "xaxis": "x2",
+      "y": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAHECamZmZmZkZQJqZmZmZmRtAAAAAAAAAFkAAAAAAAAAaQM3MzMzMzBZAMzMzMzMzGUCamZmZmZkTQGZmZmZmZhpAzczMzMzMFEAAAAAAAAAUQJqZmZmZmRdAAAAAAAAAGEBmZmZmZmYYQGZmZmZmZhZAzczMzMzMGkBmZmZmZmYWQDMzMzMzMxdAzczMzMzMGEBmZmZmZmYWQJqZmZmZmRdAZmZmZmZmGEAzMzMzMzMZQGZmZmZmZhhAmpmZmZmZGUBmZmZmZmYaQDMzMzMzMxtAzczMzMzMGkAAAAAAAAAYQM3MzMzMzBZAAAAAAAAAFkAAAAAAAAAWQDMzMzMzMxdAAAAAAAAAGECamZmZmZkVQAAAAAAAABhAzczMzMzMGkAzMzMzMzMZQGZmZmZmZhZAAAAAAAAAFkAAAAAAAAAWQGZmZmZmZhhAMzMzMzMzF0AAAAAAAAAUQGZmZmZmZhZAzczMzMzMFkDNzMzMzMwWQM3MzMzMzBhAZmZmZmZmFEDNzMzMzMwWQA=="
+      },
+      "yaxis": "y2",
+      "type": "scatter"
+    },
+    {
+      "customdata": [
+        ["virginica", 2.5, 3.3, 0.8210281830568373, 0.7212707617620617],
+        ["virginica", 1.9, 2.7, 0.3889892254047108, 0.025239025875660515],
+        ["virginica", 2.1, 3, 0.794806233181081, 0.32733252705625315],
+        ["virginica", 1.8, 2.9, 0.337925257610286, 0.0778417218958386],
+        ["virginica", 2.2, 3, 0.6114033537733439, 0.6527436313745707],
+        ["virginica", 2.1, 3, 0.25841041237993756, 0.46953409649339706],
+        ["virginica", 1.7, 2.5, 0.8400962915537418, 0.6246203313603174],
+        ["virginica", 1.8, 2.9, 0.8645091410652136, 0.8550375972397399],
+        ["virginica", 1.8, 2.5, 0.12330588396326436, 0.7637944778130735],
+        ["virginica", 2.5, 3.6, 0.23387163733960337, 0.36265381467594004],
+        ["virginica", 2, 3.2, 0.46036179404811073, 0.10636852534834429],
+        ["virginica", 1.9, 2.7, 0.46354059013724247, 0.2985756691348944],
+        ["virginica", 2.1, 3, 0.16523703509888776, 0.010439500496861598],
+        ["virginica", 2, 2.5, 0.09247713523867596, 0.609165968420196],
+        ["virginica", 2.4, 2.8, 0.12863828079409811, 0.2926713704667111],
+        ["virginica", 2.3, 3.2, 0.6634416575054125, 0.7157418355831431],
+        ["virginica", 1.8, 3, 0.5941587751488017, 0.6535874005376732],
+        ["virginica", 2.2, 3.8, 0.2624482659110442, 0.994829831825411],
+        ["virginica", 2.3, 2.6, 0.07692624402894399, 0.3510737300903761],
+        ["virginica", 1.5, 2.2, 0.42622277193199565, 0.30995202261061694],
+        ["virginica", 2.3, 3.2, 0.7195347567769378, 0.7270368830333845],
+        ["virginica", 2, 2.8, 0.7896769226121035, 0.9434435013211074],
+        ["virginica", 2, 2.8, 0.31803139344344444, 0.23738125961305778],
+        ["virginica", 1.8, 2.7, 0.1760450593984657, 0.2582818208483296],
+        ["virginica", 2.1, 3.3, 0.7552760391389357, 0.6004264232470958],
+        ["virginica", 1.8, 3.2, 0.5308873274901735, 0.4023128024720064],
+        ["virginica", 1.8, 2.8, 0.2825717266442088, 0.023622024860948332],
+        ["virginica", 1.8, 3, 0.8355108545127421, 0.11456453426741242],
+        ["virginica", 2.1, 2.8, 0.12364675694253402, 0.8055707366173329],
+        ["virginica", 1.6, 3, 0.5447579470468118, 0.0877033791552645],
+        ["virginica", 1.9, 2.8, 0.9456929346975749, 0.5687519637286489],
+        ["virginica", 2, 3.8, 0.3217521700949436, 0.9146770665077549],
+        ["virginica", 2.2, 2.8, 0.6421766780088639, 0.6272290480304626],
+        ["virginica", 1.5, 2.8, 0.6593054514155627, 0.06581523737336781],
+        ["virginica", 1.4, 2.6, 0.6417559254573704, 0.7232725364979997],
+        ["virginica", 2.3, 3, 0.31806228460066965, 0.12132773002029873],
+        ["virginica", 2.4, 3.4, 0.8856119823127443, 0.7985415155115517],
+        ["virginica", 1.8, 3.1, 0.47300500929333633, 0.4020148015073648],
+        ["virginica", 1.8, 3, 0.9471830052839122, 0.5282283505209047],
+        ["virginica", 2.1, 3.1, 0.9917614935333002, 0.3302171793811093],
+        ["virginica", 2.4, 3.1, 0.9674276624486369, 0.1069619756925052],
+        ["virginica", 2.3, 3.1, 0.0007986900555422283, 0.3004358807151776],
+        ["virginica", 1.9, 2.7, 0.863293836429562, 0.5732298650988797],
+        ["virginica", 2.3, 3.2, 0.19866209766039666, 0.320375057265915],
+        ["virginica", 2.5, 3.3, 0.9625374204438791, 0.30118373840987667],
+        ["virginica", 2.3, 3, 0.21743164083346622, 0.4340858146184706],
+        ["virginica", 1.9, 2.5, 0.3477772617967435, 0.5549301327973348],
+        ["virginica", 2, 3, 0.4124943974651205, 0.4530307282278664],
+        ["virginica", 2.3, 3.4, 0.7655500394120267, 0.723162413477686],
+        ["virginica", 1.8, 3, 0.45496416089014446, 0.07921767343472086]
+      ],
+      "hovertemplate": "petal_length=%{x}<br>sepal_length=%{y:.2f}<br>petal_width=%{customdata[1]}<br>sepal_width=%{customdata[2]:.2f}<br>suppl_1=%{customdata[3]}<br>suppl_2=%{customdata[4]:.3f}<extra></extra>",
+      "legendgroup": "virginica",
+      "marker": {
+        "color": "#00cc96",
+        "symbol": "circle"
+      },
+      "mode": "markers",
+      "name": "virginica",
+      "orientation": "v",
+      "showlegend": true,
+      "x": {
+        "dtype": "f8",
+        "bdata": "AAAAAAAAGEBmZmZmZmYUQJqZmZmZmRdAZmZmZmZmFkAzMzMzMzMXQGZmZmZmZhpAAAAAAAAAEkAzMzMzMzMZQDMzMzMzMxdAZmZmZmZmGEBmZmZmZmYUQDMzMzMzMxVAAAAAAAAAFkAAAAAAAAAUQGZmZmZmZhRAMzMzMzMzFUAAAAAAAAAWQM3MzMzMzBpAmpmZmZmZG0AAAAAAAAAUQM3MzMzMzBZAmpmZmZmZE0DNzMzMzMwaQJqZmZmZmRNAzczMzMzMFkAAAAAAAAAYQDMzMzMzMxNAmpmZmZmZE0BmZmZmZmYWQDMzMzMzMxdAZmZmZmZmGECamZmZmZkZQGZmZmZmZhZAZmZmZmZmFEBmZmZmZmYWQGZmZmZmZhhAZmZmZmZmFkAAAAAAAAAWQDMzMzMzMxNAmpmZmZmZFUBmZmZmZmYWQGZmZmZmZhRAZmZmZmZmFECamZmZmZkXQM3MzMzMzBZAzczMzMzMFEAAAAAAAAAUQM3MzMzMzBRAmpmZmZmZFUBmZmZmZmYUQA=="
+      },
+      "xaxis": "x3",
+      "y": {
+        "dtype": "f8",
+        "bdata": "MzMzMzMzGUAzMzMzMzMXQGZmZmZmZhxAMzMzMzMzGUAAAAAAAAAaQGZmZmZmZh5AmpmZmZmZE0AzMzMzMzMdQM3MzMzMzBpAzczMzMzMHEAAAAAAAAAaQJqZmZmZmRlAMzMzMzMzG0DNzMzMzMwWQDMzMzMzMxdAmpmZmZmZGUAAAAAAAAAaQM3MzMzMzB5AzczMzMzMHkAAAAAAAAAYQJqZmZmZmRtAZmZmZmZmFkDNzMzMzMweQDMzMzMzMxlAzczMzMzMGkDNzMzMzMwcQM3MzMzMzBhAZmZmZmZmGECamZmZmZkZQM3MzMzMzBxAmpmZmZmZHUCamZmZmZkfQJqZmZmZmRlAMzMzMzMzGUBmZmZmZmYYQM3MzMzMzB5AMzMzMzMzGUCamZmZmZkZQAAAAAAAABhAmpmZmZmZG0DNzMzMzMwaQJqZmZmZmRtAMzMzMzMzF0AzMzMzMzMbQM3MzMzMzBpAzczMzMzMGkAzMzMzMzMZQAAAAAAAABpAzczMzMzMGECamZmZmZkXQA=="
+      },
+      "yaxis": "y3",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "xaxis": {
+      "anchor": "y",
+      "domain": [0, 0.31999999999999995],
+      "title": {
+        "text": "petal_length"
+      }
+    },
+    "yaxis": {
+      "anchor": "x",
+      "domain": [0, 1],
+      "title": {
+        "text": "sepal_length"
+      }
+    },
+    "xaxis2": {
+      "anchor": "y2",
+      "domain": [0.33999999999999997, 0.6599999999999999],
+      "matches": "x",
+      "title": {
+        "text": "petal_length"
+      }
+    },
+    "yaxis2": {
+      "anchor": "x2",
+      "domain": [0, 1],
+      "matches": "y",
+      "showticklabels": false
+    },
+    "xaxis3": {
+      "anchor": "y3",
+      "domain": [0.6799999999999999, 0.9999999999999999],
+      "matches": "x",
+      "title": {
+        "text": "petal_length"
+      }
+    },
+    "yaxis3": {
+      "anchor": "x3",
+      "domain": [0, 1],
+      "matches": "y",
+      "showticklabels": false
+    },
+    "annotations": [
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "species=setosa",
+        "x": 0.15999999999999998,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "species=versicolor",
+        "x": 0.49999999999999994,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      },
+      {
+        "font": {},
+        "showarrow": false,
+        "text": "species=virginica",
+        "x": 0.8399999999999999,
+        "xanchor": "center",
+        "xref": "paper",
+        "y": 1,
+        "yanchor": "bottom",
+        "yref": "paper"
+      }
+    ],
+    "legend": {
+      "title": {
+        "text": "species"
+      },
+      "tracegroupgap": 0
+    },
+    "margin": {
+      "t": 60
+    },
+    "height": 300
+  }
+}

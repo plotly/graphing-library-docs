@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:5906203b4039bc628930cb98638b3b41d50b89a7d5575f36b7e38bd3c025b522",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/statistical/box-plots",
+      "permalink": "javascript/box-plots/",
+      "name": "Box Plots"
+    },
+    "example": {
+      "slug": "box-plot-styling-mean-and-standard-deviation",
+      "index": 6,
+      "name": "Box Plot Styling Mean and Standard Deviation",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "y": [
+        2.37, 2.16, 4.82, 1.73, 1.04, 0.23, 1.32, 2.91, 0.11, 4.51, 0.51, 3.75, 1.35, 2.98, 4.5, 0.18, 4.66,
+        1.3, 2.06, 1.19
+      ],
+      "type": "box",
+      "name": "Only Mean",
+      "marker": {
+        "color": "rgb(8,81,156)"
+      },
+      "boxmean": true
+    },
+    {
+      "y": [
+        2.37, 2.16, 4.82, 1.73, 1.04, 0.23, 1.32, 2.91, 0.11, 4.51, 0.51, 3.75, 1.35, 2.98, 4.5, 0.18, 4.66,
+        1.3, 2.06, 1.19
+      ],
+      "type": "box",
+      "name": "Mean and Standard Deviation",
+      "marker": {
+        "color": "rgb(10,140,208)"
+      },
+      "boxmean": "sd"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Box Plot Styling Mean and Standard Deviation"
+    }
+  }
+}

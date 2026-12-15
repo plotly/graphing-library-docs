@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:3c36f3c24c4a18079f879a8ee705e9b4a8b6c230686acf7da1df86fe0ad35e1f",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/templates",
+      "permalink": "python/templates/",
+      "name": "Theming and templates"
+    },
+    "example": {
+      "slug": "registering-themes-as-named-templates-2",
+      "index": 13,
+      "name": "Registering themes as named templates",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [],
+  "layout": {
+    "template": {
+      "layout": {
+        "annotations": [
+          {
+            "font": {
+              "color": "black",
+              "size": 100
+            },
+            "name": "draft watermark",
+            "opacity": 0.1,
+            "showarrow": false,
+            "text": "DRAFT",
+            "textangle": -30,
+            "x": 0.5,
+            "xref": "paper",
+            "y": 0.5,
+            "yref": "paper"
+          }
+        ]
+      }
+    }
+  }
+}

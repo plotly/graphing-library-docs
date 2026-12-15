@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:ad033f55d0e678183eb34638d4d8b00006ab1d65dc375b9fc5d97a28baeb8b4d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/contour-plots",
+      "permalink": "javascript/contour-plots/",
+      "name": "Contour Plots"
+    },
+    "example": {
+      "slug": "color-bar-size",
+      "index": 14,
+      "name": "Color Bar Size",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [10, 10.625, 12.5, 15.625, 20],
+        [5.625, 6.25, 8.125, 11.25, 15.625],
+        [2.5, 3.125, 5, 8.125, 12.5],
+        [0.625, 1.25, 3.125, 6.25, 10.625],
+        [0, 0.625, 2.5, 5.625, 10]
+      ],
+      "type": "contour",
+      "colorbar": {
+        "thickness": 75,
+        "thicknessmode": "pixels",
+        "len": 0.9,
+        "lenmode": "fraction",
+        "outlinewidth": 0
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Colorbar Size for Contour Plots"
+    }
+  }
+}

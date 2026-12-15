@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:94d65790c92fc3dc9754ecc111f2b4682dff4c6f1461b17fc543f6d77fc460a4",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "share-a-chart-to-plotly-cloud",
+      "index": 11,
+      "name": "Share a Chart to Plotly Cloud",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "values": [19, 26, 55],
+      "labels": ["Residential", "Non-Residential", "Utility"],
+      "type": "pie"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Share a Chart to Plotly Cloud"
+    }
+  },
+  "config": {
+    "showSendToCloud": true,
+    "plotlyServerURL": "https://cloud.plotly.com/newchart"
+  }
+}

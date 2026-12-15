@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:0fbddd443b512dd9ce9a8de143b7fa793ea41af1e537a957ccaf0597ef0f3741",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/filled-area-plots",
+      "permalink": "javascript/filled-area-plots/",
+      "name": "Filled Area Plots"
+    },
+    "example": {
+      "slug": "overlaid-area-chart-without-boundary-lines",
+      "index": 3,
+      "name": "Overlaid Area Chart Without Boundary Lines",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4],
+      "y": [0, 2, 3, 5],
+      "fill": "tozeroy",
+      "type": "scatter",
+      "mode": "none"
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [3, 5, 1, 7],
+      "fill": "tonexty",
+      "type": "scatter",
+      "mode": "none"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Overlaid Chart Without Boundary Lines"
+    }
+  }
+}

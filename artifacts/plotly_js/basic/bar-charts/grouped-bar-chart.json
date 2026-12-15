@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:7377f9483194c6ca52ba6c7b3a7bd86bd111e3a1563ad6e1038986bbf991b164",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "grouped-bar-chart",
+      "index": 2,
+      "name": "Grouped Bar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["giraffes", "orangutans", "monkeys"],
+      "y": [20, 14, 23],
+      "name": "SF Zoo",
+      "type": "bar"
+    },
+    {
+      "x": ["giraffes", "orangutans", "monkeys"],
+      "y": [12, 18, 29],
+      "name": "LA Zoo",
+      "type": "bar"
+    }
+  ],
+  "layout": {
+    "barmode": "group"
+  }
+}

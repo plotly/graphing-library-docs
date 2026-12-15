@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:1e62c806dc5c46378de6261164cdc898abbf051572843ff8f69cab538a262f97",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/wind-rose-charts",
+      "permalink": "javascript/wind-rose-charts/",
+      "name": "Wind Rose Charts"
+    },
+    "example": {
+      "slug": "wind-rose-chart",
+      "index": 1,
+      "name": "Wind Rose Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "r": [77.5, 72.5, 70, 45, 22.5, 42.5, 40, 62.5],
+      "theta": ["North", "N-E", "East", "S-E", "South", "S-W", "West", "N-W"],
+      "name": "11-14 m/s",
+      "marker": {
+        "color": "rgb(106,81,163)"
+      },
+      "type": "barpolar"
+    },
+    {
+      "r": [57.5, 50, 45, 35, 20, 22.5, 37.5, 55],
+      "theta": ["North", "N-E", "East", "S-E", "South", "S-W", "West", "N-W"],
+      "name": "8-11 m/s",
+      "marker": {
+        "color": "rgb(158,154,200)"
+      },
+      "type": "barpolar"
+    },
+    {
+      "r": [40, 30, 30, 35, 7.5, 7.5, 32.5, 40],
+      "theta": ["North", "N-E", "East", "S-E", "South", "S-W", "West", "N-W"],
+      "name": "5-8 m/s",
+      "marker": {
+        "color": "rgb(203,201,226)"
+      },
+      "type": "barpolar"
+    },
+    {
+      "r": [20, 7.5, 15, 22.5, 2.5, 2.5, 12.5, 22.5],
+      "theta": ["North", "N-E", "East", "S-E", "South", "S-W", "West", "N-W"],
+      "name": "< 5 m/s",
+      "marker": {
+        "color": "rgb(242,240,247)"
+      },
+      "type": "barpolar"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Wind Speed Distribution in Laurel, NE"
+    },
+    "font": {
+      "size": 16
+    },
+    "legend": {
+      "font": {
+        "size": 16
+      }
+    },
+    "polar": {
+      "barmode": "overlay",
+      "bargap": 0,
+      "radialaxis": {
+        "ticksuffix": "%",
+        "angle": 45,
+        "dtick": 20
+      },
+      "angularaxis": {
+        "direction": "clockwise"
+      }
+    }
+  }
+}

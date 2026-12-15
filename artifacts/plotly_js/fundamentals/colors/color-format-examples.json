@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:976935870540402151f461b72e15c4ead48066455d4eb16dec6f9a93b3435b7f",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/colors",
+      "permalink": "javascript/colors/",
+      "name": "Specifying Colors"
+    },
+    "example": {
+      "slug": "color-format-examples",
+      "index": 1,
+      "name": "Color Format Examples",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "x": ["named", "hex", "hex + alpha", "rgb", "rgb / alpha", "hsl", "hwb"],
+      "y": [1, 1, 1, 1, 1, 1, 1],
+      "marker": {
+        "color": [
+          "crimson", "#2ca02c", "#1f77b4aa", "rgb(255 127 14)", "rgba(148, 103, 189, 0.45)",
+          "hsl(180, 70%, 40%)", "hwb(320 10% 20%)"
+        ],
+        "line": {
+          "color": "#444",
+          "width": 1
+        }
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Accepted Color String Formats"
+    },
+    "yaxis": {
+      "visible": false
+    },
+    "width": 700,
+    "height": 400
+  }
+}

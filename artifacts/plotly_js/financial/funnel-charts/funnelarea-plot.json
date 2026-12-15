@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:20667b312410cc9f5fa3c45b96b77aa470b165edd9e059da312bdb84fdee4c67",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/funnel-charts",
+      "permalink": "javascript/funnel-charts/",
+      "name": "Funnel and Funnelarea Charts"
+    },
+    "example": {
+      "slug": "funnelarea-plot",
+      "index": 4,
+      "name": "Funnelarea Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "funnelarea",
+      "values": [5, 4, 3, 2, 1],
+      "text": ["The 1st", "The 2nd", "The 3rd", "The 4th", "The 5th"],
+      "marker": {
+        "colors": ["#59D4E8", "#DDB6C6", "#A696C8", "#67EACA", "#94D2E6"],
+        "line": {
+          "color": ["#3E4E88", "#606470", "#3E4E88", "#606470", "#3E4E88"],
+          "width": [2, 1, 5, 0, 3]
+        }
+      },
+      "textfont": {
+        "family": "Old Standard TT",
+        "size": 13,
+        "color": "black"
+      },
+      "opacity": 0.65
+    }
+  ],
+  "layout": {
+    "margin": {
+      "l": 200,
+      "r": 200
+    },
+    "funnelmode": "stack",
+    "showlegend": "True"
+  }
+}

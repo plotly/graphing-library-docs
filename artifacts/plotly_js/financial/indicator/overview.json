@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:34288ab4ac87dd07dad94c6fcd96545d17f74afb7bea1273e6dd328cd3196f81",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/indicator",
+      "permalink": "javascript/indicator/",
+      "name": "Indicators"
+    },
+    "example": {
+      "slug": "overview",
+      "index": 1,
+      "name": "Overview",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "indicator",
+      "value": 200,
+      "delta": {
+        "reference": 160
+      },
+      "gauge": {
+        "axis": {
+          "visible": false,
+          "range": [0, 250]
+        }
+      },
+      "domain": {
+        "row": 0,
+        "column": 0
+      }
+    },
+    {
+      "type": "indicator",
+      "value": 120,
+      "gauge": {
+        "shape": "bullet",
+        "axis": {
+          "visible": false,
+          "range": [-200, 200]
+        }
+      },
+      "domain": {
+        "x": [0.1, 0.5],
+        "y": [0.15, 0.35]
+      }
+    },
+    {
+      "type": "indicator",
+      "mode": "number+delta",
+      "value": 300,
+      "domain": {
+        "row": 0,
+        "column": 1
+      }
+    },
+    {
+      "type": "indicator",
+      "mode": "delta",
+      "value": 40,
+      "domain": {
+        "row": 1,
+        "column": 1
+      }
+    }
+  ],
+  "layout": {
+    "width": 600,
+    "height": 400,
+    "margin": {
+      "t": 25,
+      "b": 25,
+      "l": 25,
+      "r": 25
+    },
+    "grid": {
+      "rows": 2,
+      "columns": 2,
+      "pattern": "independent"
+    },
+    "template": {
+      "data": {
+        "indicator": [
+          {
+            "title": {
+              "text": "Speed"
+            },
+            "mode": "number+delta+gauge",
+            "delta": {
+              "reference": 90
+            }
+          }
+        ]
+      }
+    }
+  }
+}

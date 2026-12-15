@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e5edc38082ae465ecd57c1735518257ff726bb155a0edfe58ba46fbd288d8fcb",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/funnel-charts",
+      "permalink": "javascript/funnel-charts/",
+      "name": "Funnel and Funnelarea Charts"
+    },
+    "example": {
+      "slug": "setting-marker-size-and-color",
+      "index": 2,
+      "name": "Setting Marker Size and Color",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "funnel",
+      "y": ["Sales person A", "Sales person B", "Sales person C", "Sales person D", "Sales person E"],
+      "x": [1200, 909.4, 600.6, 300, 80],
+      "textposition": "inside",
+      "textinfo": "value+percent initial",
+      "hoverinfo": "percent total+x",
+      "opacity": 0.65,
+      "marker": {
+        "color": ["#59D4E8", "#DDB6C6", "#A696C8", "#67EACA", "#94D2E6"],
+        "line": {
+          "width": [4, 2, 2, 3, 1, 1],
+          "color": ["#3E4E88", "#606470", "#3E4E88", "#606470", "#3E4E88"]
+        }
+      },
+      "connector": {
+        "line": {
+          "color": "royalblue",
+          "dash": "dot",
+          "width": 3
+        }
+      }
+    }
+  ],
+  "layout": {
+    "margin": {
+      "l": 100
+    },
+    "width": 600,
+    "height": 500
+  }
+}

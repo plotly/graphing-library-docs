@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:190bd7bfcca38f8af14961f50c14d49c94ac054a168d53dc6d09584111c59e4b",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/shapes",
+      "permalink": "javascript/shapes/",
+      "name": "Shapes"
+    },
+    "example": {
+      "slug": "venn-diagram-with-circle-shapes",
+      "index": 9,
+      "name": "Venn Diagram with Circle Shapes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 1.75, 2.5],
+      "y": [1, 1, 1],
+      "type": "scatter",
+      "mode": "text",
+      "text": ["A", "A+B", "B"],
+      "textfont": {
+        "color": "black",
+        "size": 18,
+        "family": "Arial"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Venn Diagram with Circle Shapes"
+    },
+    "xaxis": {
+      "showticklabels": false,
+      "tickmode": "linear",
+      "showgrid": false,
+      "zeroline": false
+    },
+    "yaxis": {
+      "showticklabels": false,
+      "tickmode": "linear",
+      "showgrid": false,
+      "zeroline": false
+    },
+    "shapes": [
+      {
+        "opacity": 0.3,
+        "xref": "x",
+        "yref": "y",
+        "fillcolor": "blue",
+        "x0": 0,
+        "y0": 0,
+        "x1": 2,
+        "y1": 2,
+        "type": "circle",
+        "line": {
+          "color": "blue"
+        }
+      },
+      {
+        "opacity": 0.3,
+        "xref": "x",
+        "yref": "y",
+        "fillcolor": "gray",
+        "x0": 1.5,
+        "y0": 0,
+        "x1": 3.5,
+        "y1": 2,
+        "type": "circle",
+        "line": {
+          "color": "gray"
+        }
+      }
+    ],
+    "margin": {
+      "l": 20,
+      "r": 20,
+      "b": 100
+    },
+    "height": 500,
+    "width": 500
+  }
+}

@@ -1,0 +1,248 @@
+<h3 id="mapbox-maps-vs-geo-maps">Mapbox Maps vs Geo Maps</h3>
+<p>Plotly supports two different kinds of maps:</p>
+<ol>
+<li><strong>Mapbox maps</strong> are <a href="https://en.wikipedia.org/wiki/Tiled_web_map">tile-based maps</a>. If your figure is created with one or more traces of type <code>Scattermapbox</code>, <code>Choroplethmapbox</code> or <code>Densitymapbox</code>, the <code>layout$mapbox</code> object in your figure contains configuration information for the map itself.</li>
+<li><strong>Geo maps</strong> are outline-based maps. If your figure is created with a <code>scattergeo</code> or <code>choropleth</code> function, the <code>layout$geo</code> object in your figure contains configuration information for the map itself.</li>
+</ol>
+<p>This page documents Geo outline-based maps, and the <a href="https://plotly.com/r/mapbox-layers/">Mapbox Layers documentation</a> describes how to configure Mapbox tile-based maps.</p>
+<p><strong>Note:</strong> Every configuration option here is equally applicable to non-empty maps created with the Plotly  <code>scattergeo</code> and <code>choropleth</code> functions.</p>
+<h3 id="physical-base-maps">Physical Base Maps</h3>
+<p>Plotly Geo maps have a built-in base map layer composed of "physical" and "cultural" (i.e. administrative border) data from the <a href="https://www.naturalearthdata.com/downloads/">Natural Earth Dataset</a>. Various lines and area fills can be shown or hidden, and their color and line-widths specified. In the default <code>plotly</code> template, a map frame and physical features such as a coastal outline and filled land areas are shown, at a small-scale 1:110m resolution:</p>
+<pre><code class="language-r">library(plotly)
+g &#x3C;- list(showland = TRUE,
+  landcolor = toRGB("#e5ecf6"))
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-b221871f68d0227855b2" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-b221871f68d0227855b2">{"x":{"visdat":{"31e25a18040":["function () ","plotlyVisDat"]},"cur_data":"31e25a18040","attrs":{"31e25a18040":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>Here is a map with all physical features enabled and styled, at a larger-scale 1:50m resolution:</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  scope = 'world',
+  showland = TRUE,
+  landcolor = toRGB("LightGreen"),
+  showocean = TRUE,
+  oceancolor = toRGB("LightBlue"),
+  showlakes = TRUE,
+  lakecolor = toRGB("Blue"),
+  showrivers = TRUE,
+  rivercolor = toRGB("Blue"),
+  resolution = 50,
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-a16194103b73a52851bc" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-a16194103b73a52851bc">{"x":{"visdat":{"31e23dc7d588":["function () ","plotlyVisDat"]},"cur_data":"31e23dc7d588","attrs":{"31e23dc7d588":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"scope":"world","showland":true,"landcolor":"rgba(144,238,144,1)","showocean":true,"oceancolor":"rgba(173,216,230,1)","showlakes":true,"lakecolor":"rgba(0,0,255,1)","showrivers":true,"rivercolor":"rgba(0,0,255,1)","resolution":50,"showland.1":true,"landcolor.1":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="disabling-base-maps">Disabling Base Maps</h3>
+<p>In certain cases, such as large scale <a href="https://plotly.com/r/choropleth-maps/">choropleth maps</a>, the default physical map can be distracting. In this case the <code>layout$geo$visible</code> attribute can be set to <code>FALSE</code> to hide all base map attributes except those which are explicitly set to true. For example in the following map we hide all physical features except rivers and lakes, neither of which are shown by default:</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  scope = 'world',
+  visible = F,
+  showlakes = TRUE,
+  lakecolor = toRGB("Blue"),
+  showrivers = TRUE,
+  rivercolor = toRGB("Blue"),
+  resolution = 50
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-c95f4480a7d15ab667aa" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-c95f4480a7d15ab667aa">{"x":{"visdat":{"31e2483c7e01":["function () ","plotlyVisDat"]},"cur_data":"31e2483c7e01","attrs":{"31e2483c7e01":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"scope":"world","visible":false,"showlakes":true,"lakecolor":"rgba(0,0,255,1)","showrivers":true,"rivercolor":"rgba(0,0,255,1)","resolution":50},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="cultural-base-maps">Cultural Base Maps</h3>
+<p>In addition to physical base map features, a "cultural" base map is included which is composed of country borders and selected sub-country borders such as states.</p>
+<p><strong>Note and disclaimer:</strong> cultural features are by definition subject to change, debate and dispute. Plotly includes data from Natural Earth "as-is" and defers to the <a href="https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/">Natural Earth policy regarding disputed borders</a> which read:</p>
+<blockquote>
+<p>Natural Earth Vector draws boundaries of countries according to defacto status. We show who actually controls the situation on the ground.</p>
+</blockquote>
+<p><strong>To create a map with your own cultural features</strong> please refer to our <a href="https://plotly.com/r/choropleth-maps/">choropleth documentation</a>.</p>
+<p>Here is a map with only cultural features enabled and styled, at a 1:50m resolution, which includes only country boundaries. See below for country sub-unit cultural base map features:</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  scope = 'world',
+  visible = F,
+  showcountries = T,
+  countrycolor = toRGB("Purple"),
+  resolution = 50,
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-62ebe292f4f0c364774c" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-62ebe292f4f0c364774c">{"x":{"visdat":{"31e2660625a3":["function () ","plotlyVisDat"]},"cur_data":"31e2660625a3","attrs":{"31e2660625a3":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"scope":"world","visible":false,"showcountries":true,"countrycolor":"rgba(160,32,240,1)","resolution":50,"showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="map-projections">Map Projections</h3>
+<p>Geo maps are drawn according to a given map <a href="https://en.wikipedia.org/wiki/Map_projection">projection</a> that flattens the Earth's roughly-spherical surface into a 2-dimensional space.</p>
+<p>The available projections are <code>'equirectangular'</code>, <code>'mercator'</code>, <code>'orthographic'</code>, <code>'natural earth'</code>, <code>'kavrayskiy7'</code>, <code>'miller'</code>, <code>'robinson'</code>, <code>'eckert4'</code>, <code>'azimuthal equal area'</code>, <code>'azimuthal equidistant'</code>, <code>'conic equal area'</code>, <code>'conic conformal'</code>, <code>'conic equidistant'</code>, <code>'gnomonic'</code>, <code>'stereographic'</code>, <code>'mollweide'</code>, <code>'hammer'</code>, <code>'transverse mercator'</code>, <code>'albers usa'</code>, <code>'winkel tripel'</code>, <code>'aitoff'</code> and <code>'sinusoidal'</code>.</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  projection = list(
+    type = 'orthographic'
+  ),
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-1dda44c56c424911dc0e" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-1dda44c56c424911dc0e">{"x":{"visdat":{"31e266b8fb80":["function () ","plotlyVisDat"]},"cur_data":"31e266b8fb80","attrs":{"31e266b8fb80":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"projection":{"type":"orthographic"},"showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  projection = list(
+    type = 'natural earth'
+  ),
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-fe198f58ccb92305217a" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-fe198f58ccb92305217a">{"x":{"visdat":{"31e2528b4f26":["function () ","plotlyVisDat"]},"cur_data":"31e2528b4f26","attrs":{"31e2528b4f26":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"projection":{"type":"natural earth"},"showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>Map projections can be rotated using the <code>layout$geo$projection$rotation</code> attribute, and maps can be translated using the <code>layout$geo$center</code> attributed, as well as truncated to a certain longitude and latitude range using the <code>layout$geo$lataxis$range</code> and <code>layout$geo$lonaxis$range</code>.</p>
+<p>The map below uses all of these attributes to demonstrate the types of effect this can yield:</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  projection = list(
+    rotation = list(lon=30, lat=30, roll=30)
+  ),
+  center = list(lon=-30, lat=-30),
+  lonaxis = list(range = c(0, 200)),
+  lataxis = list(range = c(-50,20)),showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-e9d2649168a743e16459" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-e9d2649168a743e16459">{"x":{"visdat":{"31e27f2b48c3":["function () ","plotlyVisDat"]},"cur_data":"31e27f2b48c3","attrs":{"31e27f2b48c3":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"projection":{"rotation":{"lon":30,"lat":30,"roll":30}},"center":{"lon":-30,"lat":-30},"lonaxis":{"range":[0,200]},"lataxis":{"range":[-50,20]},"showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="automatic-zooming-or-bounds-fitting">Automatic Zooming or Bounds Fitting</h3>
+<p>The <code>layout$geo$fitbounds</code> attribute can be set to <code>locations</code> to automatically set the center and latitude and longitude range according to the data being plotted. See the <a href="https://plotly.com/r/choropleth-maps/">choropleth maps</a> documentation for more information.</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  fitbounds = "locations",
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'lines', lat = list(0,15,20,35), lon = list(5,10,25,30))
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-39ceb3cc96eb146ceb18" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-39ceb3cc96eb146ceb18">{"x":{"visdat":{"31e2a67ef48":["function () ","plotlyVisDat"]},"cur_data":"31e2a67ef48","attrs":{"31e2a67ef48":{"mode":"lines","lat":[0,15,20,35],"lon":[5,10,25,30],"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"fitbounds":"locations","showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"lines","lat":[0,15,20,35],"lon":[5,10,25,30],"type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="named-map-scopes-and-country-sub-units">Named Map Scopes and Country Sub-Units</h3>
+<p>In addition, the named "scope" of a map defines a sub-set of the earth's surface to draw. Each scope has a <em>default projection type, center and roll, as well as bounds</em>, and certain scopes contain country sub-unit cultural layers certain resolutions, such as <code>scope="north america"</code> at <code>resolution=50</code> which contains US state and Canadian province boundaries.</p>
+<p>The available scopes are: <code>'world'</code>, <code>'usa'</code>, <code>'europe'</code>, <code>'asia'</code>, <code>'africa'</code>, <code>'north america'</code>, <code>'south america'</code>.</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  visible = F,
+  resolution = 50,
+  scope = "north america",
+  showcountries = T,
+  countrycolor = toRGB("Black"),
+  showsubunits = T,
+  subunitcolor = toRGB("Blue"),
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-c8fe2c0c218c60aa5847" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-c8fe2c0c218c60aa5847">{"x":{"visdat":{"31e25282e342":["function () ","plotlyVisDat"]},"cur_data":"31e25282e342","attrs":{"31e25282e342":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"visible":false,"resolution":50,"scope":"north america","showcountries":true,"countrycolor":"rgba(0,0,0,1)","showsubunits":true,"subunitcolor":"rgba(0,0,255,1)","showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>The <code>"usa"</code> scope contains state boundaries at both resolutions, and uses the special <code>'albers usa'</code> projection which moves Alaska and Hawaii closer to the "lower 48 states" to reduce projection distortion and produce a more compact map.</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  visible = F,
+  resolution = 110,
+  scope = "usa",
+  showcountries = T,
+  countrycolor = toRGB("Black"),
+  showsubunits = T,
+  subunitcolor = toRGB("Blue"),
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-4b9006611017dd6627d7" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-4b9006611017dd6627d7">{"x":{"visdat":{"31e27fe3a0ef":["function () ","plotlyVisDat"]},"cur_data":"31e27fe3a0ef","attrs":{"31e27fe3a0ef":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"visible":false,"resolution":110,"scope":"usa","showcountries":true,"countrycolor":"rgba(0,0,0,1)","showsubunits":true,"subunitcolor":"rgba(0,0,255,1)","showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="graticules-latitude-and-longitude-grid-lines">Graticules (Latitude and Longitude Grid Lines)</h3>
+<p>A graticule can be drawn using <code>layout$geo$lataxis$showgrid</code> and <code>layout$geo$lonaxis$showgrid</code> with options similar to <a href="https://plotly.com/r/axes/">2d cartesian ticks</a>.</p>
+<pre><code class="language-r">library(plotly)
+
+g &#x3C;- list(
+  lonaxis = list(showgrid = T),
+  lataxis = list(showgrid = T),
+  showland = TRUE,
+  landcolor = toRGB("#e5ecf6")
+)
+
+fig &#x3C;- plot_ly(type = 'scattergeo', mode = 'markers')
+fig &#x3C;- fig %>% layout(geo = g)
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-d74efe3efb5eabdb549b" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-d74efe3efb5eabdb549b">{"x":{"visdat":{"31e23a743fee":["function () ","plotlyVisDat"]},"cur_data":"31e23a743fee","attrs":{"31e23a743fee":{"mode":"markers","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scattergeo"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"geo":{"lonaxis":{"showgrid":true},"lataxis":{"showgrid":true},"showland":true,"landcolor":"rgba(229,236,246,1)"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"markers","type":"scattergeo","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"line":{"color":"rgba(31,119,180,1)"},"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="reference">Reference</h3>
+<p>See <a href="https://plotly.com/r/reference/layout/geo/">https://plotly.com/r/reference/layout/geo/</a> for more information and chart attribute options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

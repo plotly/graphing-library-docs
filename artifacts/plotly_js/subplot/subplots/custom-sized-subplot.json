@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:41ee1047f1d70c95be11568f4adf9ff7c14b295a7ea26f741db2d276a2c38315",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/subplot/subplots",
+      "permalink": "javascript/subplots/",
+      "name": "Subplots"
+    },
+    "example": {
+      "slug": "custom-sized-subplot",
+      "index": 2,
+      "name": "Custom Sized Subplot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [4, 5, 6],
+      "type": "scatter"
+    },
+    {
+      "x": [20, 30, 40],
+      "y": [50, 60, 70],
+      "xaxis": "x2",
+      "yaxis": "y2",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "domain": [0, 0.7]
+    },
+    "yaxis2": {
+      "anchor": "x2"
+    },
+    "xaxis2": {
+      "domain": [0.8, 1]
+    }
+  }
+}

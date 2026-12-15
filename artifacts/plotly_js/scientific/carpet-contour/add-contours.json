@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:437e7235f5d009050b8e778d0d1b6cdfda89e767dda2193c5cd8bd148e44babc",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/carpet-contour",
+      "permalink": "javascript/carpet-contour/",
+      "name": "Carpet Contour Plot"
+    },
+    "example": {
+      "slug": "add-contours",
+      "index": 2,
+      "name": "Add Contours",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "contourcarpet",
+      "a": [0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3],
+      "b": [4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6],
+      "z": [1, 1.96, 2.56, 3.0625, 4, 5.0625, 1, 7.5625, 9, 12.25, 15.21, 14.0625],
+      "autocontour": false,
+      "contours": {
+        "start": 1,
+        "end": 14,
+        "size": 1
+      },
+      "line": {
+        "width": 2,
+        "smoothing": 0
+      },
+      "colorbar": {
+        "len": 0.4,
+        "y": 0.25
+      }
+    },
+    {
+      "type": "carpet",
+      "a": [0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3],
+      "b": [4, 4, 4, 4, 5, 5, 5, 5, 6, 6, 6, 6],
+      "x": [2, 3, 4, 5, 2.2, 3.1, 4.1, 5.1, 1.5, 2.5, 3.5, 4.5],
+      "y": [1, 1.4, 1.6, 1.75, 2, 2.5, 2.7, 2.75, 3, 3.5, 3.7, 3.75],
+      "aaxis": {
+        "tickprefix": "a = ",
+        "smoothing": 0,
+        "minorgridcount": 9,
+        "type": "linear"
+      },
+      "baxis": {
+        "tickprefix": "b = ",
+        "smoothing": 0,
+        "minorgridcount": 9,
+        "type": "linear"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Cheater plot with 1d input"
+    },
+    "margin": {
+      "t": 40,
+      "r": 30,
+      "b": 30,
+      "l": 30
+    },
+    "yaxis": {
+      "range": [0.388, 4.361]
+    },
+    "xaxis": {
+      "range": [0.667, 5.932]
+    }
+  }
+}

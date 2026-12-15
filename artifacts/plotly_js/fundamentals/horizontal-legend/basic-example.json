@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:64ab00f2b734b9cae22b2d495dd45e42aaf894675553aaa1a3497f56bcd88831",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/horizontal-legend",
+      "permalink": "javascript/horizontal-legend/",
+      "name": "Horizontal Legends"
+    },
+    "example": {
+      "slug": "basic-example",
+      "index": 1,
+      "name": "Basic Example",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 3, 6, 4, 5, 2, 3, 5, 4],
+      "type": "scatter",
+      "name": "Plot 1"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 4, 7, 8, 3, 6, 3, 3, 4],
+      "type": "scatter",
+      "name": "Plot 2"
+    },
+    {
+      "x": [0, 1, 2, 3, 4, 5, 6, 7, 8],
+      "y": [0, 5, 3, 10, 5.33, 2.24, 4.4, 5.1, 7.2],
+      "type": "scatter",
+      "name": "Plot 3"
+    }
+  ],
+  "layout": {
+    "showlegend": true,
+    "legend": {
+      "orientation": "h"
+    }
+  }
+}

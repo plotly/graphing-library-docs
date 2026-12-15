@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:03506e472256c587dd2efd4649dbe24857c54942b8045a37d0fb0eb28eff63c6",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/bar-charts",
+      "permalink": "javascript/bar-charts/",
+      "name": "Bar Charts"
+    },
+    "example": {
+      "slug": "customizing-individual-bar-base",
+      "index": 10,
+      "name": "Customizing Individual Bar Base",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "x": ["2016", "2017", "2018"],
+      "y": [500, 600, 700],
+      "base": [-500, -600, -700],
+      "hovertemplate": "%{base}",
+      "marker": {
+        "color": "red"
+      },
+      "name": "expenses"
+    },
+    {
+      "type": "bar",
+      "x": ["2016", "2017", "2018"],
+      "y": [300, 400, 700],
+      "base": 0,
+      "marker": {
+        "color": "blue"
+      },
+      "name": "revenue"
+    }
+  ],
+  "layout": {}
+}

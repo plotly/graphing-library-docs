@@ -1,0 +1,120 @@
+---
+/**
+ * Starlight's sidebar with the topic tabs above it, a filter box, and a
+ * footer pinned to its bottom, as on the Dash redesign. The tabs come from
+ * the starlight-sidebar-topics plugin, one per hosted library. The filter
+ * narrows the page list as the reader types, matching letters in order so
+ * "bar ch" finds "Bar Charts". A section whose name matches keeps all of
+ * its pages. The query stays in place when the reader opens another page
+ * in the same tab, and the sidebar scrolls to the current page when that
+ * page is out of view. The footer holds the theme toggle and the
+ * GitHub link with its star count. It is hidden on phones, where the menu
+ * footer carries both.
+ */
+import Default from "@astrojs/starlight/components/Sidebar.astro";
+import ThemeSelect from "@astrojs/starlight/components/ThemeSelect.astro";
+import Topics from "starlight-sidebar-topics/components/Sidebar.astro";
+import GitHubStars from "./GitHubStars.astro";
+import filterIcon from "../assets/icons/ph-funnel.svg?raw";
+import clearIcon from "../assets/icons/ph-x.svg?raw";
+---
+<Topics />
+<div class="sidebar-filter">
+  <span class="icon" set:html={filterIcon} />
+  <input type="search" placeholder="Filter pages" aria-label="Filter the page list" autocomplete="off" />
+  <button type="button" class="clear" aria-label="Clear the filter" hidden><span set:html={clearIcon} /></button>
+</div>
+<Default><slot /></Default>
+<div class="sidebar-footer sl-hidden md:sl-flex">
+  <ThemeSelect />
+  <GitHubStars />
+</div>
+
+<script is:inline>
+  // Filter the sidebar's page links as the reader types. A query matches a
+  // link when its letters appear in the label in order, and a section whose
+  // name matches keeps every page. Sections with a match open. When the box
+  // is cleared, the list returns to its earlier state and scrolls to the current page.
+  //
+  // The query carries over to the next page in the same tab, unless that page
+  // does not match it. Starlight restores the sidebar's scroll position after a
+  // click, and that position belongs to the filtered list, so the list must be
+  // filtered again before the current page can be found in it.
+  document.querySelectorAll(".sidebar-filter input").forEach((input) => {
+    const FILTER_KEY = "plotly-sidebar-filter";
+    const nav = input.closest(".sidebar-content")?.querySelector("nav, ul.top-level") ?? input.parentElement.nextElementSibling;
+    if (!nav) return;
+    const links = [...nav.querySelectorAll("li")].filter((li) => li.querySelector(":scope > a"));
+    const groups = [...nav.querySelectorAll("details")];
+    const wasOpen = new Map(groups.map((d) => [d, d.open]));
+    const normalize = (s) => s.toLowerCase().replace(/\s+/g, "");
+    const inOrder = (needle, hay) => {
+      let i = 0;
+      for (const ch of hay) if (ch === needle[i] && ++i === needle.length) return true;
+      return needle.length === 0;
+    };
+    const clear = input.parentElement.querySelector("button.clear");
+    const current = nav.querySelector('a[aria-current="page"]');
+    const scroller = document.getElementById("starlight__sidebar");
+    // Scroll the current page into view when it is outside the visible part of the sidebar
+    const revealCurrent = () => {
+      if (!current || !scroller || !matchMedia("(min-width: 50em)").matches) return;
+      const pane = scroller.getBoundingClientRect();
+      const bottom = scroller.querySelector(".sidebar-footer")?.getBoundingClientRect().top ?? pane.bottom;
+      const link = current.getBoundingClientRect();
+      if (link.top < pane.top || link.bottom > bottom) scroller.scrollTop += link.top - pane.top - (bottom - pane.top - link.height) / 2;
+    };
+    const apply = () => {
+      const q = normalize(input.value);
+      if (clear) clear.hidden = !q;
+      if (!q) {
+        links.forEach((li) => (li.hidden = false));
+        groups.forEach((d) => { d.hidden = false; d.open = wasOpen.get(d); });
+        revealCurrent();
+        return;
+      }
+      const sectionMatches = new Map(groups.map((d) => [d, inOrder(q, normalize(d.querySelector(":scope > summary")?.textContent ?? ""))]));
+      links.forEach((li) => {
+        const own = inOrder(q, normalize(li.querySelector(":scope > a").textContent));
+        const section = li.closest("details");
+        li.hidden = !(own || (section && sectionMatches.get(section)));
+      });
+      groups.forEach((d) => {
+        const any = sectionMatches.get(d) || [...d.querySelectorAll("li")].some((li) => li.querySelector(":scope > a") && !li.hidden);
+        d.hidden = !any;
+        if (any) d.open = true;
+      });
+    };
+    const save = () => {
+      try {
+        if (input.value.trim()) sessionStorage.setItem(FILTER_KEY, input.value);
+        else sessionStorage.removeItem(FILTER_KEY);
+      } catch {}
+    };
+    const reset = () => {
+      input.value = "";
+      apply();
+      save();
+    };
+    clear?.addEventListener("click", () => {
+      reset();
+      // Focus without scrolling, or the sidebar would jump back up to the box
+      input.focus({ preventScroll: true });
+    });
+    input.addEventListener("input", () => {
+      apply();
+      save();
+    });
+    input.addEventListener("keydown", (e) => { if (e.key === "Escape") reset(); });
+
+    let stored = null;
+    try { stored = sessionStorage.getItem(FILTER_KEY); } catch {}
+    if (stored) {
+      input.value = stored;
+      apply();
+      // A filter that hides the current page would bury it, so drop that filter
+      if (current?.closest("li[hidden], details[hidden]")) reset();
+    }
+    revealCurrent();
+  });
+</script>

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:66dc632fc3aefb603ea651116fee032efd149355e6831ab51f6155777a5dd631",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/carpet-scatter",
+      "permalink": "javascript/carpet-scatter/",
+      "name": "Carpet Scatter Plot"
+    },
+    "example": {
+      "slug": "add-multiple-carpet-scatter-traces",
+      "index": 3,
+      "name": "Add Multiple Carpet Scatter Traces",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "carpet",
+      "a": [0.1, 0.2, 0.3],
+      "b": [1, 2, 3],
+      "y": [
+        [1, 2.2, 3],
+        [1.5, 2.7, 3.5],
+        [1.7, 2.9, 3.7]
+      ],
+      "cheaterslope": 1,
+      "aaxis": {
+        "title": {
+          "text": "a"
+        },
+        "tickmode": "linear",
+        "dtick": 0.05,
+        "minorgridcount": 9
+      },
+      "baxis": {
+        "title": {
+          "text": "b"
+        },
+        "tickmode": "linear",
+        "dtick": 0.5,
+        "minorgridcount": 9
+      }
+    },
+    {
+      "type": "scattercarpet",
+      "name": "b = 1.5",
+      "a": [0.05, 0.15, 0.25, 0.35],
+      "b": [1.5, 1.5, 1.5, 1.5]
+    },
+    {
+      "type": "scattercarpet",
+      "name": "b = 2",
+      "a": [0.05, 0.15, 0.25, 0.35],
+      "b": [2, 2, 2, 2]
+    },
+    {
+      "type": "scattercarpet",
+      "name": "b = 2.5",
+      "a": [0.05, 0.15, 0.25, 0.35],
+      "b": [2.5, 2.5, 2.5, 2.5]
+    },
+    {
+      "type": "scattercarpet",
+      "name": "a = 0.15",
+      "a": [0.15, 0.15, 0.15, 0.15],
+      "b": [0.5, 1.5, 2.5, 3.5],
+      "line": {
+        "smoothing": 1,
+        "shape": "spline"
+      }
+    },
+    {
+      "type": "scattercarpet",
+      "name": "a = 0.2",
+      "a": [0.2, 0.2, 0.2, 0.2],
+      "b": [0.5, 1.5, 2.5, 3.5],
+      "line": {
+        "smoothing": 1,
+        "shape": "spline"
+      },
+      "marker": {
+        "size": [10, 20, 30, 40],
+        "color": ["#000", "#f00", "#ff0", "#fff"]
+      }
+    },
+    {
+      "type": "scattercarpet",
+      "name": "a = 0.25",
+      "a": [0.25, 0.25, 0.25, 0.25],
+      "b": [0.5, 1.5, 2.5, 3.5],
+      "line": {
+        "smoothing": 1,
+        "shape": "spline"
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "scattercarpet extrapolation, clipping, and smoothing"
+    },
+    "hovermode": "closest"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:df29021bfed5869eefb944b0cb05bb26bc69f12585c2fb3b712cf9c7423c4aad",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/radar-chart",
+      "permalink": "javascript/radar-chart/",
+      "name": "Radar Charts"
+    },
+    "example": {
+      "slug": "multiple-trace-radar-chart",
+      "index": 2,
+      "name": "Multiple Trace Radar Chart",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scatterpolar",
+      "r": [39, 28, 8, 7, 28, 39],
+      "theta": ["A", "B", "C", "D", "E", "A"],
+      "fill": "toself",
+      "name": "Group A"
+    },
+    {
+      "type": "scatterpolar",
+      "r": [1.5, 10, 39, 31, 15, 1.5],
+      "theta": ["A", "B", "C", "D", "E", "A"],
+      "fill": "toself",
+      "name": "Group B"
+    }
+  ],
+  "layout": {
+    "polar": {
+      "radialaxis": {
+        "visible": true,
+        "range": [0, 50]
+      }
+    }
+  }
+}

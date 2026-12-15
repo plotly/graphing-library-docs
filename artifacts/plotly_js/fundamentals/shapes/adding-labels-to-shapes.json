@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:52cad7be8b41e8d1bd07e575318e696d2efe6f875fa37233ac7ce3a8ae1423e2",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/shapes",
+      "permalink": "javascript/shapes/",
+      "name": "Shapes"
+    },
+    "example": {
+      "slug": "adding-labels-to-shapes",
+      "index": 11,
+      "name": "Adding Labels to Shapes",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [
+        "2015-02-01", "2015-02-02", "2015-02-03", "2015-02-04", "2015-02-05", "2015-02-06", "2015-02-07",
+        "2015-02-08", "2015-02-09", "2015-02-10", "2015-02-11", "2015-02-12", "2015-02-13", "2015-02-14",
+        "2015-02-15", "2015-02-16", "2015-02-17", "2015-02-18", "2015-02-19", "2015-02-20", "2015-02-21",
+        "2015-02-22", "2015-02-23", "2015-02-24", "2015-02-25", "2015-02-26", "2015-02-27", "2015-02-28"
+      ],
+      "y": [14, 17, 8, 4, 7, 10, 12, 14, 12, 11, 10, 9, 18, 14, 14, 16, 13, 8, 8, 7, 7, 3, 9, 9, 4, 13, 9, 6],
+      "mode": "line"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Product price changes and revenue growth"
+    },
+    "xaxis": {
+      "title": {
+        "text": "Date"
+      }
+    },
+    "yaxis": {
+      "title": {
+        "text": "Revenue Growth"
+      }
+    },
+    "dragmode": "drawline",
+    "shapes": [
+      {
+        "type": "rect",
+        "xref": "x",
+        "yref": "paper",
+        "x0": "2015-02-02",
+        "y0": 0,
+        "x1": "2015-02-08",
+        "y1": 1,
+        "fillcolor": "#d3d3d3",
+        "opacity": 0.2,
+        "editable": true,
+        "line": {
+          "width": 0
+        },
+        "label": {
+          "text": "Price drop",
+          "font": {
+            "size": 10,
+            "color": "green"
+          },
+          "textposition": "top center"
+        }
+      },
+      {
+        "type": "line",
+        "x0": "2015-02-01",
+        "y0": 8,
+        "x1": "2015-02-28",
+        "y1": 8,
+        "fillcolor": "#d3d3d3",
+        "opacity": 0.2,
+        "editable": true,
+        "label": {
+          "text": "January average",
+          "yanchor": "top"
+        }
+      }
+    ],
+    "newshape": {
+      "label": {
+        "text": "New shape text"
+      }
+    },
+    "height": 500,
+    "width": 500
+  },
+  "config": {
+    "modeBarButtonsToAdd": ["drawline", "drawopenpath", "drawclosedpath", "drawcircle", "drawrect", "eraseshape"]
+  }
+}

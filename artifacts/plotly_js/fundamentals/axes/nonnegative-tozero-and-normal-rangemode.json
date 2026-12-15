@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:bebcfe87885214d6cf442bd09a676625527418164fddc75fd1e8dca6e752886a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/axes",
+      "permalink": "javascript/axes/",
+      "name": "Axes"
+    },
+    "example": {
+      "slug": "nonnegative-tozero-and-normal-rangemode",
+      "index": 6,
+      "name": "<code>nonnegative</code>, <code>tozero</code>, and <code>normal</code> Rangemode",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [2, 4, 6],
+      "y": [-3, 0, 3],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "showlegend": false,
+    "xaxis": {
+      "rangemode": "tozero",
+      "autorange": true
+    },
+    "yaxis": {
+      "rangemode": "nonnegative",
+      "autorange": true
+    }
+  }
+}

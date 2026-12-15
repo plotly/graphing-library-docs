@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d2d380e2f8c08b9ab8f12a0655b68ab9866335f853ff72af428ddf9334507e6a",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-charts",
+      "permalink": "javascript/line-charts/",
+      "name": "Line Charts"
+    },
+    "example": {
+      "slug": "graph-and-axes-titles",
+      "index": 8,
+      "name": "Graph and Axes Titles",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4],
+      "y": [10, 15, 13, 17],
+      "mode": "markers",
+      "name": "Scatter"
+    },
+    {
+      "x": [2, 3, 4, 5],
+      "y": [16, 5, 11, 9],
+      "mode": "lines",
+      "name": "Lines"
+    },
+    {
+      "x": [1, 2, 3, 4],
+      "y": [12, 9, 15, 12],
+      "mode": "lines+markers",
+      "name": "Scatter and Lines"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Title of the Graph"
+    },
+    "xaxis": {
+      "title": {
+        "text": "x-axis title"
+      }
+    },
+    "yaxis": {
+      "title": {
+        "text": "y-axis title"
+      }
+    }
+  }
+}

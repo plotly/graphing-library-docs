@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:856cf144e5c63da20cdd44613684c33a80e9d582b904792d3b13f15d1dbe4515",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "subplot-grouped-legend",
+      "index": 11,
+      "name": "Subplot Grouped Legend",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": ["a"],
+      "y": [2],
+      "legendgroup": "a",
+      "marker": {
+        "color": "rgba(102,194,165,1)",
+        "line": {
+          "color": "transparent"
+        }
+      },
+      "name": "a",
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "x": ["b"],
+      "y": [3],
+      "legendgroup": "b",
+      "marker": {
+        "color": "rgba(252,141,98,1)",
+        "line": {
+          "color": "transparent"
+        }
+      },
+      "name": "b",
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "x": ["c"],
+      "y": [2],
+      "legendgroup": "c",
+      "marker": {
+        "color": "rgba(141,160,203,1)",
+        "line": {
+          "color": "transparent"
+        }
+      },
+      "name": "c",
+      "type": "bar",
+      "xaxis": "x",
+      "yaxis": "y"
+    },
+    {
+      "x": ["a"],
+      "y": [4],
+      "legendgroup": "a",
+      "marker": {
+        "color": "rgba(102,194,165,1)",
+        "line": {
+          "color": "transparent"
+        }
+      },
+      "name": "a",
+      "showlegend": false,
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "x": ["b"],
+      "y": [2],
+      "legendgroup": "b",
+      "marker": {
+        "color": "rgba(252,141,98,1)",
+        "line": {
+          "color": "transparent"
+        }
+      },
+      "name": "b",
+      "showlegend": false,
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    },
+    {
+      "x": ["c"],
+      "y": [4],
+      "legendgroup": "c",
+      "marker": {
+        "color": "rgba(141,160,203,1)",
+        "line": {
+          "color": "transparent"
+        }
+      },
+      "name": "c",
+      "showlegend": false,
+      "type": "bar",
+      "xaxis": "x2",
+      "yaxis": "y2"
+    }
+  ],
+  "layout": {
+    "hovermode": "closest",
+    "margin": {
+      "r": 10,
+      "t": 25,
+      "b": 40,
+      "l": 60
+    },
+    "showlegend": true,
+    "xaxis": {
+      "anchor": "y",
+      "categoryorder": "array",
+      "domain": [0, 1],
+      "type": "category",
+      "showgrid": false,
+      "showticklabels": false
+    },
+    "xaxis2": {
+      "anchor": "y2",
+      "categoryorder": "array",
+      "domain": [0, 1],
+      "type": "category",
+      "showgrid": false
+    },
+    "yaxis": {
+      "anchor": "x",
+      "domain": [0.52, 1],
+      "showgrid": false
+    },
+    "yaxis2": {
+      "anchor": "x2",
+      "domain": [0, 0.48],
+      "showgrid": false
+    }
+  }
+}

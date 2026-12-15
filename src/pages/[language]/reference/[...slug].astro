@@ -1,0 +1,78 @@
+---
+/**
+ * Every figure reference page, for each language that follows the current plotly.js schema.
+ *
+ * One route renders the single-page reference, the reference index, the layout sections and one
+ * page per trace type. The pages come from the schema of the plotly.js release in registry.json,
+ * so a new release changes them without a content edit. See lib/reference/ for the rendering.
+ */
+import type { InferGetStaticPropsType } from "astro";
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import { landingIntro, singlePageIntro } from "../../../../lib/reference/intros.ts";
+import { REFERENCE_LANGUAGES, referenceNavigation, referencePages } from "../../../../lib/reference/pages.ts";
+import { renderEverything, renderLayoutSection, renderTrace } from "../../../../lib/reference/render.ts";
+import { loadSchema, pinnedVersion } from "../../../../lib/reference/schema.ts";
+import type { ReferenceLanguage } from "../../../../lib/reference/types.ts";
+import { withBase } from "../../../lib/with-base.ts";
+
+export async function getStaticPaths() {
+  const schema = await loadSchema();
+  return (Object.keys(REFERENCE_LANGUAGES) as ReferenceLanguage[]).flatMap((language) =>
+    referencePages(language, schema).map((page) => ({ params: { language, slug: page.slug }, props: { page } })),
+  );
+}
+
+const { page } = Astro.props as InferGetStaticPropsType<typeof getStaticPaths>;
+const schema = await loadSchema();
+const { name } = REFERENCE_LANGUAGES[page.language];
+
+let intro = "";
+let body = "";
+if (page.kind === "single") {
+  intro = singlePageIntro(page.language, withBase);
+  body = renderEverything(page.language, schema, "h2");
+} else if (page.kind === "landing") {
+  intro = landingIntro(page.language, withBase);
+} else if (page.kind === "layout") {
+  body = renderLayoutSection(page.language, schema, page.attribute ?? "global");
+} else if (page.trace) {
+  body = renderTrace(page.language, page.trace, schema.traces[page.trace]!);
+}
+
+// Links to the reference sections, for the index page
+const group = referenceNavigation(page.language, schema);
+type Entry = { label: string; link: string } | { label: string; items: Entry[] };
+const listing = (entries: Entry[]): string =>
+  `<ul>${entries
+    .map((entry) => ("items" in entry ? `<li><strong>${entry.label}</strong>${listing(entry.items)}</li>` : `<li><a href="${withBase(entry.link)}">${entry.label}</a></li>`))
+    .join("")}</ul>`;
+if (page.kind === "landing") body = listing((group.items as Entry[]).filter((entry) => "items" in entry));
+
+// The single page is long, so its outline lists each trace type and the layout
+const headings =
+  page.kind === "single"
+    ? [...Object.keys(schema.traces).map((trace) => ({ depth: 2, slug: trace, text: `${trace} traces` })), { depth: 2, slug: "layout", text: "layout" }]
+    : [];
+
+const root = page.language === "javascript" ? "/javascript/" : `/${page.language}/reference/index/`;
+const trail = [
+  { label: name, link: root },
+  ...(page.kind === "landing" ? [] : [{ label: "Figure reference", link: `/${page.language}/reference/index/` }]),
+  { label: page.kind === "landing" ? "Figure reference" : page.title, link: null },
+];
+---
+<StarlightPage
+  frontmatter={{
+    title: page.title,
+    description: page.description,
+    tableOfContents: page.kind === "single" ? { minHeadingLevel: 2, maxHeadingLevel: 2 } : false,
+    // The single page repeats every other page, so searching it would show each attribute twice
+    pagefind: page.kind !== "single",
+    trail,
+  }}
+  headings={headings}
+>
+  <p class="reference-lead">Generated from the plotly.js {pinnedVersion()} schema.</p>
+  {intro && <div class="reference-intro" set:html={intro} />}
+  <div class="reference" data-language={page.language} set:html={body} />
+</StarlightPage>

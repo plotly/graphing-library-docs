@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:309ea6fb092f4755f3ac3117b5dae9775c4236b3a7dbb8d61580ade98c4d5c76",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/maps/filled-area-on-map",
+      "permalink": "javascript/filled-area-on-map/",
+      "name": "Filled Area on Tile Maps"
+    },
+    "example": {
+      "slug": "multiple-filled-areas-with-a-scattermap-trace",
+      "index": 2,
+      "name": "Multiple Filled Areas with a Scattermap trace",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "scattermap",
+      "mode": "lines",
+      "fill": "toself",
+      "lon": [-10, -10, 8, 8, -10, null, 30, 30, 50, 50, 30, null, 100, 100, 80, 80, 100],
+      "lat": [30, 6, 6, 30, 30, null, 20, 30, 30, 20, 20, null, 40, 50, 50, 40, 40]
+    }
+  ],
+  "layout": {
+    "map": {
+      "style": "open-street-map",
+      "center": {
+        "lon": 40,
+        "lat": 20
+      },
+      "zoom": 1.5
+    },
+    "showlegend": false,
+    "width": 700,
+    "height": 700
+  }
+}

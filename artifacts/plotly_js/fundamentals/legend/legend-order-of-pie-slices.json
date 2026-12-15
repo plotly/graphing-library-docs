@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8d8ff56b529fad5701151fe99964b55f2be4b8267d641fc7d46302813a54af1c",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "legend-order-of-pie-slices",
+      "index": 4,
+      "name": "Legend Order of Pie Slices",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "pie",
+      "labels": ["Oxygen", "Hydrogen", "Carbon", "Nitrogen", "Other"],
+      "values": [4500, 2500, 1053, 500, 600],
+      "legendrank": [3, 1, 2, 5, 4]
+    }
+  ],
+  "layout": {}
+}

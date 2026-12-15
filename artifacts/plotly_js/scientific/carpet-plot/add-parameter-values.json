@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4425d8867d9654883193ea779b78fe054fcb84481108309fef5b65871f5602ee",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/carpet-plot",
+      "permalink": "javascript/carpet-plot/",
+      "name": "Carpet Plot"
+    },
+    "example": {
+      "slug": "add-parameter-values",
+      "index": 2,
+      "name": "Add Parameter Values",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "carpet",
+      "a": [4, 4, 4, 4.5, 4.5, 4.5, 5, 5, 5, 6, 6, 6],
+      "b": [1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2, 3],
+      "y": [2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10]
+    }
+  ],
+  "layout": {}
+}

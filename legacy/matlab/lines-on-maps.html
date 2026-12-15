@@ -1,0 +1,182 @@
+<h2 id="create-geographic-plot">Create Geographic Plot</h2>
+<p>Plot a straight line between two points on a map. Specify the endpoints of the line using the coordinates of Seattle and Anchorage. Specify latitude and longitude in degrees.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+</code></pre>
+<p>Plot the data on a map. Customize the appearance of the line using the line specification <code>'g-*'</code>. Adjust the latitude and longitude limits of the map using <code>geolimits</code>.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],'g-*')
+geolimits([45 62],[-149 -123])
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_999545295011" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_999545295011">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines+markers", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "symbol": "asterisk-open", "line": {"width": 1}, "color": "rgb(0.000000,255.000000,0.000000)"}, "line": {"color": "rgb(0.000000,255.000000,0.000000)", "width": 1, "dash": "solid"}}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<h2 id="add-text-to-geographic-plot">Add Text to Geographic Plot</h2>
+<p>Plot a straight line between two points on a map. Specify the endpoints of the line using the coordinates of Seattle and Anchorage. Specify latitude and longitude in degrees.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+</code></pre>
+<p>Plot the data using <code>geoplot</code>. Customize the appearance of the line using the line specification <code>'g-*'</code>. Adjust the latitude and longitude limits of the map using <code>geolimits</code>.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],'g-*')
+geolimits([45 62],[-149 -123])
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_292289607128" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_292289607128">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines+markers", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "symbol": "asterisk-open", "line": {"width": 1}, "color": "rgb(0.000000,255.000000,0.000000)"}, "line": {"color": "rgb(0.000000,255.000000,0.000000)", "width": 1, "dash": "solid"}}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<p>Identify Anchorage using the <code>text</code> function.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],'g-*')
+geolimits([45 62],[-149 -123])
+
+text(latAnchorage,lonAnchorage,'Anchorage');
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_201401856015" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_201401856015">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines+markers", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "symbol": "asterisk-open", "line": {"width": 1}, "color": "rgb(0.000000,255.000000,0.000000)"}, "line": {"color": "rgb(0.000000,255.000000,0.000000)", "width": 1, "dash": "solid"}}, {"type": "scattergeo", "mode": "text", "text": ["Anchorage"], "lat": 61.2, "lon": -149.9, "textfont": {"size": 10, "color": ["rgb(0.000000,0.000000,0.000000)"], "family": ["Arial, sans-serif"]}, "textposition": ["right"], "geo": "geo2"}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<p>Identify Seattle using the <code>text</code> function. Adjust the alignment of the text label by specifying properties of the <code>Text</code> object.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],'g-*')
+geolimits([45 62],[-149 -123])
+
+text(latAnchorage,lonAnchorage,'Anchorage');
+
+text(latSeattle,lonSeattle,'Seattle',...
+    'HorizontalAlignment','right',...
+    'VerticalAlignment','bottom');
+    
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_388631244974" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_388631244974">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines+markers", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "symbol": "asterisk-open", "line": {"width": 1}, "color": "rgb(0.000000,255.000000,0.000000)"}, "line": {"color": "rgb(0.000000,255.000000,0.000000)", "width": 1, "dash": "solid"}}, {"type": "scattergeo", "mode": "text", "text": ["Seattle", "Anchorage"], "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "textfont": {"size": [10, 10], "color": ["rgb(0.000000,0.000000,0.000000)", "rgb(0.000000,0.000000,0.000000)"], "family": ["Arial, sans-serif", "Arial, sans-serif"]}, "textposition": ["left", "right"], "geo": "geo2"}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<h2 id="customize-individual-lines-on-map">Customize Individual Lines on Map</h2>
+<p>Specify the latitude and longitude coordinates of Seattle, Anchorage, and Point Barrow.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+latPtBarrow = 71.38;
+lonPtBarrow = -156.47;
+</code></pre>
+<p>Plot straight lines from Seattle to each of the other two cities. Draw a solid yellow line from Seattle to Anchorage and a dotted blue line between Seattle and Point Barrow. Adjust the latitude and longitude limits of the map using <code>geolimits</code>.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+latPtBarrow = 71.38;
+lonPtBarrow = -156.47;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],'y-',...
+    [latSeattle latPtBarrow],[lonSeattle lonPtBarrow],'b:')
+geolimits([44 73],[-149 -123])
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_180338042065" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_180338042065">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 1}, "color": "rgb(255.000000,255.000000,0.000000)"}, "line": {"color": "rgb(255.000000,255.000000,0.000000)", "width": 1, "dash": "solid"}}, {"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 71.38], "lon": [-122.33, -156.47], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 1}, "color": "rgb(0.000000,0.000000,255.000000)"}, "line": {"color": "rgb(0.000000,0.000000,255.000000)", "width": 1, "dash": "dot"}}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [44, 73], "tick0": 45, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-173.839076145316, -98.1609238546843], "tick0": -170, "dtick": 10, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 61.7259872634373, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<p>Label each city on the map using the <code>text</code> function.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+latPtBarrow = 71.38;
+lonPtBarrow = -156.47;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],'y-',...
+    [latSeattle latPtBarrow],[lonSeattle lonPtBarrow],'b:')
+geolimits([44 73],[-149 -123])
+
+text(latAnchorage,lonAnchorage,'Anchorage');
+text(latPtBarrow,lonPtBarrow,'Point Barrow');
+text(latSeattle,lonSeattle,'Seattle',...
+    'VerticalAlignment','bottom');
+    
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_205091249882" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_205091249882">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 1}, "color": "rgb(255.000000,255.000000,0.000000)"}, "line": {"color": "rgb(255.000000,255.000000,0.000000)", "width": 1, "dash": "solid"}}, {"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 71.38], "lon": [-122.33, -156.47], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 1}, "color": "rgb(0.000000,0.000000,255.000000)"}, "line": {"color": "rgb(0.000000,0.000000,255.000000)", "width": 1, "dash": "dot"}}, {"type": "scattergeo", "mode": "text", "text": ["Seattle", "Point Barrow", "Anchorage"], "lat": [47.62, 71.38, 61.2], "lon": [-122.33, -156.47, -149.9], "textfont": {"size": [10, 10, 10], "color": ["rgb(0.000000,0.000000,0.000000)", "rgb(0.000000,0.000000,0.000000)", "rgb(0.000000,0.000000,0.000000)"], "family": ["Arial, sans-serif", "Arial, sans-serif", "Arial, sans-serif"]}, "textposition": ["right", "right", "right"], "geo": "geo2"}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [44, 73], "tick0": 45, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-173.839076145316, -98.1609238546843], "tick0": -170, "dtick": 10, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 61.7259872634373, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<h2 id="use-chart-line-properties-to-customize-appearance-of-the-line">Use Chart Line Properties to Customize Appearance of the Line</h2>
+<p>Plot a straight line between two points on a map. Specify the endpoints of the line using the coordinates of Seattle and Anchorage. Specify latitude and longitude in degrees.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+</code></pre>
+<p>Plot the data using <code>geoplot</code>. Adjust the latitude and longitude limits of the map using <code>geolimits</code>. Customize the appearance of the line by specifying the <code>LineWidth</code> and <code>Color</code> properties.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage],...
+    'LineWidth',2,'Color',[.6 0 0])
+geolimits([45 62],[-149 -123])
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_234319182637" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_234319182637">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 4}, "color": "rgb(153.000000,0.000000,0.000000)"}, "line": {"color": "rgb(153.000000,0.000000,0.000000)", "width": 4, "dash": "solid"}}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<h2 id="change-basemap-used-in-geographic-plot">Change Basemap Used in Geographic Plot</h2>
+<p>Plot a straight line between two points on a map. Specify the endpoints of the line using the coordinates of Seattle and Anchorage. Specify latitude and longitude in degrees.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+</code></pre>
+<p>Plot the data using <code>geoplot</code>. Adjust the latitude and longitude limits of the map using <code>geolimits</code>.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage])
+geolimits([45 62],[-149 -123])
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_985081141853" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_985081141853">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 1}, "color": "rgb(0.000000,113.985000,188.955000)"}, "line": {"color": "rgb(0.000000,113.985000,188.955000)", "width": 1, "dash": "solid"}}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(215,215,220,1)", "landcolor": "rgba(220,220,220,0.4)", "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>
+<p>Change the basemap used in the plot using the <code>geobasemap</code> function.</p>
+<pre><code class="language-{matlab}">latSeattle = 47.62;
+lonSeattle = -122.33;
+latAnchorage = 61.20;
+lonAnchorage = -149.9;
+
+geoplot([latSeattle latAnchorage],[lonSeattle lonAnchorage])
+geolimits([45 62],[-149 -123])
+
+geobasemap colorterrain
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_969931076093" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_969931076093">{"data": [{"geo": "geo2", "type": "scattergeo", "mode": "lines", "lat": [47.62, 61.2], "lon": [-122.33, -149.9], "marker": {"sizeref": 1, "sizemode": "area", "size": 6, "line": {"width": 1}, "color": "rgb(0.000000,113.985000,188.955000)"}, "line": {"color": "rgb(0.000000,113.985000,188.955000)", "width": 1, "dash": "solid"}}], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest", "geo2": {"domain": {"x": [0.13, 0.905], "y": [0.11, 0.925]}, "projection": {"type": "mercator"}, "framecolor": "rgb(120,120,120)", "oceancolor": "rgba(118,165,225,0.6)", "landcolor": "rgba(190,180,170,1)", "showcountries": true, "showlakes": true, "showocean": true, "showcoastlines": false, "showland": true, "lataxis": {"range": [45, 62], "tick0": 50, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "lonaxis": {"range": [-154.400111436262, -117.599888563738], "tick0": -150, "dtick": 5, "showgrid": true, "gridwidth": 0.5, "gridcolor": "rgba(38.250000,38.250000,38.250000,0.150000)"}, "center": {"lat": 54.3688932381502, "lon": -136}, "resolution": "50"}}, "frames": []}</script>

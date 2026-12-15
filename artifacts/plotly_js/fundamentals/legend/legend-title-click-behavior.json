@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4c8a010656606be794f12ea17e74c0fa53739cc2b73154412c253ff8e204fe42",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/legend",
+      "permalink": "javascript/legend/",
+      "name": "Legends"
+    },
+    "example": {
+      "slug": "legend-title-click-behavior",
+      "index": 13,
+      "name": "Legend Title Click Behavior",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3],
+      "y": [2, 1, 3],
+      "name": "Trace 1",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [1, 3, 2],
+      "name": "Trace 2",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [3, 2, 1],
+      "name": "Trace 3",
+      "legend": "legend2",
+      "type": "scatter"
+    },
+    {
+      "x": [1, 2, 3],
+      "y": [2, 3, 1],
+      "name": "Trace 4",
+      "legend": "legend2",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "legend": {
+      "title": {
+        "text": "First Legend"
+      },
+      "titleclick": "toggleothers",
+      "titledoubleclick": "toggle"
+    },
+    "legend2": {
+      "title": {
+        "text": "Second Legend"
+      },
+      "titleclick": "toggleothers",
+      "titledoubleclick": "toggle",
+      "y": 0.5
+    }
+  }
+}

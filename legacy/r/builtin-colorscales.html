@@ -1,0 +1,96 @@
+<h3 id="using-built-in-continuous-color-scales">Using Built-In Continuous Color Scales</h3>
+<p>Plotly R supports a large number of built-in continuous color scales. These can be viewed and used with the 'RColorBrewer' package.</p>
+<p>When using continuous color scales, you will often want to <a href="https://plotly.com/r/colorscales/">configure various aspects of its range and colorbar</a>.</p>
+<h3 id="discrete-color-sequences">Discrete Color Sequences</h3>
+<p>Plotly also comes with some built-in discrete color sequences.</p>
+<h3 id="supported-built-in-continuous-color-scales">Supported Built-In Continuous Color Scales</h3>
+<p>You can use any of the following names as string values to set <code>colorscale</code> arguments.
+These strings are case-sensitive.</p>
+<pre><code class="language-r">library("RColorBrewer")
+brewer.pal.info
+</code></pre>
+<pre><code>##          maxcolors category colorblind
+## BrBG            11      div       TRUE
+## PiYG            11      div       TRUE
+## PRGn            11      div       TRUE
+## PuOr            11      div       TRUE
+## RdBu            11      div       TRUE
+## RdGy            11      div      FALSE
+## RdYlBu          11      div       TRUE
+## RdYlGn          11      div      FALSE
+## Spectral        11      div      FALSE
+## Accent           8     qual      FALSE
+## Dark2            8     qual       TRUE
+## Paired          12     qual       TRUE
+## Pastel1          9     qual      FALSE
+## Pastel2          8     qual      FALSE
+## Set1             9     qual      FALSE
+## Set2             8     qual       TRUE
+## Set3            12     qual      FALSE
+## Blues            9      seq       TRUE
+## BuGn             9      seq       TRUE
+## BuPu             9      seq       TRUE
+## GnBu             9      seq       TRUE
+## Greens           9      seq       TRUE
+## Greys            9      seq       TRUE
+## Oranges          9      seq       TRUE
+## OrRd             9      seq       TRUE
+## PuBu             9      seq       TRUE
+## PuBuGn           9      seq       TRUE
+## PuRd             9      seq       TRUE
+## Purples          9      seq       TRUE
+## RdPu             9      seq       TRUE
+## Reds             9      seq       TRUE
+## YlGn             9      seq       TRUE
+## YlGnBu           9      seq       TRUE
+## YlOrBr           9      seq       TRUE
+## YlOrRd           9      seq       TRUE
+</code></pre>
+<p>Built-in color scales are stored as a string of CSS colors:</p>
+<pre><code class="language-r">library("RColorBrewer")
+brewer.pal(n = 8, name = "YlGn")
+</code></pre>
+<pre><code>## [1] "#FFFFE5" "#F7FCB9" "#D9F0A3" "#ADDD8E" "#78C679" "#41AB5D" "#238443"
+## [8] "#005A32"
+</code></pre>
+<h3 id="built-in-sequential-color-scales">Built-In Sequential Color scales</h3>
+<p>A collection of predefined sequential colorscales is provided in the 'RColorBrewer' package. Sequential color scales are appropriate for most continuous data, but in some cases it can be helpful to use a diverging or cyclical color scale (see below).</p>
+<p>Here are all the built-in sequential scales in the 'RColorBrewer' package:</p>
+<pre><code class="language-r">library("RColorBrewer")
+display.brewer.all(type = 'seq')
+</code></pre>
+<p><img src="https://i0.wp.com/datavizpyr.com/wp-content/uploads/2020/01/RColorBrewer_sequential_color_palettes-1.jpeg?w=597&#x26;ssl=1" alt=""></p>
+<h3 id="built-in-diverging-color-scales">Built-In Diverging Color scales</h3>
+<p>A collection of predefined diverging color scales is provided in the 'RColorBrewer' package.
+Diverging color scales are appropriate for continuous data that has a natural midpoint or an  otherwise informative special value, such as 0 altitude, or the boiling point
+of a liquid. These scales are intended to be used when explicitly setting the midpoint of the scale.</p>
+<p>Here are all the built-in diverging scales in the 'RColorBrewer' package:</p>
+<pre><code class="language-r">library("RColorBrewer")
+display.brewer.all(type = 'div')
+</code></pre>
+<p><img src="https://i1.wp.com/datavizpyr.com/wp-content/uploads/2020/01/RColorBrewer_diverging_palettes-1.jpeg?w=595&#x26;ssl=1" alt=""></p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

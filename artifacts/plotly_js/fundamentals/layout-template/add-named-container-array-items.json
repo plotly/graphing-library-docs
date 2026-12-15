@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:87cb143dc0a43e3729177d32a9659cb57213fcab047cc66daea388545cc7d6b5",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/layout-template",
+      "permalink": "javascript/layout-template/",
+      "name": "Layout Template Examples"
+    },
+    "example": {
+      "slug": "add-named-container-array-items",
+      "index": 1,
+      "name": "Add Named Container Array Items",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2, 3, 4, 5],
+      "y": [2, 4, 3, 0, 5, 6]
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {},
+      "layout": {
+        "title": {
+          "text": "Watermark Template"
+        },
+        "images": [
+          {
+            "name": "watermark_1",
+            "source": "https://raw.githubusercontent.com/michaelbabyn/plot_data/master/benzene.png",
+            "xref": "paper",
+            "yref": "paper",
+            "x": 0.4,
+            "y": 0.9,
+            "sizex": 0.7,
+            "sizey": 0.7,
+            "opacity": 0.1,
+            "layer": "below"
+          },
+          {
+            "name": "watermark_2",
+            "source": "https://raw.githubusercontent.com/michaelbabyn/plot_data/master/naphthalene.png",
+            "xref": "paper",
+            "yref": "paper",
+            "x": 0.75,
+            "y": 0.3,
+            "sizex": 0.25,
+            "sizey": 0.25,
+            "sizing": "stretch",
+            "opacity": 0.2,
+            "layer": "below"
+          }
+        ],
+        "showlegend": false
+      }
+    },
+    "images": [
+      {
+        "templateitemname": "watermark_2",
+        "visible": false
+      }
+    ]
+  }
+}

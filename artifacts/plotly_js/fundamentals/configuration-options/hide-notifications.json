@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e0029530d804e25a5bc50315cf752acb60d1c098f5bf2a1d3f1a25182ba5e7e0",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "hide-notifications",
+      "index": 15,
+      "name": "Hide Notifications",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [2, 6, 3, 8, 5],
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Notifications Hidden"
+    }
+  },
+  "config": {
+    "displayNotifier": false
+  }
+}

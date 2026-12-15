@@ -1,0 +1,108 @@
+<h3 id="basic-gauge">Basic Gauge</h3>
+<p>A radial gauge chart has a circular arc, which displays a single value to estimate progress toward a goal.
+The bar shows the target value, and the shading represents the progress toward that goal. Gauge charts, known as
+speedometer charts as well. This chart type is usually used to illustrate key business indicators.</p>
+<p>The example below displays a basic gauge chart with default attributes.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+    domain = list(x = c(0, 1), y = c(0, 1)),
+    value = 270,
+    title = list(text = "Speed"),
+    type = "indicator",
+    mode = "gauge+number")
+fig &#x3C;- fig %>%
+  layout(margin = list(l=20,r=30))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-1218c1cda506685f5ebc" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-1218c1cda506685f5ebc">{"x":{"visdat":{"2bfd10a25eb":["function () ","plotlyVisDat"]},"cur_data":"2bfd10a25eb","attrs":{"2bfd10a25eb":{"domain":{"x":[0,1],"y":[0,1]},"value":270,"title":{"text":"Speed"},"mode":"gauge+number","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"layout":{"margin":{"b":40,"l":20,"t":25,"r":30},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"domain":{"x":[0,1],"y":[0,1]},"value":270,"title":{"text":"Speed"},"mode":"gauge+number","type":"indicator","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+### Add Steps, Threshold, and Delta
+<p>The following examples include "steps" attribute shown as shading inside the radial arc, "delta" which is the
+difference of the value and goal (reference - value), and "threshold" to determine boundaries that visually alert you if the value cross a defined threshold.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  domain = list(x = c(0, 1), y = c(0, 1)),
+  value = 450,
+  title = list(text = "Speed"),
+  type = "indicator",
+  mode = "gauge+number+delta",
+  delta = list(reference = 380),
+  gauge = list(
+    axis =list(range = list(NULL, 500)),
+    steps = list(
+      list(range = c(0, 250), color = "lightgray"),
+      list(range = c(250, 400), color = "gray")),
+    threshold = list(
+      line = list(color = "red", width = 4),
+      thickness = 0.75,
+      value = 490)))
+fig &#x3C;- fig %>%
+  layout(margin = list(l=20,r=30))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-74516baf98637fa8c0ec" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-74516baf98637fa8c0ec">{"x":{"visdat":{"2bfd44fa39b7":["function () ","plotlyVisDat"]},"cur_data":"2bfd44fa39b7","attrs":{"2bfd44fa39b7":{"domain":{"x":[0,1],"y":[0,1]},"value":450,"title":{"text":"Speed"},"mode":"gauge+number+delta","delta":{"reference":380},"gauge":{"axis":{"range":[null,500]},"steps":[{"range":[0,250],"color":"lightgray"},{"range":[250,400],"color":"gray"}],"threshold":{"line":{"color":"red","width":4},"thickness":0.75,"value":490}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"layout":{"margin":{"b":40,"l":20,"t":25,"r":30},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"domain":{"x":[0,1],"y":[0,1]},"value":450,"title":{"text":"Speed"},"mode":"gauge+number+delta","delta":{"reference":380},"gauge":{"axis":{"range":[[],500]},"steps":[{"range":[0,250],"color":"lightgray"},{"range":[250,400],"color":"gray"}],"threshold":{"line":{"color":"red","width":4},"thickness":0.75,"value":490}},"type":"indicator","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<h3 id="custom-gauge-chart">Custom Gauge Chart</h3>
+<p>The following example shows how to style your gauge charts. For more information about all possible options check our <a href="https://plotly.com/r/reference/#indicator">reference page</a>.</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly(
+  type = "indicator",
+  mode = "gauge+number+delta",
+  value = 420,
+  title = list(text = "Speed", font = list(size = 24)),
+  delta = list(reference = 400, increasing = list(color = "RebeccaPurple")),
+  gauge = list(
+    axis = list(range = list(NULL, 500), tickwidth = 1, tickcolor = "darkblue"),
+    bar = list(color = "darkblue"),
+    bgcolor = "white",
+    borderwidth = 2,
+    bordercolor = "gray",
+    steps = list(
+      list(range = c(0, 250), color = "cyan"),
+      list(range = c(250, 400), color = "royalblue")),
+    threshold = list(
+      line = list(color = "red", width = 4),
+      thickness = 0.75,
+      value = 490)))
+fig &#x3C;- fig %>%
+  layout(
+    margin = list(l=20,r=30),
+    paper_bgcolor = "lavender",
+    font = list(color = "darkblue", family = "Arial"))
+
+fig
+</code></pre>
+<div class="plotly html-widget html-fill-item not-content" id="htmlwidget-8cba213a2b7567800461" style="width:672px;height:480px;"></div>
+<script type="application/json" data-for="htmlwidget-8cba213a2b7567800461">{"x":{"visdat":{"2bfd13ce6dfa":["function () ","plotlyVisDat"]},"cur_data":"2bfd13ce6dfa","attrs":{"2bfd13ce6dfa":{"mode":"gauge+number+delta","value":420,"title":{"text":"Speed","font":{"size":24}},"delta":{"reference":400,"increasing":{"color":"RebeccaPurple"}},"gauge":{"axis":{"range":[null,500],"tickwidth":1,"tickcolor":"darkblue"},"bar":{"color":"darkblue"},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,250],"color":"cyan"},{"range":[250,400],"color":"royalblue"}],"threshold":{"line":{"color":"red","width":4},"thickness":0.75,"value":490}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"layout":{"margin":{"b":40,"l":20,"t":25,"r":30},"paper_bgcolor":"lavender","font":{"color":"darkblue","family":"Arial"},"hovermode":"closest","showlegend":false},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"mode":"gauge+number+delta","value":420,"title":{"text":"Speed","font":{"size":24}},"delta":{"reference":400,"increasing":{"color":"RebeccaPurple"}},"gauge":{"axis":{"range":[[],500],"tickwidth":1,"tickcolor":"darkblue"},"bar":{"color":"darkblue"},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,250],"color":"cyan"},{"range":[250,400],"color":"royalblue"}],"threshold":{"line":{"color":"red","width":4},"thickness":0.75,"value":490}},"type":"indicator","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>#Reference</p>
+<p>See <a href="https://plotly.com/r/reference/#indicator">https://plotly.com/r/reference/#indicator</a> for more information and chart attribute options!</p>
+<h3 id="what-about-dash">What About Dash?</h3>
+<p><a href="https://dashr.plot.ly/">Dash for R</a> is an open-source framework for building analytical applications, with no Javascript required, and it is tightly integrated with the Plotly graphing library.</p>
+<p>Learn about how to install Dash for R at <a href="https://dashr.plot.ly/installation">https://dashr.plot.ly/installation</a>.</p>
+<p>Everywhere in this page that you see <code>fig</code>, you can display the same figure in a Dash for R application by passing it to the <code>figure</code> argument of the <a href="https://dashr.plot.ly/dash-core-components/graph"><code>Graph</code> component</a> from the built-in <code>dashCoreComponents</code> package like this:</p>
+<pre><code class="language-r">library(plotly)
+
+fig &#x3C;- plot_ly() 
+# fig &#x3C;- fig %>% add_trace( ... )
+# fig &#x3C;- fig %>% layout( ... ) 
+
+library(dash)
+library(dashCoreComponents)
+library(dashHtmlComponents)
+
+app &#x3C;- Dash$new()
+app$layout(
+    htmlDiv(
+        list(
+            dccGraph(figure=fig) 
+        )
+     )
+)
+
+app$run_server(debug=TRUE, dev_tools_hot_reload=FALSE)
+</code></pre>

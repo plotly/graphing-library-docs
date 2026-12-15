@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:956d1f3aeb9948927ca08d99f3a437974e67370e97d40fed628afba6d8a02c37",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/scientific/carpet-plot",
+      "permalink": "javascript/carpet-plot/",
+      "name": "Carpet Plot"
+    },
+    "example": {
+      "slug": "set-x-and-y-coordinates",
+      "index": 1,
+      "name": "Set X and Y Coordinates",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "carpet",
+      "y": [2, 3.5, 4, 3, 4.5, 5, 5.5, 6.5, 7.5, 8, 8.5, 10]
+    }
+  ],
+  "layout": {}
+}

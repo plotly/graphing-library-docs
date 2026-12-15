@@ -1,0 +1,752 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:b6e5f6a2891a749cd1224b836f07664bbea2e001e1904a4a02bd251d2d7c48d0",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/statistical/splom",
+      "permalink": "python/splom/",
+      "name": "Scatterplot Matrix"
+    },
+    "example": {
+      "slug": "splom-for-the-diabetes-dataset",
+      "index": 9,
+      "name": "Splom for the diabetes dataset",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "diagonal": {
+        "visible": false
+      },
+      "dimensions": [
+        {
+          "label": "Pregnancies",
+          "values": {
+            "dtype": "i1",
+            "bdata": "BgEIAQAFAwoCCAQKCgEFBwAHAQEDCAcJCwoHAQ0FBQMDBgoECwkCBAMHBwkHAAECBwcBAQUIBwEHAAAAAggFAgcFAAIBBAIFDQQBAQcFAAIDAgcABQINAg8BAQQHBAIGAgEGAQEBAAECAQEEAwADCAEEBwQFBQQEAAYCBQABAwEBAAQJAwgCAgAAAAUDBQIKBAAJAgUCAQQJAQgHAgECEQQHAAIABgMEBAMGBgIBAggGAAUFBgABBQQHCAEIBQMJBwsIBQEDBAQAAQACBgUIBQEHAgAHAAkMBQYFBQACBwcBAQADBAAEBgEEAwQHAAkAAQQDBgIJCgAJAQkCAgAMAQMCAQsDAwQDBAUAAgACCgIDAQ0CBwAFAgAKBwcCBwUBBAUAAAIBAAYCAA4IAAIFBQMCCgAAAgYAAgMHAgMDAwYEAwANAgEBCgIGCAIBDAEAAAUJBwEBAQUICAEDAwUEBAMBAwkBDQwBBQUFBAQFBgADAQMAAAICDAABBAABAAEBAQEFCAUDAQUBBAQCAwADAwQGBQkFAgQACAEGAQEBAAMBBAEDAQIAAggEAAEAAQIDAQIBAAwFAQYAAgQIBAABAAAAAQIAAgIOAQUKCQkBCAUKAAAACAYBAAAHBAACBwgEAwAEAAAAAQAECAICBAQDBgUCBwYCAwYHAwoAAQIIDAAJAgMDCQcNBgIDBgkDAwEDAAACAAEGAQQAAAADCAMKBAEIBQQBBAEDBgEBBwEICwsGAAEGAAIBBgQAAwIDAgEBBgIKAgAGDAgIAQgGAwALAgMCBgAAAQEBAQYBBwQBAQEAAQMDBwYLAwYCCQACAgYAAgQAAAUEBwACAQoNBQIHAQAEBgQDAgEACwABAQUCAQICAQsDCgEICQYBBAoGCQYBCgMIBgkAAwICAAAEBQIDAQEBCA0CBwIHAwAEBAIGAQIEBgoCCQIDBQoAAwcDCgEFBAEBBQEEAQACAgMIAgICBAAIAgELAwEJDQwBAQMGBAEDAAgBBwABBgIJCQoCBQEB"
+          }
+        },
+        {
+          "label": "Glucose",
+          "values": {
+            "dtype": "i2",
+            "bdata": "lABVALcAWQCJAHQATgBzAMUAfQBuAKgAiwC9AKYAZAB2AGsAZwBzAH4AYwDEAHcAjwB9AJMAYQCRAHUAbQCeAFgAXAB6AGcAigBmAFoAbwC0AIUAagCrAJ8AtACSAEcAZwBpAGcAZQBYALAAlgBJALsAZACSAGkAVACFACwAjQByAGMAbQBtAF8AkgBkAIsAfgCBAE8AAAA+AF8AgwBwAHEASgBTAGUAiQBuAGoAZACIAGsAUAB7AFEAhgCOAJAAXABHAF0AegCjAJcAfQBRAFUAfgBgAJAAUwBfAKsAmwBZAEwAoACSAHwATgBhAGMAogBvAGsAhABxAFgAeAB2AHUAaQCtAHoAqgBUAGAAfQBkAF0AgQBpAIAAagBsAGwAmgBmADkAagCTAFoAiAByAJwAmQC8AJgAYwBtAFgAowCXAGYAcgBkAIMAaACUAHgAbgBvAGYAhgBXAE8ASwCzAFUAgQCPAIIAVwB3AAAASQCNAMIAtQCAAG0AiwBvAHsAnwCHAFUAngBpAGsAbQCUAHEAigBsAGMAZwBvAMQAogBgALgAUQCTALMAjABwAJcAbQB9AFUAcACxAJ4AdwCOAGQAVwBlAKIAxQB1AI4AhgBPAHoASgCrALUAswCkAGgAWwBbAIsAdwCSALgAegClAHwAbwBqAIEAWgBWAFwAcQBvAHIAwQCbAL8AjQBfAI4AewBgAIoAgABmAJIAZQBsAHoARwBqAGQAagBoAHIAbACSAIEAhQChAGwAiACbAHcAYABsAE4AawCAAIAAoQCXAJIAfgBkAHAApwCQAE0AcwCWAHgAoQCJAIAAfABQAGoAmwBxAG0AcABjALYAcwDCAIEAcAB8AJgAcACdAHoAswBmAGkAdgBXALQAagBfAKUAdQBzAJgAsgCCAF8AAAB6AF8AfgCLAHQAYwAAAFwAiQA9AFoAWgClAH0AgQBYAMQAvQCeAGcAkgCTAGMAfABlAFEAhQCtAHYAVABpAHoAjABiAFcAnABdAGsAaQBtAFoAfQB3AHQAaQCQAGQAZACmAIMAdACeAH8AYACDAFIAwQBfAIkAiABIAKgAewBzAGUAxQCsAGYAcACPAI8AigCtAGEAkABTAIEAdwBeAGYAcwCXALgAXgC1AIcAXwBjAFkAUACLAFoAjQCMAJMAYQBrAL0AUwB1AGwAdQC0AGQAXwBoAHgAUgCGAFsAdwBkAK8AhwBWAJQAhgB4AEcASgBYAHMAfABKAGEAeACaAJAAiQB3AIgAcgCJAGkAcgB+AIQAngB7AFUAVACRAIcAiwCtAGMAwgBTAFkAYwB9AFAApgBuAFEAwwCaAHUAVAAAAF4AYABLALQAggBUAHgAVACLAFsAWwBjAKMAkQB9AEwAgQBEAHwAcgCCAH0AVwBhAHQAdQBvAHoAawBWAFsATQCEAGkAOQB/AIEAZACAAFoAVABYALoAuwCDAKQAvQB0AFQAcgBYAFQAfABhAG4AZwBVAH0AxgBXAGMAWwBfAGMAXACaAHkATgCCAG8AYgCPAHcAbAB2AIUAxQCXAG0AeQBkAHwAXQCPAGcAsABJAG8AcACEAFIAewC8AEMAWQCtAG0AbABgAHwAlgC3AHwAtQBcAJgAbwBqAK4AqABpAIoAagB1AEQAcAB3AHAAXAC3AF4AbABaAH0AhACAAF4AcgBmAG8AgABcAGgAaABeAGEAZABmAIAAkwBaAGcAnQCnALMAiABrAFsAdQB7AHgAagCbAGUAeAB/AFAAogDHAKcAkQBzAHAAkQBvAGIAmgClAGMARAB7AFsAwwCcAF0AeQBlADgAogBfAH0AiACBAIIAawCMAJAAawCeAHkAgQBaAI4AqQBjAH8AdgB6AH0AqACBAG4AUABzAH8ApABdAJ4AfgCBAIYAZgC7AK0AXgBsAGEAUwByAJUAdQBvAHAAdACNAK8AXACCAHgArgBqAGkAXwB+AEEAYwBmAHgAZgBtAIwAmQBkAJMAUQC7AKIAiAB5AGwAtQCaAIAAiQB7AGoAvgBYAKoAWQBlAHoAeQB+AF0A"
+          }
+        },
+        {
+          "label": "BloodPressure",
+          "values": {
+            "dtype": "i1",
+            "bdata": "SEJAQihKMgBGYFxKUDxIAFRKHkZYVFpQXkZMQlJcS0w6XE48TExESEBUXG5AQjhGQgBQMkJaQjJEWFJAAEg+OkJKWFxCVUJAWlZLME5IAEIsAE5BbEpIREZEN1BOSFJIPjAyWkg8YEhBOHo6OlVIPkw+NlxKMDxMTEBKUEweRjpYVEY4QEpEPEY8UEhOUjRCPktQQE5GSkFWUk5YNDhKSFpKUEBYSkJEQlpSRgA8QEhObk5SUEBKPEpERGJMUD5GQgA3VDo+QDxQUkRGSEhMaEBUPFVfQVJGPkRKQjxaADxCTkw0RlBWUFBEREhUWlRMQEY2MkxVRFpGVjRUUEQ+QDhEMkxEAEZQPkoAQDQAVj5OTkZGPEBKPkZMWFZQSlRWOEhYPk4wMj5GVE5IADpSYkxMREREREJGSjJQRFBKQk48SkZaS0hARlZGSDoAUDxMAExOVEZKRFZIWC4APlBQVFI+TlgyAEpMQEZsTko2SEBWZlJAQDo0UlI8S2RIRDw+RjZKZFJEQkxASE46OEJGRkA9VE5AMEg+SkRaSFRKPFREUkRAWERAQE5OAEBeUgBKSktEAFVLRlhoQkBGPk5IUEBKQEZEADY+NkRUSkg+Rk5iODRAAE5SRkJaQFRQTEpWRlg6UgBEPk5IUEFaREYASkRIRkpaSERATlJaPDJOSD5EPjZGWFY8WkZQAEY6PEBKQkE8TEIAOABaPFBcSkhVWk5aTERSbkZEWD5ARkZMREpMQkQ8UDZIPkhCRmA6PFYsLFBERlo8TkxMOEJCVgBUTlA0SFJMGEomWABKTgA8Tj5SPjY6WFBKSGA+UgBWTF5GQFhETlBBQE48Uj5ISkxMSlZGUABISkoyVDw2PEo2RjQ6UGpSVExqUDxQUkY6TkQ6amRSRlY8NDo4TEBQUkpAMkpSUHJGRDxaSgBYRkxOWABMUAAuTkBATj46SjJOSDxMVkJEVl5OTlRYNE5WWDhLPFZIPEpQLDpeWFReSkY+Rk4+WE5YWkhMXDpKPkxGSDxG"
+          }
+        },
+        {
+          "label": "SkinThickness",
+          "values": {
+            "dtype": "i1",
+            "bdata": "Ix0AFyMAIAAtAAAAABcTAC8AJh4pAAAjIRoADxMAGiQLAB8hACUqLxkAEhgAJwAbIAALDxUiKgonPAApAAAAIgAbHgANGxQjABQeFAAhABYNABocAB02GSATAA8oABIbHBIeMwAAABIAHQAcHxkhGiIAIAAAABcPOCceAAAqHiQYAA4AJR8NFBoZAB0AHhoAHxclIwARMgAcKgAsDxUTKSYoIhcAEhkAAAwAFxcqGCoALgAAABIUAAAcJCknIwAsAAAUKQANLBsQABQQIBwdABshFjYfGiAoKR4WAB0AACEPGwAmJx8AJRkAHAAVGxUAGCAAFiMPACEhEwAADiAHIycWEBwPACAPABIAKgAAJSAAMgA0GBcACgAcDwAAGiwnESsdHiUtAB8mHRkAACEpAAAlFw4THB4lEQofFgsAJwAMHhQhIBUgACQgExAAABIrAAAiAA0VIwAAJBMAEyAAABwMAAAoHigkIQAlABkcABEQHDAXFigrKw8lACceFggSGA0dJBoXHQAODAAYIigAHwAAKRkAIAAAADEnHhcWIyEVIAAdKRIuFiAnAB4uGQAQCwAIACEADwAZFxsADD8MLSUSDQAgABweABwwIRYAKB4ADQokACkoJhsAABstESYfHiUWHwAqKSARABweJhIAAAAPISATICkZJwAaFxcAHxEAABMSIgAAByAhAAAAEhMPHwASADQAHgAAACUxKBkgFx0jGxUrHxweABgXISgAKAAAICITAA4eIB0eAAAfER4vFAAAYy4bEQAYCwAAGwAoMgAWLQ4AEwASEwAkHQAgKhknDRUWKhwaAAANGAAqFAAbAC8AAAAWACgAEQAAABIgDBEAAAAeIxEkIxkZFygAHBsjMAAfACsuLictEhshHhoKFyMAAAAAABEcJCcAABoAExouAAAgMQAYEwALABsfHQAUJAAVACANGyQUACEnEi4bEyQdHgAoHRoAABcAJRsAIBsXEQAlFBIAJSEpKRYAACcYLCAnKQAAABofADAbFwAf"
+          }
+        },
+        {
+          "label": "Insulin",
+          "values": {
+            "dtype": "i2",
+            "bdata": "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"
+          }
+        },
+        {
+          "label": "BMI",
+          "values": {
+            "dtype": "f8",
+            "bdata": "zczMzMzMQECamZmZmZk6QM3MzMzMTDdAmpmZmZkZPEDNzMzMzIxFQJqZmZmZmTlAAAAAAAAAP0BmZmZmZqZBQAAAAAAAgD5AAAAAAAAAAADNzMzMzMxCQAAAAAAAAENAmpmZmZkZO0CamZmZmRk+QM3MzMzMzDlAAAAAAAAAPkBmZmZmZuZGQJqZmZmZmT1AZmZmZmamRUDNzMzMzExBQGZmZmZmpkNAMzMzMzOzQUBmZmZmZuZDQAAAAAAAAD1AzczMzMxMQkCamZmZmRk/QDMzMzMzs0NAMzMzMzMzN0AzMzMzMzM2QM3MzMzMDEFAAAAAAAAAQkCamZmZmZk/QM3MzMzMzDhAZmZmZmbmM0CamZmZmZk7QAAAAAAAADhAmpmZmZmZQEAzMzMzM3NAQJqZmZmZGUNAzczMzMyMQkAAAAAAAABBQJqZmZmZGURAMzMzMzOzNkAzMzMzM7NGQGZmZmZmZjtAAAAAAAAARUAzMzMzM7M9QAAAAAAAADxAzczMzMyMQ0AAAAAAAAAAAGZmZmZmZjNAMzMzMzMzOEBmZmZmZmY4QJqZmZmZ2UBAmpmZmZlZQUAAAAAAAAA3QJqZmZmZ2UJAZmZmZmZmR0AAAAAAAEBEQAAAAAAAwERAAAAAAAAAAAAzMzMzM3NAQAAAAAAAADlAZmZmZmZmOUBmZmZmZmZAQAAAAAAAAD1AAAAAAABAQECamZmZmVlFQJqZmZmZmTNAZmZmZmbmPEAzMzMzM3NAQJqZmZmZmTxAMzMzMzOzRUDNzMzMzIxBQAAAAAAAAEBAMzMzMzOzOEDNzMzMzExAQJqZmZmZ2UJAmpmZmZmZRUAAAAAAAAA5QGZmZmZmZjZAAAAAAAAAAADNzMzMzEw9QJqZmZmZmThAZmZmZmZmSEAzMzMzMzNAQM3MzMzMTEJAAAAAAABAQ0DNzMzMzIxCQAAAAAAAgDpAmpmZmZkZM0AAAAAAAABAQJqZmZmZWUdAzczMzMzMN0AzMzMzM7M4QDMzMzMz80BAmpmZmZmZP0BmZmZmZmY0QDMzMzMzszxAmpmZmZnZSEAAAAAAAIBDQJqZmZmZGTpAAAAAAACANkCamZmZmZk6QM3MzMzMzENAMzMzMzOzPEBmZmZmZmY2QAAAAAAAgD1AZmZmZmYmQUAzMzMzM7NCQGZmZmZmpkBAAAAAAAAAQUAzMzMzMzM/QAAAAAAAAEFAAAAAAACAPkAzMzMzMzM/QAAAAAAAAEFAmpmZmZnZQEAzMzMzMzM8QDMzMzMzMzdAmpmZmZmZSkCamZmZmRlBQM3MzMzMzEBAzczMzMzMOkBmZmZmZqZAQAAAAAAAgEtAMzMzMzNzRUBmZmZmZqZAQAAAAAAAQEFAZmZmZmbmO0AzMzMzM7M9QGZmZmZmpkBAAAAAAABAQUBmZmZmZiZDQJqZmZmZGTVAZmZmZmbmQEDNzMzMzMw+QDMzMzMzszxAMzMzMzMzP0AzMzMzM3NCQJqZmZmZGTVAAAAAAADAQ0AAAAAAAEBAQDMzMzMzM0BAZmZmZmZmQEAAAAAAAAAAAGZmZmZmZkBAAAAAAACAPkCamZmZmdlAQM3MzMzMTDtAMzMzMzOzQkBmZmZmZuY1QGZmZmZmJkFAzczMzMxMREAzMzMzM/NHQAAAAAAAAElAmpmZmZmZOEAzMzMzMzM5QAAAAAAAAD1AMzMzMzNzREAzMzMzM7M9QJqZmZmZmUJAmpmZmZkZRkAzMzMzM7M9QJqZmZmZmT9AZmZmZmbmPUAAAAAAAEBAQJqZmZmZmT1AZmZmZmbmP0BmZmZmZmY8QM3MzMzMzD5AMzMzMzOzQUBmZmZmZuY8QAAAAAAAwEVAMzMzMzOzPUCamZmZmVlAQDMzMzMzMz9AZmZmZmbGUEAAAAAAAIBGQM3MzMzMjENAMzMzMzMzN0AzMzMzM3NBQDMzMzMzsztAzczMzMzMOkCamZmZmZk7QDMzMzMz80FAmpmZmZkZPkAAAAAAAABAQGZmZmZm5jtAmpmZmZmZP0CamZmZmZk2QM3MzMzMjEBAZmZmZmZmPkBmZmZmZiZKQGZmZmZmZjhAMzMzMzOzQ0DNzMzMzEw4QGZmZmZm5jZAZmZmZmZmQUBmZmZmZuY+QAAAAAAAAD9AzczMzMwMREDNzMzMzEw7QGZmZmZmZjRAmpmZmZnZQkBmZmZmZuY3QAAAAAAAwEJAmpmZmZnZQkCamZmZmZlAQAAAAAAAwEFAMzMzMzOzO0BmZmZmZmZFQJqZmZmZGUFAzczMzMxMRUCamZmZmRlBQGZmZmZm5kRAZmZmZmbmQUAAAAAAAAA+QAAAAAAAAD1AZmZmZmbmQkDNzMzMzExBQJqZmZmZmT9AMzMzMzMzOUDNzMzMzMw8QJqZmZmZmTdAzczMzMxMQUCamZmZmdlBQJqZmZmZmUJAmpmZmZlZQkCamZmZmZlGQAAAAAAAAEZAmpmZmZkZR0BmZmZmZmY5QAAAAAAAgEFAMzMzMzOzPUDNzMzMzMxFQDMzMzMz80FAzczMzMwMRkDNzMzMzMw+QGZmZmZmZjJAMzMzMzMzPUDNzMzMzIxAQJqZmZmZmTlAmpmZmZkZO0CamZmZmRlDQAAAAAAAAD5AMzMzMzMzP0BmZmZmZiZKQDMzMzMzs0FAmpmZmZkZPkAzMzMzMzM/QAAAAAAAADxAZmZmZmZmOEBmZmZmZuZBQJqZmZmZmTtAzczMzMzMQECamZmZmRk+QDMzMzMzszxAZmZmZmbmOUBmZmZmZqZAQGZmZmZm5j5AAAAAAAAAPkDNzMzMzAxAQDMzMzMzM0BAAAAAAAAAQEDNzMzMzMxAQGZmZmZmJkJAAAAAAAAARECamZmZmRk5QAAAAAAAgDtAzczMzMzMRkAzMzMzMzM5QAAAAAAAADdAmpmZmZmZQECamZmZmRlBQAAAAAAAQERAAAAAAACAOkDNzMzMzMw7QGZmZmZm5jhAzczMzMxMOUAzMzMzM/NCQDMzMzMz80FAMzMzMzMzQEBmZmZmZmY+QAAAAAAAADtAAAAAAAAAOkCamZmZmVlDQM3MzMzMzEZAzczMzMzMNEDNzMzMzAxCQDMzMzMzc0JAzczMzMxMQkBmZmZmZqZFQAAAAAAAQERAZmZmZmbmNUAAAAAAAMBBQAAAAAAAADxAMzMzMzOzPkDNzMzMzExCQJqZmZmZmTdAZmZmZmYmQECamZmZmZk/QGZmZmZm5kFAMzMzMzNzSkAAAAAAAAA1QJqZmZmZ2UNAAAAAAACAOUDNzMzMzMw4QAAAAAAAgD5AMzMzMzNzQEAzMzMzMzM6QDMzMzMzs0NAmpmZmZmZOkAAAAAAAIA9QDMzMzMz80FAzczMzMwMQUDNzMzMzEwzQAAAAAAAgD5AzczMzMwMQ0AAAAAAAIA3QAAAAAAAgDtAmpmZmZmZP0BmZmZmZmY7QM3MzMzMzDpAmpmZmZnZQUCamZmZmZk5QM3MzMzMjEFAzczMzMyMQUAAAAAAAMBGQM3MzMzMzD5AmpmZmZkZN0CamZmZmVlAQGZmZmZmpkVAmpmZmZmZN0BmZmZmZuY3QDMzMzMz80dAZmZmZmbmQEAzMzMzMzM/QJqZmZmZGUFAMzMzMzPzQ0BmZmZmZuY5QGZmZmZm5jlAAAAAAAAAQECamZmZmVlBQGZmZmZmZkJAAAAAAABAQ0AzMzMzM7M8QAAAAAAAgDdAzczMzMzMNUAAAAAAAIBEQJqZmZmZGUVAMzMzMzMzP0AzMzMzMzNBQDMzMzMzMztAmpmZmZlZRUBmZmZmZmY+QGZmZmZmpkBAMzMzMzPzQ0BmZmZmZqZBQAAAAAAAQEJAMzMzMzMzP0DNzMzMzMw9QJqZmZmZmUNAAAAAAABAQ0AzMzMzM3NBQAAAAAAAAEFAmpmZmZmZO0AAAAAAAAA1QAAAAAAAgDtAZmZmZmZmQEAzMzMzMzNDQAAAAAAAAAAAZmZmZmbmQUAzMzMzM3NBQJqZmZmZGUJAmpmZmZmZQ0AzMzMzMzM5QJqZmZmZmUJAZmZmZmYmSEAzMzMzM7NFQM3MzMzMzD5AAAAAAAAANEBmZmZmZmY5QJqZmZmZGTlAzczMzMxMOEDNzMzMzEw2QGZmZmZmJkBAZmZmZmamRUAAAAAAAABAQJqZmZmZmT9AAAAAAAAAQECamZmZmdlGQDMzMzMzszdAmpmZmZkZNkAzMzMzM3NAQDMzMzMzsztAMzMzMzOzOEBmZmZmZiZBQJqZmZmZGTVAMzMzMzNzQUAAAAAAAABAQDMzMzMzMzhAAAAAAACAQUCamZmZmZk/QDMzMzMzc0BAzczMzMwMRUBmZmZmZuY8QGZmZmZm5jVAZmZmZmbmOUAzMzMzMzNFQJqZmZmZ2UFAMzMzMzMzQUAzMzMzMzNFQDMzMzMzMzpAzczMzMxMQUCamZmZmdlBQDMzMzMzMztAAAAAAABAQ0AzMzMzMzMyQGZmZmZmZjpAZmZmZmamRkAAAAAAAAA6QM3MzMzMTERAzczMzMzMPkAzMzMzM3NFQAAAAAAAgEJAAAAAAAAAAADNzMzMzAxBQM3MzMzMTERAAAAAAACAQUAzMzMzMzM2QGZmZmZmZj5AAAAAAAAAPkCamZmZmZk5QAAAAAAAgDhAMzMzMzMzRUAzMzMzM7NCQGZmZmZm5j1AMzMzMzMzMkBmZmZmZmZCQGZmZmZmJkFAmpmZmZkZQECamZmZmZlAQAAAAAAAgD5AMzMzMzOzPUAzMzMzM7NNQM3MzMzMTDlAAAAAAABAQkDNzMzMzMxAQAAAAAAAgD5AMzMzMzMzNUBmZmZmZuY8QDMzMzMz80NAmpmZmZmZM0BmZmZmZuZCQM3MzMzMzEBAMzMzMzOzOkAzMzMzMzM+QM3MzMzMzEJAZmZmZmbmOUDNzMzMzMw0QM3MzMzMzDVAZmZmZmamQUCamZmZmZk7QAAAAAAAADhAzczMzMzMNUDNzMzMzMw7QGZmZmZmZkJAAAAAAAAAPkDNzMzMzAxHQGZmZmZmpkRAmpmZmZmZQEBmZmZmZmZDQGZmZmZm5j1AZmZmZmbmPEDNzMzMzEw7QJqZmZmZ2UBAzczMzMzMN0BmZmZmZuY5QAAAAAAAADxAAAAAAADAQUCamZmZmZlBQM3MzMzMzDtAmpmZmZkZQ0CamZmZmRlGQGZmZmZmJkVAmpmZmZlZREAAAAAAAEBHQJqZmZmZmTlAmpmZmZkZOkBmZmZmZmZCQAAAAAAAwEBAZmZmZmZmQEBmZmZmZuY8QAAAAAAAAAAAmpmZmZmZOkAAAAAAAAA6QJqZmZmZGT5AmpmZmZkZOUDNzMzMzEw9QDMzMzMzMzlAmpmZmZmZQkAAAAAAAIBDQGZmZmZmpkBAZmZmZmamQkBmZmZmZqZAQAAAAAAAQEJAmpmZmZmZPEBmZmZmZmY+QAAAAAAAADlAMzMzMzOzPUCamZmZmRk2QDMzMzMzMzhAzczMzMxMO0CamZmZmZk5QJqZmZmZmT9AzczMzMxMPkDNzMzMzMxCQGZmZmZmZkBAmpmZmZmZM0AAAAAAAAA5QJqZmZmZmUBAAAAAAAAAAACamZmZmRlBQJqZmZmZmT9AzczMzMzMNUAzMzMzMzMyQM3MzMzMTDpAzczMzMzMPkCamZmZmZk4QM3MzMzMzD1AZmZmZmamRkBmZmZmZqZEQM3MzMzMzD1AZmZmZmamQEAzMzMzM3NAQJqZmZmZmT1AMzMzMzOzNUBmZmZmZiZCQDMzMzMzM0JAMzMzMzOzQ0AzMzMzMzNAQDMzMzMzc0FAAAAAAADAQ0AAAAAAAABAQAAAAAAAQEFAzczMzMzMRUDNzMzMzIxAQGZmZmZmZkBAAAAAAACAPEBmZmZmZmY7QGZmZmZm5j9AzczMzMzMO0BmZmZmZuY9QDMzMzMzc0JAAAAAAACAOUDNzMzMzAxDQM3MzMzMzDtAmpmZmZkZR0CamZmZmRk+QGZmZmZm5kBAZmZmZmamREDNzMzMzMxCQGZmZmZm5jpAMzMzMzMzQECamZmZmRk6QM3MzMzMTENAAAAAAAAAQEDNzMzMzEw/QGZmZmZmJkFAAAAAAABAQECamZmZmZk2QAAAAAAAgD1AmpmZmZlZQUCamZmZmRk+QAAAAAAAwEFAAAAAAAAAOEAzMzMzM3NFQAAAAAAAADtAmpmZmZlZQUDNzMzMzAxFQAAAAAAAADlAAAAAAACAOkCamZmZmVlDQDMzMzMzszxAAAAAAACANkAzMzMzM3NBQM3MzMzMTDhAZmZmZmamQECamZmZmRk1QGZmZmZmZkdAMzMzMzOzQ0AzMzMzMzNBQAAAAAAAgDxAzczMzMzMQEAAAAAAAABAQGZmZmZmpkZAzczMzMzMO0BmZmZmZmZCQJqZmZmZGTdAmpmZmZkZO0AzMzMzM7M3QM3MzMzMzDtAmpmZmZmZQUBmZmZmZmY8QGZmZmZm5kFAAAAAAAAAREAAAAAAAIAzQAAAAAAAwERAAAAAAAAAOEBmZmZmZuY+QDMzMzMzc0BAmpmZmZkZQ0AAAAAAAEBAQM3MzMzMDEJAzczMzMzMOUAzMzMzM7M8QJqZmZmZGTRAMzMzMzMzPEAzMzMzMzNAQDMzMzMzM0NAMzMzMzMzOEBmZmZmZmZEQAAAAAAAwEVAzczMzMzMPkCamZmZmdlCQDMzMzMzszhAMzMzMzMzQEDNzMzMzExBQDMzMzMzszhAZmZmZmZmO0AAAAAAAEBBQDMzMzMzMzpAAAAAAACAO0BmZmZmZuY5QDMzMzMzMz9AzczMzMzMPECamZmZmZk/QDMzMzMzc0RAAAAAAACAM0DNzMzMzEw9QGZmZmZmJkFAAAAAAACAPUAAAAAAAAA8QJqZmZmZmTtAMzMzMzOzQ0BmZmZmZmY3QGZmZmZm5kJAzczMzMxMPEBmZmZmZmY6QDMzMzMzMzlAZmZmZmbmQEDNzMzMzAxBQM3MzMzMzDpAmpmZmZkZQUCamZmZmVlDQM3MzMzMzDVAMzMzMzNzQ0AAAAAAAIBDQJqZmZmZGUFAMzMzMzOzO0AzMzMzM3NFQM3MzMzMzEJAMzMzMzPzQkCamZmZmdlAQGZmZmZmZkFAAAAAAABAQEAAAAAAAIA7QAAAAAAAAEFAZmZmZmbmPkDNzMzMzMxAQGZmZmZmZjlAAAAAAADAQUBmZmZmZqZMQM3MzMzMzEFAZmZmZmbmPkDNzMzMzMw4QGZmZmZmpkFAAAAAAAAAQkAzMzMzMzM4QDMzMzMzMzhAzczMzMzMSEDNzMzMzExGQGZmZmZmJkBAAAAAAAAAAACamZmZmZlAQJqZmZmZGTdAzczMzMxMPECamZmZmRk4QM3MzMzMDEdAmpmZmZmZOEBmZmZmZiZFQM3MzMzMjENAAAAAAABAQ0AAAAAAAIA3QGZmZmZmZj5AZmZmZmbmPUAAAAAAAAA5QAAAAAAAQEFAAAAAAABARkAzMzMzM/NBQJqZmZmZmTtAAAAAAACAQUAAAAAAAEBDQGZmZmZmZjxAZmZmZmbmQ0AAAAAAAAAAADMzMzMzM0FAZmZmZmZmQEAAAAAAAABDQDMzMzMzMz9AmpmZmZmZPUCamZmZmZlEQGZmZmZmZjpAAAAAAACAPUAzMzMzM/NAQGZmZmZm5kBAmpmZmZkZN0AAAAAAAMBBQM3MzMzMzEFAzczMzMxMPUDNzMzMzAxDQM3MzMzMTD1AzczMzMyMQ0BmZmZmZmZAQDMzMzMzs0NAzczMzMwMQkAzMzMzMzNAQGZmZmZm5jZAmpmZmZkZPkBmZmZmZmY8QGZmZmZmZjxAAAAAAABARkAAAAAAAAA9QM3MzMzMTDdAMzMzMzOzQUBmZmZmZmY7QAAAAAAAAEBAzczMzMxMQkAAAAAAAMBDQGZmZmZmJkVAzczMzMzMPkAAAAAAAIA8QJqZmZmZWUBAzczMzMxMREAAAAAAAAA+QGZmZmZmpkhAZmZmZmYmR0AzMzMzMzNCQM3MzMzMTDhAMzMzMzMzP0AAAAAAAIBDQAAAAAAAADpAZmZmZmamRUAzMzMzMzNAQAAAAAAAQEJAAAAAAAAAQEBmZmZmZiZCQAAAAAAAwEJAAAAAAADAQUBmZmZmZmY8QAAAAAAAAEZAAAAAAACANkAzMzMzM3NAQGZmZmZmZkJAMzMzMzMzOkCamZmZmRk+QGZmZmZmZj5A"
+          }
+        },
+        {
+          "label": "DiabPedigreeFun",
+          "values": {
+            "dtype": "f8",
+            "bdata": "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"
+          }
+        },
+        {
+          "label": "Age",
+          "values": {
+            "dtype": "i1",
+            "bdata": "Mh8gFSEeGh01Nh4iOTszIB8fISAbMikdMykrFjkmPBwWHC0hIy4bOBolMDYoGR0WHxgWGh46KhUpHywWFSckGCogJjYZGxwaKhcWFikbGhgWFiQWJRstGisYFSIqPBUoGBYXHyEWFRgbFRslGRgYLhcZJz0mGRYVGRgXRRcaHhcoPiEhHicaHxUWHRw3JhYqFxUpIkEWGCUqFyskFRcWLyQtGxUgKRYiHR0kHRkXISQqGi8lIBcVGygpPCEfGRUoJCgqHRUXGh0VHCAbNxs5NBUpGRg8GCQmGSAgKRVCJT0aFhoYHxgWLhYdFxozFyAbFRYWIR0xKRciFyobGBksFR4ZGDMiGxg/IysZGBUcJhUoFTQZHRc5FhwnJS80MyIdGiEVGR8YQRwdGC46HhkjHCUdLxUZHikWGxkrGh4dHDsfGSQrFRgeJRclLhkpLBYaLCwhKRYkFiE5MRYXGiUdHi4YFTEcLDAdHT9BQx4eHRUWLRkVFRkcOhYWICMYFhUZGRgjLTocKhsVJR8ZJxYZGR83IyYpGi4ZJxwcGRYVFRYWJRscGhUVFSQfGSYaKxcmFh0kHSkcFR8pFhghHhkcGhYaFxcZSBgmPhgzUTAaJyUiFRYZJhscFhYyGDsdHyc/Ix0cFx8YFTocQxgqIS0WQh4ZNycVHCkpKCYjFRVALhU6FhgcNTMpPBkaGi0YFRUYFh8WGB0fGBcuQxcgKxs4GR0lNRwyJRUZQhccJR46KiM2HBggGxYVLiUhJxUWFhcZIxUkPhUbPio0FikdNBktGCwZIhYuFSYaGBweNiQVFhkbFxgkKBoyGx4XMhgcHC0VFR0VFS0VIhgXFh8mMBcgHBsYMh8bHiEWKhcXGxwbFhkWKTMbNhYrKCgYRigrLTEVLxZEHzUZGRcWGhYbRRkWHRcuIiwXKxkrHxYcGhoxNCkbHB4WLRcYKCYVICIfOBg0IhUqKi0mGRYWFiIWGBY1HBUqFSowGhYtJy4bICQyFhwZGi0lJzQaQhYrIT8bHi8X"
+          }
+        }
+      ],
+      "marker": {
+        "color": {
+          "dtype": "i1",
+          "bdata": "AQABAAEAAQABAQABAAEBAQEBAAEAAAEBAQEBAAAAAAEAAAAAAAEBAQAAAAEAAQAAAQAAAAABAAABAAAAAAEAAAEAAQAAAAEAAQAAAAAAAQAAAAAAAQAAAAEAAAAAAQAAAAAAAQEAAAAAAAAAAAEBAQAAAQEBAAAAAQAAAAEBAAABAQEBAQAAAAAAAAAAAAABAAAAAAAAAAABAAEBAAAAAQAAAAABAQAAAAABAQAAAAEAAQABAAAAAAABAQEBAQAAAQEAAQABAQEAAAAAAAABAQABAAAAAQEBAQABAQEBAAAAAAABAAABAQAAAAEBAQEAAAABAQABAAAAAAAAAAABAQAAAAEAAQAAAQABAAABAQAAAAAAAQAAAAEAAAEBAAABAAAAAQEBAAABAAEAAQEAAQAAAQABAQAAAQABAAABAAEAAQEBAAABAAEAAAABAAAAAAEBAQAAAAAAAAAAAAEAAAAAAAEBAQABAQAAAQAAAQAAAQEAAAAAAQAAAQAAAAAAAAABAQEAAAEAAAEAAAEAAQEAAQABAAEAAQEAAAAAAQEAAQABAAAAAAEBAAEAAQAAAAAAAQAAAAABAAABAQEAAAEAAAEAAAABAAABAAAAAAAAAAAAAQAAAAAAAAABAAAAAQAAAAEBAAAAAAAAAAEAAAAAAQAAAAEAAAABAAAAAQAAAAABAQAAAAAAAAEAAAAAAAAAAAAAAAEAAAABAQEBAAABAQAAAAAAAAAAAAAAAAABAQAAAAAAAAABAAAAAAAAAAEAAQEAAAABAAEAAQABAAEAAAEAAAEAAAAAAQEAAQAAAAABAQABAAAAAQEAAAAAAAAAAAAAAQAAAAABAAABAAAAAQAAAAEBAQAAAAAAAAEAAAABAAEBAQEAAQEAAAAAAAAAAQEAAQAAAQABAAAAAAABAAEAAQABAQAAAAABAQAAAAEAAQEAAAEAAAEBAAABAAABAAAAAAAAAAEBAQAAAAAAAAEBAAABAAABAAEBAQAAAQEBAAEAAQABAAAAAAEA"
+        },
+        "colorscale": [
+          [0, "rgb(0,0,255)"],
+          [1, "rgb(255,0,0)"]
+        ],
+        "line": {
+          "color": "rgb(230,230,230)",
+          "width": 0.5
+        },
+        "size": 5
+      },
+      "text": [
+        "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic",
+        "diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic",
+        "diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "diabetic", "diabetic", "diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "diabetic", "diabetic", "non-diabetic", "non-diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic",
+        "diabetic", "diabetic", "non-diabetic", "non-diabetic", "diabetic", "diabetic", "diabetic",
+        "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic", "diabetic", "non-diabetic",
+        "non-diabetic", "non-diabetic", "non-diabetic", "diabetic", "non-diabetic"
+      ],
+      "type": "splom"
+    }
+  ],
+  "layout": {
+    "template": {
+      "data": {
+        "histogram2dcontour": [
+          {
+            "type": "histogram2dcontour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "choropleth": [
+          {
+            "type": "choropleth",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "histogram2d": [
+          {
+            "type": "histogram2d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "heatmap": [
+          {
+            "type": "heatmap",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "contourcarpet": [
+          {
+            "type": "contourcarpet",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "contour": [
+          {
+            "type": "contour",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "surface": [
+          {
+            "type": "surface",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            },
+            "colorscale": [
+              [0, "#0d0887"],
+              [0.1111111111111111, "#46039f"],
+              [0.2222222222222222, "#7201a8"],
+              [0.3333333333333333, "#9c179e"],
+              [0.4444444444444444, "#bd3786"],
+              [0.5555555555555556, "#d8576b"],
+              [0.6666666666666666, "#ed7953"],
+              [0.7777777777777778, "#fb9f3a"],
+              [0.8888888888888888, "#fdca26"],
+              [1, "#f0f921"]
+            ]
+          }
+        ],
+        "mesh3d": [
+          {
+            "type": "mesh3d",
+            "colorbar": {
+              "outlinewidth": 0,
+              "ticks": ""
+            }
+          }
+        ],
+        "scatter": [
+          {
+            "fillpattern": {
+              "fillmode": "overlay",
+              "size": 10,
+              "solidity": 0.2
+            },
+            "type": "scatter"
+          }
+        ],
+        "parcoords": [
+          {
+            "type": "parcoords",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolargl": [
+          {
+            "type": "scatterpolargl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "bar": [
+          {
+            "error_x": {
+              "color": "#2a3f5f"
+            },
+            "error_y": {
+              "color": "#2a3f5f"
+            },
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "bar"
+          }
+        ],
+        "scattergeo": [
+          {
+            "type": "scattergeo",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterpolar": [
+          {
+            "type": "scatterpolar",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "histogram": [
+          {
+            "marker": {
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "histogram"
+          }
+        ],
+        "scattergl": [
+          {
+            "type": "scattergl",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatter3d": [
+          {
+            "type": "scatter3d",
+            "line": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            },
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattermap": [
+          {
+            "type": "scattermap",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scatterternary": [
+          {
+            "type": "scatterternary",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "scattercarpet": [
+          {
+            "type": "scattercarpet",
+            "marker": {
+              "colorbar": {
+                "outlinewidth": 0,
+                "ticks": ""
+              }
+            }
+          }
+        ],
+        "carpet": [
+          {
+            "aaxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "baxis": {
+              "endlinecolor": "#2a3f5f",
+              "gridcolor": "white",
+              "linecolor": "white",
+              "minorgridcolor": "white",
+              "startlinecolor": "#2a3f5f"
+            },
+            "type": "carpet"
+          }
+        ],
+        "table": [
+          {
+            "cells": {
+              "fill": {
+                "color": "#EBF0F8"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "header": {
+              "fill": {
+                "color": "#C8D4E3"
+              },
+              "line": {
+                "color": "white"
+              }
+            },
+            "type": "table"
+          }
+        ],
+        "barpolar": [
+          {
+            "marker": {
+              "line": {
+                "color": "#E5ECF6",
+                "width": 0.5
+              },
+              "pattern": {
+                "fillmode": "overlay",
+                "size": 10,
+                "solidity": 0.2
+              }
+            },
+            "type": "barpolar"
+          }
+        ],
+        "pie": [
+          {
+            "automargin": true,
+            "type": "pie"
+          }
+        ]
+      },
+      "layout": {
+        "autotypenumbers": "strict",
+        "colorway": [
+          "#636efa", "#EF553B", "#00cc96", "#ab63fa", "#FFA15A", "#19d3f3", "#FF6692", "#B6E880", "#FF97FF",
+          "#FECB52"
+        ],
+        "font": {
+          "color": "#2a3f5f"
+        },
+        "hovermode": "closest",
+        "hoverlabel": {
+          "align": "left"
+        },
+        "paper_bgcolor": "white",
+        "plot_bgcolor": "#E5ECF6",
+        "polar": {
+          "bgcolor": "#E5ECF6",
+          "angularaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "radialaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "ternary": {
+          "bgcolor": "#E5ECF6",
+          "aaxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "baxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          },
+          "caxis": {
+            "gridcolor": "white",
+            "linecolor": "white",
+            "ticks": ""
+          }
+        },
+        "coloraxis": {
+          "colorbar": {
+            "outlinewidth": 0,
+            "ticks": ""
+          }
+        },
+        "colorscale": {
+          "sequential": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "sequentialminus": [
+            [0, "#0d0887"],
+            [0.1111111111111111, "#46039f"],
+            [0.2222222222222222, "#7201a8"],
+            [0.3333333333333333, "#9c179e"],
+            [0.4444444444444444, "#bd3786"],
+            [0.5555555555555556, "#d8576b"],
+            [0.6666666666666666, "#ed7953"],
+            [0.7777777777777778, "#fb9f3a"],
+            [0.8888888888888888, "#fdca26"],
+            [1, "#f0f921"]
+          ],
+          "diverging": [
+            [0, "#8e0152"],
+            [0.1, "#c51b7d"],
+            [0.2, "#de77ae"],
+            [0.3, "#f1b6da"],
+            [0.4, "#fde0ef"],
+            [0.5, "#f7f7f7"],
+            [0.6, "#e6f5d0"],
+            [0.7, "#b8e186"],
+            [0.8, "#7fbc41"],
+            [0.9, "#4d9221"],
+            [1, "#276419"]
+          ]
+        },
+        "xaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "yaxis": {
+          "gridcolor": "white",
+          "linecolor": "white",
+          "ticks": "",
+          "title": {
+            "standoff": 15
+          },
+          "zerolinecolor": "white",
+          "automargin": true,
+          "zerolinewidth": 2
+        },
+        "scene": {
+          "xaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "yaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          },
+          "zaxis": {
+            "backgroundcolor": "#E5ECF6",
+            "gridcolor": "white",
+            "linecolor": "white",
+            "showbackground": true,
+            "ticks": "",
+            "zerolinecolor": "white",
+            "gridwidth": 2
+          }
+        },
+        "shapedefaults": {
+          "line": {
+            "color": "#2a3f5f"
+          }
+        },
+        "annotationdefaults": {
+          "arrowcolor": "#2a3f5f",
+          "arrowhead": 0,
+          "arrowwidth": 1
+        },
+        "geo": {
+          "bgcolor": "white",
+          "landcolor": "#E5ECF6",
+          "subunitcolor": "white",
+          "showland": true,
+          "showlakes": true,
+          "lakecolor": "white"
+        },
+        "title": {
+          "x": 0.05
+        }
+      }
+    },
+    "title": {
+      "text": "Scatterplot Matrix (SPLOM) for Diabetes Dataset<br>Data source: <a href='https://www.kaggle.com/uciml/pima-indians-diabetes-database/data'>[1]</a>"
+    },
+    "dragmode": "select",
+    "width": 1000,
+    "height": 1000,
+    "hovermode": "closest"
+  }
+}

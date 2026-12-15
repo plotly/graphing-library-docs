@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e9de7328fbe78c5f34c6a975413117bcba564c7b66f647efd1796792f7ae7730",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/colorscales",
+      "permalink": "javascript/colorscales/",
+      "name": "Colorscales"
+    },
+    "example": {
+      "slug": "custom-discretized-heatmap-colorscale",
+      "index": 17,
+      "name": "Custom Discretized Heatmap Colorscale",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "z": [
+        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+      ],
+      "colorscale": [
+        [0, "rgb(0, 0, 0)"],
+        [0.1, "rgb(0, 0, 0)"],
+        [0.1, "rgb(20, 20, 20)"],
+        [0.2, "rgb(20, 20, 20)"],
+        [0.2, "rgb(40, 40, 40)"],
+        [0.3, "rgb(40, 40, 40)"],
+        [0.3, "rgb(60, 60, 60)"],
+        [0.4, "rgb(60, 60, 60)"],
+        [0.4, "rgb(80, 80, 80)"],
+        [0.5, "rgb(80, 80, 80)"],
+        [0.5, "rgb(100, 100, 100)"],
+        [0.6, "rgb(100, 100, 100)"],
+        [0.6, "rgb(120, 120, 120)"],
+        [0.7, "rgb(120, 120, 120)"],
+        [0.7, "rgb(140, 140, 140)"],
+        [0.8, "rgb(140, 140, 140)"],
+        [0.8, "rgb(160, 160, 160)"],
+        [0.9, "rgb(160, 160, 160)"],
+        [0.9, "rgb(180, 180, 180)"],
+        [1, "rgb(180, 180, 180)"]
+      ],
+      "type": "heatmap",
+      "colorbar": {
+        "tickmode": "linear",
+        "tick0": 0,
+        "dtick": 1
+      }
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "CUSTOM DISCRETIZED HEATMAP COLORSCALE"
+    }
+  }
+}

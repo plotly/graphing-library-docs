@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:22a59a0c874796d5a62fe5d402731ca6fd354c70f9ed00f53d1cfbcb1b900c31",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/filled-area-plots",
+      "permalink": "javascript/filled-area-plots/",
+      "name": "Filled Area Plots"
+    },
+    "example": {
+      "slug": "select-hover-points",
+      "index": 5,
+      "name": "Select Hover Points",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 0.5, 1, 1.5, 2],
+      "y": [0, 1, 2, 1, 0],
+      "fill": "toself",
+      "fillcolor": "#ab63fa",
+      "hoveron": "points+fills",
+      "line": {
+        "color": "#ab63fa"
+      },
+      "text": "Points + Fills",
+      "hoverinfo": "text"
+    },
+    {
+      "x": [3, 3.5, 4, 4.5, 5],
+      "y": [0, 1, 2, 1, 0],
+      "fill": "toself",
+      "fillcolor": "#e763fa",
+      "hoveron": "points",
+      "line": {
+        "color": "#e763fa"
+      },
+      "text": "Points only",
+      "hoverinfo": "text"
+    }
+  ],
+  "layout": {
+    "title": {
+      "text": "Hover on <i>points</i> or <i>fill</i>"
+    },
+    "xaxis": {
+      "range": [0, 5]
+    },
+    "yaxis": {
+      "range": [0, 3]
+    }
+  }
+}

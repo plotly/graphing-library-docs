@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:e66e38b70e72fef406370700cfc4fbf9bba2750a34e3e882e4996de962643b2b",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/text-and-annotations",
+      "permalink": "javascript/text-and-annotations/",
+      "name": "Text and Annotations"
+    },
+    "example": {
+      "slug": "adding-text-to-data-in-line-and-scatter-plots",
+      "index": 1,
+      "name": "Adding Text to Data in Line and Scatter Plots",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [0, 1, 2],
+      "y": [1, 1, 1],
+      "mode": "lines+markers+text",
+      "name": "Lines, Markers and Text",
+      "text": ["Text A", "Text B", "Text C"],
+      "textposition": "top",
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2],
+      "y": [2, 2, 2],
+      "mode": "markers+text",
+      "name": "Markers and Text",
+      "text": ["Text D", "Text E", "Text F"],
+      "textposition": "bottom",
+      "type": "scatter"
+    },
+    {
+      "x": [0, 1, 2],
+      "y": [3, 3, 3],
+      "mode": "lines+text",
+      "name": "Lines and Text",
+      "text": ["Text G", "Text H", "Text I"],
+      "textposition": "bottom",
+      "type": "scatter"
+    }
+  ],
+  "layout": {
+    "showlegend": false
+  }
+}

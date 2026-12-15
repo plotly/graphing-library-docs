@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:4bbea93d13406a65949902999349e7f76f962d066bf23068410a62d1cab03e3f",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/financial/gauge-charts",
+      "permalink": "javascript/gauge-charts/",
+      "name": "Gauge Charts"
+    },
+    "example": {
+      "slug": "basic-gauge",
+      "index": 1,
+      "name": "Basic Gauge",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "domain": {
+        "x": [0, 1],
+        "y": [0, 1]
+      },
+      "value": 270,
+      "title": {
+        "text": "Speed"
+      },
+      "type": "indicator",
+      "mode": "gauge+number"
+    }
+  ],
+  "layout": {
+    "width": 600,
+    "height": 500,
+    "margin": {
+      "t": 0,
+      "b": 0
+    }
+  }
+}

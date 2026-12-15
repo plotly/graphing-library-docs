@@ -1,0 +1,53 @@
+<h2 id="create-circular-gauge">Create Circular Gauge</h2>
+<pre><code class="language-{matlab}">fig = uifigure;
+cg = uigauge(fig);
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_121589786920" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_121589786920">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest"}, "frames": []}</script>
+<h2 id="create-linear-gauge">Create Linear Gauge</h2>
+<pre><code class="language-{matlab}">fig = uifigure;
+lg  = uigauge(fig,'linear');
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_459988309177" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_459988309177">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest"}, "frames": []}</script>
+<h2 id="create-linear-gauge-in-panel">Create Linear Gauge in Panel</h2>
+<p>Specify a panel as the parent container for a linear gauge.</p>
+<pre><code class="language-{matlab}">fig = uifigure;
+pnl = uipanel(fig);
+lg = uigauge(pnl,'linear');
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_394170898879" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_394170898879">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest"}, "frames": []}</script>
+<h2 id="set-and-access-gauge-property-values">Set and Access Gauge Property Values</h2>
+<p>Create a circular gauge, and set the <code>ScaleDirection</code> property to
+specify that the needle moves counterclockwise.</p>
+<pre><code class="language-{matlab}">fig = uifigure;
+cg = uigauge(fig,'ScaleDirection','counterclockwise');
+</code></pre>
+<p>Change the number of major ticks, specify matching tick labels, and remove minor ticks.</p>
+<pre><code class="language-{matlab}">fig = uifigure;
+cg = uigauge(fig,'ScaleDirection','counterclockwise');
+
+cg.MajorTicks = [0:10:100];
+cg.MajorTickLabels = {'0','10','20','30','40','50','60','70','80','90','100'};
+cg.MinorTicks = [];
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_602817444240" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_602817444240">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest"}, "frames": []}</script>
+<h2 id="specify-scale-colors-and-color-limits">Specify Scale Colors and Color Limits</h2>
+<pre><code class="language-{matlab}">fig = uifigure;
+cg = uigauge(fig,'ScaleColors',{'yellow','red'},...
+                 'ScaleColorLimits', [60 80; 80 100]);
+
+fig2plotly(gcf);
+</code></pre>
+<div id="plot_938989645550" class="plotly-graph-div not-content"></div>
+<script type="application/json" data-figure-for="plot_938989645550">{"data": [], "layout": {"autosize": false, "margin": {"pad": 0, "l": 0, "r": 0, "b": 0, "t": 0}, "showlegend": false, "width": 840, "height": 630, "paper_bgcolor": "rgb(255,255,255)", "hovermode": "closest"}, "frames": []}</script>

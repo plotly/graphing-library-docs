@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:03410e4c92d235680dc1c059d9c0dc24e50cdcb958b7d05320ed014d79bcd490",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/basic/line-and-scatter",
+      "permalink": "javascript/line-and-scatter/",
+      "name": "Scatter Plots"
+    },
+    "example": {
+      "slug": "data-labels-on-the-plot",
+      "index": 3,
+      "name": "Data Labels on The Plot",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "x": [1, 2, 3, 4, 5],
+      "y": [1, 6, 3, 6, 1],
+      "mode": "markers+text",
+      "type": "scatter",
+      "name": "Team A",
+      "text": ["A-1", "A-2", "A-3", "A-4", "A-5"],
+      "textposition": "top center",
+      "textfont": {
+        "family": "Raleway, sans-serif"
+      },
+      "marker": {
+        "size": 12
+      }
+    },
+    {
+      "x": [1.5, 2.5, 3.5, 4.5, 5.5],
+      "y": [4, 1, 7, 1, 4],
+      "mode": "markers+text",
+      "type": "scatter",
+      "name": "Team B",
+      "text": ["B-a", "B-b", "B-c", "B-d", "B-e"],
+      "textfont": {
+        "family": "Times New Roman"
+      },
+      "textposition": "bottom center",
+      "marker": {
+        "size": 12
+      }
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "range": [0.75, 5.25]
+    },
+    "yaxis": {
+      "range": [0, 8]
+    },
+    "legend": {
+      "y": 0.5,
+      "yref": "paper",
+      "font": {
+        "family": "Arial, sans-serif",
+        "size": 20,
+        "color": "grey"
+      }
+    },
+    "title": {
+      "text": "Data Labels on the Plot"
+    }
+  }
+}

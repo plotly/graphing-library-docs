@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:d9db4a40b32c5f9e91fb30778111457ad883f98bb161930f4bf04f83a1ebfa4d",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly": "7.2.0",
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_py-python",
+      "python": "3.12.11",
+      "plotly": "7.2.0"
+    },
+    "page": {
+      "id": "plotly_py/fundamentals/templates",
+      "permalink": "python/templates/",
+      "name": "Theming and templates"
+    },
+    "example": {
+      "slug": "theming-object-tuple-properties",
+      "index": 9,
+      "name": "Theming object tuple properties",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [],
+  "layout": {
+    "template": {
+      "layout": {
+        "annotationdefaults": {
+          "font": {
+            "color": "crimson"
+          }
+        }
+      }
+    },
+    "annotations": [
+      {
+        "text": "Look Here",
+        "x": 1,
+        "y": 1
+      },
+      {
+        "text": "Look There",
+        "x": 2,
+        "y": 2
+      }
+    ]
+  }
+}

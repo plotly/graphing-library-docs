@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "artifact_type": "figure",
+    "source_hash": "sha256:8c8e6465316b91d510ae624b89ec540806d8c66b71d4d004dd24097151bb1160",
+    "render": {
+      "plotly.js": "4.3.1"
+    },
+    "baseline": {
+      "plotly.js": "4.3.1"
+    },
+    "executor": {
+      "name": "plotly_js-node",
+      "node": "v22.23.0"
+    },
+    "page": {
+      "id": "plotly_js/fundamentals/configuration-options",
+      "permalink": "javascript/configuration-options/",
+      "name": "Configuration Options"
+    },
+    "example": {
+      "slug": "double-click-delay",
+      "index": 16,
+      "name": "Double Click Delay",
+      "added_in": null,
+      "status": "current"
+    }
+  },
+  "data": [
+    {
+      "type": "bar",
+      "y": [3, 5, 3, 2],
+      "x": ["2019-09-02", "2019-10-10", "2019-11-12", "2019-12-22"]
+    }
+  ],
+  "layout": {
+    "xaxis": {
+      "type": "date"
+    }
+  },
+  "config": {
+    "doubleClickDelay": 1000
+  }
+}
