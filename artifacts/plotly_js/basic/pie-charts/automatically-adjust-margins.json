@@ -1,7 +1,7 @@
 {
   "meta": {
     "artifact_type": "figure",
-    "source_hash": "sha256:8a7b61aa1945fd3c567328aab224471f8240da3f8e3fc8f62e938102bef370c1",
+    "source_hash": "sha256:fd764f13c84c68b614d224d07b591a98071be89c342cf04a278e39d60f0514e9",
     "render": {
       "plotly.js": "4.3.1"
     },
@@ -37,7 +37,6 @@
   ],
   "layout": {
     "height": 400,
-    "width": 400,
     "margin": {
       "t": 0,
       "b": 0,

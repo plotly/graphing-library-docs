@@ -1,7 +1,7 @@
 {
   "meta": {
     "artifact_type": "figure",
-    "source_hash": "sha256:5fa45ae62b7801afd480df118f39cb3b6d65b560d9fdd599fcd87758cf23ef99",
+    "source_hash": "sha256:9c6b64b736dcc23ba3caf6ca51e643c676c67f66316ebb9b6b545007e360ff8a",
     "render": {
       "plotly.js": "4.3.1"
     },
@@ -62,7 +62,8 @@
         },
         "showarrow": false,
         "text": "GHG",
-        "x": 0.17,
+        "x": 0.24,
+        "xanchor": "center",
         "y": 0.5
       },
       {
@@ -71,12 +72,12 @@
         },
         "showarrow": false,
         "text": "CO2",
-        "x": 0.82,
+        "x": 0.76,
+        "xanchor": "center",
         "y": 0.5
       }
     ],
     "height": 400,
-    "width": 600,
     "showlegend": false,
     "grid": {
       "rows": 1,

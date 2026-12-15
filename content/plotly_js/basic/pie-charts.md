@@ -21,8 +21,7 @@ const data = [
 ];
 
 const layout = {
-    height: 400,
-    width: 500
+    height: 400
 };
 
 Plotly.newPlot('myDiv', data, layout);
@@ -114,7 +113,6 @@ const data = [
 
 const layout = {
     height: 400,
-    width: 500,
     grid: { rows: 2, columns: 2 }
 };
 
@@ -158,7 +156,9 @@ const layout = {
             },
             showarrow: false,
             text: 'GHG',
-            x: 0.17,
+            // Center each label on its pie, whose domain is 0 to 0.47 of the width
+            x: 0.24,
+            xanchor: 'center',
             y: 0.5
         },
         {
@@ -167,12 +167,12 @@ const layout = {
             },
             showarrow: false,
             text: 'CO2',
-            x: 0.82,
+            x: 0.76,
+            xanchor: 'center',
             y: 0.5
         }
     ],
     height: 400,
-    width: 600,
     showlegend: false,
     grid: { rows: 1, columns: 2 }
 };
@@ -198,7 +198,6 @@ const data = [
 
 const layout = {
     height: 400,
-    width: 400,
     margin: { t: 0, b: 0, l: 0, r: 0 },
     showlegend: false
 };
@@ -221,12 +220,9 @@ const data = [
     }
 ];
 
-const layout = [
-    {
-        height: 700,
-        width: 700
-    }
-];
+const layout = {
+    height: 700
+};
 
 Plotly.newPlot('myDiv', data, layout);
 ```

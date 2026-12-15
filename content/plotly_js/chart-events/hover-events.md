@@ -41,7 +41,6 @@ redirect_from: javascript-graphing-library/hover-events/
 
 ```javascript browser
 var myPlot = document.getElementById('myDiv'),
-    hoverInfo = document.getElementById('hoverinfo'),
     N = 16,
     x = d3.range(N),
     y1 = d3.range(N).map(d3.random.normal()),
@@ -63,18 +62,19 @@ myPlot
             return d.data.name + ': x= ' + d.x + ', y= ' + d.y.toPrecision(3);
         });
 
-        hoverInfo.innerHTML = infotext.join('<br/>');
+        document.getElementById('hoverinfo-data').innerHTML = infotext.join('<br/>');
     })
     .on('plotly_unhover', function (data) {
-        hoverInfo.innerHTML = '';
+        document.getElementById('hoverinfo-data').innerHTML = '';
     });
 ```
+
+<p class="example-output" id="hoverinfo-data"></p>
 
 ## Capturing Hover Events&#58; Pixels
 
 ```javascript browser
 var myPlot = document.getElementById('myDiv'),
-    hoverInfo = document.getElementById('hoverinfo'),
     N = 16,
     x = d3.range(N),
     y1 = d3.range(N).map(d3.random.normal()),
@@ -95,12 +95,14 @@ myPlot
             return 'width: ' + xaxis.l2p(d.x) + ', height: ' + yaxis.l2p(d.y);
         });
 
-        hoverInfo.innerHTML = infotext.join('<br/>');
+        document.getElementById('hoverinfo-pixels').innerHTML = infotext.join('<br/>');
     })
     .on('plotly_unhover', function (data) {
-        hoverInfo.innerHTML = '';
+        document.getElementById('hoverinfo-pixels').innerHTML = '';
     });
 ```
+
+<p class="example-output" id="hoverinfo-pixels"></p>
 
 ## Hover Anywhere in the Plot Area
 
@@ -170,6 +172,8 @@ document.getElementById('myDiv').on('plotly_unhover', () => {
 ```
 
 ## Triggering Hover Events
+
+<p class="example-controls"><button type="button" id="hoverbutton">Go!</button></p>
 
 ```javascript browser
 var myPlot = document.getElementById('myDiv'),

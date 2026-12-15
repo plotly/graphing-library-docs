@@ -78,6 +78,8 @@ Plotly.newPlot('myDiv', [0, 1, 2, 3].map(makeTrace), {
 
 ## Bind dropdown events to Plotly.js charts
 
+<div class="example-controls" data-num="0"><div class="plot"></div>Country: <select class="countrydata"></select></div>
+
 ```javascript browser
 d3.csv('https://raw.githubusercontent.com/plotly/datasets/master/gapminderDataFiveYear.csv', function (err, rows) {
     function unpack(rows, key) {

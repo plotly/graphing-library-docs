@@ -15,6 +15,8 @@ The animate command lets you add dynamic behavior to Plotly graphs in a number o
 
 The example below transitions to new y-values each time the button is pressed. Since the transition animation occurs within a frame, `frame.duration` must be set at least as long as `transition.duration`. Note that to prevent artifacts while animating, the default line simplification algorithm is explicitly disabled. Currently, only scatter traces may be smoothly transitioned from one state to the next. Other traces are compatible with frames and animations but will be updated instantaneously.
 
+<p class="example-controls"><button type="button" onclick="randomize()">Randomize!</button></p>
+
 ```javascript browser
 Plotly.newPlot('myDiv', [
     {
@@ -48,6 +50,8 @@ function randomize() {
 ## Animating the Layout
 
 The example below transitions to a new axis range each time the button is pressed. A present limitation of the animate API is that only one of either data or layout may be smoothly transitioned at a time. If both are provided, the data will be updated instantaneously after the layout is transitioned.
+
+<p class="example-controls"><button type="button" onclick="zoom()">Zoom!</button></p>
 
 ```javascript browser
 var n = 500;
@@ -159,6 +163,8 @@ The above examples have used one frame at a time. Whether passing objects as fra
 
 The third argument of `Plotly.animate` contains animation options. The transition duration defines the amount of time spent interpolating a trace from one state to another (currently limited to scatter traces), while the frame duration defines the total time spent in that state, including time spent transitioning. The example below has two frames, each with their own transition and frame timing.
 
+<p class="example-controls"><button type="button" onclick="animateSequence()">Animate!</button></p>
+
 ```javascript browser
 Plotly.newPlot(
     'myDiv',
@@ -185,7 +191,7 @@ Plotly.newPlot(
     ]);
 });
 
-function startAnimation() {
+function animateSequence() {
     Plotly.animate('myDiv', ['frame1', 'frame2'], {
         frame: [{ duration: 1500 }, { duration: 500 }],
         transition: [
@@ -283,6 +289,8 @@ requestAnimationFrame(update);
 
 For scatter traces, you may wish to retain a marker's identity as it is updated. If you include an array of string ids with the trace, the marker identity will be retained. By shuffling the ids, the example below shuffles the markers each time the button is pressed.
 
+<p class="example-controls"><button type="button" onclick="animateShuffle()">Shuffle</button></p>
+
 ```javascript browser
 function shuffleInPlace(array) {
     for (var i = array.length - 1; i > 0; i--) {
@@ -329,6 +337,8 @@ The following example combines many of these concepts to draw a glass filling wi
 The first row of buttons animates a different set of predefined frames by changing the second argument of `Plotly.animate`. Passing `null` or `undefined` animates all defined frames in sequence, while passing an array of strings (here, the frames in reverse) animates a specific sequence of frames. By passing a plain string (here, `lower` or `upper`), it filters the animated frames to those with a `group` property equal to that name. The stop button is accomplished by interrupting the current animation with an empty list of frames, therefore simply stopping the animation at the end of the current frame.
 
 The second row of buttons animates all frames with different animation modes. The `mode` option defines whether an animation either interrupts or follows the current animation. `immediate` mode discards all queued frames and begins a new sequence immediately. The `next` mode is very similar but doesn't begin the new animation until the *end* of the current frame. Finally, `afterall` queues the new frames so that the new animation begins only after all previous animations have completed.
+
+<p class="example-controls"><code>group:</code> <button type="button" onclick="startAnimation(null, 'immediate')"><code>null</code> (all frames)</button> <button type="button" onclick="startReversed('immediate')"><code>[frames in reverse]</code></button> <button type="button" onclick="stopAnimation()"><code>[]</code> (stop)</button> <button type="button" onclick="startAnimation('lower', 'immediate')"><code>'lower'</code></button> <button type="button" onclick="startAnimation('upper', 'immediate')"><code>'upper'</code></button><br><code>mode:</code> <button type="button" onclick="startAnimation(null, 'immediate')"><code>'immediate'</code></button> <button type="button" onclick="startAnimation(null, 'next')"><code>'next'</code></button> <button type="button" onclick="startAnimation(null, 'afterall')"><code>'afterall'</code></button></p>
 
 ```javascript browser
 var i, j, t, x, y, name;
@@ -416,6 +426,11 @@ function startAnimation(groupOrFrames, mode) {
         },
         mode: mode
     });
+}
+
+// Animate the frames in reverse order
+function startReversed(mode) {
+    startAnimation(reverseFrames, mode);
 }
 ```
 
