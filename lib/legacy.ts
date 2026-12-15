@@ -8,10 +8,9 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
-import { mathJaxScript } from "./markdown.ts";
+import { POC_ROOT, mathJaxScript } from "./markdown.ts";
 
-export const LEGACY_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "legacy");
+export const LEGACY_ROOT = path.join(POC_ROOT, "legacy");
 
 /** One page in a legacy library, as `pages.json` lists it */
 export interface LegacyPage {

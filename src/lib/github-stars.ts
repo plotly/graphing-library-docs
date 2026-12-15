@@ -6,12 +6,10 @@
  * count out and the GitHub link still renders. Set `GITHUB_TOKEN` in CI to
  * lift the unauthenticated limit of 60 requests an hour.
  */
-// Imported as JSON rather than through lib/markdown.ts: this module is bundled for prerendering,
-// where a path derived from import.meta.url no longer points at the repository
-import registryJson from "../../registry.json";
-import type { Library, Registry } from "../../lib/types.ts";
+import { readRegistry } from "../../lib/markdown.ts";
+import type { Library } from "../../lib/types.ts";
 
-const registry = registryJson as Registry;
+const registry = readRegistry();
 const cache = new Map<string, Promise<number | null>>();
 
 /** Star count for a GitHub repository URL, or null when unavailable */

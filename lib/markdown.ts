@@ -9,11 +9,12 @@
 import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 import type { Example, FenceAttrs, FenceMode, Page, PageData, Registry } from "./types.ts";
 
-export const POC_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+// Astro bundles the page code into dist/, so a path from import.meta.url does not lead to the repository there.
+// Astro and every script run from the repository root, as Astro takes its own root from the working directory.
+export const POC_ROOT = process.cwd();
 export const CONTENT_DIR = path.join(POC_ROOT, "content");
 export const ARTIFACTS_DIR = path.join(POC_ROOT, "artifacts");
 
