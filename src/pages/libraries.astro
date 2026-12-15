@@ -14,15 +14,12 @@ const group = (status: string) => libs.filter(([, l]) => l.status === status);
     ))}
   </ul>
   <h2 id="legacy">Legacy libraries</h2>
-  <div class="notice">The libraries below are no longer rebuilt. Each page in a legacy library shows this notice and links to the library's community home.</div>
-  <table>
-    <thead><tr><th>Section</th><th>Last built</th><th>Renders with</th><th>Community home</th></tr></thead>
-    <tbody>
-      {group("legacy").map(([, l]) => (
-        <tr><td><a href={`${base}/${l.path}/`}>{l.name}</a></td><td>{l.last_built}</td><td>{l.render ? `plotly.js ${l.render["plotly.js"]}` : "executed HTML"}</td><td><a href={l.community}>{l.community.replace("https://github.com/", "")}</a></td></tr>
-      ))}
-    </tbody>
-  </table>
+  <p>No longer under development. Their tutorials and figure reference are snapshots. The <a href={`${base}/legacy/`}>legacy libraries page</a> lists what each one has and where its community works on it now.</p>
+  <ul class="cards">
+    {group("legacy").map(([, l]) => (
+      <li><a href={`${base}/${l.path}/`}><strong>{l.name}</strong><span>Last built {l.last_built}</span></a></li>
+    ))}
+  </ul>
   <h2 id="community">Community libraries</h2>
   <p>Maintained by their own communities. Plotly links to them and does not host their documentation.</p>
   <ul class="cards">

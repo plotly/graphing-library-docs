@@ -3,11 +3,22 @@ import { defineCollection } from "astro:content";
 import { docsSchema } from "@astrojs/starlight/schema";
 import { plotlyDocsLoader } from "./lib/docs-loader.ts";
 
+const overviewPage = z.object({
+  title: z.string(),
+  thumbnail: z.string().nullable(),
+  link: z.string(),
+});
+
 const childPage = z.object({
   title: z.string(),
   description: z.string(),
+  summary: z.string().optional(),
   thumbnail: z.string().nullable(),
   link: z.string(),
+  // Only the sections of a library's root page have these. A section without a page of its own links to its anchor.
+  anchor: z.string().optional(),
+  pageCount: z.number().optional(),
+  pages: z.array(overviewPage).optional(),
 });
 
 export const collections = {

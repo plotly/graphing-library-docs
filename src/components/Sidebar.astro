@@ -17,13 +17,42 @@ import Topics from "starlight-sidebar-topics/components/Sidebar.astro";
 import GitHubStars from "./GitHubStars.astro";
 import filterIcon from "../assets/icons/ph-funnel.svg?raw";
 import clearIcon from "../assets/icons/ph-x.svg?raw";
+import { LEGACY_OVERVIEW_PATH } from "../../lib/legacy.ts";
+import { LEGACY_LIBRARIES_TOPIC_LABEL, LEGACY_TOPIC_ATTRIBUTE } from "../lib/sidebar.ts";
+import { withBase } from "../lib/with-base.ts";
+
+// The libraries page belongs to no topic. The plugin gives such a page the full sidebar, with each topic as a group
+// named by its index. Without a base the plugin instead matches the "All libraries" link to the page and shows the
+// sidebar of the topic before it. Such a page shows only the topic tabs, with the tab that opens it as the current tab.
+// Starlight's sidebar still renders for its phone footer.
+const topicData = Astro.locals.starlightSidebarTopics;
+const openedBy = topicData.topics.find((topic) => topic.link === Astro.url.pathname && !topic.isCurrent);
+// The legacy overview lists the legacy libraries, so it shows no page list of its own
+const onLegacyOverview = Astro.url.pathname === withBase(LEGACY_OVERVIEW_PATH);
+const showPages = topicData.isPageWithTopic && !openedBy && !onLegacyOverview;
+if (!showPages) {
+  Astro.locals.starlightRoute.sidebar = [];
+  topicData.topics = topicData.topics.map((topic) => ({ ...topic, isCurrent: topic === openedBy }));
+  // The plugin renders the tabs only on a page with a topic
+  topicData.isPageWithTopic = true;
+}
+
+// Each legacy library keeps its topic for its page list, but it has no tab of its own. The "Legacy libraries" tab
+// opens the list of them, so that tab is current on a legacy page.
+const isLegacy = (topic: (typeof topicData.topics)[number]) => topic.attrs?.[LEGACY_TOPIC_ATTRIBUTE] !== undefined;
+const onLegacyPage = onLegacyOverview || topicData.topics.some((topic) => isLegacy(topic) && topic.isCurrent);
+topicData.topics = topicData.topics
+  .filter((topic) => !isLegacy(topic))
+  .map((topic) => (onLegacyPage && topic.label === LEGACY_LIBRARIES_TOPIC_LABEL ? { ...topic, isCurrent: true } : topic));
 ---
 <Topics />
-<div class="sidebar-filter">
-  <span class="icon" set:html={filterIcon} />
-  <input type="search" placeholder="Filter pages" aria-label="Filter the page list" autocomplete="off" />
-  <button type="button" class="clear" aria-label="Clear the filter" hidden><span set:html={clearIcon} /></button>
-</div>
+{showPages && (
+  <div class="sidebar-filter">
+    <span class="icon" set:html={filterIcon} />
+    <input type="search" placeholder="Filter pages" aria-label="Filter the page list" autocomplete="off" />
+    <button type="button" class="clear" aria-label="Clear the filter" hidden><span set:html={clearIcon} /></button>
+  </div>
+)}
 <Default><slot /></Default>
 <div class="sidebar-footer sl-hidden md:sl-flex">
   <ThemeSelect />

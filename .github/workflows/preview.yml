@@ -3,7 +3,8 @@ name: Preview docs site
 # Builds the Astro site and deploys it to GitHub Pages for review.
 # The repository's Pages source must be "GitHub Actions", and the github-pages
 # environment must allow deployments from this branch. Every preview page gets a
-# noindex tag, so search engines do not list a copy of plotly.com.
+# noindex tag, so search engines do not list a copy of plotly.com, and the build
+# step removes the files that invite crawlers.
 on:
   push:
     branches:
@@ -32,9 +33,12 @@ jobs:
         uses: withastro/action@a8b97df764791eb61fbf3338ef713b0e61ae05c5 # v6.1.4
         with:
           node-version: 22
+          # The preview must not reach search engines or LLMs. Every page gets a noindex and nofollow tag, and the
+          # files that invite crawlers are removed: the LLM indexes, the sitemaps, and the sitemap link on each page.
           build-cmd: |
             npm run build
-            find dist -name '*.html' -exec sed -i '0,/<head>/s//<head><meta name="robots" content="noindex">/' {} +
+            rm -f dist/llms*.txt dist/sitemap*.xml
+            find dist -name '*.html' -exec sed -i -e '0,/<head>/s//<head><meta name="robots" content="noindex, nofollow">/' -e 's|<link rel="sitemap"[^>]*>||' {} +
         env:
           # The site is served from a subpath, such as /graphing-library-docs/
           DOCS_SITE: ${{ steps.pages.outputs.origin }}

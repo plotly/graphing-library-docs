@@ -6,6 +6,8 @@
     "permalink": "/ggplot2/contour-plots/",
     "section": "scientific",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/contour-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -37,6 +39,8 @@
     "permalink": "/ggplot2/error-bars/",
     "section": "statistical",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/error-bars.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -63,6 +67,8 @@
     "permalink": "/ggplot2/animations/",
     "section": "animations",
     "order": 1,
+    "thumbnail": "thumbnail/animations.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -119,6 +125,8 @@
     "permalink": "/ggplot2/ml-regression/",
     "section": "ai_ml",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/ml-regression.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -145,6 +153,8 @@
     "permalink": "/ggplot2/plot-data-from-csv/",
     "section": "advanced_opt",
     "order": 1,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -166,6 +176,8 @@
     "permalink": "/ggplot2/line-and-scatter/",
     "section": "basic",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/line-and-scatter.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -237,6 +249,8 @@
     "permalink": "/ggplot2/time-series/",
     "section": "financial",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/time-series.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -278,6 +292,8 @@
     "permalink": "/ggplot2/box-plots/",
     "section": "statistical",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/box-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -339,6 +355,8 @@
     "permalink": "/ggplot2/cumulative-animations/",
     "section": "animations",
     "order": 2,
+    "thumbnail": "thumbnail/apple_stock_animation.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -370,6 +388,8 @@
     "permalink": "/ggplot2/heatmaps/",
     "section": "statistical",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/heatmaps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -426,6 +446,8 @@
     "permalink": "/ggplot2/knn-classification/",
     "section": "ai_ml",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/knn-classification.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -467,6 +489,8 @@
     "permalink": "/ggplot2/random-walk/",
     "section": "advanced_opt",
     "order": 2,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -493,6 +517,8 @@
     "permalink": "/ggplot2/bar-charts/",
     "section": "basic",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/bar-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -549,6 +575,8 @@
     "permalink": "/ggplot2/histograms/",
     "section": "statistical",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/histograms.png",
+    "math": false,
     "redirect_from": [
       "/ggplot2/histograms/"
     ],
@@ -587,6 +615,8 @@
     "permalink": "/ggplot2/roc-and-pr-curves/",
     "section": "ai_ml",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/ml-roc-pr.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -623,6 +653,8 @@
     "permalink": "/ggplot2/waterfall-charts/",
     "section": "financial",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/waterfall-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -649,6 +681,8 @@
     "permalink": "/ggplot2/bubble-maps/",
     "section": "maps",
     "order": 4,
+    "thumbnail": "thumbnail/bubble-map.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -675,6 +709,8 @@
     "permalink": "/ggplot2/distplot/",
     "section": "statistical",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/distplot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -731,6 +767,8 @@
     "permalink": "/ggplot2/funnel-charts/",
     "section": "financial",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/funnel-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -752,6 +790,8 @@
     "permalink": "/ggplot2/pca-visualization/",
     "section": "ai_ml",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/pca-visualization.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -778,6 +818,8 @@
     "permalink": "/ggplot2/smoothing/",
     "section": "advanced_opt",
     "order": 4,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -809,6 +851,8 @@
     "permalink": "/ggplot2/2D-Histogram/",
     "section": "statistical",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/2D-Histogram.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -850,6 +894,8 @@
     "permalink": "/ggplot2/bubble-charts/",
     "section": "basic",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/bubble-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -881,6 +927,8 @@
     "permalink": "/ggplot2/log-plot/",
     "section": "scientific",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/log-plot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -907,6 +955,8 @@
     "permalink": "/ggplot2/ohlc-charts/",
     "section": "financial",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/ohlc-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -928,6 +978,8 @@
     "permalink": "/ggplot2/dendrogram/",
     "section": "scientific",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/dendrogram.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -969,6 +1021,8 @@
     "permalink": "/ggplot2/dot-plots/",
     "section": "basic",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/dot-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1040,6 +1094,8 @@
     "permalink": "/ggplot2/splom/",
     "section": "statistical",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/splom.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1076,6 +1132,8 @@
     "permalink": "/ggplot2/choropleth-maps/",
     "section": "maps",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/choropleth-maps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1102,6 +1160,8 @@
     "permalink": "/ggplot2/facet-plots/",
     "section": "statistical",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/facet-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1153,6 +1213,8 @@
     "permalink": "/ggplot2/filled-area-plots/",
     "section": "basic",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/filled-area-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1184,6 +1246,8 @@
     "permalink": "/ggplot2/bullet-charts/",
     "section": "financial",
     "order": 8,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/bullet-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1210,6 +1274,8 @@
     "permalink": "/ggplot2/horizontal-bar-charts/",
     "section": "basic",
     "order": 8,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/horizontal-bar-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1231,6 +1297,8 @@
     "permalink": "/ggplot2/configuration-options/",
     "section": "file_settings",
     "order": 9,
+    "thumbnail": "thumbnail/modebar-icons.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1247,6 +1315,8 @@
     "permalink": "/ggplot2/gantt/",
     "section": "basic",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/gantt.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1268,6 +1338,8 @@
     "permalink": "/ggplot2/parallel-coordinates-plot/",
     "section": "scientific",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/parallel-coordinates-plot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1304,6 +1376,8 @@
     "permalink": "/ggplot2/pareto-plots/",
     "section": "financial",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/pareto-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1325,6 +1399,8 @@
     "permalink": "/ggplot2/maps-sf/",
     "section": "maps",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/maps-sf.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1361,6 +1437,8 @@
     "permalink": "/ggplot2/quiver-plots/",
     "section": "scientific",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/quiver-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1387,6 +1465,8 @@
     "permalink": "/ggplot2/setting-graph-size/",
     "section": "file_settings",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/setting-graph-size.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1418,6 +1498,8 @@
     "permalink": "/ggplot2/violin/",
     "section": "statistical",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/violin.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1474,6 +1556,8 @@
     "permalink": "/ggplot2/tick-formatting/",
     "section": "file_settings",
     "order": 11,
+    "thumbnail": "thumbnail/tick-formatting.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1490,6 +1574,8 @@
     "permalink": "/ggplot2/scatter-plots-on-maps/",
     "section": "maps",
     "order": 11,
+    "thumbnail": "thumbnail/scatter-plot-on-maps.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1516,6 +1602,8 @@
     "permalink": "/ggplot2/figure-labels/",
     "section": "file_settings",
     "order": 12,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/figure-labels.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1552,6 +1640,8 @@
     "permalink": "/ggplot2/axes/",
     "section": "file_settings",
     "order": 13,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/axes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1613,6 +1703,8 @@
     "permalink": "/ggplot2/treemaps/",
     "section": "basic",
     "order": 13,
+    "thumbnail": "thumbnail/treemap.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1644,6 +1736,8 @@
     "permalink": "/ggplot2/legend/",
     "section": "file_settings",
     "order": 14,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/legends.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1690,6 +1784,8 @@
     "permalink": "/ggplot2/strip-charts/",
     "section": "statistical",
     "order": 14,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/strip-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1736,6 +1832,8 @@
     "permalink": "/ggplot2/continuous-error-bars/",
     "section": "statistical",
     "order": 15,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/continuous-error-bars.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1767,6 +1865,8 @@
     "permalink": "/ggplot2/radar-chart/",
     "section": "scientific",
     "order": 17,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/radar.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1798,6 +1898,8 @@
     "permalink": "/ggplot2/stem-plots/",
     "section": "statistical",
     "order": 17,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/stem-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1819,6 +1921,8 @@
     "permalink": "/ggplot2/marker-style/",
     "section": "file_settings",
     "order": 19,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/marker-style.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1860,6 +1964,8 @@
     "permalink": "/ggplot2/colorscales/",
     "section": "file_settings",
     "order": 20,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/colorscales.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1896,6 +2002,8 @@
     "permalink": "/ggplot2/stair-plots/",
     "section": "basic",
     "order": 20,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/stair-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1917,6 +2025,8 @@
     "permalink": "/ggplot2/bubblecloud/",
     "section": "basic",
     "order": 21,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/bubblecloud.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1958,6 +2068,8 @@
     "permalink": "/ggplot2/text-and-annotations/",
     "section": "file_settings",
     "order": 21,
+    "thumbnail": "thumbnail/text-and-annotations.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2024,6 +2136,8 @@
     "permalink": "/ggplot2/line-charts/",
     "section": "file_settings",
     "order": 22,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/line-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2070,6 +2184,8 @@
     "permalink": "/ggplot2/hover-text-and-formatting/",
     "section": "base",
     "order": 23,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2101,6 +2217,8 @@
     "permalink": "/ggplot2/shapes/",
     "section": "file_settings",
     "order": 24,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/shapes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2147,6 +2265,8 @@
     "permalink": "/ggplot2/horizontal-vertical-shapes/",
     "section": "file_settings",
     "order": 36,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/horizontal-vertical-shapes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2188,6 +2308,8 @@
     "permalink": "/ggplot2/dumbbell-plots/",
     "section": "basic",
     "order": 9999,
+    "thumbnail": "/all_static/images/thumbnails/ggplot2/dumbbell-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2219,6 +2341,8 @@
     "permalink": "/ggplot2/getting-started/",
     "section": "base",
     "order": 9999,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [
       "/ggplot2/user-guide/",
       "/ggplot2/ggdendro-dendrograms/",

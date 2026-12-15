@@ -1,6 +1,7 @@
 ---
 name: Scientific Charts
 description: Examples of scientific charts in Python with Plotly.
+summary: Access interactive examples and code snippets for domain-specific visualizations. Build heatmaps, contour plots, ternary plots, and log plots.
 permalink: python/scientific-charts/
 thumbnail: thumbnail/mixed.jpg
 children:

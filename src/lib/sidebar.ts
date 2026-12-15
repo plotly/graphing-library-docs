@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import type { StarlightSidebarTopicsUserConfig } from "starlight-sidebar-topics";
 import { CONTENT_DIR, parseFrontMatter, permalinkUrl, readRegistry, requiredField } from "../../lib/markdown.ts";
-import { LEGACY_LIBRARIES, SECTION_LABELS, SECTION_ORDER, legacyLandingPath, readLegacyPages, type LegacyLibrary } from "../../lib/legacy.ts";
+import { LEGACY_LIBRARIES, LEGACY_OVERVIEW_PATH, legacyLandingPath, legacySections, readLegacyPages, type LegacyLibrary } from "../../lib/legacy.ts";
 import type { NavGroup, NavLink } from "../../lib/reference/pages.ts";
 import type { PageData } from "../../lib/types.ts";
 
@@ -31,29 +31,22 @@ function childrenOf(page: PageFile): PageFile[] {
 }
 
 /**
- * The sidebar group for the tutorials of one legacy library, with one collapsed group for each section.
+ * The sidebar entries for the tutorials of one legacy library: its landing page, then one collapsed group for each section.
  *
- * @returns The group, or `undefined` before the library has been imported
+ * @returns The entries, or an empty list before the library has been imported
  */
-export function legacyTutorialGroup(library: LegacyLibrary): NavGroup | undefined {
+function legacyTutorialItems(library: LegacyLibrary): (NavGroup | NavLink)[] {
   const pages = readLegacyPages(library.key);
-  if (!pages.length) return undefined;
-  const sections = [...new Set(pages.map((page) => page.section))].sort((a, b) => (SECTION_ORDER.indexOf(a) + 1 || 99) - (SECTION_ORDER.indexOf(b) + 1 || 99));
-  return {
-    label: `${library.name} tutorials`,
-    collapsed: true,
-    items: [
-      { label: "All tutorials", link: legacyLandingPath(library.key) },
-      ...sections.map((section) => ({
-        label: SECTION_LABELS[section] ?? section,
-        collapsed: true,
-        items: pages.filter((page) => page.section === section).map((page) => ({ label: page.name, link: page.permalink })),
-      })),
-    ],
-  };
+  if (!pages.length) return [];
+  return [
+    { label: "Overview", link: legacyLandingPath(library.key) },
+    ...legacySections(pages).map((section) => ({
+      label: section.label,
+      collapsed: true,
+      items: section.pages.map((page) => ({ label: page.name, link: page.permalink })),
+    })),
+  ];
 }
-
-export { LEGACY_LIBRARIES };
 
 /** Link of the first page in a group, which the topic tab opens */
 function firstLink(group: NavGroup): string {
@@ -76,17 +69,27 @@ const lowercaseWords = (text: string): string =>
     .map((word) => (/\d/.test(word) ? word : word.toLowerCase()))
     .join(" ");
 
+/** Link attribute that marks the topic of a legacy library. The sidebar shows no tab for such a topic. */
+export const LEGACY_TOPIC_ATTRIBUTE = "data-legacy";
+
+/** Label of the tab that opens the libraries page */
+const LIBRARIES_TOPIC_LABEL = "All libraries";
+
+/** Label of the tab that opens the list of legacy libraries. The tab is current on every legacy page. */
+export const LEGACY_LIBRARIES_TOPIC_LABEL = "Legacy libraries";
+
 const urlOf = (page: PageFile): string => permalinkUrl(requiredField(page.data, "permalink", page.file));
 const nameOf = (page: PageFile): string => requiredField(page.data, "name", page.file);
 
 /**
- * Topics for every hosted library with content, in registry order, plus the libraries page.
+ * Topics for every hosted library with content, in registry order, plus the legacy libraries and the libraries page.
  *
  * @param reference - Figure reference group for each library, keyed by registry name. The group closes the
  * library's sidebar. A library with a reference group and no content yet gets a topic that holds only the group.
- * @param legacy - Entries for the legacy libraries, such as links to their tutorials and their reference groups. They share one "Legacy libraries" topic.
+ * @param legacyReference - Figure reference group for each legacy library that has one, keyed by registry name. Each
+ * legacy library gets a topic with its tutorials and this group. A legacy topic carries `LEGACY_TOPIC_ATTRIBUTE`.
  */
-export function buildTopics(reference: Record<string, NavGroup> = {}, legacy: (NavGroup | NavLink)[] = []): StarlightSidebarTopicsUserConfig {
+export function buildTopics(reference: Record<string, NavGroup> = {}, legacyReference: Record<string, NavGroup> = {}): StarlightSidebarTopicsUserConfig {
   const registry = readRegistry();
   const topics: StarlightSidebarTopicsUserConfig = [];
   for (const [key, lib] of Object.entries(registry.libraries)) {
@@ -109,7 +112,8 @@ export function buildTopics(reference: Record<string, NavGroup> = {}, legacy: (N
         { label: "Overview", link: urlOf(root) },
         ...childrenOf(root).map((section) => ({
           label: nameOf(section),
-          collapsed: false,
+          // Starlight still opens the section that holds the current page
+          collapsed: true,
           items: [
             { label: `All ${lowercaseWords(nameOf(section))}`, link: urlOf(section) },
             ...childrenOf(section).map((page) => ({ label: nameOf(page), link: urlOf(page) })),
@@ -119,9 +123,21 @@ export function buildTopics(reference: Record<string, NavGroup> = {}, legacy: (N
       ],
     });
   }
-  if (legacy.length) topics.push({ id: "legacy", label: "Legacy libraries", link: firstLink({ label: "Legacy libraries", items: legacy }), items: legacy });
+  for (const library of LEGACY_LIBRARIES) {
+    const group = legacyReference[library.key];
+    const items = [...legacyTutorialItems(library), ...(group ? [{ ...group, label: "Figure reference" }] : [])];
+    if (!items.length) continue;
+    topics.push({
+      id: `legacy-${library.key}`,
+      label: library.name,
+      link: firstLink({ label: library.name, items }),
+      items,
+      attrs: { [LEGACY_TOPIC_ATTRIBUTE]: "" },
+    });
+  }
   // A topic with a link and no items skips the plugin's base handling, so the link carries the base itself
   const base = (process.env.DOCS_BASE ?? "/").replace(/\/+$/, "");
-  topics.push({ label: "All libraries", link: `${base}/libraries/` });
+  topics.push({ label: LEGACY_LIBRARIES_TOPIC_LABEL, link: `${base}${LEGACY_OVERVIEW_PATH}` });
+  topics.push({ label: LIBRARIES_TOPIC_LABEL, link: `${base}/libraries/` });
   return topics;
 }

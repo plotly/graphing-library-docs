@@ -1,6 +1,7 @@
 ---
 name: Fundamentals
 description: Examples of fundamentals in Python with Plotly.
+summary: Explore step-by-step tutorials and code examples for figure structures, updating figures, displaying figures, and framework integrations to master our Python graphing library.
 permalink: python/plotly-fundamentals/
 thumbnail: thumbnail/mixed.jpg
 children:

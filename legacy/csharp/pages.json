@@ -6,6 +6,8 @@
     "permalink": "/csharp/creating-and-updating-figures/",
     "section": "file_settings",
     "order": 2,
+    "thumbnail": "thumbnail/creating-and-updating-figures.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -37,6 +39,8 @@
     "permalink": "/csharp/bar-charts/",
     "section": "basic",
     "order": 3,
+    "thumbnail": "thumbnail/bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   }

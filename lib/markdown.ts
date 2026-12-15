@@ -49,6 +49,26 @@ export function renderPin(pageId: string): string {
   return version;
 }
 
+/** A quoted string that starts and ends with `$` and holds a TeX command, as plotly.js expects for a math label. HTML can escape the quotes. */
+const MATH_LABEL = /(?:["'`]|&quot;|&#39;|&#x27;)\$[^\n]*?\\[a-zA-Z][^\n]*?\$(?:["'`]|&quot;|&#39;|&#x27;)/;
+
+/** Tell whether a page body has a math label, so the page needs MathJax */
+export function usesMath(text: string): boolean {
+  return MATH_LABEL.test(text);
+}
+
+/**
+ * The MathJax script that typesets math labels for one plotly.js release.
+ *
+ * plotly.js 1.x supports only MathJax 2. Later releases support MathJax 3.
+ *
+ * @param plotlyJs - plotly.js release that draws the page, for example `1.58.4`
+ * @returns The URL of the script, which must load before the figures draw
+ */
+export function mathJaxScript(plotlyJs: string): string {
+  return plotlyJs.startsWith("1.") ? "https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" : "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js";
+}
+
 /** The library releases an artifact of one page was established with: plotly.js, and plotly.py for Python pages */
 export function baselineFor(pageId: string): Record<string, string> {
   const key = pageId.split("/")[0] ?? "";

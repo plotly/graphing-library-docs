@@ -1,6 +1,7 @@
 ---
 name: Statistical Charts
 description: Examples of statistical charts in Python with Plotly.
+summary: Browse code tutorials and live previews for complex data analysis, featuring box plots, histograms, error bars, and 2D density plots.
 permalink: python/statistical-charts/
 thumbnail: thumbnail/mixed.jpg
 children:

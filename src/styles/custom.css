@@ -116,12 +116,24 @@ h1#_top :is(strong, b) { font-weight: inherit; }
 .starlight-aside__title { color: var(--plotly-heading); }
 
 /* Inline code framed like a code block: the shared gray with the same hairline border */
-.sl-markdown-content code:not(:where(.not-content *)) {
+.sl-markdown-content :not(pre) > code:not(:where(.not-content *)) {
   padding: 1px 6px;
   border: 1px solid var(--sl-color-hairline);
   border-radius: 4px;
   background: var(--plotly-code-bg);
 }
+
+/* A code block in a legacy page is plain HTML that Expressive Code never saw. It gets the same frame, font and gray. */
+.sl-markdown-content pre:not(:where(.not-content *)) {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 6px;
+  background: var(--plotly-code-bg);
+  font-family: var(--__sl-font-mono);
+  font-size: var(--sl-text-code);
+  line-height: 1.65;
+}
+.sl-markdown-content pre:not(:where(.not-content *)) > code { font: inherit; }
 
 /* Examples: figure frames share the code block gray and 6px corners */
 .example { margin: 0.5rem 0 2.5rem; }
@@ -141,6 +153,23 @@ h1#_top :is(strong, b) { font-weight: inherit; }
 .notice { background: var(--plotly-callout-bg); border: 1px solid var(--plotly-callout-border); border-radius: 6px; padding: 0.75rem 1rem; margin: 1rem 0; }
 
 /* Cards on section pages */
+/* Overview of a library: a heading per section, then a row of thumbnails like the old site */
+.overview-section { margin-top: 2.5rem; }
+.overview-section header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.sl-markdown-content .overview-section h2 { margin: 0; font-size: var(--sl-text-h3); }
+.sl-markdown-content .overview-section h2 a { color: var(--plotly-heading); text-decoration: none; }
+.sl-markdown-content .overview-section h2 a:hover { color: var(--sl-color-accent); }
+.overview-more { font-size: var(--sl-text-sm); white-space: nowrap; }
+.overview-section > p { margin-top: 0.5rem; color: var(--sl-color-gray-2); }
+.sl-markdown-content .overview-grid { list-style: none; padding: 0; margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr)); gap: 1rem; }
+.sl-markdown-content .overview-grid li { margin: 0; }
+.overview-grid a { display: flex; flex-direction: column; gap: 0.5rem; text-decoration: none; color: var(--sl-color-text); font-size: var(--sl-text-sm); font-weight: 600; text-align: center; }
+.overview-grid img, .overview-placeholder { width: 100%; aspect-ratio: 1; border: 1px solid var(--sl-color-hairline); border-radius: 6px; }
+.overview-grid img { object-fit: cover; background: #fff; }
+.overview-placeholder { display: grid; place-items: center; background: var(--plotly-code-bg); color: var(--sl-color-gray-3); }
+.overview-grid a:hover :is(img, .overview-placeholder) { border-color: var(--sl-color-accent); }
+.overview-grid a:hover span { color: var(--sl-color-accent); }
+
 .cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
 .cards li { margin: 0; }
 .cards a { display: block; padding: 1rem; border: 1px solid var(--sl-color-hairline); border-radius: 6px; text-decoration: none; color: var(--sl-color-text); background: var(--plotly-code-bg); height: 100%; font-weight: 400; }
@@ -273,3 +302,16 @@ header.header { border-bottom: 1px solid var(--sl-color-hairline); }
   stroke: var(--sl-color-white) !important;
   stroke-opacity: 0.55 !important;
 }
+
+/* Text that an interactive example writes below its figure. The minimum height keeps the page from jumping. */
+.example-output { min-height: 3em; margin: 0.5rem 0 0; font-size: 0.875rem; }
+
+/* The page banner marks legacy documentation as deprecated, so it uses the caution colors rather than the accent */
+.sl-banner {
+  --sl-color-banner-bg: var(--sl-color-orange-low);
+  --sl-color-banner-text: var(--sl-color-orange-high);
+  border-bottom: 1px solid var(--sl-color-orange);
+  font-size: var(--sl-text-sm);
+  box-shadow: none;
+}
+.sl-banner a { text-decoration: underline; }

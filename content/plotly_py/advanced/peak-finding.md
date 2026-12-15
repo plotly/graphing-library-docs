@@ -2,7 +2,6 @@
 name: Peak Finding
 description: Learn how to find peaks and valleys on datasets in Python
 permalink: python/peak-finding/
-thumbnail: /images/static-image
 ---
 
 ## Imports

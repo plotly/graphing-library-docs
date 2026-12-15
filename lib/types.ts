@@ -14,6 +14,8 @@ export interface PageData {
   status?: "current" | "deprecated";
   superseded_by?: string;
   children?: string[];
+  /** Text that the overview of a library shows under the heading of this section */
+  summary?: string;
   [key: string]: unknown;
 }
 

@@ -2,7 +2,6 @@
 name: LaTeX
 description: How to add LaTeX to python graphs.
 permalink: python/LaTeX/
-thumbnail: thumbnail/latex.jpg
 ---
 
 ## LaTeX Typesetting

@@ -47,7 +47,7 @@ export interface NavGroup {
   items: (NavLink | NavGroup)[];
 }
 
-const referencePath = (language: ReferenceLanguage, slug?: string): string => `/${language}/reference/${slug ? `${slug}/` : ""}`;
+export const referencePath = (language: ReferenceLanguage, slug?: string): string => `/${language}/reference/${slug ? `${slug}/` : ""}`;
 
 /** Every reference page for one language, in navigation order */
 export function referencePages(language: ReferenceLanguage, schema: Schema): ReferencePage[] {

@@ -9,6 +9,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { mathJaxScript } from "./markdown.ts";
 
 export const LEGACY_ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "legacy");
 
@@ -23,6 +24,13 @@ export interface LegacyPage {
   /** The `display_as` value of the Jekyll page, which groups pages into sections */
   section: string;
   order: number;
+  /**
+   * Card image: a path under https://images.plot.ly/plotly-documentation/, or a site path that starts with `/`.
+   * Null when the page has none.
+   */
+  thumbnail: string | null;
+  /** True when the page has a math label, so the page needs MathJax */
+  math: boolean;
   redirect_from: string[];
   headings: { depth: number; slug: string; text: string }[];
 }
@@ -71,6 +79,25 @@ export const SECTION_LABELS: Record<string, string> = {
 /** Display order of the sections */
 export const SECTION_ORDER = Object.keys(SECTION_LABELS);
 
+/**
+ * Group the pages of a legacy library into sections, in display order.
+ *
+ * Two `display_as` values can share a label, such as `advanced` and `advanced_opt`. Their pages form one section.
+ *
+ * @param pages - Pages from `readLegacyPages`, in their order inside each section
+ * @returns One entry per label, with the anchor of its heading on the landing page
+ */
+export function legacySections(pages: LegacyPage[]): { label: string; anchor: string; pages: LegacyPage[] }[] {
+  const labelOf = (section: string) => SECTION_LABELS[section] ?? section;
+  const rank = (section: string) => SECTION_ORDER.indexOf(section) + 1 || 99;
+  const sections = [...new Set(pages.map((p) => p.section))].sort((a, b) => rank(a) - rank(b));
+  return [...new Set(sections.map(labelOf))].map((label) => ({
+    label,
+    anchor: label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""),
+    pages: pages.filter((p) => labelOf(p.section) === label),
+  }));
+}
+
 /** The pages of one legacy library, or an empty list before the first import */
 export function readLegacyPages(key: string): LegacyPage[] {
   const file = path.join(LEGACY_ROOT, key, "pages.json");
@@ -79,6 +106,24 @@ export function readLegacyPages(key: string): LegacyPage[] {
 
 /** Landing path of a legacy library, for example `/r/` */
 export const legacyLandingPath = (key: string): string => `/${key}/`;
+
+/** Site path of the page that lists every legacy library */
+export const LEGACY_OVERVIEW_PATH = "/legacy/";
+
+/**
+ * Banner for every page of a legacy library, which states that the documentation is legacy and deprecated.
+ *
+ * @param name - Display name of the library, such as `R`
+ * @param community - URL of the library's community home, if the registry has one
+ * @param base - Site base path without a trailing slash, or an empty string
+ * @returns The `banner` field of a Starlight page
+ */
+export function legacyBanner(name: string, community: string | undefined, base: string): { content: string } {
+  const home = community ? ` For the current library, see <a href="${community}">${community.replace("https://github.com/", "")}</a>.` : "";
+  return {
+    content: `<strong>Deprecated:</strong> this is legacy documentation for ${name}. Plotly no longer updates it.${home} <a href="${base}${LEGACY_OVERVIEW_PATH}">All legacy libraries</a>`,
+  };
+}
 
 /**
  * Old URLs of legacy pages and where they go now.
@@ -105,11 +150,15 @@ export const legacyBodyPath = (key: string, slug: string): string => path.join(L
  *
  * @param runtime - The library's runtime
  * @param base - Site base path without a trailing slash
+ * @param math - True when the page has a math label, which adds MathJax before plotly.js
  */
-export function legacyHead(runtime: LegacyLibrary["runtime"], base: string): { tag: "script"; attrs: { src: string } }[] {
+export function legacyHead(runtime: LegacyLibrary["runtime"], base: string, math = false): { tag: "script"; attrs: { src: string } }[] {
   const script = (src: string) => ({ tag: "script" as const, attrs: { src } });
+  // MathJax must load before plotly.js draws a figure with a math label
+  const mathJax = (plotlyJs: string) => (math ? [script(mathJaxScript(plotlyJs))] : []);
   // The htmlwidgets runtime needs jQuery, which the old site loaded for every page
-  if (runtime === "htmlwidgets") return [script("https://cdn.plot.ly/plotly-1.58.4.min.js"), script("https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js"), script(`${base}/legacy/r_dependencies.js`)];
-  if (runtime === "amd-shim") return [script("https://cdn.plot.ly/plotly-2.35.3.min.js"), script(`${base}/legacy/legacy-runtime.js`)];
-  return [];
+  if (runtime === "htmlwidgets") return [...mathJax("1.58.4"), script("https://cdn.plot.ly/plotly-1.58.4.min.js"), script("https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js"), script(`${base}/legacy/r_dependencies.js`)];
+  if (runtime === "amd-shim") return [...mathJax("2.35.3"), script("https://cdn.plot.ly/plotly-2.35.3.min.js"), script(`${base}/legacy/legacy-runtime.js`)];
+  // A self-contained page loads its own plotly.js, which is 2.x or later
+  return mathJax("2.0.0");
 }

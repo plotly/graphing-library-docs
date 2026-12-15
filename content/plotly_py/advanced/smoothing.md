@@ -2,7 +2,6 @@
 name: Smoothing
 description: Learn how to perform smoothing using various methods in Python.
 permalink: python/smoothing/
-thumbnail: /images/static-image
 ---
 
 ## Imports

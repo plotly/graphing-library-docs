@@ -1,6 +1,7 @@
 ---
 name: Intro to Animations
 description: An introduction to creating animations with Plotly in Python.
+summary: Explore code tutorials and interactive demos for animating data points, building time-series sliders, and creating smooth transitions to build a dynamic Python graph.
 permalink: python/animations/
 thumbnail: thumbnail/animations.gif
 redirect_from: python/visualizing-mri-volume-slices/

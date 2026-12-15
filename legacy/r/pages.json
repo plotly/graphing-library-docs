@@ -6,6 +6,8 @@
     "permalink": "/r/2D-Histogram/",
     "section": "statistical",
     "order": 1,
+    "thumbnail": "thumbnail/histogram2d.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -16,6 +18,8 @@
     "permalink": "/r/3d-scatter-plots/",
     "section": "3d_charts",
     "order": 1,
+    "thumbnail": "thumbnail/3d-scatter.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -32,6 +36,8 @@
     "permalink": "/r/custom-buttons/",
     "section": "controls",
     "order": 1,
+    "thumbnail": "thumbnail/custom-buttons.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -78,6 +84,8 @@
     "permalink": "/r/choropleth-maps/",
     "section": "maps",
     "order": 1,
+    "thumbnail": "thumbnail/choropleth.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -129,6 +137,8 @@
     "permalink": "/r/filter/",
     "section": "transforms",
     "order": 1,
+    "thumbnail": "thumbnail/filter.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -145,6 +155,8 @@
     "permalink": "/r/animations/",
     "section": "animations",
     "order": 1,
+    "thumbnail": "thumbnail/animations.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -201,6 +213,8 @@
     "permalink": "/r/log-plot/",
     "section": "scientific",
     "order": 1,
+    "thumbnail": "thumbnail/log.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -211,6 +225,8 @@
     "permalink": "/r/map-subplots-and-small-multiples/",
     "section": "multiple_axes",
     "order": 1,
+    "thumbnail": "thumbnail/map-subplots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -232,6 +248,8 @@
     "permalink": "/r/ml-regression/",
     "section": "ai_ml",
     "order": 1,
+    "thumbnail": "thumbnail/ml-regression.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -278,6 +296,8 @@
     "permalink": "/r/plot-data-from-csv/",
     "section": "advanced_opt",
     "order": 1,
+    "thumbnail": "thumbnail/csv.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -299,6 +319,8 @@
     "permalink": "/r/legacy-polar-chart/",
     "section": "legacy_charts",
     "order": 1,
+    "thumbnail": "thumbnail/polar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -335,6 +357,8 @@
     "permalink": "/r/line-and-scatter/",
     "section": "basic",
     "order": 1,
+    "thumbnail": "thumbnail/line-and-scatter.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -396,6 +420,8 @@
     "permalink": "/r/figure-structure/",
     "section": "file_settings",
     "order": 1,
+    "thumbnail": "thumbnail/violin.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -477,6 +503,8 @@
     "permalink": "/r/time-series/",
     "section": "financial",
     "order": 1,
+    "thumbnail": "thumbnail/time-series.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -558,6 +586,8 @@
     "permalink": "/r/3d-line-plots/",
     "section": "3d_charts",
     "order": 2,
+    "thumbnail": "thumbnail/3d-line.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -599,6 +629,8 @@
     "permalink": "/r/box-plots/",
     "section": "statistical",
     "order": 2,
+    "thumbnail": "thumbnail/box.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -665,6 +697,8 @@
     "permalink": "/r/candlestick-charts/",
     "section": "financial",
     "order": 2,
+    "thumbnail": "thumbnail/candlestick.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -716,6 +750,8 @@
     "permalink": "/r/contour-plots/",
     "section": "scientific",
     "order": 2,
+    "thumbnail": "thumbnail/contour.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -782,6 +818,8 @@
     "permalink": "/r/creating-and-updating-figures/",
     "section": "file_settings",
     "order": 2,
+    "thumbnail": "thumbnail/creating-and-updating-figures.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -838,6 +876,8 @@
     "permalink": "/r/cumulative-animations/",
     "section": "animations",
     "order": 2,
+    "thumbnail": "thumbnail/apple_stock_animation.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -874,6 +914,8 @@
     "permalink": "/r/dropdowns/",
     "section": "controls",
     "order": 2,
+    "thumbnail": "thumbnail/dropdown.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -900,6 +942,8 @@
     "permalink": "/r/group-by/",
     "section": "transforms",
     "order": 2,
+    "thumbnail": "thumbnail/groupby.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -916,6 +960,8 @@
     "permalink": "/r/insets/",
     "section": "multiple_axes",
     "order": 2,
+    "thumbnail": "thumbnail/insets.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -932,6 +978,8 @@
     "permalink": "/r/knn-classification/",
     "section": "ai_ml",
     "order": 2,
+    "thumbnail": "thumbnail/knn-classification.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -983,6 +1031,8 @@
     "permalink": "/r/line-charts/",
     "section": "basic",
     "order": 2,
+    "thumbnail": "thumbnail/line-plot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1044,6 +1094,8 @@
     "permalink": "/r/range-slider/",
     "section": "controls",
     "order": 2,
+    "thumbnail": "thumbnail/sliders.jpg",
+    "math": false,
     "redirect_from": [
       "/r/range-sliders-selectors/"
     ],
@@ -1067,6 +1119,8 @@
     "permalink": "/r/scatter-plots-on-maps/",
     "section": "maps",
     "order": 2,
+    "thumbnail": "thumbnail/scatter-plot-on-maps.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1088,6 +1142,8 @@
     "permalink": "/r/3d-subplots/",
     "section": "multiple_axes",
     "order": 3,
+    "thumbnail": "thumbnail/3d-subplots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1109,6 +1165,8 @@
     "permalink": "/r/3d-surface-plots/",
     "section": "3d_charts",
     "order": 3,
+    "thumbnail": "thumbnail/3d-surface.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1130,6 +1188,8 @@
     "permalink": "/r/aggregations/",
     "section": "transforms",
     "order": 3,
+    "thumbnail": "thumbnail/aggregations.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1146,6 +1206,8 @@
     "permalink": "/r/bar-charts/",
     "section": "basic",
     "order": 3,
+    "thumbnail": "thumbnail/bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1237,6 +1299,8 @@
     "permalink": "/r/renderers/",
     "section": "file_settings",
     "order": 3,
+    "thumbnail": "thumbnail/displaying-figures.png",
+    "math": false,
     "redirect_from": [
       "/r/offline/"
     ],
@@ -1270,6 +1334,8 @@
     "permalink": "/r/heatmaps/",
     "section": "scientific",
     "order": 3,
+    "thumbnail": "thumbnail/heatmap.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1280,6 +1346,8 @@
     "permalink": "/r/histograms/",
     "section": "statistical",
     "order": 3,
+    "thumbnail": "thumbnail/histogram.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1296,6 +1364,8 @@
     "permalink": "/r/mapbox-density-heatmaps/",
     "section": "maps",
     "order": 3,
+    "thumbnail": "thumbnail/mapbox-density.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1317,6 +1387,8 @@
     "permalink": "/r/ohlc-charts/",
     "section": "financial",
     "order": 3,
+    "thumbnail": "thumbnail/ohlc.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1353,6 +1425,8 @@
     "permalink": "/r/roc-and-pr-curves/",
     "section": "ai_ml",
     "order": 3,
+    "thumbnail": "thumbnail/ml-roc-pr.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1389,6 +1463,8 @@
     "permalink": "/r/sliders/",
     "section": "controls",
     "order": 3,
+    "thumbnail": "thumbnail/slider2017.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1420,6 +1496,8 @@
     "permalink": "/r/3d-mesh/",
     "section": "3d_charts",
     "order": 4,
+    "thumbnail": "thumbnail/3d-mesh.jpg",
+    "math": false,
     "redirect_from": [
       "/r/3d-mesh-plots/"
     ],
@@ -1453,6 +1531,8 @@
     "permalink": "/r/error-bars/",
     "section": "statistical",
     "order": 4,
+    "thumbnail": "thumbnail/error-bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1489,6 +1569,8 @@
     "permalink": "/r/static-image-export/",
     "section": "file_settings",
     "order": 4,
+    "thumbnail": "thumbnail/static-image-export.png",
+    "math": false,
     "redirect_from": [
       "/ggplot2/embedding-plotly-graphs-in-HTML/"
     ],
@@ -1522,6 +1604,8 @@
     "permalink": "/r/lines-on-maps/",
     "section": "maps",
     "order": 4,
+    "thumbnail": "thumbnail/flight-paths.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1543,6 +1627,8 @@
     "permalink": "/r/network-graphs/",
     "section": "scientific",
     "order": 4,
+    "thumbnail": "thumbnail/net.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1589,6 +1675,8 @@
     "permalink": "/r/pca-visualization/",
     "section": "ai_ml",
     "order": 4,
+    "thumbnail": "thumbnail/ml-pca.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1650,6 +1738,8 @@
     "permalink": "/r/pie-charts/",
     "section": "basic",
     "order": 4,
+    "thumbnail": "thumbnail/pie-chart.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1686,6 +1776,8 @@
     "permalink": "/r/waterfall-charts/",
     "section": "financial",
     "order": 4,
+    "thumbnail": "thumbnail/waterfall-charts.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1707,6 +1799,8 @@
     "permalink": "/r/cone-plot/",
     "section": "3d_charts",
     "order": 5,
+    "thumbnail": "thumbnail/3dcone.png",
+    "math": false,
     "redirect_from": [
       "/r/3d-cone/"
     ],
@@ -1755,6 +1849,8 @@
     "permalink": "/r/bubble-charts/",
     "section": "basic",
     "order": 5,
+    "thumbnail": "thumbnail/bubble.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1821,6 +1917,8 @@
     "permalink": "/r/configuration-options/",
     "section": "file_settings",
     "order": 5,
+    "thumbnail": "thumbnail/modebar-icons.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1897,6 +1995,8 @@
     "permalink": "/r/funnel-charts/",
     "section": "financial",
     "order": 5,
+    "thumbnail": "thumbnail/funnel.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1943,6 +2043,8 @@
     "permalink": "/r/mapbox-layers/",
     "section": "maps",
     "order": 5,
+    "thumbnail": "thumbnail/mapbox-layers.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1979,6 +2081,8 @@
     "permalink": "/r/t-sne-and-umap-projections/",
     "section": "ai_ml",
     "order": 5,
+    "thumbnail": "thumbnail/tsne-umap-projections.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2035,6 +2139,8 @@
     "permalink": "/r/ternary-contour/",
     "section": "scientific",
     "order": 5,
+    "thumbnail": "thumbnail/ternary-contour.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2056,6 +2162,8 @@
     "permalink": "/r/violin/",
     "section": "statistical",
     "order": 5,
+    "thumbnail": "thumbnail/violin.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2072,6 +2180,8 @@
     "permalink": "/r/2d-histogram-contour/",
     "section": "statistical",
     "order": 6,
+    "thumbnail": "thumbnail/hist2dcontour.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2088,6 +2198,8 @@
     "permalink": "/r/streamtube-plot/",
     "section": "3d_charts",
     "order": 6,
+    "thumbnail": "thumbnail/streamtube.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2104,6 +2216,8 @@
     "permalink": "/r/gauge-charts/",
     "section": "financial",
     "order": 6,
+    "thumbnail": "thumbnail/gauge.jpg",
+    "math": false,
     "redirect_from": [
       "/r/gauge-meter/"
     ],
@@ -2132,6 +2246,8 @@
     "permalink": "/r/parallel-coordinates-plot/",
     "section": "scientific",
     "order": 6,
+    "thumbnail": "thumbnail/parcoords.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2163,6 +2279,8 @@
     "permalink": "/r/scattermapbox/",
     "section": "maps",
     "order": 6,
+    "thumbnail": "thumbnail/scatter-mapbox.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2199,6 +2317,8 @@
     "permalink": "/r/setting-graph-size/",
     "section": "file_settings",
     "order": 6,
+    "thumbnail": "thumbnail/sizing.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2220,6 +2340,8 @@
     "permalink": "/r/webgl-vs-svg/",
     "section": "basic",
     "order": 6,
+    "thumbnail": "thumbnail/webgl.jpg",
+    "math": false,
     "redirect_from": [
       "/r/webgl-vs-svg-line-chart/"
     ],
@@ -2248,6 +2370,8 @@
     "permalink": "/r/3d-isosurface-plots/",
     "section": "3d_charts",
     "order": 7,
+    "thumbnail": "thumbnail/isosurface.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2264,6 +2388,8 @@
     "permalink": "/r/bullet-charts/",
     "section": "financial",
     "order": 7,
+    "thumbnail": "thumbnail/bullet.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2295,6 +2421,8 @@
     "permalink": "/r/carpet-plot/",
     "section": "scientific",
     "order": 7,
+    "thumbnail": "thumbnail/carpet.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2341,6 +2469,8 @@
     "permalink": "/r/filled-area-plots/",
     "section": "basic",
     "order": 7,
+    "thumbnail": "thumbnail/area.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2397,6 +2527,8 @@
     "permalink": "/r/tick-formatting/",
     "section": "file_settings",
     "order": 7,
+    "thumbnail": "thumbnail/hover.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2438,6 +2570,8 @@
     "permalink": "/r/mapbox-county-choropleth/",
     "section": "maps",
     "order": 7,
+    "thumbnail": "thumbnail/mapbox-choropleth.png",
+    "math": false,
     "redirect_from": [
       "/r/county-level-choropleth/"
     ],
@@ -2481,6 +2615,8 @@
     "permalink": "/r/splom/",
     "section": "statistical",
     "order": 7,
+    "thumbnail": "thumbnail/splom_image.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2502,6 +2638,8 @@
     "permalink": "/r/trisurf/",
     "section": "3d_charts",
     "order": 8,
+    "thumbnail": "thumbnail/trisurf.jpg",
+    "math": false,
     "redirect_from": [
       "/r/3d-trisurf/"
     ],
@@ -2535,6 +2673,8 @@
     "permalink": "/r/carpet-scatter/",
     "section": "scientific",
     "order": 8,
+    "thumbnail": "thumbnail/scattercarpet.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2566,6 +2706,8 @@
     "permalink": "/r/distplot/",
     "section": "statistical",
     "order": 8,
+    "thumbnail": "thumbnail/distplot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2592,6 +2734,8 @@
     "permalink": "/r/filled-area-on-mapbox/",
     "section": "maps",
     "order": 8,
+    "thumbnail": "thumbnail/area.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2628,6 +2772,8 @@
     "permalink": "/r/horizontal-bar-charts/",
     "section": "basic",
     "order": 8,
+    "thumbnail": "thumbnail/horizontal-bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2664,6 +2810,8 @@
     "permalink": "/r/figure-labels/",
     "section": "file_settings",
     "order": 8,
+    "thumbnail": "thumbnail/figure-labels.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2710,6 +2858,8 @@
     "permalink": "/r/axes/",
     "section": "file_settings",
     "order": 9,
+    "thumbnail": "thumbnail/axes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2776,6 +2926,8 @@
     "permalink": "/r/carpet-contour/",
     "section": "scientific",
     "order": 9,
+    "thumbnail": "thumbnail/contourcarpet.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2812,6 +2964,8 @@
     "permalink": "/r/gantt/",
     "section": "basic",
     "order": 9,
+    "thumbnail": "thumbnail/gantt.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2838,6 +2992,8 @@
     "permalink": "/r/lines-on-mapbox/",
     "section": "maps",
     "order": 9,
+    "thumbnail": "thumbnail/line_mapbox.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2864,6 +3020,8 @@
     "permalink": "/r/legend/",
     "section": "file_settings",
     "order": 10,
+    "thumbnail": "thumbnail/legends.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2930,6 +3088,8 @@
     "permalink": "/r/polar-chart/",
     "section": "scientific",
     "order": 10,
+    "thumbnail": "thumbnail/polar.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2946,6 +3106,8 @@
     "permalink": "/r/maps-sf/",
     "section": "maps",
     "order": 10,
+    "thumbnail": "thumbnail/sf.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2987,6 +3149,8 @@
     "permalink": "/r/sunburst-charts/",
     "section": "basic",
     "order": 10,
+    "thumbnail": "thumbnail/sunburst.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3023,6 +3187,8 @@
     "permalink": "/r/bubble-maps/",
     "section": "maps",
     "order": 11,
+    "thumbnail": "thumbnail/bubble-map.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -3033,6 +3199,8 @@
     "permalink": "/r/multiple-axes/",
     "section": "file_settings",
     "order": 11,
+    "thumbnail": "thumbnail/multiple-axes.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3079,6 +3247,8 @@
     "permalink": "/r/radar-chart/",
     "section": "scientific",
     "order": 11,
+    "thumbnail": "thumbnail/radar.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3095,6 +3265,8 @@
     "permalink": "/r/table/",
     "section": "basic",
     "order": 11,
+    "thumbnail": "thumbnail/table.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3131,6 +3303,8 @@
     "permalink": "/r/dot-plots/",
     "section": "basic",
     "order": 12,
+    "thumbnail": "thumbnail/dot-plot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3147,6 +3321,8 @@
     "permalink": "/r/map-configuration/",
     "section": "maps",
     "order": 12,
+    "thumbnail": "thumbnail/county-level-choropleth.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3208,6 +3384,8 @@
     "permalink": "/r/shapes/",
     "section": "file_settings",
     "order": 12,
+    "thumbnail": "thumbnail/shape.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3244,6 +3422,8 @@
     "permalink": "/r/heatmap-webgl/",
     "section": "scientific",
     "order": 12,
+    "thumbnail": "thumbnail/heatmap-webgl.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3260,6 +3440,8 @@
     "permalink": "/r/dumbbell-plots/",
     "section": "basic",
     "order": 13,
+    "thumbnail": "thumbnail/dumbbell-plot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3276,6 +3458,8 @@
     "permalink": "/r/subplots/",
     "section": "file_settings",
     "order": 13,
+    "thumbnail": "thumbnail/subplots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3302,6 +3486,8 @@
     "permalink": "/r/ternary-plots/",
     "section": "scientific",
     "order": 13,
+    "thumbnail": "thumbnail/ternary.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3323,6 +3509,8 @@
     "permalink": "/r/displaying-images/",
     "section": "scientific",
     "order": 14,
+    "thumbnail": "thumbnail/imshow.jpg",
+    "math": false,
     "redirect_from": [
       "/r/imshow/"
     ],
@@ -3356,6 +3544,8 @@
     "permalink": "/r/graphing-multiple-chart-types/",
     "section": "file_settings",
     "order": 14,
+    "thumbnail": "thumbnail/multiple-chart-type.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3387,6 +3577,8 @@
     "permalink": "/r/sankey-diagram/",
     "section": "basic",
     "order": 14,
+    "thumbnail": "thumbnail/sankey.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3438,6 +3630,8 @@
     "permalink": "/r/marker-style/",
     "section": "file_settings",
     "order": 15,
+    "thumbnail": "thumbnail/marker-style.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3459,6 +3653,8 @@
     "permalink": "/r/treemaps/",
     "section": "basic",
     "order": 15,
+    "thumbnail": "thumbnail/treemap.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3485,6 +3681,8 @@
     "permalink": "/r/text-and-annotations/",
     "section": "file_settings",
     "order": 16,
+    "thumbnail": "thumbnail/text-and-annotations.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3556,6 +3754,8 @@
     "permalink": "/r/hover-text-and-formatting/",
     "section": "file_settings",
     "order": 17,
+    "thumbnail": "thumbnail/hover-text.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3572,6 +3772,8 @@
     "permalink": "/r/images/",
     "section": "file_settings",
     "order": 18,
+    "thumbnail": "thumbnail/images.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3613,6 +3815,8 @@
     "permalink": "/r/builtin-colorscales/",
     "section": "file_settings",
     "order": 19,
+    "thumbnail": "thumbnail/heatmap_colorscale.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3654,6 +3858,8 @@
     "permalink": "/r/discrete-color/",
     "section": "file_settings",
     "order": 20,
+    "thumbnail": "thumbnail/heatmap_colorscale.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3705,6 +3911,8 @@
     "permalink": "/r/styling-figures/",
     "section": "file_settings",
     "order": 21,
+    "thumbnail": "thumbnail/plotly-express.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3741,6 +3949,8 @@
     "permalink": "/r/horizontal-vertical-shapes/",
     "section": "file_settings",
     "order": 22,
+    "thumbnail": "thumbnail/shape.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3782,6 +3992,8 @@
     "permalink": "/r/3d-axes/",
     "section": "file_settings",
     "order": 23,
+    "thumbnail": "thumbnail/theming-and-templates.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3823,6 +4035,8 @@
     "permalink": "/r/3d-hover/",
     "section": "file_settings",
     "order": 24,
+    "thumbnail": "thumbnail/hover-text.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3839,6 +4053,8 @@
     "permalink": "/r/3d-surface-lighting/",
     "section": "file_settings",
     "order": 25,
+    "thumbnail": "thumbnail/3d-surface-color.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3880,6 +4096,8 @@
     "permalink": "/r/LaTeX/",
     "section": "file_settings",
     "order": 26,
+    "thumbnail": "thumbnail/creating-and-updating-figures.png",
+    "math": true,
     "redirect_from": [],
     "headings": [
       {
@@ -3896,6 +4114,8 @@
     "permalink": "/r/logos/",
     "section": "file_settings",
     "order": 27,
+    "thumbnail": "thumbnail/orca-management.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3912,6 +4132,8 @@
     "permalink": "/r/locales/",
     "section": "file_settings",
     "order": 28,
+    "thumbnail": "thumbnail/mapbox-layers.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3938,6 +4160,8 @@
     "permalink": "/r/webgl-text-and-annotations/",
     "section": "file_settings",
     "order": 29,
+    "thumbnail": "thumbnail/webgl.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3959,6 +4183,8 @@
     "permalink": "/r/colorway/",
     "section": "file_settings",
     "order": 30,
+    "thumbnail": "thumbnail/colorway.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3980,6 +4206,8 @@
     "permalink": "/r/troubleshooting/",
     "section": "file_settings",
     "order": 31,
+    "thumbnail": "thumbnail/modebar-icons.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -4016,6 +4244,8 @@
     "permalink": "/r/getting-started/",
     "section": "base",
     "order": 9999,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [
       "/r/user-guide/"
     ],
@@ -4049,6 +4279,8 @@
     "permalink": "/r/github-getting-started-for-data-scientists/",
     "section": "base",
     "order": 9999,
+    "thumbnail": "thumbnail/gitgithub.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -4685,6 +4917,8 @@
     "permalink": "/r/webgl-vs-svg-million-points/",
     "section": "base",
     "order": 9999,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [
       "/r/compare-webgl-svg/"
     ],
@@ -4708,6 +4942,8 @@
     "permalink": "/r/webgl-vs-svg-time-series/",
     "section": "base",
     "order": 9999,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {

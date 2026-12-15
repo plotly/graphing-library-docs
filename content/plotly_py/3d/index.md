@@ -1,6 +1,7 @@
 ---
 name: 3D Charts
 description: Examples of 3d charts in Python with Plotly.
+summary: View high-performance code examples for 3D axes, 3D scatter plots, 3D surface plots, and 3D subplots to enhance your Python graphs.
 permalink: python/3d-charts/
 thumbnail: thumbnail/mixed.jpg
 children:

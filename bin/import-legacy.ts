@@ -10,7 +10,7 @@
  * one `<slug>.html` per page plus `pages.json`. Run it once per library. The result is a snapshot that the build
  * only reads.
  */
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import GithubSlugger from "github-slugger";
 import rehypeRaw from "rehype-raw";
@@ -22,7 +22,7 @@ import { unified } from "unified";
 import { visit } from "unist-util-visit";
 import type { Root } from "mdast";
 import { LEGACY_LIBRARIES, LEGACY_ROOT, type LegacyPage } from "../lib/legacy.ts";
-import { parseFrontMatter } from "../lib/markdown.ts";
+import { parseFrontMatter, usesMath } from "../lib/markdown.ts";
 
 const [key, clone] = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const library = LEGACY_LIBRARIES.find((l) => l.key === key);
@@ -68,6 +68,35 @@ function addHeadingIds(html: string): { html: string; headings: LegacyPage["head
 /** Plotly's styles break inside the page's prose styles, so figure containers opt out of them */
 const keepStylesOut = (html: string) => html.replace(/class="([^"]*\b(?:plotly-graph-div|html-widget)\b[^"]*)"/g, (_m, cls: string) => `class="${cls} not-content"`);
 
+/** Images that pages name in `thumnail_github`, which the site serves from `public/` */
+const GITHUB_THUMBNAILS = "/all_static/images/thumbnails";
+const PUBLIC_DIR = path.join(path.dirname(LEGACY_ROOT), "public");
+const REMOTE_THUMBNAILS = "https://images.plot.ly/plotly-documentation/";
+const remoteChecks = new Map<string, Promise<boolean>>();
+
+/**
+ * Find the card image of a page, and drop an image that does not exist.
+ *
+ * The Jekyll site used `thumbnail` for an image on images.plot.ly. Without it, the site used `thumnail_github`
+ * (spelled that way) for an image under `all_static/images/thumbnails/<language>/` in this repository.
+ * The function sends a HEAD request for each image on images.plot.ly.
+ */
+async function thumbnailOf(data: Record<string, unknown>): Promise<string | null> {
+  if (typeof data.thumbnail === "string" && data.thumbnail) {
+    const name = data.thumbnail;
+    if (!remoteChecks.has(name)) remoteChecks.set(name, fetch(REMOTE_THUMBNAILS + name, { method: "HEAD" }).then((r) => r.ok, () => false));
+    if (await remoteChecks.get(name)) return name;
+    console.log(`note: thumbnail ${name} does not exist; left out`);
+    return null;
+  }
+  if (typeof data.thumnail_github === "string" && data.thumnail_github) {
+    const site = `${GITHUB_THUMBNAILS}/${String(data.language ?? key)}/${data.thumnail_github}`;
+    if (existsSync(path.join(PUBLIC_DIR, site))) return site;
+    console.log(`note: thumbnail ${site} is not in public/; left out`);
+  }
+  return null;
+}
+
 const pages: LegacyPage[] = [];
 const names = readdirSync(sourceDir).filter((f) => /\.(md|html)$/.test(f)).sort();
 for (const file of names) {
@@ -91,6 +120,8 @@ for (const file of names) {
     permalink: `/${permalink}/`,
     section: String(data.display_as ?? "base").replace(/"/g, "").trim(),
     order: Number(data.order ?? 9999),
+    thumbnail: await thumbnailOf(data),
+    math: usesMath(html),
     redirect_from: redirects,
     headings,
   });

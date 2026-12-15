@@ -2,17 +2,24 @@
 /**
  * Starlight's page body, extended for this site.
  *
- * Adds the child-page cards that section pages declare through `children`,
- * a deprecation notice from `status`, and the client script that draws
+ * Adds the child-page cards that section pages declare through `children`.
+ * The root page of a library shows each section with a few of its pages instead.
+ * It also adds a deprecation notice from `status`, and the client script that draws
  * committed figures after plotly.js has loaded from the page head.
  * A legacy page has its body in a file. The component reads the file here.
  */
 import { readFileSync } from "node:fs";
 import Default from "@astrojs/starlight/components/MarkdownContent.astro";
+import { Icon } from "@astrojs/starlight/components";
 import { withBase } from "../lib/with-base.ts";
 const { entry } = Astro.locals.starlightRoute;
 const { childPages = [], hasFigures = false, status, superseded_by, added_in, legacyFile } = entry.data;
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+const THUMBNAIL_BASE = "https://images.plot.ly/plotly-documentation/";
+// A legacy page can name an image that the site serves itself
+const thumbnailUrl = (thumbnail: string) => (thumbnail.startsWith("/") ? withBase(thumbnail) : `${THUMBNAIL_BASE}${thumbnail}`);
+// Only the sections of a library's root page or a legacy landing page carry their pages
+const isOverview = childPages.some((c) => c.pages !== undefined);
 // Legacy pages link to the site by absolute path, so a preview under a subpath needs the base added
 const legacyHtml = legacyFile ? readFileSync(legacyFile, "utf8") : "";
 const legacyBody = base ? legacyHtml.replace(/(href|src)="\/(?!\/)/g, `$1="${base}/`) : legacyHtml;
@@ -23,12 +30,36 @@ const legacyBody = base ? legacyHtml.replace(/(href|src)="\/(?!\/)/g, `$1="${bas
   )}
   {added_in && <p class="badge">Added in plotly.js {added_in}</p>}
   {legacyFile ? <Fragment set:html={legacyBody} /> : <slot />}
-  {childPages.length > 0 && (
+  {isOverview && childPages.map((section) => {
+    // A section without pages of its own, such as Python animations, shows itself as its only card
+    const pages = section.pageCount ? section.pages ?? [] : [{ title: section.title, thumbnail: section.thumbnail, link: section.link }];
+    const more = (section.pageCount ?? 0) > pages.length;
+    return (
+      <section class="overview-section">
+        <header>
+          <h2 id={section.anchor}>{section.link.startsWith("#") ? section.title : <a href={withBase(section.link)}>{section.title}</a>}</h2>
+          {more && <a class="overview-more" href={withBase(section.link)}>More {section.title} »</a>}
+        </header>
+        {section.summary && <p>{section.summary}</p>}
+        <ul class="overview-grid">
+          {pages.map((page) => (
+            <li>
+              <a href={withBase(page.link)}>
+                {page.thumbnail ? <img src={thumbnailUrl(page.thumbnail)} alt="" loading="lazy" /> : <span class="overview-placeholder"><Icon name="document" size="2.5rem" /></span>}
+                <span>{page.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    );
+  })}
+  {!isOverview && childPages.length > 0 && (
     <ul class="cards">
       {childPages.map((c) => (
         <li>
           <a href={withBase(c.link)}>
-            {c.thumbnail && <img src={`https://images.plot.ly/plotly-documentation/${c.thumbnail}`} alt="" loading="lazy" />}
+            {c.thumbnail && <img src={thumbnailUrl(c.thumbnail)} alt="" loading="lazy" />}
             <strong>{c.title}</strong>
             {c.description && <span>{c.description}</span>}
           </a>

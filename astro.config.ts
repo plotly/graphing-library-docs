@@ -11,7 +11,7 @@ import { loadSchema } from "./lib/reference/schema.ts";
 import type { ReferenceLanguage } from "./lib/reference/types.ts";
 import remarkBase from "./lib/remark-base.ts";
 import remarkExamples from "./lib/remark-examples.ts";
-import { buildTopics, legacyTutorialGroup } from "./src/lib/sidebar.ts";
+import { buildTopics } from "./src/lib/sidebar.ts";
 
 // The preview deploy serves from a subpath, so CI sets DOCS_SITE and DOCS_BASE. Production keeps the defaults.
 const site = process.env.DOCS_SITE ?? "https://plotly.com";
@@ -24,13 +24,10 @@ const referenceLanguages = Object.keys(REFERENCE_LANGUAGES) as ReferenceLanguage
 const referenceGroups = Object.fromEntries(
   referenceLanguages.filter((language) => REFERENCE_LANGUAGES[language].topic).map((language) => [REFERENCE_LANGUAGES[language].library, referenceNavigation(language, schema)]),
 );
-// Legacy libraries share one sidebar tab. Each has its tutorials, and R, Julia, MATLAB and F# also have their reference.
-const legacyGroups = LEGACY_LIBRARIES.flatMap((library) => {
-  const reference = referenceLanguages.includes(library.key as ReferenceLanguage)
-    ? [{ ...referenceNavigation(library.key as ReferenceLanguage, schema), label: `${library.name} figure reference` }]
-    : [];
-  return [legacyTutorialGroup(library), ...reference].filter((group) => group !== undefined);
-});
+// Each legacy library has its own sidebar with its tutorials. R, Julia, MATLAB and F# also have their reference.
+const legacyReference = Object.fromEntries(
+  LEGACY_LIBRARIES.filter((library) => referenceLanguages.includes(library.key as ReferenceLanguage)).map((library) => [library.key, referenceNavigation(library.key as ReferenceLanguage, schema)]),
+);
 
 export default defineConfig({
   site,
@@ -85,10 +82,10 @@ export default defineConfig({
         ThemeSelect: "./src/components/ThemeSelect.astro",
       },
       plugins: [
-        // One sidebar topic per hosted library; the home and libraries pages have no topic
-        starlightSidebarTopics(buildTopics(referenceGroups, legacyGroups), {
+        // One sidebar topic per hosted library and per legacy library. The home, libraries and legacy overview pages have no topic.
+        starlightSidebarTopics(buildTopics(referenceGroups, legacyReference), {
           // Page ids carry no base. The libraries page is also matched through its topic link, which a preview base breaks.
-          exclude: ["/", "/libraries", "/libraries/", "/404"],
+          exclude: ["/", "/libraries", "/libraries/", "/legacy", "/legacy/", "/404"],
         }),
         starlightLlmsTxt(),
       ],

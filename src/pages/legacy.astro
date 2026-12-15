@@ -1,0 +1,33 @@
+---
+/**
+ * The overview of the legacy libraries. The legacy libraries have no sidebar tab, so this page is where their
+ * sidebars and breadcrumbs lead back to. The entries come from `registry.json`.
+ */
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import registry from "../../registry.json";
+import { legacyLandingPath, readLegacyPages } from "../../lib/legacy.ts";
+import { REFERENCE_LANGUAGES, referencePath } from "../../lib/reference/pages.ts";
+import type { ReferenceLanguage } from "../../lib/reference/types.ts";
+import { withBase } from "../lib/with-base.ts";
+
+const legacy = Object.entries(registry.libraries as Record<string, any>).filter(([, library]) => library.status === "legacy");
+const hasReference = (key: string): key is ReferenceLanguage => key in REFERENCE_LANGUAGES;
+---
+<StarlightPage frontmatter={{ title: "Legacy libraries", description: "Tutorials and figure reference for the Plotly libraries that are no longer under development." }}>
+  <div class="notice">These libraries are no longer under development. Their tutorials and figure reference are snapshots, and nothing in them will change. Each library's community home has its current code and documentation.</div>
+  <table>
+    <thead><tr><th>Library</th><th>Tutorials</th><th>Figure reference</th><th>Last built</th><th>Renders with</th><th>Community home</th></tr></thead>
+    <tbody>
+      {legacy.map(([key, library]) => (
+        <tr>
+          <td><a href={withBase(legacyLandingPath(key))}>{library.name}</a></td>
+          <td>{readLegacyPages(key).length}</td>
+          <td>{hasReference(key) ? <a href={withBase(referencePath(key, "index"))}>Reference index</a> : "None"}</td>
+          <td>{library.last_built}</td>
+          <td>{library.render ? `plotly.js ${library.render["plotly.js"]}` : "executed HTML"}</td>
+          <td><a href={library.community}>{library.community.replace("https://github.com/", "")}</a></td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</StarlightPage>

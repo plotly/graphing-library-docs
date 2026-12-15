@@ -12,8 +12,8 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import type { Loader, LoaderContext } from "astro/loaders";
-import { LEGACY_LIBRARIES, SECTION_LABELS, SECTION_ORDER, legacyBodyPath, legacyHead, legacyLandingPath, readLegacyPages } from "../../lib/legacy.ts";
-import { CONTENT_DIR, listPages, parseFrontMatter, permalinkUrl, plotlyJsVersion, readRegistry, renderPin, requiredField } from "../../lib/markdown.ts";
+import { LEGACY_LIBRARIES, LEGACY_OVERVIEW_PATH, legacyBanner, legacyBodyPath, legacyHead, legacyLandingPath, legacySections, readLegacyPages } from "../../lib/legacy.ts";
+import { CONTENT_DIR, listPages, mathJaxScript, parseFrontMatter, permalinkUrl, plotlyJsVersion, readRegistry, renderPin, requiredField, usesMath } from "../../lib/markdown.ts";
 import type { PageData } from "../../lib/types.ts";
 
 interface PageFile {
@@ -31,6 +31,19 @@ const registry = readRegistry();
 const JS_VERSION = plotlyJsVersion();
 /** Pages write this token where they show the pinned plotly.js release, so a version bump needs no page edit */
 const VERSION_TOKEN = "{{plotlyjs_version}}";
+/** Number of pages that the overview of a library shows for each section */
+const OVERVIEW_PAGES_PER_SECTION = 5;
+
+/**
+ * Choose the pages that the overview of a library shows for one section.
+ *
+ * @param pages - Pages of the section, in sidebar order
+ * @returns Up to `OVERVIEW_PAGES_PER_SECTION` pages in sidebar order, with pages that have a thumbnail first in line
+ */
+function featuredPages(pages: PageFile[]): PageFile[] {
+  const chosen = new Set([...pages].sort((a, b) => Number(!a.data.thumbnail) - Number(!b.data.thumbnail)).slice(0, OVERVIEW_PAGES_PER_SECTION));
+  return pages.filter((page) => chosen.has(page));
+}
 
 /** Collection id for a permalink: `javascript/bar-charts/` becomes `javascript/bar-charts` */
 export const idFor = (permalink: string): string => String(permalink).replace(/^\/+|\/+$/g, "");
@@ -88,16 +101,24 @@ export function plotlyDocsLoader(): Loader {
         const id = idFor(data.permalink);
         const nameOfPage = (page: PageFile) => requiredField(page.data, "name", page.file);
         const urlOfPage = (page: PageFile) => permalinkUrl(requiredField(page.data, "permalink", page.file));
-        const dir = path.dirname(file);
-        const childPages = (data.children ?? [])
-          .map((child) => byFile.get(path.join(dir, `${child}.md`)))
-          .filter((c): c is PageFile => c !== undefined)
-          .map((c) => ({
+        const childrenOfPage = (page: PageFile) =>
+          (page.data.children ?? []).map((child) => byFile.get(path.join(path.dirname(page.file), `${child}.md`))).filter((c): c is PageFile => c !== undefined);
+        // The root page of a library shows each section with its first pages that have a thumbnail
+        const isRoot = !parentOf.has(file);
+        const childPages = childrenOfPage({ file, data, body: source }).map((c) => {
+          const pages = childrenOfPage(c);
+          return {
             title: nameOfPage(c),
             description: c.data.description ?? "",
+            summary: c.data.summary,
             thumbnail: c.data.thumbnail ?? null,
             link: urlOfPage(c),
-          }));
+            ...(isRoot && {
+              pageCount: pages.length,
+              pages: featuredPages(pages).map((g) => ({ title: nameOfPage(g), thumbnail: g.data.thumbnail ?? null, link: urlOfPage(g) })),
+            }),
+          };
+        });
         // Trail: library root, then each ancestor section, then this page
         const trail: TrailItem[] = [];
         for (let p = parentOf.get(file); p; p = parentOf.get(p.file)) {
@@ -109,7 +130,10 @@ export function plotlyDocsLoader(): Loader {
         const library = path.relative(CONTENT_DIR, file).split(path.sep)[0] ?? "";
         const head: { tag: "script"; attrs: { src: string } }[] = [];
         // Each library pins the plotly.js release that its figures draw with
-        if (runnable) head.push({ tag: "script", attrs: { src: `https://cdn.plot.ly/plotly-${renderPin(`${library}/page`)}.min.js` } });
+        const plotlyJs = renderPin(`${library}/page`);
+        // MathJax must load before plotly.js draws a figure with a math label
+        if (runnable && usesMath(body)) head.push({ tag: "script", attrs: { src: mathJaxScript(plotlyJs) } });
+        if (runnable) head.push({ tag: "script", attrs: { src: `https://cdn.plot.ly/plotly-${plotlyJs}.min.js` } });
         if (library === "plotly_js" && /\bd3\./.test(body)) head.push({ tag: "script", attrs: { src: "https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.17/d3.min.js" } });
 
         const parsed = await context.parseData({
@@ -160,14 +184,17 @@ async function loadLegacyPages(context: LoaderContext): Promise<void> {
     if (!pages.length) continue;
     const head = legacyHead(library.runtime, base);
     const landing = legacyLandingPath(library.key);
-    const common = { head, editUrl: false, pagefind: false };
+    const banner = legacyBanner(library.name, registry.libraries[library.key]?.community, base);
+    const common = { head, editUrl: false, pagefind: false, banner };
     for (const page of pages) {
       const id = idFor(page.permalink);
       const data = {
         ...common,
+        head: page.math ? legacyHead(library.runtime, base, true) : head,
         title: page.name,
         description: page.description || undefined,
         trail: [
+          { label: "Legacy libraries", link: LEGACY_OVERVIEW_PATH },
           { label: library.name, link: landing },
           { label: page.name, link: null },
         ],
@@ -182,23 +209,33 @@ async function loadLegacyPages(context: LoaderContext): Promise<void> {
         rendered: { html: "", metadata: { headings: page.headings, frontmatter: {} } },
       });
     }
-    // The landing page lists the tutorials by section
-    const sections = [...new Set(pages.map((p) => p.section))].sort((a, b) => (SECTION_ORDER.indexOf(a) + 1 || 99) - (SECTION_ORDER.indexOf(b) + 1 || 99));
-    const html = [
-      `<p>The ${library.name} library is no longer under development. These tutorials are a snapshot, and nothing here will change.</p>`,
-      ...sections.map((section) => {
-        const label = SECTION_LABELS[section] ?? section;
-        const items = pages.filter((p) => p.section === section).map((p) => `<li><a href="${base}${p.permalink}">${p.name}</a></li>`);
-        return `<h2 id="${section.replaceAll("_", "-")}">${label}</h2>\n<ul>${items.join("")}</ul>`;
-      }),
-    ].join("\n");
-    const headings = sections.map((section) => ({ depth: 2, slug: section.replaceAll("_", "-"), text: SECTION_LABELS[section] ?? section }));
-    const landingData = { ...common, title: `${library.name} tutorials`, description: `Legacy tutorials for Plotly's ${library.name} library.`, trail: [{ label: library.name, link: null }] };
+    // The landing page shows every tutorial as a card, grouped by section
+    const html = `<p>The ${library.name} library is no longer under development. These tutorials are a snapshot, and nothing here will change.</p>`;
+    const childPages = legacySections(pages).map(({ label, anchor, pages: items }) => ({
+      title: label,
+      description: "",
+      thumbnail: null,
+      link: `#${anchor}`,
+      anchor,
+      pageCount: items.length,
+      pages: items.map((p) => ({ title: p.name, thumbnail: p.thumbnail, link: p.permalink })),
+    }));
+    const headings = childPages.map((c) => ({ depth: 2, slug: c.anchor, text: c.title }));
+    const landingData = {
+      ...common,
+      title: `${library.name} tutorials`,
+      description: `Legacy tutorials for Plotly's ${library.name} library.`,
+      trail: [
+        { label: "Legacy libraries", link: LEGACY_OVERVIEW_PATH },
+        { label: library.name, link: null },
+      ],
+      childPages,
+    };
     context.store.set({
       id: library.key,
       data: await context.parseData({ id: library.key, data: landingData }),
       body: "",
-      digest: context.generateDigest(html),
+      digest: context.generateDigest(html + JSON.stringify(childPages)),
       rendered: { html, metadata: { headings, frontmatter: {} } },
     });
   }

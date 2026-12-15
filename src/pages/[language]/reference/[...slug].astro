@@ -8,6 +8,8 @@
  */
 import type { InferGetStaticPropsType } from "astro";
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import { LEGACY_OVERVIEW_PATH, legacyBanner, legacyLandingPath } from "../../../../lib/legacy.ts";
+import { readRegistry } from "../../../../lib/markdown.ts";
 import { landingIntro, singlePageIntro } from "../../../../lib/reference/intros.ts";
 import { REFERENCE_LANGUAGES, referenceNavigation, referencePages } from "../../../../lib/reference/pages.ts";
 import { renderEverything, renderLayoutSection, renderTrace } from "../../../../lib/reference/render.ts";
@@ -54,8 +56,13 @@ const headings =
     ? [...Object.keys(schema.traces).map((trace) => ({ depth: 2, slug: trace, text: `${trace} traces` })), { depth: 2, slug: "layout", text: "layout" }]
     : [];
 
-const root = page.language === "javascript" ? "/javascript/" : `/${page.language}/reference/index/`;
+// The reference of a legacy library carries the same banner and breadcrumb start as its tutorials
+const registryEntry = readRegistry().libraries[REFERENCE_LANGUAGES[page.language].library];
+const isLegacy = registryEntry?.status === "legacy";
+const banner = isLegacy ? legacyBanner(name, registryEntry?.community, import.meta.env.BASE_URL.replace(/\/$/, "")) : undefined;
+const root = page.language === "javascript" ? "/javascript/" : isLegacy ? legacyLandingPath(page.language) : `/${page.language}/reference/index/`;
 const trail = [
+  ...(isLegacy ? [{ label: "Legacy libraries", link: LEGACY_OVERVIEW_PATH }] : []),
   { label: name, link: root },
   ...(page.kind === "landing" ? [] : [{ label: "Figure reference", link: `/${page.language}/reference/index/` }]),
   { label: page.kind === "landing" ? "Figure reference" : page.title, link: null },
@@ -69,6 +76,7 @@ const trail = [
     // The single page repeats every other page, so searching it would show each attribute twice
     pagefind: page.kind !== "single",
     trail,
+    banner,
   }}
   headings={headings}
 >

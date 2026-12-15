@@ -6,6 +6,8 @@
     "permalink": "/fsharp/contour-plots/",
     "section": "scientific",
     "order": 1,
+    "thumbnail": "thumbnail/contour.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -16,6 +18,8 @@
     "permalink": "/fsharp/error-bars/",
     "section": "statistical",
     "order": 1,
+    "thumbnail": "thumbnail/error-bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -26,6 +30,8 @@
     "permalink": "/fsharp/mapbox-county-choropleth/",
     "section": "maps",
     "order": 1,
+    "thumbnail": "thumbnail/mapbox-choropleth.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -47,6 +53,8 @@
     "permalink": "/fsharp/ml-regression/",
     "section": "ai_ml",
     "order": 1,
+    "thumbnail": "thumbnail/ml-regression.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -57,6 +65,8 @@
     "permalink": "/fsharp/plot-data-from-csv/",
     "section": "advanced_opt",
     "order": 1,
+    "thumbnail": "thumbnail/csv.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -67,6 +77,8 @@
     "permalink": "/fsharp/line-and-scatter/",
     "section": "basic",
     "order": 1,
+    "thumbnail": "thumbnail/line-and-scatter.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -77,6 +89,8 @@
     "permalink": "/fsharp/figure-structure/",
     "section": "file_settings",
     "order": 1,
+    "thumbnail": "thumbnail/violin.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -87,6 +101,8 @@
     "permalink": "/fsharp/time-series/",
     "section": "financial",
     "order": 1,
+    "thumbnail": "thumbnail/time-series.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -97,6 +113,8 @@
     "permalink": "/fsharp/3d-scatter-plots/",
     "section": "3d_charts",
     "order": 2,
+    "thumbnail": "thumbnail/3d-scatter.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -113,6 +131,8 @@
     "permalink": "/fsharp/box-plots/",
     "section": "statistical",
     "order": 2,
+    "thumbnail": "thumbnail/box.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -123,6 +143,8 @@
     "permalink": "/fsharp/candlestick-charts/",
     "section": "financial",
     "order": 2,
+    "thumbnail": "thumbnail/candlestick.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -133,6 +155,8 @@
     "permalink": "/fsharp/creating-and-updating-figures/",
     "section": "file_settings",
     "order": 2,
+    "thumbnail": "thumbnail/creating-and-updating-figures.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -164,6 +188,8 @@
     "permalink": "/fsharp/heatmaps/",
     "section": "scientific",
     "order": 2,
+    "thumbnail": "thumbnail/heatmap.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -174,6 +200,8 @@
     "permalink": "/fsharp/knn-classification/",
     "section": "ai_ml",
     "order": 2,
+    "thumbnail": "thumbnail/knn-classification.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -184,6 +212,8 @@
     "permalink": "/fsharp/line-charts/",
     "section": "basic",
     "order": 2,
+    "thumbnail": "thumbnail/line-plot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -194,6 +224,8 @@
     "permalink": "/fsharp/lines-on-mapbox/",
     "section": "maps",
     "order": 2,
+    "thumbnail": "thumbnail/line_mapbox.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -204,6 +236,8 @@
     "permalink": "/fsharp/bar-charts/",
     "section": "basic",
     "order": 3,
+    "thumbnail": "thumbnail/bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -214,6 +248,8 @@
     "permalink": "/fsharp/renderers/",
     "section": "file_settings",
     "order": 3,
+    "thumbnail": "thumbnail/displaying-figures.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -224,6 +260,8 @@
     "permalink": "/fsharp/filled-area-on-mapbox/",
     "section": "maps",
     "order": 3,
+    "thumbnail": "thumbnail/area.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -234,6 +272,8 @@
     "permalink": "/fsharp/histograms/",
     "section": "statistical",
     "order": 3,
+    "thumbnail": "thumbnail/histogram.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -244,6 +284,8 @@
     "permalink": "/fsharp/animations/",
     "section": "animations",
     "order": 3,
+    "thumbnail": "thumbnail/animations.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -254,6 +296,8 @@
     "permalink": "/fsharp/roc-and-pr-curves/",
     "section": "ai_ml",
     "order": 3,
+    "thumbnail": "thumbnail/ml-roc-pr.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -264,6 +308,8 @@
     "permalink": "/fsharp/waterfall-charts/",
     "section": "financial",
     "order": 3,
+    "thumbnail": "thumbnail/waterfall-charts.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -274,6 +320,8 @@
     "permalink": "/fsharp/funnel-charts/",
     "section": "financial",
     "order": 4,
+    "thumbnail": "thumbnail/funnel.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -284,6 +332,8 @@
     "permalink": "/fsharp/pie-charts/",
     "section": "basic",
     "order": 4,
+    "thumbnail": "thumbnail/pie-chart.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -294,6 +344,8 @@
     "permalink": "/fsharp/ternary-plots/",
     "section": "scientific",
     "order": 4,
+    "thumbnail": "thumbnail/v4-migration.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -304,6 +356,8 @@
     "permalink": "/fsharp/2D-Histogram/",
     "section": "statistical",
     "order": 5,
+    "thumbnail": "thumbnail/histogram2d.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -314,6 +368,8 @@
     "permalink": "/fsharp/bubble-charts/",
     "section": "basic",
     "order": 5,
+    "thumbnail": "thumbnail/bubble.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -324,6 +380,8 @@
     "permalink": "/fsharp/log-plot/",
     "section": "scientific",
     "order": 5,
+    "thumbnail": "thumbnail/log.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -334,6 +392,8 @@
     "permalink": "/fsharp/mapbox-density-heatmaps/",
     "section": "maps",
     "order": 5,
+    "thumbnail": "thumbnail/mapbox-density.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -344,6 +404,8 @@
     "permalink": "/fsharp/ohlc-charts/",
     "section": "financial",
     "order": 5,
+    "thumbnail": "thumbnail/ohlc.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -354,6 +416,8 @@
     "permalink": "/fsharp/splom/",
     "section": "statistical",
     "order": 6,
+    "thumbnail": "thumbnail/splom_image.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -380,6 +444,8 @@
     "permalink": "/fsharp/static-image-export/",
     "section": "file_settings",
     "order": 6,
+    "thumbnail": "thumbnail/static-image-export.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -390,6 +456,8 @@
     "permalink": "/fsharp/choropleth-maps/",
     "section": "maps",
     "order": 7,
+    "thumbnail": "thumbnail/choropleth.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -406,6 +474,8 @@
     "permalink": "/fsharp/filled-area-plots/",
     "section": "basic",
     "order": 7,
+    "thumbnail": "thumbnail/area.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -416,6 +486,8 @@
     "permalink": "/fsharp/horizontal-bar-charts/",
     "section": "basic",
     "order": 8,
+    "thumbnail": "thumbnail/horizontal-bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -426,6 +498,8 @@
     "permalink": "/fsharp/3d-axes/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/3d-axes.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -436,6 +510,8 @@
     "permalink": "/fsharp/3d-bubble-charts/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/3dbubble.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -446,6 +522,8 @@
     "permalink": "/fsharp/3d-cone/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/3dcone.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -456,6 +534,8 @@
     "permalink": "/fsharp/3d-isosurface-plots/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/isosurface.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -466,6 +546,8 @@
     "permalink": "/fsharp/3d-mesh/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/3d-mesh.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -476,6 +558,8 @@
     "permalink": "/fsharp/streamtube-plot/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/streamtube.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -486,6 +570,8 @@
     "permalink": "/fsharp/sunburst-charts/",
     "section": "basic",
     "order": 10,
+    "thumbnail": "thumbnail/sunburst.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -496,6 +582,8 @@
     "permalink": "/fsharp/3d-volume-plots/",
     "section": "3d_charts",
     "order": 11,
+    "thumbnail": "thumbnail/3d-volume-plots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -506,6 +594,8 @@
     "permalink": "/fsharp/setting-graph-size/",
     "section": "file_settings",
     "order": 11,
+    "thumbnail": "thumbnail/sizing.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -516,6 +606,8 @@
     "permalink": "/fsharp/table/",
     "section": "basic",
     "order": 11,
+    "thumbnail": "thumbnail/table.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -526,6 +618,8 @@
     "permalink": "/fsharp/network-graphs/",
     "section": "scientific",
     "order": 12,
+    "thumbnail": "thumbnail/net.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -536,6 +630,8 @@
     "permalink": "/fsharp/sankey-diagram/",
     "section": "basic",
     "order": 12,
+    "thumbnail": "thumbnail/sankey.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -546,6 +642,8 @@
     "permalink": "/fsharp/streamtube-plot/",
     "section": "3d_charts",
     "order": 13,
+    "thumbnail": "thumbnail/streamtube.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -556,6 +654,8 @@
     "permalink": "/fsharp/treemaps/",
     "section": "basic",
     "order": 13,
+    "thumbnail": "thumbnail/treemap.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -582,6 +682,8 @@
     "permalink": "/fsharp/webgl-vs-svg/",
     "section": "basic",
     "order": 14,
+    "thumbnail": "thumbnail/webgl.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -592,6 +694,8 @@
     "permalink": "/fsharp/categorical-axes/",
     "section": "basic",
     "order": 16,
+    "thumbnail": "thumbnail/bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -602,6 +706,8 @@
     "permalink": "/fsharp/multiple-axes/",
     "section": "file_settings",
     "order": 16,
+    "thumbnail": "thumbnail/multiple-axes.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -612,6 +718,8 @@
     "permalink": "/fsharp/colorscales/",
     "section": "file_settings",
     "order": 20,
+    "thumbnail": "thumbnail/heatmap_colorscale.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -622,6 +730,8 @@
     "permalink": "/fsharp/marker-style/",
     "section": "file_settings",
     "order": 20,
+    "thumbnail": "thumbnail/marker-style.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -632,6 +742,8 @@
     "permalink": "/fsharp/hover-text-and-formatting/",
     "section": "file_settings",
     "order": 22,
+    "thumbnail": "thumbnail/hover-text.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -642,6 +754,8 @@
     "permalink": "/fsharp/text-and-annotations/",
     "section": "file_settings",
     "order": 22,
+    "thumbnail": "thumbnail/text-and-annotations.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -652,6 +766,8 @@
     "permalink": "/fsharp/shapes/",
     "section": "file_settings",
     "order": 25,
+    "thumbnail": "thumbnail/shape.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -662,6 +778,8 @@
     "permalink": "/fsharp/builtin-colorscales/",
     "section": "file_settings",
     "order": 27,
+    "thumbnail": "thumbnail/heatmap_colorscale.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -672,6 +790,8 @@
     "permalink": "/fsharp/discrete-color/",
     "section": "file_settings",
     "order": 28,
+    "thumbnail": "thumbnail/heatmap_colorscale.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -682,6 +802,8 @@
     "permalink": "/fsharp/interactive-html-export/",
     "section": "file_settings",
     "order": 31,
+    "thumbnail": "thumbnail/static-image-export.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   }

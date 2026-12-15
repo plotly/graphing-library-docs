@@ -1,6 +1,7 @@
 ---
 name: Maps
 description: Examples of maps in Python with Plotly.
+summary: Learn how to build interactive geographic visualizations with step-by-step code snippets for MapLibre tile maps, tile choropleth maps, lines on maps, and bubble maps.
 permalink: python/maps/
 thumbnail: thumbnail/mixed.jpg
 children:

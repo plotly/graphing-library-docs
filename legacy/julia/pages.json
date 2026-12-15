@@ -6,6 +6,8 @@
     "permalink": "/julia/getting-started-with-chart-studio/",
     "section": "chart_studio",
     "order": 0.1,
+    "thumbnail": "thumbnail/bubble.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -42,6 +44,8 @@
     "permalink": "/julia/3d-axes/",
     "section": "3d_charts",
     "order": 1,
+    "thumbnail": "thumbnail/3d-axes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -83,6 +87,8 @@
     "permalink": "/julia/contour-plots/",
     "section": "scientific",
     "order": 1,
+    "thumbnail": "thumbnail/contour.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -164,6 +170,8 @@
     "permalink": "/julia/custom-buttons/",
     "section": "controls",
     "order": 1,
+    "thumbnail": "thumbnail/custom-buttons.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -174,6 +182,8 @@
     "permalink": "/julia/error-bars/",
     "section": "statistical",
     "order": 1,
+    "thumbnail": "thumbnail/error-bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -190,6 +200,8 @@
     "permalink": "/julia/mixed-subplots/",
     "section": "multiple_axes",
     "order": 1,
+    "thumbnail": "thumbnail/mixed_subplot.JPG",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -200,6 +212,8 @@
     "permalink": "/julia/line-and-scatter/",
     "section": "basic",
     "order": 1,
+    "thumbnail": "thumbnail/line-and-scatter.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/line-and-scatter-plots-tutorial/"
     ],
@@ -228,6 +242,8 @@
     "permalink": "/julia/time-series/",
     "section": "financial",
     "order": 1,
+    "thumbnail": "thumbnail/time-series.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -294,6 +310,8 @@
     "permalink": "/julia/3d-scatter-plots/",
     "section": "3d_charts",
     "order": 2,
+    "thumbnail": "thumbnail/3d-scatter.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -310,6 +328,8 @@
     "permalink": "/julia/box-plots/",
     "section": "statistical",
     "order": 2,
+    "thumbnail": "thumbnail/box.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/box/",
       "/julia/basic_statistics/"
@@ -384,6 +404,8 @@
     "permalink": "/julia/candlestick-charts/",
     "section": "financial",
     "order": 2,
+    "thumbnail": "thumbnail/candlestick.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -394,6 +416,8 @@
     "permalink": "/julia/dropdowns/",
     "section": "controls",
     "order": 2,
+    "thumbnail": "thumbnail/dropdown.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -435,6 +459,8 @@
     "permalink": "/julia/heatmaps/",
     "section": "scientific",
     "order": 2,
+    "thumbnail": "thumbnail/heatmap.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/heatmap/"
     ],
@@ -473,6 +499,8 @@
     "permalink": "/julia/knn-classification/",
     "section": "ai_ml",
     "order": 2,
+    "thumbnail": "thumbnail/knn-classification.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -514,6 +542,8 @@
     "permalink": "/julia/line-charts/",
     "section": "basic",
     "order": 2,
+    "thumbnail": "thumbnail/line-plot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -550,6 +580,8 @@
     "permalink": "/julia/3d-surface-plots/",
     "section": "3d_charts",
     "order": 3,
+    "thumbnail": "thumbnail/3d-surface.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/3d-surface-coloring/"
     ],
@@ -573,6 +605,8 @@
     "permalink": "/julia/bar-charts/",
     "section": "basic",
     "order": 3,
+    "thumbnail": "thumbnail/bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -654,6 +688,8 @@
     "permalink": "/julia/histograms/",
     "section": "statistical",
     "order": 3,
+    "thumbnail": "thumbnail/histogram.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/histogram-tutorial/",
       "/julia/histogram/"
@@ -723,6 +759,8 @@
     "permalink": "/julia/insets/",
     "section": "multiple_axes",
     "order": 3,
+    "thumbnail": "thumbnail/insets.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -739,6 +777,8 @@
     "permalink": "/julia/3d-subplots/",
     "section": "3d_charts",
     "order": 4,
+    "thumbnail": "thumbnail/3d-subplots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -749,6 +789,8 @@
     "permalink": "/julia/click-events/",
     "section": "chart_events",
     "order": 4,
+    "thumbnail": "thumbnail/figurewidget-click-events.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -759,6 +801,8 @@
     "permalink": "/julia/pca-visualization/",
     "section": "ai_ml",
     "order": 4,
+    "thumbnail": "thumbnail/ml-pca.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -815,6 +859,8 @@
     "permalink": "/julia/2D-Histogram/",
     "section": "statistical",
     "order": 5,
+    "thumbnail": "thumbnail/histogram2d.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/2d-histogram/",
       "/julia/2d-histograms/"
@@ -849,6 +895,8 @@
     "permalink": "/julia/3d-camera-controls/",
     "section": "3d_charts",
     "order": 5,
+    "thumbnail": "thumbnail/3d-camera-controls.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -885,6 +933,8 @@
     "permalink": "/julia/bubble-charts/",
     "section": "basic",
     "order": 5,
+    "thumbnail": "thumbnail/bubble.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/bubble-charts-tutorial/"
     ],
@@ -938,6 +988,8 @@
     "permalink": "/julia/LaTeX/",
     "section": "advanced_opt",
     "order": 5,
+    "thumbnail": null,
+    "math": true,
     "redirect_from": [],
     "headings": []
   },
@@ -948,6 +1000,8 @@
     "permalink": "/julia/log-plot/",
     "section": "scientific",
     "order": 5,
+    "thumbnail": "thumbnail/log.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -964,6 +1018,8 @@
     "permalink": "/julia/3d-bubble-charts/",
     "section": "3d_charts",
     "order": 6,
+    "thumbnail": "thumbnail/3dbubble.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -980,6 +1036,8 @@
     "permalink": "/julia/dot-plots/",
     "section": "basic",
     "order": 6,
+    "thumbnail": "thumbnail/dot-plot.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -996,6 +1054,8 @@
     "permalink": "/julia/indicator/",
     "section": "financial",
     "order": 6,
+    "thumbnail": "thumbnail/indicator.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1006,6 +1066,8 @@
     "permalink": "/julia/3d-line-plots/",
     "section": "3d_charts",
     "order": 7,
+    "thumbnail": "thumbnail/3d-line.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1022,6 +1084,8 @@
     "permalink": "/julia/filled-area-plots/",
     "section": "basic",
     "order": 7,
+    "thumbnail": "thumbnail/area.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1043,6 +1107,8 @@
     "permalink": "/julia/gauge-charts/",
     "section": "financial",
     "order": 7,
+    "thumbnail": "thumbnail/gauge.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/gauge-chart/",
       "/julia/gauge-meter/"
@@ -1056,6 +1122,8 @@
     "permalink": "/julia/bullet-charts/",
     "section": "financial",
     "order": 8,
+    "thumbnail": "thumbnail/bullet.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1066,6 +1134,8 @@
     "permalink": "/julia/horizontal-bar-charts/",
     "section": "basic",
     "order": 8,
+    "thumbnail": "thumbnail/horizontal-bar.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1087,6 +1157,8 @@
     "permalink": "/julia/3d-mesh/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "thumbnail/3d-mesh.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1128,6 +1200,8 @@
     "permalink": "/julia/3d-isosurface-plots/",
     "section": "3d_charts",
     "order": 10,
+    "thumbnail": "thumbnail/isosurface.jpg",
+    "math": false,
     "redirect_from": [
       "/julia/isosurfaces-with-marching-cubes/"
     ],
@@ -1166,6 +1240,8 @@
     "permalink": "/julia/configuration-options/",
     "section": "file_settings",
     "order": 10,
+    "thumbnail": "thumbnail/modebar-icons.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1227,6 +1303,8 @@
     "permalink": "/julia/2d-histogram-contour/",
     "section": "statistical",
     "order": 11,
+    "thumbnail": "thumbnail/hist2dcontour.png",
+    "math": false,
     "redirect_from": [
       "/julia/2d-density-plots/"
     ],
@@ -1250,6 +1328,8 @@
     "permalink": "/julia/3d-volume-plots/",
     "section": "3d_charts",
     "order": 11,
+    "thumbnail": "thumbnail/3d-volume-plots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1286,6 +1366,8 @@
     "permalink": "/julia/setting-graph-size/",
     "section": "file_settings",
     "order": 11,
+    "thumbnail": "thumbnail/sizing.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1312,6 +1394,8 @@
     "permalink": "/julia/table/",
     "section": "basic",
     "order": 11,
+    "thumbnail": "thumbnail/table.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1322,6 +1406,8 @@
     "permalink": "/julia/cone-plot/",
     "section": "3d_charts",
     "order": 12,
+    "thumbnail": "thumbnail/3dcone.png",
+    "math": false,
     "redirect_from": [
       "/julia/3d-cone/"
     ],
@@ -1355,6 +1441,8 @@
     "permalink": "/julia/tick-formatting/",
     "section": "file_settings",
     "order": 12,
+    "thumbnail": "thumbnail/tick-formatting.gif",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1365,6 +1453,8 @@
     "permalink": "/julia/network-graphs/",
     "section": "scientific",
     "order": 12,
+    "thumbnail": "thumbnail/net.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1381,6 +1471,8 @@
     "permalink": "/julia/sankey-diagram/",
     "section": "basic",
     "order": 12,
+    "thumbnail": "thumbnail/sankey.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1422,6 +1514,8 @@
     "permalink": "/julia/figure-labels/",
     "section": "file_settings",
     "order": 13,
+    "thumbnail": "thumbnail/figure-labels.png",
+    "math": false,
     "redirect_from": [
       "/julia/font/"
     ],
@@ -1455,6 +1549,8 @@
     "permalink": "/julia/axes/",
     "section": "file_settings",
     "order": 14,
+    "thumbnail": "thumbnail/axes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1506,6 +1602,8 @@
     "permalink": "/julia/carpet-contour/",
     "section": "scientific",
     "order": 14,
+    "thumbnail": "thumbnail/contourcarpet.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1537,6 +1635,8 @@
     "permalink": "/julia/carpet-scatter/",
     "section": "scientific",
     "order": 15,
+    "thumbnail": "thumbnail/scattercarpet.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1568,6 +1668,8 @@
     "permalink": "/julia/continuous-error-bars/",
     "section": "statistical",
     "order": 15,
+    "thumbnail": "thumbnail/error-cont.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1578,6 +1680,8 @@
     "permalink": "/julia/legend/",
     "section": "file_settings",
     "order": 15,
+    "thumbnail": "thumbnail/legends.gif",
+    "math": false,
     "redirect_from": [
       "/julia/horizontal-legend/"
     ],
@@ -1616,6 +1720,8 @@
     "permalink": "/julia/multiple-axes/",
     "section": "file_settings",
     "order": 16,
+    "thumbnail": "thumbnail/multiple-axes.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1626,6 +1732,8 @@
     "permalink": "/julia/polar-chart/",
     "section": "scientific",
     "order": 16,
+    "thumbnail": "thumbnail/polar.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1642,6 +1750,8 @@
     "permalink": "/julia/subplots/",
     "section": "file_settings",
     "order": 17,
+    "thumbnail": "thumbnail/subplots.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1663,6 +1773,8 @@
     "permalink": "/julia/graphing-multiple-chart-types/",
     "section": "file_settings",
     "order": 18,
+    "thumbnail": "thumbnail/multiple-chart-type.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1684,6 +1796,8 @@
     "permalink": "/julia/marker-style/",
     "section": "file_settings",
     "order": 20,
+    "thumbnail": "thumbnail/marker-style.gif",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1725,6 +1839,8 @@
     "permalink": "/julia/embedding-plotly-graphs-in-html/",
     "section": "file_settings",
     "order": 22,
+    "thumbnail": "thumbnail/text-and-annotations.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1735,6 +1851,8 @@
     "permalink": "/julia/text-and-annotations/",
     "section": "file_settings",
     "order": 22,
+    "thumbnail": "thumbnail/text-and-annotations.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1831,6 +1949,8 @@
     "permalink": "/julia/images/",
     "section": "file_settings",
     "order": 24,
+    "thumbnail": "thumbnail/images.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1852,6 +1972,8 @@
     "permalink": "/julia/shapes/",
     "section": "file_settings",
     "order": 25,
+    "thumbnail": "thumbnail/shape.jpg",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1888,6 +2010,8 @@
     "permalink": "/julia/interactive-html-export/",
     "section": "file_settings",
     "order": 31,
+    "thumbnail": "thumbnail/static-image-export.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1919,6 +2043,8 @@
     "permalink": "/julia/getting-started/",
     "section": "base",
     "order": 9999,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {

@@ -91,6 +91,7 @@ A page that no section lists still builds and has a URL, but it appears nowhere 
 ## Process 4: Add a section
 
 1. Create `content/<library>/<section>/index.md` with `name`, `description`, `permalink`, `thumbnail` and an empty or filled `children` list.
+   Add `summary` to show a sentence under the section heading on the library's overview.
 2. Add `<section>/index` to the `children` list of the library's root page, `content/<library>/index.md`.
 3. Add pages with Process 3.
 
@@ -183,6 +184,7 @@ The legacy tutorials are snapshots, so this process is rare.
 
 1. Clone the `built` branch of the upstream repository into a scratch directory outside this repository, for example `git clone --depth 1 -b built https://github.com/plotly/plotly.r-docs`.
 2. Run `node bin/import-legacy.ts <library> <clone>`. The library is `r`, `ggplot2`, `julia`, `matlab`, `fsharp` or `csharp`. The R repository holds `r` and `ggplot2`, and the .NET repository holds `fsharp` and `csharp`.
+   The command sends a HEAD request for each card image on images.plot.ly. If an image does not exist, the command prints a note and leaves the image out.
 3. Run `npm run build`, then `npm run check:redirects`. Look at one page that draws figures.
 4. Commit `legacy/<library>/`.
 

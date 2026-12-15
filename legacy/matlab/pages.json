@@ -6,6 +6,8 @@
     "permalink": "/matlab/3d-bubble-charts/",
     "section": "3d_charts",
     "order": 1,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -42,6 +44,8 @@
     "permalink": "/matlab/axes/",
     "section": "file_settings",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/axes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -123,6 +127,8 @@
     "permalink": "/matlab/choropleth-maps/",
     "section": "maps",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/choropleth-maps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -139,6 +145,8 @@
     "permalink": "/matlab/contour-plots/",
     "section": "scientific",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/contour-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -225,6 +233,8 @@
     "permalink": "/matlab/error-bars/",
     "section": "statistical",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/error-bars.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -286,6 +296,8 @@
     "permalink": "/matlab/filter/",
     "section": "transforms",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/filter.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -312,6 +324,8 @@
     "permalink": "/matlab/getting-started-with-chart-studio/",
     "section": "chart_studio",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/getting-started-with-chart-studio.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -353,6 +367,8 @@
     "permalink": "/matlab/ml-regression/",
     "section": "ai_ml",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/ml-regression.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -369,6 +385,8 @@
     "permalink": "/matlab/line-and-scatter/",
     "section": "basic",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/line-and-scatter.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -440,6 +458,8 @@
     "permalink": "/matlab/sending-data-to-charts/",
     "section": "chart_studio",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/sending-data-to-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -466,6 +486,8 @@
     "permalink": "/matlab/subplots/",
     "section": "multiple_axes",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/subplots.png",
+    "math": true,
     "redirect_from": [],
     "headings": [
       {
@@ -552,6 +574,8 @@
     "permalink": "/matlab/time-series/",
     "section": "financial",
     "order": 1,
+    "thumbnail": "/all_static/images/thumbnails/matlab/time-series.png",
+    "math": true,
     "redirect_from": [],
     "headings": [
       {
@@ -603,6 +627,8 @@
     "permalink": "/matlab/3d-line-plots/",
     "section": "3d_charts",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-line-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -669,6 +695,8 @@
     "permalink": "/matlab/box-plots/",
     "section": "financial",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/box-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -695,6 +723,8 @@
     "permalink": "/matlab/candlestick-charts/",
     "section": "statistical",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/candlestick-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -711,6 +741,8 @@
     "permalink": "/matlab/group-by/",
     "section": "transforms",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/group-by.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -752,6 +784,8 @@
     "permalink": "/matlab/heatmaps/",
     "section": "scientific",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/heatmaps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -778,6 +812,8 @@
     "permalink": "/matlab/legend/",
     "section": "file_settings",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/legend.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -799,6 +835,8 @@
     "permalink": "/matlab/line-charts/",
     "section": "basic",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/line-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -870,6 +908,8 @@
     "permalink": "/matlab/lines-on-maps/",
     "section": "maps",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/lines-on-maps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -906,6 +946,8 @@
     "permalink": "/matlab/mixed-subplots/",
     "section": "multiple_axes",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/mixed-subplots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -947,6 +989,8 @@
     "permalink": "/matlab/pca-visualization/",
     "section": "ai_ml",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/pca-visualization.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -993,6 +1037,8 @@
     "permalink": "/matlab/random-walk/",
     "section": "advanced",
     "order": 2,
+    "thumbnail": "/all_static/images/thumbnails/matlab/random-walk.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1014,6 +1060,8 @@
     "permalink": "/matlab/3d-scatter-plots/",
     "section": "3d_charts",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-scatter-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1070,6 +1118,8 @@
     "permalink": "/matlab/3d-subplots/",
     "section": "multiple_axes",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-subplots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1091,6 +1141,8 @@
     "permalink": "/matlab/bar-charts/",
     "section": "basic",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/bar-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1172,6 +1224,8 @@
     "permalink": "/matlab/histograms/",
     "section": "statistical",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/histograms.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1233,6 +1287,8 @@
     "permalink": "/matlab/imshow/",
     "section": "scientific",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/imshow.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1274,6 +1330,8 @@
     "permalink": "/matlab/privacy/",
     "section": "chart_studio",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/privacy.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1295,6 +1353,8 @@
     "permalink": "/matlab/scatter-plots-on-maps/",
     "section": "maps",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/scatter-plots-on-maps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1316,6 +1376,8 @@
     "permalink": "/matlab/static-image-export/",
     "section": "file_settings",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/static-image-export.png",
+    "math": false,
     "redirect_from": [],
     "headings": []
   },
@@ -1326,6 +1388,8 @@
     "permalink": "/matlab/t-sne-and-umap-projections/",
     "section": "ai_ml",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/t-sne-and-umap-projections.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1357,6 +1421,8 @@
     "permalink": "/matlab/waterfall-charts/",
     "section": "financial",
     "order": 3,
+    "thumbnail": "/all_static/images/thumbnails/matlab/waterfall-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1383,6 +1449,8 @@
     "permalink": "/matlab/3d-surface-plots/",
     "section": "3d_charts",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-surface-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1429,6 +1497,8 @@
     "permalink": "/matlab/bubble-maps/",
     "section": "maps",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/bubble-maps.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1460,6 +1530,8 @@
     "permalink": "/matlab/distplot/",
     "section": "statistical",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/distplot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1501,6 +1573,8 @@
     "permalink": "/matlab/ohlc-charts/",
     "section": "financial",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/ohlc-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1522,6 +1596,8 @@
     "permalink": "/matlab/pie-charts/",
     "section": "basic",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/pie-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1573,6 +1649,8 @@
     "permalink": "/matlab/setting-graph-size/",
     "section": "file_settings",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/setting-graph-size.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1589,6 +1667,8 @@
     "permalink": "/matlab/ternary-plots/",
     "section": "scientific",
     "order": 4,
+    "thumbnail": "/all_static/images/thumbnails/matlab/ternary-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1610,6 +1690,8 @@
     "permalink": "/matlab/2D-Histogram/",
     "section": "statistical",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/matlab/2D-Histogram.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1671,6 +1753,8 @@
     "permalink": "/matlab/bubble-charts/",
     "section": "basic",
     "order": 5,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1712,6 +1796,8 @@
     "permalink": "/matlab/tick-formatting/",
     "section": "file_settings",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/matlab/tick-formatting.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1753,6 +1839,8 @@
     "permalink": "/matlab/LaTeX/",
     "section": "advanced_opt",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/matlab/LaTeX.png",
+    "math": true,
     "redirect_from": [],
     "headings": [
       {
@@ -1774,6 +1862,8 @@
     "permalink": "/matlab/log-plot/",
     "section": "scientific",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/matlab/log-plot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1850,6 +1940,8 @@
     "permalink": "/matlab/pareto-plots/",
     "section": "financial",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/matlab/pareto-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1876,6 +1968,8 @@
     "permalink": "/matlab/trisurf/",
     "section": "3d_charts",
     "order": 5,
+    "thumbnail": "/all_static/images/thumbnails/matlab/trisurf.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1932,6 +2026,8 @@
     "permalink": "/matlab/3d-mesh/",
     "section": "3d_charts",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-mesh.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1963,6 +2059,8 @@
     "permalink": "/matlab/dendrogram/",
     "section": "scientific",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/matlab/dendrogram.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -1994,6 +2092,8 @@
     "permalink": "/matlab/filled-area-plots/",
     "section": "basic",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/matlab/filled-area-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2045,6 +2145,8 @@
     "permalink": "/matlab/gauge-charts/",
     "section": "financial",
     "order": 6,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2081,6 +2183,8 @@
     "permalink": "/matlab/splom/",
     "section": "statistical",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/matlab/splom.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2112,6 +2216,8 @@
     "permalink": "/matlab/figure-labels/",
     "section": "file_settings",
     "order": 6,
+    "thumbnail": "/all_static/images/thumbnails/matlab/figure-labels.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2133,6 +2239,8 @@
     "permalink": "/matlab/3d-isosurface-plots/",
     "section": "3d_charts",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-isosurface-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2159,6 +2267,8 @@
     "permalink": "/matlab/annotated-heatmap/",
     "section": "scientific",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/matlab/annotated-heatmap.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2210,6 +2320,8 @@
     "permalink": "/matlab/horizontal-bar-charts/",
     "section": "basic",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/matlab/horizontal-bar-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2271,6 +2383,8 @@
     "permalink": "/matlab/multiple-axes/",
     "section": "file_settings",
     "order": 7,
+    "thumbnail": "/all_static/images/thumbnails/matlab/multiple-axes.png",
+    "math": true,
     "redirect_from": [],
     "headings": [
       {
@@ -2307,6 +2421,8 @@
     "permalink": "/matlab/violin/",
     "section": "statistical",
     "order": 7,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2353,6 +2469,8 @@
     "permalink": "/matlab/cone-plot/",
     "section": "3d_charts",
     "order": 8,
+    "thumbnail": "/all_static/images/thumbnails/matlab/cone-plot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2389,6 +2507,8 @@
     "permalink": "/matlab/marginal-plots/",
     "section": "statistical",
     "order": 8,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2425,6 +2545,8 @@
     "permalink": "/matlab/graphing-multiple-chart-types/",
     "section": "file_settings",
     "order": 8,
+    "thumbnail": "/all_static/images/thumbnails/matlab/graphing-multiple-chart-types.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2446,6 +2568,8 @@
     "permalink": "/matlab/parallel-coordinates-plot/",
     "section": "scientific",
     "order": 8,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2502,6 +2626,8 @@
     "permalink": "/matlab/wordcloud/",
     "section": "basic",
     "order": 8,
+    "thumbnail": "/all_static/images/thumbnails/matlab/wordcloud.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2538,6 +2664,8 @@
     "permalink": "/matlab/streamtube-plot/",
     "section": "3d_charts",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/matlab/streamtube-plot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2559,6 +2687,8 @@
     "permalink": "/matlab/quiver-plots/",
     "section": "scientific",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/matlab/quiver-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2600,6 +2730,8 @@
     "permalink": "/matlab/stair-plots/",
     "section": "basic",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/matlab/stair-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2661,6 +2793,8 @@
     "permalink": "/matlab/strip-charts/",
     "section": "statistical",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/matlab/strip-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2682,6 +2816,8 @@
     "permalink": "/matlab/marker-style/",
     "section": "file_settings",
     "order": 9,
+    "thumbnail": "/all_static/images/thumbnails/matlab/marker-style.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2713,6 +2849,8 @@
     "permalink": "/matlab/3D-histogram/",
     "section": "3d_charts",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-histogram.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2769,6 +2907,8 @@
     "permalink": "/matlab/bubblecloud/",
     "section": "basic",
     "order": 10,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2800,6 +2940,8 @@
     "permalink": "/matlab/colorscales/",
     "section": "file_settings",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/matlab/colorscales.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2856,6 +2998,8 @@
     "permalink": "/matlab/continuous-error-bars/",
     "section": "statistical",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/matlab/continuous-error-bars.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2877,6 +3021,8 @@
     "permalink": "/matlab/streamline-plots/",
     "section": "scientific",
     "order": 10,
+    "thumbnail": "/all_static/images/thumbnails/matlab/streamline-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2898,6 +3044,8 @@
     "permalink": "/matlab/3d-bar-plots/",
     "section": "3d_charts",
     "order": 11,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-bar-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2929,6 +3077,8 @@
     "permalink": "/matlab/ecdf-plots/",
     "section": "statistical",
     "order": 11,
+    "thumbnail": "/all_static/images/thumbnails/matlab/ecdf-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2960,6 +3110,8 @@
     "permalink": "/matlab/network-graphs/",
     "section": "scientific",
     "order": 11,
+    "thumbnail": "/all_static/images/thumbnails/matlab/network-graphs.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -2976,6 +3128,8 @@
     "permalink": "/matlab/text-and-annotations/",
     "section": "file_settings",
     "order": 11,
+    "thumbnail": "/all_static/images/thumbnails/matlab/text-and-annotations.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3012,6 +3166,8 @@
     "permalink": "/matlab/images/",
     "section": "file_settings",
     "order": 12,
+    "thumbnail": "/all_static/images/thumbnails/matlab/images.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3053,6 +3209,8 @@
     "permalink": "/matlab/polar-chart/",
     "section": "scientific",
     "order": 12,
+    "thumbnail": null,
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3164,6 +3322,8 @@
     "permalink": "/matlab/ribbon-plots/",
     "section": "3d_charts",
     "order": 12,
+    "thumbnail": "/all_static/images/thumbnails/matlab/ribbon-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3180,6 +3340,8 @@
     "permalink": "/matlab/stem-plots/",
     "section": "statistical",
     "order": 12,
+    "thumbnail": "/all_static/images/thumbnails/matlab/stem-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3251,6 +3413,8 @@
     "permalink": "/matlab/3d-horizontal-bar-plots/",
     "section": "3d_charts",
     "order": 13,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-horizontal-bar-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3282,6 +3446,8 @@
     "permalink": "/matlab/shapes/",
     "section": "file_settings",
     "order": 13,
+    "thumbnail": "/all_static/images/thumbnails/matlab/shapes.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3308,6 +3474,8 @@
     "permalink": "/matlab/wind-rose-charts/",
     "section": "scientific",
     "order": 13,
+    "thumbnail": "/all_static/images/thumbnails/matlab/wind-rose-charts.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3339,6 +3507,8 @@
     "permalink": "/matlab/3d-pie-plots/",
     "section": "3d_charts",
     "order": 14,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-pie-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3365,6 +3535,8 @@
     "permalink": "/matlab/builtin-colorscales/",
     "section": "file_settings",
     "order": 14,
+    "thumbnail": "/all_static/images/thumbnails/matlab/builtin-colorscales.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3416,6 +3588,8 @@
     "permalink": "/matlab/feather-plot/",
     "section": "scientific",
     "order": 14,
+    "thumbnail": "/all_static/images/thumbnails/matlab/feather-plot.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3492,6 +3666,8 @@
     "permalink": "/matlab/3d-streamline-plots/",
     "section": "3d_charts",
     "order": 15,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-streamline-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3553,6 +3729,8 @@
     "permalink": "/matlab/insets/",
     "section": "file_settings",
     "order": 15,
+    "thumbnail": "/all_static/images/thumbnails/matlab/insets.png",
+    "math": true,
     "redirect_from": [],
     "headings": [
       {
@@ -3574,6 +3752,8 @@
     "permalink": "/matlab/sparse-adjacency-matrix/",
     "section": "scientific",
     "order": 15,
+    "thumbnail": "/all_static/images/thumbnails/matlab/sparse-adjacency-matrix.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3600,6 +3780,8 @@
     "permalink": "/matlab/3d-stem-plots/",
     "section": "3d_charts",
     "order": 16,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-stem-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
@@ -3661,6 +3843,8 @@
     "permalink": "/matlab/3d-contour-plots/",
     "section": "3d_charts",
     "order": 17,
+    "thumbnail": "/all_static/images/thumbnails/matlab/3d-contour-plots.png",
+    "math": false,
     "redirect_from": [],
     "headings": [
       {
